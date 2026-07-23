@@ -24,3 +24,9 @@ Early development version (v0.1)
 ## License
 
 Private project. All rights reserved.
+
+## License
+
+This project is licensed under the PolyForm Noncommercial License 1.0.0.
+
+Commercial use is not permitted without permission from the copyright holder.
