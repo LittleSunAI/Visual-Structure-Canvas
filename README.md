@@ -1,27 +1,26 @@
 # Visual Structure Canvas
 
-Универсальный визуальный конструктор структур, капсул, файлов и связей на Electron.
+A desktop visual canvas for designing, organizing, and documenting complex systems, workflows, and AI architectures.
 
-## Запуск для разработки
+## Overview
 
-1. Установите [Node.js](https://nodejs.org/).
-2. В папке проекта выполните:
+Visual Structure Canvas is a tool for creating visual representations of complex structures:
+- system architectures
+- AI agent workflows
+- project planning
+- interconnected components
 
-   ```powershell
-   npm install
-   npm start
-   ```
+## Features
 
-После `npm install` можно также открыть `Запустить приложение.cmd`.
+- Visual node-based canvas
+- Structure organization
+- System design visualization
+- Desktop application based on Electron
 
-## Сборка Windows-приложения
+## Status
 
-```powershell
-npm run dist
-```
+Early development version (v0.1)
 
-Готовый файл появится в папке `dist`. Его лучше публиковать в GitHub Releases, а не добавлять в исходный код репозитория.
+## License
 
-## Что хранится в репозитории
-
-Исходный код, `package.json` и `package-lock.json`. Папка `node_modules`, готовые `.exe`, архивы и пользовательские проекты игнорируются через `.gitignore`.
+Private project. All rights reserved.
