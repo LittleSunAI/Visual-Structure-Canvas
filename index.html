@@ -1,0 +1,1649 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Visual Structure Canvas — визуальный конструктор схем</title>
+<style>
+:root{
+  --bg:#0d1220; --panel:#151c2e; --panel2:#1b2438; --line:#34405c;
+  --text:#eef3ff; --muted:#9eabc4; --accent:#8aa4ff; --danger:#ff7d91;
+  --core:#ffca66; --signal:#7ad7ff; --system:#a48cff; --subsystem:#72e3a6;
+  --memory:#ff96ca; --micro:#b4becf;
+}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;overflow:hidden;font:16px/1.42 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:var(--bg);color:var(--text)}
+button,input,textarea,select{font:inherit}
+button{cursor:pointer}
+.app{--left-width:292px;--right-width:340px;height:100%;display:grid;grid-template-columns:var(--left-width) 12px minmax(0,1fr) 12px var(--right-width)}
+.app.left-collapsed{--left-width:0px}.app.right-collapsed{--right-width:0px}
+.sidebar{height:100%;overflow:hidden;background:var(--panel);border-right:1px solid var(--line);display:flex;flex-direction:column;min-width:0}
+.app.left-collapsed .sidebar,.app.right-collapsed .inspector{visibility:hidden;pointer-events:none}
+.panel-divider{position:relative;background:#101728;cursor:col-resize;z-index:45;user-select:none}.panel-divider:hover{background:#273653}
+.panel-toggle{position:absolute;top:50%;transform:translateY(-50%);width:22px;height:36px;border:1px solid var(--line);border-radius:7px;background:#1a2540;color:var(--text);padding:0;z-index:2}.panel-toggle:hover{border-color:var(--accent);background:#263654}
+.left-divider .panel-toggle{left:-5px}.right-divider .panel-toggle{right:-5px}
+.side-head{padding:9px 10px 8px;border-bottom:1px solid var(--line)}
+.side-head h1{font-size:19px;margin:0 0 3px}
+.side-head p{margin:0;color:var(--muted);font-size:13px;line-height:1.3}
+.search{width:100%;margin-top:8px;padding:7px 9px;border:1px solid var(--line);border-radius:8px;background:#0f1627;color:var(--text);font-size:14px}
+.palette{min-height:0;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;padding:5px 7px 12px;flex:1}
+.palette::-webkit-scrollbar{width:10px}.palette::-webkit-scrollbar-thumb{background:#4b5b7d;border-radius:999px;border:2px solid var(--panel)}
+.palette details{border:1px solid var(--line);border-radius:9px;margin:5px 0;background:#11192a}
+.palette summary{padding:7px 9px;font-weight:780;cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;font-size:14px}
+.palette summary::-webkit-details-marker{display:none}
+.palette-list{padding:3px 5px 6px}
+.palette-item{width:100%;text-align:left;border:1px solid var(--line);background:var(--panel2);color:var(--text);border-radius:999px;padding:5px 8px;margin:3px 0;display:flex;align-items:center;gap:7px;cursor:grab;min-height:29px}
+.palette-item:hover{border-color:var(--accent);transform:translateX(1px)}
+.palette-item small{display:block;color:var(--muted);margin:0 0 0 auto;font-size:11px;white-space:nowrap}
+.palette-item.dragging{opacity:.45;border-style:dashed}
+.palette-template-row{display:flex;gap:4px;align-items:stretch}.palette-template-row .palette-item{min-width:0;flex:1}
+.palette-template-delete{width:29px;border:1px solid var(--line);border-radius:8px;background:#171d31;color:var(--muted);cursor:pointer}.palette-template-delete:hover{border-color:#ff7d91;color:#ffb2bf}
+.palette-grip{color:var(--muted);font-size:13px;letter-spacing:-3px;margin-right:2px}
+.palette-title{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.viewport.drop-ready{outline:2px dashed var(--accent);outline-offset:-7px;background-color:rgba(138,164,255,.05)}
+.drop-hint{position:absolute;inset:12px;display:none;align-items:center;justify-content:center;border:2px dashed rgba(138,164,255,.65);border-radius:18px;color:#dfe7ff;font-weight:850;font-size:18px;background:rgba(24,34,58,.42);pointer-events:none;z-index:30}
+.viewport.drop-ready .drop-hint{display:flex}
+.selection-box{position:absolute;display:none;z-index:25;border:1px solid var(--accent);background:rgba(138,164,255,.18);pointer-events:none}
+.custom{padding:7px;border-top:1px solid var(--line)}
+.custom button{width:100%;padding:6px;border:0;border-radius:8px;background:var(--accent);color:#071020;font-weight:800;font-size:12px}
+
+.workspace{min-width:0;display:grid;grid-template-rows:34px 1fr}
+.inspector{height:100%;min-width:0;overflow:hidden;background:var(--panel);border-left:1px solid var(--line);display:flex;flex-direction:column}
+.inspector-head{padding:9px 11px;border-bottom:1px solid var(--line)}.inspector-head h2{margin:0;font-size:17px}.inspector-head p{margin:2px 0 0;color:var(--muted);font-size:12px}
+.inspector-content{min-height:0;overflow:auto;padding:11px}.inspector-empty{color:var(--muted);font-size:13px;padding:8px 2px}.detail-title{font-size:19px;font-weight:850;line-height:1.2}.detail-category{color:var(--muted);font-size:12px;margin:2px 0 12px}.detail-block{border-top:1px solid var(--line);padding:10px 0}.detail-block h3{margin:0 0 6px;font-size:12px;color:#cbd7f3;text-transform:uppercase;letter-spacing:.05em}.detail-description{font-size:14px;line-height:1.45}.detail-description p{margin:0 0 8px}.detail-description ul,.detail-description ol{margin:6px 0;padding-left:21px}.detail-list{margin:0;padding-left:18px;color:var(--muted);font-size:13px}.detail-list li{margin:3px 0;overflow-wrap:anywhere}.detail-badges{display:flex;gap:4px;flex-wrap:wrap}.detail-file-path{font-size:11px;color:var(--muted);overflow-wrap:anywhere;margin:2px 0 7px}
+.toolbar{background:rgba(21,28,46,.96);border-bottom:1px solid var(--line);padding:3px 6px;display:flex;gap:4px;align-items:center;flex-wrap:nowrap;overflow-x:auto;overflow-y:hidden;min-height:34px}
+.toolbar button,.toolbar label{border:1px solid var(--line);background:var(--panel2);color:var(--text);padding:5px 8px;border-radius:7px;font-size:13px;line-height:1.1;white-space:nowrap}
+.toolbar button:hover{border-color:var(--accent)}
+.toolbar .primary{background:var(--accent);color:#071020;border-color:transparent;font-weight:800}
+.toolbar .danger{color:#ffd8df;border-color:#663342}
+.toolbar .spacer{flex:1}
+.zoom{color:var(--muted);min-width:42px;text-align:center;font-size:11px}
+.hint{color:var(--muted);font-size:10px;white-space:nowrap}
+
+.viewport{position:relative;overflow:hidden;background:var(--bg);touch-action:none}
+.canvas{position:absolute;left:0;top:0;width:3300px;height:2300px;transform-origin:0 0}
+.grid-plane{position:absolute;left:-10008px;top:-7992px;width:20016px;height:16008px;pointer-events:none;z-index:0;background:
+ radial-gradient(circle at 1px 1px, rgba(170,187,225,.2) 1px, transparent 1.3px);background-size:24px 24px}
+.connections{position:absolute;inset:0;width:3300px;height:2300px;overflow:visible;pointer-events:none;z-index:1}
+.connection-path{fill:none;stroke:#8aa4ff;stroke-width:3;stroke-linecap:round;opacity:.85;pointer-events:none;transition:stroke .12s,stroke-width .12s,filter .12s,opacity .12s}
+.connection-hit{fill:none;stroke:rgba(0,0,0,0);stroke-width:19;stroke-linecap:round;pointer-events:stroke;cursor:pointer}
+.connection-hit:hover + .connection-path{stroke:#c9d6ff;stroke-width:6;opacity:1;filter:drop-shadow(0 0 4px rgba(138,164,255,.85))}
+.connection-path.selected,.connection-hit.selected + .connection-path{stroke:#ffca66;stroke-width:5;opacity:1;filter:drop-shadow(0 0 4px rgba(255,202,102,.65))}
+.connection-path.temp{stroke-dasharray:7 6;opacity:.65}
+.band-label{position:absolute;color:rgba(220,228,255,.25);font-size:22px;font-weight:850;letter-spacing:.04em;pointer-events:none}
+.node{position:absolute;z-index:2;width:336px;height:auto;min-height:40px;border:1px solid var(--line);border-radius:999px;background:rgba(24,32,51,.97);box-shadow:0 8px 24px rgba(0,0,0,.25);user-select:none;overflow:visible}
+.node.compact{width:116px}
+.node:not(.expanded){height:52px;min-height:52px}
+.node.compact .node-category,.node.compact .node-actions,.node.compact .type-dot{display:none}
+.node.compact .node-head{padding-left:10px;padding-right:10px}
+.node.compact .node-title{font-size:14px}
+.node.selected{outline:2px solid var(--accent);outline-offset:2px}
+.node.connection-target{outline:2px solid #ffca66;outline-offset:3px;box-shadow:0 0 0 5px rgba(255,202,102,.18),0 8px 24px rgba(0,0,0,.25)}
+.port.connection-target-port{background:#ffca66;border-color:#fff;box-shadow:0 0 0 4px rgba(255,202,102,.25)}
+.node-head{display:flex;align-items:center;gap:7px;padding:6px 8px;cursor:grab;min-height:38px}
+.node:not(.expanded) .node-head{height:50px;min-height:50px;padding-top:4px;padding-bottom:4px}
+.node-labels{min-width:0;flex:1}
+.node.dragging .node-head{cursor:grabbing}
+.type-dot{width:9px;height:9px;border-radius:50%;flex:0 0 auto}
+.node-title{font-weight:850;font-size:16px;line-height:1.15;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.node-category{font-size:11px;color:var(--muted);line-height:1.1;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.node-actions{display:flex;gap:3px}
+.expand-btn{display:flex;align-items:center;justify-content:center;line-height:1}
+.expand-glyph{display:block;transform:translateY(-2px);line-height:1}
+.icon-btn{width:23px;height:23px;border:1px solid var(--line);border-radius:999px;background:#11182a;color:var(--text);padding:0;font-size:12px}
+.icon-btn:hover{border-color:var(--accent)}
+.node-body{display:none;border-top:1px solid var(--line);padding:9px 11px 10px;color:#dce5fa}
+.node.expanded{border-radius:14px}.node.expanded .node-body{display:block}
+.node-body{overflow:hidden;border-radius:0 0 13px 13px}
+.port{position:absolute;left:50%;z-index:4;width:14px;height:14px;border:2px solid #b9c8ff;border-radius:50%;background:#1a2540;transform:translateX(-50%);cursor:crosshair;box-shadow:0 0 0 2px rgba(8,14,27,.7)}
+.port:hover,.port.connecting{background:var(--accent);border-color:#fff;box-shadow:0 0 0 4px rgba(138,164,255,.3)}
+.port-in{top:-8px}.port-out{bottom:-8px}
+.port-side{top:var(--port-y);transform:translate(-50%,-50%)}
+.port-left{left:-8px}.port-right{left:calc(100% + 8px)}
+.port-config{display:flex;align-items:center;gap:6px;margin:8px 0;color:var(--muted);font-size:12px}
+.side-port-count{width:48px;padding:3px 5px;border:1px solid var(--line);border-radius:6px;background:#10182a;color:var(--text);font:inherit}
+.node-description{font-size:14px;line-height:1.42}
+.node-description p{margin:0 0 7px}
+.node-description ul,.node-description ol{margin:6px 0;padding-left:22px}
+.node-description li{margin:2px 0}
+.file-attachments{margin-top:9px;padding:8px 9px;border:1px solid var(--line);border-radius:9px;background:rgba(9,15,29,.42)}
+.file-attachments-title{font-size:12px;font-weight:800;color:#dce5fa;margin-bottom:5px}
+.file-attachments ul{margin:0;padding-left:17px;max-height:150px;overflow:auto}
+.file-attachments li{overflow-wrap:anywhere}
+.file-attachment-row{display:flex;align-items:center;gap:5px;margin:4px 0}
+.file-attachment-name{min-width:0;flex:1;overflow-wrap:anywhere;color:#dce5fa}
+.file-attachment-path{display:block;font-size:10px;color:var(--muted);overflow-wrap:anywhere}
+.file-link-btn{border:1px solid var(--line);border-radius:6px;background:#11182a;color:var(--text);font-size:11px;padding:3px 6px;cursor:pointer;white-space:nowrap}
+.file-link-btn:hover{border-color:var(--accent)}
+.file-empty{color:var(--muted);font-size:12px}
+.node-body ul{margin:6px 0 0;padding-left:18px;color:var(--muted);font-size:13px}
+.node-body li{margin:2px 0}
+.node-meta{display:flex;gap:4px;flex-wrap:wrap;margin-top:7px}
+.badge{font-size:11px;padding:2px 6px;border:1px solid var(--line);border-radius:999px;color:var(--muted)}
+.json-capsules{display:grid;gap:6px;margin-top:10px}
+.json-capsule{border:1px solid #3c4b6b;border-radius:9px;background:#121b2d;overflow:hidden}
+.json-cap-head{display:flex;align-items:center;gap:5px;padding:6px 7px;min-height:30px}
+.json-cap-title{min-width:0;flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:12px;font-weight:800}
+.json-cap-actions{display:flex;gap:3px}.json-cap-btn{width:24px;height:24px;border:1px solid var(--line);border-radius:6px;background:#19253c;color:var(--text);padding:0;font-size:13px;cursor:pointer}
+.json-cap-btn:hover{border-color:var(--accent)}
+.json-cap-body{display:none;border-top:1px solid #34415e;padding:7px;color:var(--muted);font-size:11px}
+.json-capsule.expanded>.json-cap-body{display:block}
+.json-cap-explanation{margin:0 0 8px;color:#dce5fa;font-size:12px;line-height:1.38}
+.json-cap-details{margin:0;white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.35}
+.json-capsule .json-capsules{margin-top:7px;padding-left:7px}
+.node[data-type="core"]{border-color:#8c6b2b;background:linear-gradient(145deg,#2a2519,#1b2032)}
+.node[data-type="signal"]{border-color:#295c73}
+.node[data-type="system"]{border-color:#5a4690}
+.node[data-type="subsystem"]{border-color:#2f7252}
+.node[data-type="memory"]{border-color:#80466a}
+.node[data-type="micro"]{border-color:#4d586b}
+.node[data-type="core"] .type-dot{background:var(--core)}
+.node[data-type="signal"] .type-dot{background:var(--signal)}
+.node[data-type="system"] .type-dot{background:var(--system)}
+.node[data-type="subsystem"] .type-dot{background:var(--subsystem)}
+.node[data-type="memory"] .type-dot{background:var(--memory)}
+.node[data-type="micro"] .type-dot{background:var(--micro)}
+.node[data-custom-color="true"]{border-color:var(--node-color);box-shadow:0 8px 24px rgba(0,0,0,.25),0 0 0 1px var(--node-color)}
+.node[data-custom-color="true"] .type-dot{background:var(--node-color)}
+
+.status{position:absolute;right:8px;bottom:8px;background:rgba(13,18,32,.9);border:1px solid var(--line);border-radius:8px;padding:5px 8px;color:var(--muted);font-size:10px;pointer-events:none}
+.toast{position:fixed;right:18px;top:70px;padding:10px 13px;border-radius:10px;background:#263654;border:1px solid #47608d;box-shadow:0 10px 30px rgba(0,0,0,.3);opacity:0;transform:translateY(-8px);transition:.2s;z-index:99}
+.toast.show{opacity:1;transform:translateY(0)}
+.modal{position:fixed;inset:0;background:rgba(3,7,15,.72);display:none;align-items:center;justify-content:center;z-index:100;padding:20px}
+.modal.show{display:flex}
+.modal-card{width:min(680px,100%);max-height:86vh;overflow:auto;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:18px}
+.modal-card h2{margin-top:0}
+.modal-card label{display:block;margin:10px 0 5px;color:var(--muted)}
+.modal-card input,.modal-card textarea,.modal-card select{width:100%;padding:10px;border:1px solid var(--line);border-radius:9px;background:#0f1627;color:var(--text)}
+.modal-card textarea{min-height:110px;resize:vertical}
+.json-input{min-height:260px!important;font:13px/1.4 ui-monospace,SFMono-Regular,Consolas,monospace!important;white-space:pre!important}
+.rich-toolbar{display:flex;flex-wrap:wrap;gap:5px;margin:6px 0}
+.rich-toolbar button{min-width:34px;padding:5px 8px;border:1px solid var(--line);border-radius:7px;background:var(--panel2);color:var(--text);font-weight:800;cursor:pointer}
+.rich-toolbar button:hover{border-color:var(--accent)}
+.rich-editor{min-height:130px;max-height:280px;overflow:auto;padding:10px;border:1px solid var(--line);border-radius:9px;background:#0f1627;color:var(--text);white-space:pre-wrap;outline:none}
+.rich-editor:focus{border-color:var(--accent);box-shadow:0 0 0 2px rgba(138,164,255,.2)}
+.rich-editor:empty:before{content:attr(data-placeholder);color:var(--muted);pointer-events:none}
+.rich-editor p{margin:0 0 8px}.rich-editor ul,.rich-editor ol{margin:6px 0;padding-left:25px}
+.color-palette{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin-top:7px}
+.color-option{display:block!important;position:relative;margin:0!important;cursor:pointer}
+.color-option input{position:absolute;opacity:0;pointer-events:none}
+.color-swatch{display:block;height:32px;border-radius:8px;background:var(--swatch);border:2px solid transparent;box-shadow:inset 0 0 0 1px rgba(255,255,255,.22)}
+.color-option input:checked + .color-swatch{border-color:#fff;box-shadow:0 0 0 2px var(--accent),inset 0 0 0 1px rgba(0,0,0,.35)}
+.modal-actions{display:flex;gap:8px;justify-content:flex-end;margin-top:15px}
+.modal-actions button{padding:9px 12px;border-radius:9px;border:1px solid var(--line);background:var(--panel2);color:var(--text)}
+.modal-actions .file-button{padding:9px 12px;border:1px solid var(--line);border-radius:9px;background:var(--panel2);color:var(--text);cursor:pointer}
+.modal-actions .primary{background:var(--accent);color:#071020;border:0}
+@media(max-width:850px){
+ .app{--left-width:240px;--right-width:280px}
+ .node{width:300px}
+ .hint{display:none}
+}
+</style>
+</head>
+<body>
+<div class="app" id="appShell">
+  <aside class="sidebar" id="leftSidebar">
+    <div class="side-head">
+      <h1>Элементы схемы</h1>
+      <p>Перетащите капсулу на полотно или нажмите её.</p>
+      <input id="paletteSearch" class="search" placeholder="Поиск элемента…">
+    </div>
+    <div id="palette" class="palette"></div>
+    <div class="custom">
+      <button id="addCustom">＋ Своя капсула</button>
+    </div>
+  </aside>
+  <div class="panel-divider left-divider" id="leftDivider" title="Перетащите для изменения ширины"><button class="panel-toggle" id="toggleLeft" title="Свернуть левую панель">‹</button></div>
+
+  <section class="workspace">
+    <div class="toolbar">
+      <button id="openProject">Открыть проект</button>
+      <button id="saveProject" class="primary">Сохранить проект</button>
+      <button id="exportProject" title="Создать полную копию проекта и документов в другой папке">Экспорт проекта</button>
+      <button id="downloadJson">Экспорт JSON</button>
+      <label>Импорт JSON<input id="importJson" type="file" accept=".json,application/json" hidden></label>
+      <label>Загрузить капсулу<input id="loadJsonCapsule" type="file" accept=".json,application/json" hidden></label>
+      <button id="resetLayout" class="danger">Сбросить</button>
+      <span class="spacer"></span>
+      <button id="zoomOut">−</button><span id="zoomLabel" class="zoom">78%</span><button id="zoomIn">＋</button>
+      <button id="fitView">Всё полотно</button>
+      <span class="hint">колесо: масштаб · фон: перемещение</span>
+    </div>
+    <div id="viewport" class="viewport">
+      <div class="drop-hint">Отпустите капсулу здесь</div>
+      <div id="canvas" class="canvas"><div class="grid-plane" aria-hidden="true"></div><svg id="connections" class="connections" aria-hidden="true"><path id="temporaryConnection" class="connection-path temp" hidden></path></svg></div>
+      <div id="selectionBox" class="selection-box" aria-hidden="true"></div>
+      <div id="status" class="status"></div>
+    </div>
+  </section>
+  <div class="panel-divider right-divider" id="rightDivider" title="Перетащите для изменения ширины"><button class="panel-toggle" id="toggleRight" title="Свернуть правую панель">›</button></div>
+  <aside class="inspector" id="inspector">
+    <div class="inspector-head"><h2>Подробности</h2><p>Выберите одну капсулу</p></div>
+    <div class="inspector-content" id="inspectorContent"></div>
+  </aside>
+</div>
+
+<div id="toast" class="toast"></div>
+
+<div id="customModal" class="modal">
+  <div class="modal-card">
+    <h2 id="customModalTitle">Новая капсула</h2>
+    <label>Название</label><input id="customTitle">
+    <label>Категория</label><input id="customCategory" list="categoryOptions" value="Своя категория" placeholder="Например: Интерфейс">
+    <datalist id="categoryOptions">
+      <option>Ядро</option><option>Сигналы</option><option>Крупные системы</option>
+      <option>Формирование действия</option><option>Памяти</option>
+      <option>Обновление памяти</option><option>Мелкие механизмы</option>
+    </datalist>
+    <label>Тип оформления</label>
+    <select id="customType">
+      <option value="core">Ядро</option><option value="signal">Сигнал</option>
+      <option value="system">Система</option><option value="subsystem">Подсистема</option>
+      <option value="memory">Память</option><option value="micro">Мелкий механизм</option>
+    </select>
+    <label>Цвет оформления</label>
+    <div class="color-palette" aria-label="Выбор цвета оформления">
+      <label class="color-option" title="Цвет по выбранному типу"><input type="radio" name="customColor" value="" checked><span class="color-swatch" style="--swatch:#34405c"></span></label>
+      <label class="color-option" title="Янтарный"><input type="radio" name="customColor" value="#ffca66"><span class="color-swatch" style="--swatch:#ffca66"></span></label>
+      <label class="color-option" title="Оранжевый"><input type="radio" name="customColor" value="#ff9f43"><span class="color-swatch" style="--swatch:#ff9f43"></span></label>
+      <label class="color-option" title="Жёлтый"><input type="radio" name="customColor" value="#ffe66d"><span class="color-swatch" style="--swatch:#ffe66d"></span></label>
+      <label class="color-option" title="Голубой"><input type="radio" name="customColor" value="#7ad7ff"><span class="color-swatch" style="--swatch:#7ad7ff"></span></label>
+      <label class="color-option" title="Синий"><input type="radio" name="customColor" value="#54a0ff"><span class="color-swatch" style="--swatch:#54a0ff"></span></label>
+      <label class="color-option" title="Фиолетовый"><input type="radio" name="customColor" value="#a48cff"><span class="color-swatch" style="--swatch:#a48cff"></span></label>
+      <label class="color-option" title="Индиго"><input type="radio" name="customColor" value="#6c5ce7"><span class="color-swatch" style="--swatch:#6c5ce7"></span></label>
+      <label class="color-option" title="Сиреневый"><input type="radio" name="customColor" value="#c8a2ff"><span class="color-swatch" style="--swatch:#c8a2ff"></span></label>
+      <label class="color-option" title="Зелёный"><input type="radio" name="customColor" value="#72e3a6"><span class="color-swatch" style="--swatch:#72e3a6"></span></label>
+      <label class="color-option" title="Лаймовый"><input type="radio" name="customColor" value="#a3cb38"><span class="color-swatch" style="--swatch:#a3cb38"></span></label>
+      <label class="color-option" title="Бирюзовый"><input type="radio" name="customColor" value="#2ed8b6"><span class="color-swatch" style="--swatch:#2ed8b6"></span></label>
+      <label class="color-option" title="Мятный"><input type="radio" name="customColor" value="#8ef6d2"><span class="color-swatch" style="--swatch:#8ef6d2"></span></label>
+      <label class="color-option" title="Розовый"><input type="radio" name="customColor" value="#ff96ca"><span class="color-swatch" style="--swatch:#ff96ca"></span></label>
+      <label class="color-option" title="Малиновый"><input type="radio" name="customColor" value="#f368e0"><span class="color-swatch" style="--swatch:#f368e0"></span></label>
+      <label class="color-option" title="Красный"><input type="radio" name="customColor" value="#ff7d91"><span class="color-swatch" style="--swatch:#ff7d91"></span></label>
+      <label class="color-option" title="Бордовый"><input type="radio" name="customColor" value="#c44569"><span class="color-swatch" style="--swatch:#c44569"></span></label>
+      <label class="color-option" title="Коричневый"><input type="radio" name="customColor" value="#b7794a"><span class="color-swatch" style="--swatch:#b7794a"></span></label>
+      <label class="color-option" title="Серый"><input type="radio" name="customColor" value="#b4becf"><span class="color-swatch" style="--swatch:#b4becf"></span></label>
+      <label class="color-option" title="Стальной"><input type="radio" name="customColor" value="#8395a7"><span class="color-swatch" style="--swatch:#8395a7"></span></label>
+      <label class="color-option" title="Белый"><input type="radio" name="customColor" value="#f5f7ff"><span class="color-swatch" style="--swatch:#f5f7ff"></span></label>
+    </div>
+    <label>Описание</label>
+    <div class="rich-toolbar" aria-label="Форматирование описания">
+      <button type="button" data-command="bold" title="Жирный"><b>Ж</b></button>
+      <button type="button" data-command="italic" title="Курсив"><i>К</i></button>
+      <button type="button" data-command="underline" title="Подчёркнутый"><u>Ч</u></button>
+      <button type="button" data-command="insertUnorderedList" title="Маркированный список">• ≡</button>
+      <button type="button" data-command="insertOrderedList" title="Нумерованный список">1. ≡</button>
+      <button type="button" data-command="indent" title="Увеличить отступ">→</button>
+      <button type="button" data-command="outdent" title="Уменьшить отступ">←</button>
+    </div>
+    <div id="customDescription" class="rich-editor" contenteditable="true" data-placeholder="Введите описание. Enter — новый абзац, Shift+Enter — перенос строки."></div>
+    <label>Дополнительные пункты — по одному на строку</label><textarea id="customDetails"></textarea>
+    <div class="modal-actions">
+      <button id="cancelCustom">Отмена</button>
+      <button id="createCustom" class="primary">Добавить</button>
+    </div>
+  </div>
+</div>
+
+<div id="jsonModal" class="modal">
+  <div class="modal-card">
+    <h2>Загрузить JSON в капсулу</h2>
+    <p class="modal-note">Полный JSON выбранной капсулы. Его можно изменить, вставить новый текст или загрузить файл с компьютера.</p>
+    <textarea id="jsonInput" class="json-input" spellcheck="false" placeholder='{"название":"Пример","карточки":[]}'></textarea>
+    <div class="modal-actions">
+      <label class="file-button">Загрузить с компьютера<input id="jsonFileInput" type="file" accept=".json,application/json" hidden></label>
+      <button id="cancelJson">Отмена</button>
+      <button id="applyJson" class="primary">Применить JSON</button>
+    </div>
+  </div>
+</div>
+
+<div id="fileModal" class="modal">
+  <div class="modal-card">
+    <h2 id="fileModalTitle">Файл-капсула</h2>
+    <p class="modal-note">Выберите отдельные файлы или папку. Папка будет добавлена вместе со своей внутренней структурой.</p>
+    <label>Название капсулы</label><input id="fileCapsuleTitle" placeholder="Например: Документы проекта">
+    <div id="fileSelectionSummary" class="file-empty">Файлы пока не выбраны.</div>
+    <div class="modal-actions">
+      <button id="chooseFiles" type="button">Выбрать файлы</button>
+      <button id="chooseFolder" type="button">Выбрать папку</button>
+      <input id="fileCapsuleFiles" type="file" multiple hidden>
+      <input id="fileCapsuleFolder" type="file" webkitdirectory multiple hidden>
+      <button id="cancelFiles">Отмена</button>
+      <button id="applyFiles" class="primary">Добавить капсулу</button>
+    </div>
+  </div>
+</div>
+
+<script>
+const CATALOG = [{"type": "core", "category": "Ядро", "title": "Ядро желания", "description": "Главное ядро системы. Здесь возникают и накапливаются желания-импульсы. Созревшее желание порождает конкретный сигнал: какую форму действия нужно запустить и на какую тему.", "details": ["Хранит веса желаний, динамические пределы, восстановление, цену, усиления и причины.", "Не формулирует готовую реплику и не ищет содержание самостоятельно.", "После созревания передаёт сигнал следующей системе."]}, {"type": "signal", "category": "Сигналы", "title": "Реплика", "description": "Сигнал сформировать самостоятельную реплику компаньона.", "details": ["Может стать комментарием, реакцией, предупреждением, шуткой или иным высказыванием.", "Содержание подбирается из подходящей памяти после возникновения сигнала."]}, {"type": "signal", "category": "Сигналы", "title": "Похвала", "description": "Сигнал сформировать положительную реплику о действии или результате игрока.", "details": ["Поводом может стать выполненное действие, успешное решение или завершённое задание.", "Тон зависит от характера компаньона и его отношения к игроку."]}, {"type": "signal", "category": "Сигналы", "title": "Выполнение задания", "description": "Сигнал отреагировать на завершение, провал или иной результат активного задания.", "details": ["Получает конкретный результат из системы заданий.", "Может породить похвалу, нейтральную реакцию, оценку или новое предложение."]}, {"type": "signal", "category": "Сигналы", "title": "Вопрос", "description": "Сигнал сформировать самостоятельный вопрос игроку.", "details": ["Ядро выбирает направление вопроса, но не готовую формулировку.", "После вывода вопрос переходит под наблюдение системы вопросов."]}, {"type": "signal", "category": "Сигналы", "title": "Мнение игрока", "description": "Сигнал спросить, что игрок думает о событии, решении, персонаже, механике или поведении компаньона.", "details": ["Используется для получения явного мнения, а не для угадывания отношения игрока.", "Ответ затем может обновить память игрока, отношений или компаньона."]}, {"type": "signal", "category": "Сигналы", "title": "Недавнее решение", "description": "Сигнал обратиться к недавно сделанному игроком выбору и спросить, обсудить или оценить его.", "details": ["Конкретное решение подгружается из памяти прохождения или свежего журнала событий.", "Не должен искать по всей истории без ограничения контекста."]}, {"type": "signal", "category": "Сигналы", "title": "Предложение задания", "description": "Сигнал сформировать предложение нового действия или небольшой цели для игрока.", "details": ["До согласия игрока это только предложение.", "После согласия оно превращается в активную запись системы заданий."]}, {"type": "signal", "category": "Сигналы", "title": "Проверить гипотезу", "description": "Сигнал предложить или самостоятельно запустить проверку предположения.", "details": ["Гипотеза берётся из памяти или текущей ситуации.", "Результат проверки позднее обновляет событие, представление или правило."]}, {"type": "system", "category": "Крупные системы", "title": "Текстовый летописец", "description": "Работает с новыми сообщениями и извлекает из них события, факты, явные мнения, исправления и обратную связь.", "details": ["Не принимает решение, когда компаньону говорить.", "Может получать запрос на подбор материала после сигнала желания.", "Передаёт результаты нужным контурам памяти."]}, {"type": "system", "category": "Крупные системы", "title": "Визуальный наблюдатель", "description": "Анализирует кадры игры и создаёт текстовые капсулы увиденного и изменений.", "details": ["Хранит свежие визуальные наблюдения.", "Передаёт достаточно надёжные события в память прохождения и личный опыт компаньона.", "Сам не занимает эфир."]}, {"type": "system", "category": "Крупные системы", "title": "Система физического вывода", "description": "Показывает и озвучивает уже выбранный результат для игрока.", "details": ["Не выбирает смысл и не переписывает память.", "Проверяет техническую возможность вывода и фиксирует успешную доставку."]}, {"type": "system", "category": "Крупные системы", "title": "Семантический арбитр", "description": "Сравнивает готовые кандидаты и выбирает один смысловой результат для вывода.", "details": ["Сопоставляет прямой ответ, автономную реплику, вопрос и предложение задания.", "Не создаёт содержание с нуля."]}, {"type": "system", "category": "Крупные системы", "title": "Система вопросов", "description": "Ведёт уже выведенные вопросы: ожидание ответа, срок жизни, завершение и привязку ответа.", "details": ["Не порождает само желание спросить.", "Получает вопрос после его успешного вывода."]}, {"type": "system", "category": "Крупные системы", "title": "Система заданий", "description": "Хранит активные задания компаньона, их состояние и результаты.", "details": ["Создаётся после согласия игрока на предложение.", "Сообщает о выполнении, провале, отмене или прогрессе.", "Её события могут усиливать желания и обновлять память."]}, {"type": "system", "category": "Крупные системы", "title": "Советчик", "description": "Лениво формирует конкретный совет, когда ядро желания уже решило, что совет нужен.", "details": ["Получает тему и ограниченный набор памяти.", "При необходимости проверяет внешние сведения.", "Не работает постоянно."]}, {"type": "subsystem", "category": "Формирование действия", "title": "Селектор памяти", "description": "Подбирает небольшой набор карточек памяти, нужных для конкретного сигнала.", "details": ["Не передаёт модели всю память.", "Фильтрует по ключам, свежести, важности и смысловой близости."]}, {"type": "subsystem", "category": "Формирование действия", "title": "Формирователь реплики", "description": "Превращает сигнал реплики и выбранный материал памяти в конкретный текст.", "details": ["Учитывает характер, текущее состояние и отношение компаньона.", "Отдаёт готового кандидата в пул реплик."]}, {"type": "subsystem", "category": "Формирование действия", "title": "Формирователь вопроса", "description": "Превращает сигнал вопроса и выбранную тему в конкретную формулировку.", "details": ["Не задаёт вопрос напрямую.", "Отдаёт кандидата в пул вопросов."]}, {"type": "subsystem", "category": "Формирование действия", "title": "Формирователь предложения задания", "description": "Создаёт конкретное предложение действия по сигналу ядра.", "details": ["Использует данные текущей игры и памяти.", "Отдаёт кандидата в пул предложений заданий."]}, {"type": "subsystem", "category": "Формирование действия", "title": "Пул реплик", "description": "Временно хранит и ранжирует кандидатов обычных автономных реплик.", "details": ["Выбирает лучшего кандидата своей формы.", "Победитель передаётся семантическому арбитру."]}, {"type": "subsystem", "category": "Формирование действия", "title": "Пул вопросов", "description": "Временно хранит и ранжирует кандидатов вопросов.", "details": ["Следит за актуальностью вопроса.", "Победитель передаётся семантическому арбитру."]}, {"type": "subsystem", "category": "Формирование действия", "title": "Пул предложений заданий", "description": "Временно хранит и ранжирует предложения заданий.", "details": ["Предложения редки и проходят отдельную проверку уместности.", "Победитель передаётся семантическому арбитру."]}, {"type": "memory", "category": "Памяти", "title": "Память прохождения", "description": "Состояние и история конкретной игры или сохранения.", "details": ["События, персонажи, места, решения, прогресс и текущие обстоятельства.", "Контекст прохождения хранится на уровне контейнера."]}, {"type": "memory", "category": "Памяти", "title": "Память игрока", "description": "Глобальные явные сведения о пользователе.", "details": ["Предпочтения, мнения, стиль общения и игры, границы и намерения.", "Не хранит выдуманное внутреннее отношение игрока."]}, {"type": "memory", "category": "Памяти", "title": "Память компаньона", "description": "Личный опыт, сформированные представления и усвоенные правила конкретного компаньона.", "details": ["Содержит конечные списки карточек, которые уже спроектированы.", "Не меняет базовый характер компаньона."]}, {"type": "memory", "category": "Памяти", "title": "Память отношений", "description": "Совместная история и отношение компаньона к игроку.", "details": ["Хранит доверие, теплоту, раздражение и другие состояния компаньона.", "Отношение игрока учитывается только через явные слова и поступки."]}, {"type": "memory", "category": "Памяти", "title": "История разговора", "description": "Исходная последовательность сообщений пользователя и компаньона.", "details": ["Используется для локальной расшифровки контекста.", "Не заменяет структурированные долговременные памяти."]}, {"type": "memory", "category": "Памяти", "title": "Журнал событий", "description": "Промежуточная хронология свежих событий из текста, изображения и систем.", "details": ["Служит входным слоем для обновления долговременных памятей.", "Не обязательно хранится вечно."]}, {"type": "memory", "category": "Памяти", "title": "Память визуальных наблюдений", "description": "Краткоживущие капсулы последних сцен и изменений на экране.", "details": ["Нужна Наблюдателю для сравнения кадров и свежести.", "Не равна долговременной памяти компаньона."]}, {"type": "memory", "category": "Памяти", "title": "База знаний об игре", "description": "Общие механики, справочные сведения и лор, не привязанные к одному прохождению.", "details": ["Используется Советчиком и формирователями.", "Не хранит личную историю прохождения."]}, {"type": "subsystem", "category": "Обновление памяти", "title": "Быстрый записыватель", "description": "Записывает очевидные новые карточки в точный конечный список памяти.", "details": ["Работает только с новой информацией и небольшим набором кандидатов.", "Не перестраивает всю память."]}, {"type": "subsystem", "category": "Обновление памяти", "title": "Рефлексия", "description": "Осмысливает накопленный опыт и создаёт более устойчивые выводы.", "details": ["Формирует представления о мире, о себе и усвоенные правила.", "Запускается реже быстрого записывателя."]}, {"type": "subsystem", "category": "Обновление памяти", "title": "Глобальный архитектор памяти", "description": "Редко проверяет крупную согласованность памяти.", "details": ["Ищет настоящие дубли, ошибки распределения и противоречия.", "Не должен запускаться на каждую реплику."]}, {"type": "subsystem", "category": "Обновление памяти", "title": "Контур памяти прохождения", "description": "Принимает события игры и обновляет память конкретного прохождения.", "details": ["Это обработчик, а не сама память.", "Получает данные от Летописца, Наблюдателя и игровых интеграций."]}, {"type": "subsystem", "category": "Обновление памяти", "title": "Контур памяти игрока", "description": "Записывает только явные сведения о пользователе.", "details": ["Не угадывает скрытые эмоции и отношение.", "Обновляет предпочтения, мнения, стиль и границы."]}, {"type": "subsystem", "category": "Обновление памяти", "title": "Контур памяти компаньона", "description": "Управляет записью и обновлением личного опыта, представлений и правил компаньона.", "details": ["Внутри использует быстрый записыватель, рефлексию и архитектора.", "Не изменяет базовый характер."]}, {"type": "subsystem", "category": "Обновление памяти", "title": "Контур памяти отношений", "description": "Обновляет совместную историю и отношение компаньона к игроку.", "details": ["Использует только наблюдаемые события и явную обратную связь.", "Не создаёт внутреннее отношение игрока из догадок."]}, {"type": "micro", "category": "Мелкие механизмы", "title": "Разделение на атомарные смыслы", "description": "Разбивает сложную реплику или событие на независимые смысловые единицы.", "details": ["Один самостоятельный смысл создаёт одну карточку.", "Не дробит предложение без необходимости."]}, {"type": "micro", "category": "Мелкие механизмы", "title": "Генерация ключа", "description": "Создаёт короткий технический ключ карточки.", "details": ["Ключ помогает искать похожие записи.", "Не заменяет уникальный идентификатор."]}, {"type": "micro", "category": "Мелкие механизмы", "title": "Поиск похожей карточки", "description": "Находит ограниченный набор кандидатов для обновления или проверки дубля.", "details": ["Не просматривает все памяти целиком.", "Работает после выбора конкретного конечного списка."]}, {"type": "micro", "category": "Мелкие механизмы", "title": "Новизна и привыкание", "description": "Оценивает, насколько новый опыт свежий, редкий и необычный для компаньона.", "details": ["Влияет на субъективную силу эпизода.", "Это общий механизм, а не отдельная память."]}, {"type": "micro", "category": "Мелкие механизмы", "title": "Жизнь и устаревание", "description": "Пересчитывает жизнь карточки по хранимой скорости устаревания.", "details": ["Не является самостоятельным разумом.", "Работает одинаковым техническим принципом для разных памятей."]}, {"type": "micro", "category": "Мелкие механизмы", "title": "Подтверждения и противоречия", "description": "Изменяет баллы устойчивых представлений и правил.", "details": ["Не применяется к каждому единичному событию.", "Помогает вычислять уверенность и необходимость уточнения."]}, {"type": "micro", "category": "Мелкие механизмы", "title": "Защита от повторной записи", "description": "Не позволяет одному и тому же входному событию создать несколько одинаковых карточек.", "details": ["Использует курсоры, идентификаторы входов и семантическую проверку.", "Не объединяет разные реальные эпизоды."]}];
+const DEFAULT_STATE = {"version": 1, "canvas": {"width": 3300, "height": 2300, "zoom": 0.72, "panX": 0, "panY": 0}, "nodes": [{"id": "node_1", "catalogTitle": "Ядро желания", "title": "Ядро желания", "type": "core", "category": "Ядро", "description": "Главное ядро системы. Здесь возникают и накапливаются желания-импульсы. Созревшее желание порождает конкретный сигнал: какую форму действия нужно запустить и на какую тему.", "details": ["Хранит веса желаний, динамические пределы, восстановление, цену, усиления и причины.", "Не формулирует готовую реплику и не ищет содержание самостоятельно.", "После созревания передаёт сигнал следующей системе."], "x": 1030, "y": 70, "expanded": true}, {"id": "node_2", "catalogTitle": "Реплика", "title": "Реплика", "type": "signal", "category": "Сигналы", "description": "Сигнал сформировать самостоятельную реплику компаньона.", "details": ["Может стать комментарием, реакцией, предупреждением, шуткой или иным высказыванием.", "Содержание подбирается из подходящей памяти после возникновения сигнала."], "x": 180, "y": 330, "expanded": false}, {"id": "node_3", "catalogTitle": "Похвала", "title": "Похвала", "type": "signal", "category": "Сигналы", "description": "Сигнал сформировать положительную реплику о действии или результате игрока.", "details": ["Поводом может стать выполненное действие, успешное решение или завершённое задание.", "Тон зависит от характера компаньона и его отношения к игроку."], "x": 650, "y": 330, "expanded": false}, {"id": "node_4", "catalogTitle": "Выполнение задания", "title": "Выполнение задания", "type": "signal", "category": "Сигналы", "description": "Сигнал отреагировать на завершение, провал или иной результат активного задания.", "details": ["Получает конкретный результат из системы заданий.", "Может породить похвалу, нейтральную реакцию, оценку или новое предложение."], "x": 1120, "y": 330, "expanded": false}, {"id": "node_5", "catalogTitle": "Вопрос", "title": "Вопрос", "type": "signal", "category": "Сигналы", "description": "Сигнал сформировать самостоятельный вопрос игроку.", "details": ["Ядро выбирает направление вопроса, но не готовую формулировку.", "После вывода вопрос переходит под наблюдение системы вопросов."], "x": 1590, "y": 330, "expanded": false}, {"id": "node_6", "catalogTitle": "Мнение игрока", "title": "Мнение игрока", "type": "signal", "category": "Сигналы", "description": "Сигнал спросить, что игрок думает о событии, решении, персонаже, механике или поведении компаньона.", "details": ["Используется для получения явного мнения, а не для угадывания отношения игрока.", "Ответ затем может обновить память игрока, отношений или компаньона."], "x": 180, "y": 510, "expanded": false}, {"id": "node_7", "catalogTitle": "Недавнее решение", "title": "Недавнее решение", "type": "signal", "category": "Сигналы", "description": "Сигнал обратиться к недавно сделанному игроком выбору и спросить, обсудить или оценить его.", "details": ["Конкретное решение подгружается из памяти прохождения или свежего журнала событий.", "Не должен искать по всей истории без ограничения контекста."], "x": 650, "y": 510, "expanded": false}, {"id": "node_8", "catalogTitle": "Предложение задания", "title": "Предложение задания", "type": "signal", "category": "Сигналы", "description": "Сигнал сформировать предложение нового действия или небольшой цели для игрока.", "details": ["До согласия игрока это только предложение.", "После согласия оно превращается в активную запись системы заданий."], "x": 1120, "y": 510, "expanded": false}, {"id": "node_9", "catalogTitle": "Проверить гипотезу", "title": "Проверить гипотезу", "type": "signal", "category": "Сигналы", "description": "Сигнал предложить или самостоятельно запустить проверку предположения.", "details": ["Гипотеза берётся из памяти или текущей ситуации.", "Результат проверки позднее обновляет событие, представление или правило."], "x": 1590, "y": 510, "expanded": false}, {"id": "node_10", "catalogTitle": "Текстовый летописец", "title": "Текстовый летописец", "type": "system", "category": "Крупные системы", "description": "Работает с новыми сообщениями и извлекает из них события, факты, явные мнения, исправления и обратную связь.", "details": ["Не принимает решение, когда компаньону говорить.", "Может получать запрос на подбор материала после сигнала желания.", "Передаёт результаты нужным контурам памяти."], "x": 120, "y": 780, "expanded": false}, {"id": "node_11", "catalogTitle": "Визуальный наблюдатель", "title": "Визуальный наблюдатель", "type": "system", "category": "Крупные системы", "description": "Анализирует кадры игры и создаёт текстовые капсулы увиденного и изменений.", "details": ["Хранит свежие визуальные наблюдения.", "Передаёт достаточно надёжные события в память прохождения и личный опыт компаньона.", "Сам не занимает эфир."], "x": 620, "y": 780, "expanded": false}, {"id": "node_12", "catalogTitle": "Система физического вывода", "title": "Система физического вывода", "type": "system", "category": "Крупные системы", "description": "Показывает и озвучивает уже выбранный результат для игрока.", "details": ["Не выбирает смысл и не переписывает память.", "Проверяет техническую возможность вывода и фиксирует успешную доставку."], "x": 1120, "y": 970, "expanded": false}, {"id": "node_13", "catalogTitle": "Семантический арбитр", "title": "Семантический арбитр", "type": "system", "category": "Крупные системы", "description": "Сравнивает готовые кандидаты и выбирает один смысловой результат для вывода.", "details": ["Сопоставляет прямой ответ, автономную реплику, вопрос и предложение задания.", "Не создаёт содержание с нуля."], "x": 620, "y": 970, "expanded": false}, {"id": "node_14", "catalogTitle": "Система вопросов", "title": "Система вопросов", "type": "system", "category": "Крупные системы", "description": "Ведёт уже выведенные вопросы: ожидание ответа, срок жизни, завершение и привязку ответа.", "details": ["Не порождает само желание спросить.", "Получает вопрос после его успешного вывода."], "x": 1620, "y": 780, "expanded": false}, {"id": "node_15", "catalogTitle": "Система заданий", "title": "Система заданий", "type": "system", "category": "Крупные системы", "description": "Хранит активные задания компаньона, их состояние и результаты.", "details": ["Создаётся после согласия игрока на предложение.", "Сообщает о выполнении, провале, отмене или прогрессе.", "Её события могут усиливать желания и обновлять память."], "x": 120, "y": 970, "expanded": false}, {"id": "node_16", "catalogTitle": "Советчик", "title": "Советчик", "type": "system", "category": "Крупные системы", "description": "Лениво формирует конкретный совет, когда ядро желания уже решило, что совет нужен.", "details": ["Получает тему и ограниченный набор памяти.", "При необходимости проверяет внешние сведения.", "Не работает постоянно."], "x": 1120, "y": 780, "expanded": false}, {"id": "node_17", "catalogTitle": "Селектор памяти", "title": "Селектор памяти", "type": "subsystem", "category": "Формирование действия", "description": "Подбирает небольшой набор карточек памяти, нужных для конкретного сигнала.", "details": ["Не передаёт модели всю память.", "Фильтрует по ключам, свежести, важности и смысловой близости."], "x": 120, "y": 1180, "expanded": false}, {"id": "node_18", "catalogTitle": "Формирователь реплики", "title": "Формирователь реплики", "type": "subsystem", "category": "Формирование действия", "description": "Превращает сигнал реплики и выбранный материал памяти в конкретный текст.", "details": ["Учитывает характер, текущее состояние и отношение компаньона.", "Отдаёт готового кандидата в пул реплик."], "x": 620, "y": 1180, "expanded": false}, {"id": "node_19", "catalogTitle": "Формирователь вопроса", "title": "Формирователь вопроса", "type": "subsystem", "category": "Формирование действия", "description": "Превращает сигнал вопроса и выбранную тему в конкретную формулировку.", "details": ["Не задаёт вопрос напрямую.", "Отдаёт кандидата в пул вопросов."], "x": 1120, "y": 1180, "expanded": false}, {"id": "node_20", "catalogTitle": "Формирователь предложения задания", "title": "Формирователь предложения задания", "type": "subsystem", "category": "Формирование действия", "description": "Создаёт конкретное предложение действия по сигналу ядра.", "details": ["Использует данные текущей игры и памяти.", "Отдаёт кандидата в пул предложений заданий."], "x": 1620, "y": 1180, "expanded": false}, {"id": "node_21", "catalogTitle": "Пул реплик", "title": "Пул реплик", "type": "subsystem", "category": "Формирование действия", "description": "Временно хранит и ранжирует кандидатов обычных автономных реплик.", "details": ["Выбирает лучшего кандидата своей формы.", "Победитель передаётся семантическому арбитру."], "x": 120, "y": 1370, "expanded": false}, {"id": "node_22", "catalogTitle": "Пул вопросов", "title": "Пул вопросов", "type": "subsystem", "category": "Формирование действия", "description": "Временно хранит и ранжирует кандидатов вопросов.", "details": ["Следит за актуальностью вопроса.", "Победитель передаётся семантическому арбитру."], "x": 620, "y": 1370, "expanded": false}, {"id": "node_23", "catalogTitle": "Пул предложений заданий", "title": "Пул предложений заданий", "type": "subsystem", "category": "Формирование действия", "description": "Временно хранит и ранжирует предложения заданий.", "details": ["Предложения редки и проходят отдельную проверку уместности.", "Победитель передаётся семантическому арбитру."], "x": 1120, "y": 1370, "expanded": false}, {"id": "node_24", "catalogTitle": "Память прохождения", "title": "Память прохождения", "type": "memory", "category": "Памяти", "description": "Состояние и история конкретной игры или сохранения.", "details": ["События, персонажи, места, решения, прогресс и текущие обстоятельства.", "Контекст прохождения хранится на уровне контейнера."], "x": 2350, "y": 180, "expanded": false}, {"id": "node_25", "catalogTitle": "Память игрока", "title": "Память игрока", "type": "memory", "category": "Памяти", "description": "Глобальные явные сведения о пользователе.", "details": ["Предпочтения, мнения, стиль общения и игры, границы и намерения.", "Не хранит выдуманное внутреннее отношение игрока."], "x": 2780, "y": 180, "expanded": false}, {"id": "node_26", "catalogTitle": "Память компаньона", "title": "Память компаньона", "type": "memory", "category": "Памяти", "description": "Личный опыт, сформированные представления и усвоенные правила конкретного компаньона.", "details": ["Содержит конечные списки карточек, которые уже спроектированы.", "Не меняет базовый характер компаньона."], "x": 2350, "y": 360, "expanded": false}, {"id": "node_27", "catalogTitle": "Память отношений", "title": "Память отношений", "type": "memory", "category": "Памяти", "description": "Совместная история и отношение компаньона к игроку.", "details": ["Хранит доверие, теплоту, раздражение и другие состояния компаньона.", "Отношение игрока учитывается только через явные слова и поступки."], "x": 2780, "y": 360, "expanded": false}, {"id": "node_28", "catalogTitle": "История разговора", "title": "История разговора", "type": "memory", "category": "Памяти", "description": "Исходная последовательность сообщений пользователя и компаньона.", "details": ["Используется для локальной расшифровки контекста.", "Не заменяет структурированные долговременные памяти."], "x": 2350, "y": 540, "expanded": false}, {"id": "node_29", "catalogTitle": "Журнал событий", "title": "Журнал событий", "type": "memory", "category": "Памяти", "description": "Промежуточная хронология свежих событий из текста, изображения и систем.", "details": ["Служит входным слоем для обновления долговременных памятей.", "Не обязательно хранится вечно."], "x": 2780, "y": 540, "expanded": false}, {"id": "node_30", "catalogTitle": "Память визуальных наблюдений", "title": "Память визуальных наблюдений", "type": "memory", "category": "Памяти", "description": "Краткоживущие капсулы последних сцен и изменений на экране.", "details": ["Нужна Наблюдателю для сравнения кадров и свежести.", "Не равна долговременной памяти компаньона."], "x": 2350, "y": 720, "expanded": false}, {"id": "node_31", "catalogTitle": "База знаний об игре", "title": "База знаний об игре", "type": "memory", "category": "Памяти", "description": "Общие механики, справочные сведения и лор, не привязанные к одному прохождению.", "details": ["Используется Советчиком и формирователями.", "Не хранит личную историю прохождения."], "x": 2780, "y": 720, "expanded": false}, {"id": "node_32", "catalogTitle": "Быстрый записыватель", "title": "Быстрый записыватель", "type": "subsystem", "category": "Обновление памяти", "description": "Записывает очевидные новые карточки в точный конечный список памяти.", "details": ["Работает только с новой информацией и небольшим набором кандидатов.", "Не перестраивает всю память."], "x": 2350, "y": 980, "expanded": false}, {"id": "node_33", "catalogTitle": "Рефлексия", "title": "Рефлексия", "type": "subsystem", "category": "Обновление памяти", "description": "Осмысливает накопленный опыт и создаёт более устойчивые выводы.", "details": ["Формирует представления о мире, о себе и усвоенные правила.", "Запускается реже быстрого записывателя."], "x": 2780, "y": 980, "expanded": false}, {"id": "node_34", "catalogTitle": "Глобальный архитектор памяти", "title": "Глобальный архитектор памяти", "type": "subsystem", "category": "Обновление памяти", "description": "Редко проверяет крупную согласованность памяти.", "details": ["Ищет настоящие дубли, ошибки распределения и противоречия.", "Не должен запускаться на каждую реплику."], "x": 2350, "y": 1160, "expanded": false}, {"id": "node_35", "catalogTitle": "Контур памяти прохождения", "title": "Контур памяти прохождения", "type": "subsystem", "category": "Обновление памяти", "description": "Принимает события игры и обновляет память конкретного прохождения.", "details": ["Это обработчик, а не сама память.", "Получает данные от Летописца, Наблюдателя и игровых интеграций."], "x": 2780, "y": 1160, "expanded": false}, {"id": "node_36", "catalogTitle": "Контур памяти игрока", "title": "Контур памяти игрока", "type": "subsystem", "category": "Обновление памяти", "description": "Записывает только явные сведения о пользователе.", "details": ["Не угадывает скрытые эмоции и отношение.", "Обновляет предпочтения, мнения, стиль и границы."], "x": 2350, "y": 1340, "expanded": false}, {"id": "node_37", "catalogTitle": "Контур памяти компаньона", "title": "Контур памяти компаньона", "type": "subsystem", "category": "Обновление памяти", "description": "Управляет записью и обновлением личного опыта, представлений и правил компаньона.", "details": ["Внутри использует быстрый записыватель, рефлексию и архитектора.", "Не изменяет базовый характер."], "x": 2780, "y": 1340, "expanded": false}, {"id": "node_38", "catalogTitle": "Контур памяти отношений", "title": "Контур памяти отношений", "type": "subsystem", "category": "Обновление памяти", "description": "Обновляет совместную историю и отношение компаньона к игроку.", "details": ["Использует только наблюдаемые события и явную обратную связь.", "Не создаёт внутреннее отношение игрока из догадок."], "x": 2350, "y": 1520, "expanded": false}, {"id": "micro_default_1", "catalogTitle": "Разделение на атомарные смыслы", "title": "Разделение на атомарные смыслы", "type": "micro", "category": "Мелкие механизмы", "description": "Разбивает сложную реплику или событие на независимые смысловые единицы.", "details": ["Один самостоятельный смысл создаёт одну карточку.", "Не дробит предложение без необходимости."], "x": 120, "y": 1650, "expanded": false}, {"id": "micro_default_2", "catalogTitle": "Генерация ключа", "title": "Генерация ключа", "type": "micro", "category": "Мелкие механизмы", "description": "Создаёт короткий технический ключ карточки.", "details": ["Ключ помогает искать похожие записи.", "Не заменяет уникальный идентификатор."], "x": 620, "y": 1650, "expanded": false}, {"id": "micro_default_3", "catalogTitle": "Поиск похожей карточки", "title": "Поиск похожей карточки", "type": "micro", "category": "Мелкие механизмы", "description": "Находит ограниченный набор кандидатов для обновления или проверки дубля.", "details": ["Не просматривает все памяти целиком.", "Работает после выбора конкретного конечного списка."], "x": 1120, "y": 1650, "expanded": false}, {"id": "micro_default_4", "catalogTitle": "Новизна и привыкание", "title": "Новизна и привыкание", "type": "micro", "category": "Мелкие механизмы", "description": "Оценивает, насколько новый опыт свежий, редкий и необычный для компаньона.", "details": ["Влияет на субъективную силу эпизода.", "Это общий механизм, а не отдельная память."], "x": 1620, "y": 1650, "expanded": false}, {"id": "micro_default_5", "catalogTitle": "Жизнь и устаревание", "title": "Жизнь и устаревание", "type": "micro", "category": "Мелкие механизмы", "description": "Пересчитывает жизнь карточки по хранимой скорости устаревания.", "details": ["Не является самостоятельным разумом.", "Работает одинаковым техническим принципом для разных памятей."], "x": 120, "y": 1825, "expanded": false}, {"id": "micro_default_6", "catalogTitle": "Подтверждения и противоречия", "title": "Подтверждения и противоречия", "type": "micro", "category": "Мелкие механизмы", "description": "Изменяет баллы устойчивых представлений и правил.", "details": ["Не применяется к каждому единичному событию.", "Помогает вычислять уверенность и необходимость уточнения."], "x": 620, "y": 1825, "expanded": false}, {"id": "micro_default_7", "catalogTitle": "Защита от повторной записи", "title": "Защита от повторной записи", "type": "micro", "category": "Мелкие механизмы", "description": "Не позволяет одному и тому же входному событию создать несколько одинаковых карточек.", "details": ["Использует курсоры, идентификаторы входов и семантическую проверку.", "Не объединяет разные реальные эпизоды."], "x": 1120, "y": 1825, "expanded": false}]};
+const EMPTY_STATE = {
+  version:1,
+  canvas:{width:3300,height:2300,zoom:1,panX:0,panY:0},
+  nodes:[],
+  connections:[]
+};
+const STORAGE_KEY = "companion_architecture_canvas_v2";
+
+const viewport = document.getElementById("viewport");
+const canvas = document.getElementById("canvas");
+const connectionsSvg = document.getElementById("connections");
+const temporaryConnection = document.getElementById("temporaryConnection");
+const palette = document.getElementById("palette");
+const statusEl = document.getElementById("status");
+const zoomLabel = document.getElementById("zoomLabel");
+const selectionBox = document.getElementById("selectionBox");
+const appShell = document.getElementById("appShell");
+const inspectorContent = document.getElementById("inspectorContent");
+const leftDivider = document.getElementById("leftDivider");
+const rightDivider = document.getElementById("rightDivider");
+const toggleLeft = document.getElementById("toggleLeft");
+const toggleRight = document.getElementById("toggleRight");
+
+let state = structuredClone(EMPTY_STATE);
+let selectedNodeId = null;
+let selectedNodeIds = new Set();
+let selectedConnectionIds = new Set();
+let drag = null;
+let panDrag = null;
+let selectionDrag = null;
+let connectionDrag = null;
+let lastNodePress = {id:null,time:0};
+let panelResize = null;
+const CATALOG_MIME = "application/x-companion-catalog";
+const GRID_SIZE = 24;
+const GRID_OFFSET = .5;
+const PANEL_LAYOUT_KEY = "companion_architecture_panel_layout_v1";
+let panelLayout = {left:292,right:340,leftCollapsed:false,rightCollapsed:false};
+try{Object.assign(panelLayout,JSON.parse(localStorage.getItem(PANEL_LAYOUT_KEY)||"{}"));}catch(error){}
+const CUSTOM_TEMPLATE = Object.freeze({
+  customTemplate:true,title:"Новый элемент",category:"Пользовательские",type:"micro",
+  description:"Создать и настроить новую капсулу",details:[]
+});
+const TEXT_CARD_TEMPLATE = Object.freeze({
+  title:"Текстовая карточка",category:"Текст",type:"micro",textCard:true,sidePortCount:1,
+  description:"Простая текстовая карточка с одним двусторонним портом слева и одним справа.",details:[]
+});
+const FILE_CARD_TEMPLATE = Object.freeze({
+  fileTemplate:true,title:"Файл-капсула",category:"Файлы",type:"system",color:"#72e3a6",
+  description:"Документы, прикреплённые к этой капсуле.",details:[],attachments:[]
+});
+// Браузер хранит выбранные пользователем файлы только в течение открытой сессии.
+// В JSON сохраняется их список, а сами данные копируются по команде «Экспорт проекта».
+const fileAssets = new Map();
+let activeProjectPath = null;
+let activePaletteItem = null;
+let suppressPaletteClick = false;
+
+function typeLabel(type){
+  return ({core:"ядро",signal:"сигнал",system:"система",subsystem:"подсистема",memory:"память",micro:"механизм"})[type] || type;
+}
+function toast(msg){
+  const el=document.getElementById("toast"); el.textContent=msg; el.classList.add("show");
+  clearTimeout(el._t); el._t=setTimeout(()=>el.classList.remove("show"),1800);
+}
+function escapeHtml(s){
+  return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#039;"}[c]));
+}
+function sanitizeRichHtml(html){
+  const template=document.createElement("template");
+  template.innerHTML=String(html||"");
+  const allowed=new Set(["B","STRONG","I","EM","U","BR","P","DIV","UL","OL","LI"]);
+  const clean=parent=>{
+    for(const child of [...parent.children]){
+      clean(child);
+      for(const attribute of [...child.attributes])child.removeAttribute(attribute.name);
+      if(!allowed.has(child.tagName))child.replaceWith(...child.childNodes);
+    }
+  };
+  clean(template.content);
+  const preserveLineBreaks=parent=>{
+    for(const child of [...parent.childNodes]){
+      if(child.nodeType===Node.TEXT_NODE&&/\r?\n/.test(child.data)){
+        const parts=child.data.replace(/\r\n?/g,"\n").split("\n");
+        const fragment=document.createDocumentFragment();
+        parts.forEach((part,index)=>{
+          if(index)fragment.appendChild(document.createElement("br"));
+          if(part)fragment.appendChild(document.createTextNode(part));
+        });
+        child.replaceWith(fragment);
+      }else if(child.nodeType===Node.ELEMENT_NODE)preserveLineBreaks(child);
+    }
+  };
+  preserveLineBreaks(template.content);
+  return template.innerHTML;
+}
+function renderDescription(node){
+  return node.descriptionHtml
+    ? sanitizeRichHtml(node.descriptionHtml)
+    : escapeHtml(node.description||"").replace(/\r?\n/g,"<br>");
+}
+function formatFileSize(bytes){
+  if(!Number.isFinite(bytes))return "";
+  if(bytes<1024)return `${bytes} Б`;
+  if(bytes<1024*1024)return `${(bytes/1024).toFixed(1)} КБ`;
+  if(bytes<1024*1024*1024)return `${(bytes/(1024*1024)).toFixed(1)} МБ`;
+  return `${(bytes/(1024*1024*1024)).toFixed(1)} ГБ`;
+}
+function fileAssetRecord(nodeId,assetId){return fileAssets.get(nodeId)?.get(assetId)||null;}
+function fileAssetFile(nodeId,assetId){
+  const record=fileAssetRecord(nodeId,assetId);
+  return record instanceof File?record:record?.file||null;
+}
+function fileAssetPath(node,asset){
+  const record=fileAssetRecord(node.id,asset.id);
+  return typeof record==="string"?record:(record?.sourcePath||asset.sourcePath||"");
+}
+function chosenRelativePath(file){return file.relativePath||file.webkitRelativePath||file.name;}
+function chosenSourcePath(file){
+  return file.sourcePath||file.path||(window.desktopAPI?window.desktopAPI.getFilePath(file):"");
+}
+function fileAttachmentsHtml(node){
+  if(!node.fileCapsule)return "";
+  const attachments=node.attachments||[];
+  if(!attachments.length)return `<div class="file-attachments"><div class="file-attachments-title">Документы</div><div class="file-empty">Файлы ещё не прикреплены.</div></div>`;
+  return `<div class="file-attachments"><div class="file-attachments-title">Документы: ${attachments.length}</div><ul>${attachments.map(asset=>{
+    const sourcePath=fileAssetPath(node,asset);
+    const actions=window.desktopAPI&&sourcePath?`<button class="file-link-btn" data-file-action="open" data-asset-id="${escapeHtml(asset.id)}">Открыть</button><button class="file-link-btn" data-file-action="reveal" data-asset-id="${escapeHtml(asset.id)}">Папка</button>`:"";
+    return `<li><div class="file-attachment-row"><span class="file-attachment-name">${escapeHtml(asset.name)}</span>${actions}</div><span class="file-attachment-path">${escapeHtml(sourcePath||asset.relativePath||"путь будет сохранён при экспорте")}</span><small>${formatFileSize(asset.size)}${sourcePath?"":" · повторно выберите для экспорта"}</small></li>`;
+  }).join("")}</ul></div>`;
+}
+function isJsonContainer(value){return Array.isArray(value)||(value&&typeof value==="object");}
+function jsonTitle(value,fallback){
+  if(value&&typeof value==="object"&&!Array.isArray(value)){
+    for(const key of ["название","name","title","label","идентификатор","id","ключ","key"]){
+      if(typeof value[key]==="string"&&value[key].trim())return value[key];
+    }
+  }
+  return fallback;
+}
+function jsonPrimitiveLines(value){
+  if(Array.isArray(value))return value.filter(item=>!isJsonContainer(item)).slice(0,12).map((item,index)=>`${index+1}: ${String(item)}`).join("\n");
+  if(value&&typeof value==="object")return Object.entries(value).filter(([,item])=>!isJsonContainer(item)).slice(0,14).map(([key,item])=>`${key}: ${item===null?"null":String(item)}`).join("\n");
+  return String(value);
+}
+function impulseParameters(value){
+  if(!value||typeof value!=="object")return null;
+  return [value["параметры_импульса"],value.parameters,value.params].find(Array.isArray)||null;
+}
+function impulseExplanation(value){
+  return value?.["объяснение"]||value?.explanation||value?.description||"";
+}
+function isImpulseCard(value){return Boolean(value&&typeof value==="object"&&!Array.isArray(value)&&impulseParameters(value));}
+function impulseParameterLines(parameters){
+  return parameters.map((parameter,index)=>{
+    if(parameter&&typeof parameter==="object"&&!Array.isArray(parameter)){
+      const label=parameter["название"]||parameter.name||parameter.label||`Параметр ${index+1}`;
+      const raw=parameter["значение"]??parameter.value??parameter.val??"";
+      return `${label}: ${raw===null?"нет":String(raw)}`;
+    }
+    return `Параметр ${index+1}: ${parameter===null?"нет":String(parameter)}`;
+  }).join("\n");
+}
+function buildJsonCapsule(value,fallback){
+  if(isImpulseCard(value)){
+    return {title:jsonTitle(value,fallback),explanation:impulseExplanation(value),details:impulseParameterLines(impulseParameters(value)),children:[],expanded:false,jsonRaw:value};
+  }
+  const children=[];
+  if(Array.isArray(value))value.forEach((item,index)=>{if(isJsonContainer(item))children.push(buildJsonCapsule(item,`${fallback} ${index+1}`));});
+  else if(value&&typeof value==="object")Object.entries(value).forEach(([key,item])=>{if(isJsonContainer(item))children.push(buildJsonCapsule(item,key));});
+  // У промежуточной капсулы показываем только вложенные блоки; служебные поля остаются в JSON.
+  return {title:jsonTitle(value,fallback),details:children.length?"":jsonPrimitiveLines(value),children,expanded:false,jsonRaw:value};
+}
+function jsonChildrenFromRoot(value){
+  if(Array.isArray(value))return value.map((item,index)=>buildJsonCapsule(item,`Элемент ${index+1}`));
+  if(value&&typeof value==="object"){
+    const collection=Object.entries(value)
+      .filter(([,item])=>Array.isArray(item)&&item.some(isJsonContainer))
+      .sort((a,b)=>b[1].length-a[1].length)[0];
+    if(collection)return collection[1].map((item,index)=>buildJsonCapsule(item,`${collection[0]} ${index+1}`));
+  }
+  return [buildJsonCapsule(value,jsonTitle(value,"JSON"))];
+}
+function jsonCapsulesHtml(children,path=""){
+  if(!children?.length)return "";
+  return `<div class="json-capsules">${children.map((child,index)=>{
+    const childPath=path?`${path}.${index}`:String(index);
+    const visibleDetails=child.children?.length?"":child.details;
+    return `<section class="json-capsule${child.expanded?" expanded":""}" data-json-path="${childPath}">
+      <div class="json-cap-head"><span class="json-cap-title" title="${escapeHtml(child.title)}">${escapeHtml(child.title)}</span><div class="json-cap-actions"><button class="json-cap-btn json-child-import" title="Загрузить JSON внутрь">{ }</button><button class="json-cap-btn json-child-toggle" title="Раскрыть/свернуть">${child.expanded?"⌃":"⌄"}</button></div></div>
+      <div class="json-cap-body">${child.explanation?`<p class="json-cap-explanation">${escapeHtml(child.explanation)}</p>`:""}${visibleDetails?`<div class="json-cap-details">${escapeHtml(visibleDetails)}</div>`:""}${jsonCapsulesHtml(child.children,childPath)}</div>
+    </section>`;
+  }).join("")}</div>`;
+}
+function getJsonChild(node,path){
+  let children=node.jsonChildren,child=null;
+  for(const part of path.split(".")){child=children?.[Number(part)];if(!child)return null;children=child.children;}
+  return child;
+}
+function jsonCapsuleEditorData(capsule){
+  if(!capsule)return undefined;
+  const source=capsule.jsonRaw;
+  if(!source||typeof source!=="object"||Array.isArray(source))return source;
+  const data=structuredClone(source);
+  const sourceText=JSON.stringify(source);
+  // В старых сохранениях у вложенных капсул JSON содержал только служебные
+  // поля, а видимый текст и дети были сохранены отдельно. Дополняем его,
+  // чтобы в редакторе был полный JSON именно этой капсулы.
+  if(capsule.explanation&&!sourceText.includes(capsule.explanation))data["объяснение"]=capsule.explanation;
+  if(capsule.details&&!sourceText.includes(capsule.details))data["текст_карточки"]=capsule.details;
+  const children=capsule.children||[];
+  if(children.length&&!children.every(child=>sourceText.includes(child.title||""))){
+    data["вложенные_капсулы"]=children.map(jsonCapsuleEditorData);
+  }
+  return data;
+}
+function fitTitleToOneLine(element,minSize){
+  if(!element||!element.clientWidth)return;
+  element.style.fontSize="";
+  let size=parseFloat(getComputedStyle(element).fontSize);
+  while(element.scrollWidth>element.clientWidth&&size>minSize){
+    size=Math.max(minSize,size-.5);
+    element.style.fontSize=size+"px";
+  }
+}
+function fitNodeTitles(nodeElement){
+  fitTitleToOneLine(nodeElement.querySelector(".node-title"),10);
+  nodeElement.querySelectorAll(".json-cap-title").forEach(title=>fitTitleToOneLine(title,8));
+}
+function sidePortCount(node){
+  if(node.textCard)return 1;
+  return Math.max(0,Math.min(8,Math.round(Number.isFinite(Number(node.sidePortCount))?Number(node.sidePortCount):1)));
+}
+function sidePortsHtml(node){
+  const count=sidePortCount(node);if(!count)return "";
+  return Array.from({length:count},(_,index)=>{
+    const y=((index+1)/(count+1)*100).toFixed(2)+"%";
+    return `<span class="port port-side port-left" data-port="side-left-${index}" style="--port-y:${y}" title="Двусторонний боковой порт"></span><span class="port port-side port-right" data-port="side-right-${index}" style="--port-y:${y}" title="Двусторонний боковой порт"></span>`;
+  }).join("");
+}
+function selectOnly(id){selectedNodeId=id;selectedNodeIds=id?new Set([id]):new Set();selectedConnectionIds.clear();}
+function clearSelection(){selectOnly(null);selectedConnectionIds.clear();}
+function renderInspector(){
+  if(!inspectorContent)return;
+  if(selectedNodeIds.size!==1){
+    const message=selectedConnectionIds.size
+      ?"Выбрана связь. Нажмите Delete, чтобы удалить её."
+      :selectedNodeIds.size>1
+        ?`Выбрано капсул: ${selectedNodeIds.size}. Выберите одну для подробного просмотра.`
+        :"Выберите одну капсулу на полотне — здесь появится её полное описание, параметры и файлы.";
+    inspectorContent.innerHTML=`<div class="inspector-empty">${message}</div>`;
+    return;
+  }
+  const node=getNode([...selectedNodeIds][0]);
+  if(!node){inspectorContent.innerHTML='<div class="inspector-empty">Капсула не найдена.</div>';return;}
+  const details=(node.details||[]).filter(Boolean);
+  const attachments=node.attachments||[];
+  const incoming=(state.connections||[]).filter(connection=>connection.to===node.id).length;
+  const outgoing=(state.connections||[]).filter(connection=>connection.from===node.id).length;
+  const files=attachments.length?`<div class="detail-block"><h3>Прикреплённые файлы · ${attachments.length}</h3>${attachments.map(asset=>{
+    const source=fileAssetPath(node,asset)||asset.relativePath||"";
+    return `<div><strong>${escapeHtml(asset.name||"Файл")}</strong><div class="detail-file-path">${escapeHtml(source||"Путь будет сохранён при экспорте")}</div></div>`;
+  }).join("")}</div>`:"";
+  const parameters=details.length?`<div class="detail-block"><h3>Параметры</h3><ul class="detail-list">${details.map(item=>`<li>${escapeHtml(item)}</li>`).join("")}</ul></div>`:"";
+  const nested=node.jsonChildren?.length?`<div class="detail-block"><h3>Вложенные капсулы · ${node.jsonChildren.length}</h3>${jsonCapsulesHtml(node.jsonChildren)}</div>`:"";
+  inspectorContent.innerHTML=`
+    <div class="detail-title">${escapeHtml(node.title)}</div>
+    <div class="detail-category">${escapeHtml(node.category||"Без категории")}</div>
+    <div class="detail-badges"><span class="badge">${escapeHtml(typeLabel(node.type))}</span><span class="badge">Входов: ${incoming}</span><span class="badge">Выходов: ${outgoing}</span></div>
+    <div class="detail-block"><h3>Описание</h3><div class="detail-description">${renderDescription(node)||"<span class='inspector-empty'>Описание не задано.</span>"}</div></div>
+    ${parameters}${files}${nested}
+    <div class="detail-block"><h3>Положение</h3><div class="inspector-empty">x ${Math.round(node.x)} · y ${Math.round(node.y)}${node.compact?" · компактная ширина":""}</div></div>`;
+}
+function savePanelLayout(){
+  try{localStorage.setItem(PANEL_LAYOUT_KEY,JSON.stringify(panelLayout));}catch(error){}
+}
+function applyPanelLayout(){
+  appShell.style.setProperty("--left-width",`${panelLayout.leftCollapsed?0:panelLayout.left}px`);
+  appShell.style.setProperty("--right-width",`${panelLayout.rightCollapsed?0:panelLayout.right}px`);
+  appShell.classList.toggle("left-collapsed",panelLayout.leftCollapsed);
+  appShell.classList.toggle("right-collapsed",panelLayout.rightCollapsed);
+  toggleLeft.textContent=panelLayout.leftCollapsed?"›":"‹";
+  toggleLeft.title=panelLayout.leftCollapsed?"Развернуть левую панель":"Свернуть левую панель";
+  toggleRight.textContent=panelLayout.rightCollapsed?"‹":"›";
+  toggleRight.title=panelLayout.rightCollapsed?"Развернуть правую панель":"Свернуть правую панель";
+  requestAnimationFrame(()=>{updateTransform();renderConnections();});
+}
+function startPanelResize(event,side){
+  if(event.target.closest(".panel-toggle"))return;
+  event.preventDefault();
+  event.currentTarget?.setPointerCapture?.(event.pointerId);
+  panelResize={side,startX:event.clientX,left:panelLayout.left,right:panelLayout.right};
+}
+function movePanelResize(event){
+  if(!panelResize)return;
+  if(panelResize.side==="left"){
+    panelLayout.left=Math.max(190,Math.min(480,panelResize.left+event.clientX-panelResize.startX));
+    panelLayout.leftCollapsed=false;
+  }else{
+    panelLayout.right=Math.max(250,Math.min(560,panelResize.right-(event.clientX-panelResize.startX)));
+    panelLayout.rightCollapsed=false;
+  }
+  applyPanelLayout();
+}
+function endPanelResize(){
+  if(!panelResize)return;
+  panelResize=null;savePanelLayout();
+}
+leftDivider.addEventListener("pointerdown",event=>startPanelResize(event,"left"));
+rightDivider.addEventListener("pointerdown",event=>startPanelResize(event,"right"));
+document.addEventListener("pointermove",movePanelResize);
+document.addEventListener("pointerup",endPanelResize);
+document.addEventListener("pointercancel",endPanelResize);
+toggleLeft.addEventListener("click",event=>{event.stopPropagation();panelLayout.leftCollapsed=!panelLayout.leftCollapsed;applyPanelLayout();savePanelLayout();});
+toggleRight.addEventListener("click",event=>{event.stopPropagation();panelLayout.rightCollapsed=!panelLayout.rightCollapsed;applyPanelLayout();savePanelLayout();});
+function snapToGrid(value){
+  return Math.round((value-GRID_OFFSET)/GRID_SIZE)*GRID_SIZE+GRID_OFFSET;
+}
+function alignNodesToGrid(nodes){
+  for(const node of nodes){
+    if(Number.isFinite(node.x))node.x=snapToGrid(node.x);
+    if(Number.isFinite(node.y))node.y=snapToGrid(node.y);
+  }
+}
+function ensureConnections(){if(!Array.isArray(state.connections))state.connections=[];}
+function portPoint(nodeId,port){
+  const node=getNode(nodeId);
+  const el=canvas.querySelector(`[data-id="${CSS.escape(nodeId)}"]`);
+  if(!node||!el)return null;
+  if(port.startsWith("side-")){
+    const [,side,indexText]=port.split("-");
+    const count=sidePortCount(node),index=Number(indexText);
+    if(!Number.isInteger(index)||index<0||index>=count)return null;
+    return {x:node.x+(side==="right"?el.offsetWidth:0),y:node.y+el.offsetHeight*(index+1)/(count+1)};
+  }
+  return {x:node.x+el.offsetWidth/2,y:node.y+(port==="out"?el.offsetHeight:0)};
+}
+function connectionPath(from,to){
+  const bend=Math.max(44,Math.abs(to.y-from.y)*.35);
+  return `M ${from.x} ${from.y} C ${from.x} ${from.y+bend}, ${to.x} ${to.y-bend}, ${to.x} ${to.y}`;
+}
+function renderConnections(){
+  ensureConnections();
+  connectionsSvg.querySelectorAll(".connection-path:not(.temp),.connection-hit").forEach(path=>path.remove());
+  state.connections=state.connections.filter(connection=>{
+    const from=portPoint(connection.from,connection.fromPort||"out"),to=portPoint(connection.to,connection.toPort||"in");
+    if(!from||!to)return false;
+    const hit=document.createElementNS("http://www.w3.org/2000/svg","path");
+    hit.classList.add("connection-hit");
+    if(selectedConnectionIds.has(connection.id))hit.classList.add("selected");
+    hit.dataset.connectionId=connection.id;
+    hit.setAttribute("d",connectionPath(from,to));
+    const path=document.createElementNS("http://www.w3.org/2000/svg","path");
+    path.classList.add("connection-path");
+    if(selectedConnectionIds.has(connection.id))path.classList.add("selected");
+    path.dataset.connectionId=connection.id;
+    path.setAttribute("d",connectionPath(from,to));
+    connectionsSvg.append(hit,path);
+    return true;
+  });
+}
+function pointerWorld(e){
+  const rect=viewport.getBoundingClientRect();
+  return {x:(e.clientX-rect.left-state.canvas.panX)/state.canvas.zoom,y:(e.clientY-rect.top-state.canvas.panY)/state.canvas.zoom};
+}
+function updateTemporaryConnection(point){
+  if(!connectionDrag)return;
+  const from=portPoint(connectionDrag.from,connectionDrag.fromPort);if(!from)return;
+  temporaryConnection.hidden=false;
+  temporaryConnection.setAttribute("d",connectionPath(from,point));
+}
+function updateConnectionTargetHighlight(event){
+  canvas.querySelectorAll(".node.connection-target").forEach(node=>node.classList.remove("connection-target"));
+  canvas.querySelectorAll(".port.connection-target-port").forEach(port=>port.classList.remove("connection-target-port"));
+  if(!connectionDrag)return;
+  const port=document.elementFromPoint(event.clientX,event.clientY)?.closest(".port");
+  const node=port?.closest(".node");
+  const portName=port?.dataset.port;
+  const acceptable=node&&(portName==="in"||portName?.startsWith("side-"));
+  const samePort=acceptable&&node.dataset.id===connectionDrag.from&&portName===connectionDrag.fromPort;
+  if(acceptable&&!samePort){node.classList.add("connection-target");port.classList.add("connection-target-port");}
+}
+function addConnection(from,fromPort,to,toPort){
+  ensureConnections();
+  if((from===to&&fromPort===toPort)||state.connections.some(connection=>connection.from===from&&connection.fromPort===fromPort&&connection.to===to&&connection.toPort===toPort))return;
+  state.connections.push({id:"connection_"+Date.now()+"_"+Math.random().toString(36).slice(2,7),from,fromPort,to,toPort});
+  renderConnections();
+  renderInspector();
+  toast("Капсулы соединены");
+}
+connectionsSvg.addEventListener("pointerdown",e=>{
+  if(e.target.closest(".connection-hit,.connection-path:not(.temp)"))e.stopPropagation();
+});
+connectionsSvg.addEventListener("click",e=>{
+  const path=e.target.closest(".connection-hit,.connection-path:not(.temp)");
+  if(!path)return;
+  e.stopPropagation();
+  const isMulti=e.ctrlKey||e.metaKey;
+  if(isMulti){
+    if(selectedConnectionIds.has(path.dataset.connectionId))selectedConnectionIds.delete(path.dataset.connectionId);
+    else selectedConnectionIds.add(path.dataset.connectionId);
+  }else selectedConnectionIds=new Set([path.dataset.connectionId]);
+  selectedNodeIds.clear();selectedNodeId=null;
+  renderConnections();
+  renderInspector();
+});
+function updateTransform(){
+  canvas.style.transform=`translate(${state.canvas.panX}px,${state.canvas.panY}px) scale(${state.canvas.zoom})`;
+  zoomLabel.textContent=Math.round(state.canvas.zoom*100)+"%";
+  statusEl.textContent=`Капсул: ${state.nodes.length} · Масштаб: ${Math.round(state.canvas.zoom*100)}%`;
+}
+function nodeHtml(n){
+  const details=(n.details||[]).map(x=>`<li>${escapeHtml(x)}</li>`).join("");
+  const verticalPorts=n.textCard?"":`<span class="port port-in" data-port="in" title="Вход: отпустите здесь соединение"></span>`;
+  const verticalOutput=n.textCard?"":`<span class="port port-out" data-port="out" title="Выход: потяните к входу другой капсулы"></span>`;
+  return `${sidePortsHtml(n)}${verticalPorts}<div class="node-head">
+    <span class="type-dot"></span>
+    <div class="node-labels"><div class="node-title">${escapeHtml(n.title)}</div><div class="node-category">${escapeHtml(n.category)}</div></div>
+    <div class="node-actions">
+      <button class="icon-btn edit-btn" title="Редактировать капсулу">✎</button>
+      ${n.fileCapsule?`<button class="icon-btn files-btn" title="Добавить файлы или папку">⌑</button>`:""}
+      ${n.fileCapsule?"":`<button class="icon-btn template-btn" title="Добавить в «Мои шаблоны» слева">☆</button>`}
+      <button class="icon-btn json-btn" title="Загрузить JSON внутрь капсулы">{ }</button>
+      <button class="icon-btn duplicate-btn" title="Создать копию рядом">⧉</button>
+      <button class="icon-btn expand-btn" title="Раскрыть/свернуть описание"><span class="expand-glyph">${n.expanded?"⌃":"⌄"}</span></button>
+      <button class="icon-btn delete-btn" title="Удалить">×</button>
+    </div>
+  </div>
+  <div class="node-body">
+    ${n.textCard?"":`<label class="port-config">Боковых портов <input class="side-port-count" type="number" min="0" max="8" value="${sidePortCount(n)}" title="Количество двусторонних портов с каждой стороны"></label>`}
+    <div class="node-description">${renderDescription(n)}</div>
+    ${details?`<ul>${details}</ul>`:""}
+    ${fileAttachmentsHtml(n)}
+    ${jsonCapsulesHtml(n.jsonChildren)}
+    <div class="node-meta"><span class="badge">${escapeHtml(typeLabel(n.type))}</span><span class="badge">x ${Math.round(n.x)} · y ${Math.round(n.y)}</span></div>
+  </div>${verticalOutput}`;
+}
+function renderNodes(){
+  canvas.querySelectorAll(".node").forEach(x=>x.remove());
+  for(const n of state.nodes){
+    const el=document.createElement("article");
+    el.className="node"+(n.expanded?" expanded":"")+(n.compact?" compact":"")+(selectedNodeIds.has(n.id)?" selected":"");
+    el.dataset.id=n.id; el.dataset.type=n.type;
+    if(n.color){
+      el.dataset.customColor="true";
+      el.style.setProperty("--node-color",n.color);
+    }
+    el.style.left=n.x+"px"; el.style.top=n.y+"px";
+    el.innerHTML=nodeHtml(n);
+    canvas.appendChild(el);
+    fitNodeTitles(el);
+  }
+  renderConnections();
+  updateTransform();
+  renderInspector();
+}
+function projectTemplates(){
+  if(!Array.isArray(state.templates))state.templates=[];
+  return state.templates;
+}
+function saveNodeAsTemplate(node){
+  if(!node||node.fileCapsule){toast("Файл-капсулу нельзя сохранить как шаблон");return;}
+  const fields=["title","category","type","description","descriptionHtml","details","color","textCard","sidePortCount","compact"];
+  const template={templateId:"template_"+Date.now()+"_"+Math.random().toString(36).slice(2,7)};
+  for(const field of fields)if(node[field]!==undefined)template[field]=structuredClone(node[field]);
+  projectTemplates().push(template);
+  renderPalette(document.getElementById("paletteSearch").value);
+  toast(`Шаблон «${template.title}» добавлен слева`);
+}
+function deleteProjectTemplate(templateId){
+  state.templates=projectTemplates().filter(template=>template.templateId!==templateId);
+  renderPalette(document.getElementById("paletteSearch").value);
+  toast("Шаблон удалён из левой панели");
+}
+function renderPalette(filter=""){
+  palette.innerHTML="";
+  const search=filter.toLowerCase();
+  if(!search||CUSTOM_TEMPLATE.title.toLowerCase().includes(search)||TEXT_CARD_TEMPLATE.title.toLowerCase().includes(search)||FILE_CARD_TEMPLATE.title.toLowerCase().includes(search)){
+    const det=document.createElement("details"); det.open=true;
+    det.innerHTML=`<summary>Пользовательские<span>3</span></summary><div class="palette-list"></div>`;
+    const list=det.querySelector(".palette-list");
+    const btn=document.createElement("button");
+    btn.className="palette-item";
+    btn.draggable=true;
+    btn.title="Перетащите на полотно, затем укажите имя и описание";
+    btn.innerHTML=`<span class="palette-grip">⠿</span><span class="palette-title">Новый элемент</span><small>настроить</small>`;
+    btn.onclick=()=>{if(!suppressPaletteClick)openCustomModal();};
+    btn.addEventListener("dragstart",e=>{
+      btn.classList.add("dragging");
+      suppressPaletteClick=true;
+      activePaletteItem=structuredClone(CUSTOM_TEMPLATE);
+      e.dataTransfer.effectAllowed="copy";
+      e.dataTransfer.setData(CATALOG_MIME,JSON.stringify(CUSTOM_TEMPLATE));
+      e.dataTransfer.setData("text/plain",CUSTOM_TEMPLATE.title);
+    });
+    btn.addEventListener("dragend",()=>{
+      btn.classList.remove("dragging");
+      setTimeout(()=>{activePaletteItem=null;suppressPaletteClick=false;},0);
+    });
+    list.appendChild(btn);
+    if(!search||TEXT_CARD_TEMPLATE.title.toLowerCase().includes(search)){
+      const textBtn=document.createElement("button");
+      textBtn.className="palette-item";
+      textBtn.draggable=true;
+      textBtn.title="Простая карточка: по одному двустороннему порту слева и справа";
+      textBtn.innerHTML=`<span class="palette-grip">⠿</span><span class="palette-title">Текстовая карточка</span><small>текст</small>`;
+      textBtn.onclick=()=>{if(!suppressPaletteClick)addFromCatalog(TEXT_CARD_TEMPLATE);};
+      textBtn.addEventListener("dragstart",e=>{
+        textBtn.classList.add("dragging");suppressPaletteClick=true;
+        activePaletteItem=structuredClone(TEXT_CARD_TEMPLATE);
+        e.dataTransfer.effectAllowed="copy";
+        e.dataTransfer.setData(CATALOG_MIME,JSON.stringify(TEXT_CARD_TEMPLATE));
+        e.dataTransfer.setData("text/plain",TEXT_CARD_TEMPLATE.title);
+      });
+      textBtn.addEventListener("dragend",()=>{
+        textBtn.classList.remove("dragging");
+        setTimeout(()=>{activePaletteItem=null;suppressPaletteClick=false;},0);
+      });
+      list.appendChild(textBtn);
+    }
+    if(!search||FILE_CARD_TEMPLATE.title.toLowerCase().includes(search)){
+      const fileBtn=document.createElement("button");
+      fileBtn.className="palette-item";
+      fileBtn.draggable=true;
+      fileBtn.title="Выберите отдельные файлы или папку с файлами";
+      fileBtn.innerHTML=`<span class="palette-grip">⠿</span><span class="palette-title">Файл-капсула</span><small>файлы</small>`;
+      fileBtn.onclick=()=>{if(!suppressPaletteClick)openFileModal();};
+      fileBtn.addEventListener("dragstart",e=>{
+        fileBtn.classList.add("dragging");suppressPaletteClick=true;
+        activePaletteItem=structuredClone(FILE_CARD_TEMPLATE);
+        e.dataTransfer.effectAllowed="copy";
+        e.dataTransfer.setData(CATALOG_MIME,JSON.stringify(FILE_CARD_TEMPLATE));
+        e.dataTransfer.setData("text/plain",FILE_CARD_TEMPLATE.title);
+      });
+      fileBtn.addEventListener("dragend",()=>{
+        fileBtn.classList.remove("dragging");
+        setTimeout(()=>{activePaletteItem=null;suppressPaletteClick=false;},0);
+      });
+      list.appendChild(fileBtn);
+    }
+    palette.appendChild(det);
+  }
+  const templates=projectTemplates().filter(item=>!search||(item.title+" "+item.category+" "+(item.description||"")).toLowerCase().includes(search));
+  const det=document.createElement("details"); det.open=true;
+  det.innerHTML=`<summary>Мои шаблоны<span>${templates.length}</span></summary><div class="palette-list"></div>`;
+  const list=det.querySelector(".palette-list");
+  if(!templates.length){
+    const empty=document.createElement("div");
+    empty.className="file-empty";
+    empty.textContent=search?"Ничего не найдено.":"Выделите свою капсулу и нажмите ☆, чтобы добавить её сюда.";
+    list.appendChild(empty);
+  }
+  for(const template of templates){
+    const row=document.createElement("div");row.className="palette-template-row";
+    const btn=document.createElement("button");
+    btn.className="palette-item";btn.draggable=true;
+    btn.title="Перетащите на полотно или нажмите, чтобы добавить копию";
+    btn.innerHTML=`<span class="palette-grip">⠿</span><span class="palette-title">${escapeHtml(template.title)}</span><small>${escapeHtml(typeLabel(template.type))}</small>`;
+    btn.onclick=()=>{if(!suppressPaletteClick)addFromCatalog(template);};
+    btn.addEventListener("dragstart",e=>{
+      btn.classList.add("dragging");suppressPaletteClick=true;
+      activePaletteItem=structuredClone(template);
+      e.dataTransfer.effectAllowed="copy";
+      e.dataTransfer.setData(CATALOG_MIME,JSON.stringify(template));
+      e.dataTransfer.setData("text/plain",template.title);
+    });
+    btn.addEventListener("dragend",()=>{
+      btn.classList.remove("dragging");
+      setTimeout(()=>{activePaletteItem=null;suppressPaletteClick=false;},0);
+    });
+    const remove=document.createElement("button");
+    remove.className="palette-template-delete";remove.title="Удалить шаблон";remove.textContent="×";
+    remove.onclick=()=>deleteProjectTemplate(template.templateId);
+    row.append(btn,remove);list.appendChild(row);
+  }
+  palette.appendChild(det);
+}
+function addFromCatalog(item,dropPoint=null){
+  const rect=viewport.getBoundingClientRect();
+  const x=dropPoint
+    ? (dropPoint.clientX-rect.left-state.canvas.panX)/state.canvas.zoom-168
+    : (rect.width/2-state.canvas.panX)/state.canvas.zoom-168;
+  const y=dropPoint
+    ? (dropPoint.clientY-rect.top-state.canvas.panY)/state.canvas.zoom-20
+    : (rect.height/2-state.canvas.panY)/state.canvas.zoom-40;
+  const id="node_"+Date.now()+"_"+Math.random().toString(36).slice(2,7);
+  const source=structuredClone(item);delete source.templateId;
+  const node={...source,id,catalogTitle:item.title,x:snapToGrid(x),y:snapToGrid(y),expanded:false};
+  state.nodes.push(node);
+  selectOnly(id);
+  renderNodes();
+  toast("Капсула добавлена");
+  return node;
+}
+function getNode(id){return state.nodes.find(n=>n.id===id)}
+function deleteNode(id){
+  deleteNodes([id]);
+}
+function deleteNodes(ids){
+  const deleted=new Set(ids);
+  if(!deleted.size)return;
+  deleted.forEach(id=>fileAssets.delete(id));
+  state.nodes=state.nodes.filter(node=>!deleted.has(node.id));
+  ensureConnections();
+  state.connections=state.connections.filter(connection=>!deleted.has(connection.from)&&!deleted.has(connection.to));
+  clearSelection();
+  renderNodes();
+  toast(deleted.size===1?"Капсула удалена":`Удалено капсул: ${deleted.size}`);
+}
+function deleteSelectedConnections(){
+  if(!selectedConnectionIds.size)return;
+  ensureConnections();
+  const deleted=new Set(selectedConnectionIds);
+  state.connections=state.connections.filter(connection=>!deleted.has(connection.id));
+  selectedConnectionIds.clear();
+  renderConnections();
+  renderInspector();
+  toast(deleted.size===1?"Связь удалена":`Удалено связей: ${deleted.size}`);
+}
+function duplicateNode(id){
+  const original=getNode(id);if(!original)return;
+  const copy=structuredClone(original);
+  copy.id="node_"+Date.now()+"_"+Math.random().toString(36).slice(2,7);
+  copy.x=snapToGrid(original.x+360);
+  copy.y=snapToGrid(original.y);
+  state.nodes.push(copy);
+  if(original.fileCapsule&&fileAssets.has(original.id))fileAssets.set(copy.id,new Map(fileAssets.get(original.id)));
+  selectOnly(copy.id);
+  renderNodes();
+  toast("Копия капсулы создана");
+}
+function saveLocal(){
+  localStorage.setItem(STORAGE_KEY,JSON.stringify(state));
+  downloadJson("JSON сохранён на компьютер");
+}
+function loadLocal(){
+  const raw=localStorage.getItem(STORAGE_KEY);
+  if(!raw){toast("Сохранённого положения пока нет");return}
+  try{state=JSON.parse(raw);clearSelection();renderNodes();toast("Сохранённое положение загружено")}
+  catch(e){toast("Не удалось прочитать сохранение")}
+}
+function buildBranches(snapshot){
+  const nodesById=new Map((snapshot.nodes||[]).map(node=>[node.id,node]));
+  const outgoing=new Map(),incoming=new Set();
+  for(const connection of snapshot.connections||[]){
+    if(!nodesById.has(connection.from)||!nodesById.has(connection.to))continue;
+    if(!outgoing.has(connection.from))outgoing.set(connection.from,[]);
+    outgoing.get(connection.from).push(connection);
+    incoming.add(connection.to);
+  }
+  const roots=[...nodesById.keys()].filter(id=>!incoming.has(id));
+  const visited=new Set();
+  const branchNode=(id,ancestors=new Set())=>{
+    const node=nodesById.get(id);
+    if(!node)return {ref:id,missing:true};
+    if(ancestors.has(id))return {ref:id,title:node.title,cycle:true};
+    if(visited.has(id))return {ref:id,title:node.title,shared:true};
+    visited.add(id);
+    const nextAncestors=new Set(ancestors);nextAncestors.add(id);
+    return {
+      id:node.id,
+      title:node.title,
+      category:node.category,
+      type:node.type,
+      position:{x:node.x,y:node.y},
+      outputs:(outgoing.get(id)||[]).map(connection=>({
+        connectionId:connection.id,
+        fromPort:connection.fromPort||"out",
+        toPort:connection.toPort||"in",
+        node:branchNode(connection.to,nextAncestors)
+      }))
+    };
+  };
+  const start=roots.length?roots:[...nodesById.keys()];
+  return {
+    description:"Вложенное представление направленных связей. ref означает повторное вхождение, cycle — цикл.",
+    roots:start.map(id=>branchNode(id)),
+    disconnected:[...nodesById.keys()].filter(id=>!visited.has(id)).map(id=>branchNode(id))
+  };
+}
+function projectSnapshot(){
+  const snapshot=structuredClone(state);
+  snapshot.projectFormat="visual-structure-canvas-project";
+  snapshot.exportedAt=new Date().toISOString();
+  snapshot.documentsFolder="documents";
+  for(const node of snapshot.nodes.filter(item=>item.fileCapsule)){
+    const original=getNode(node.id);
+    for(const asset of node.attachments||[]){
+      const sourceAsset=original?.attachments?.find(item=>item.id===asset.id);
+      if(sourceAsset)asset.sourcePath=fileAssetPath(original,sourceAsset)||asset.sourcePath||"";
+      const nodeFolder=safePathParts(node.title).join("_")||"file-capsule";
+      const originalPath=safePathParts(asset.relativePath||asset.name).join("/")||asset.name;
+      asset.projectCopyPath=`documents/${nodeFolder}/${originalPath}`;
+    }
+  }
+  snapshot.branches=buildBranches(snapshot);
+  return snapshot;
+}
+function exportState(){return JSON.stringify(projectSnapshot(),null,2)}
+function restoreProjectFileLinks(sourcePaths={}){
+  fileAssets.clear();
+  for(const node of state.nodes.filter(item=>item.fileCapsule)){
+    const records=new Map();
+    for(const asset of node.attachments||[]){
+      const sourcePath=sourcePaths[`${node.id}:${asset.id}`]||asset.sourcePath||"";
+      if(sourcePath){asset.sourcePath=sourcePath;records.set(asset.id,{sourcePath});}
+    }
+    if(records.size)fileAssets.set(node.id,records);
+  }
+}
+async function openProject(){
+  if(!window.desktopAPI){alert("Открытие папки проекта доступно в настольном приложении.");return;}
+  try{
+    const result=await window.desktopAPI.openProject();
+    if(result.canceled)return;
+    const imported=JSON.parse(result.projectJson);
+    alignNodesToGrid(imported.nodes);
+    state=imported;activeProjectPath=result.projectRoot;
+    restoreProjectFileLinks(result.sourcePaths);
+    clearSelection();renderNodes();fitView();toast("Проект открыт");
+  }catch(error){alert("В этой папке нет корректного project.json.");}
+}
+function projectFilesForExport(){
+  return state.nodes.filter(node=>node.fileCapsule).flatMap(node=>(node.attachments||[]).map(asset=>{
+    const file=fileAssetFile(node.id,asset.id);
+    const nodeFolder=safePathParts(node.title).join("_")||"file-capsule";
+    const originalPath=safePathParts(asset.relativePath||asset.name).join("/")||asset.name;
+    return {sourcePath:fileAssetPath(node,asset)||(file&&window.desktopAPI?window.desktopAPI.getFilePath(file):""),relativePath:`documents/${nodeFolder}/${originalPath}`};
+  }));
+}
+async function saveProject(){
+  if(!window.desktopAPI){saveLocal();return;}
+  try{
+    const result=await window.desktopAPI.saveProject({projectRoot:activeProjectPath,projectJson:exportState(),files:projectFilesForExport()});
+    if(result.canceled)return;
+    activeProjectPath=result.projectRoot;
+    const note=result.missing?` · недоступно: ${result.missing}`:"";
+    toast(`Проект сохранён · файлов добавлено: ${result.copied}${note}`);
+  }catch(error){alert("Не удалось сохранить проект.");}
+}
+async function copyJson(){
+  try{await navigator.clipboard.writeText(exportState());toast("JSON скопирован")}
+  catch(e){
+    const ta=document.createElement("textarea");ta.value=exportState();document.body.appendChild(ta);ta.select();document.execCommand("copy");ta.remove();toast("JSON скопирован")
+  }
+}
+function downloadJson(message="Полный JSON проекта скачан"){
+  const blob=new Blob([exportState()],{type:"application/json;charset=utf-8"});
+  const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="companion_architecture_layout.json";a.click();URL.revokeObjectURL(a.href);
+  toast(message);
+}
+function safePathParts(path){
+  return String(path||"").replace(/\\/g,"/").split("/")
+    .map(part=>part.replace(/[<>:"|?*\x00-\x1f]/g,"_").trim())
+    .filter(part=>part&&part!=="."&&part!=="..");
+}
+async function writeProjectFile(root,relativePath,data){
+  const parts=safePathParts(relativePath);
+  const fileName=parts.pop()||"file";
+  let folder=root;
+  for(const part of parts)folder=await folder.getDirectoryHandle(part,{create:true});
+  const handle=await folder.getFileHandle(fileName,{create:true});
+  const writable=await handle.createWritable();
+  await writable.write(data);
+  await writable.close();
+}
+async function exportProject(){
+  const projectState=projectSnapshot();
+  if(window.desktopAPI){
+    const files=projectFilesForExport();
+    try{
+      const result=await window.desktopAPI.exportProject({projectJson:JSON.stringify(projectState,null,2),files});
+      if(result.canceled)return;
+      toast(`Экспортировано: ${result.copied} файлов${result.missing?` · недоступно: ${result.missing}`:""}`);
+    }catch(error){alert("Не удалось экспортировать проект. Проверьте доступ к выбранной папке.");}
+    return;
+  }
+  if(!("showDirectoryPicker" in window)){
+    alert("Экспорт папки доступен в Chrome или Edge. Откройте этот HTML в одном из этих браузеров и нажмите «Экспорт проекта» ещё раз.");
+    return;
+  }
+  try{
+    const chosen=await window.showDirectoryPicker({mode:"readwrite"});
+    const project=await chosen.getDirectoryHandle("companion_project",{create:true});
+    await writeProjectFile(project,"project.json",JSON.stringify(projectState,null,2));
+    let copied=0,missing=0;
+    for(const {node,asset} of state.nodes.filter(node=>node.fileCapsule).flatMap(node=>(node.attachments||[]).map(asset=>({node,asset})))){
+      const file=fileAssetFile(node.id,asset.id);
+      if(!file){missing++;continue;}
+      const nodeFolder=safePathParts(node.title).join("_")||"file-capsule";
+      const originalPath=safePathParts(asset.relativePath||asset.name).join("/")||asset.name;
+      await writeProjectFile(project,`documents/${nodeFolder}/${originalPath}`,file);
+      copied++;
+    }
+    const tail=missing?` Не выбрано заново: ${missing}.` : "";
+    toast(`Экспортировано: ${copied} файлов.${tail}`);
+  }catch(error){
+    if(error?.name!=="AbortError")alert("Не удалось экспортировать проект: проверьте доступ к выбранной папке.");
+  }
+}
+function fitView(){
+  if(!state.nodes.length)return;
+  const minX=Math.min(...state.nodes.map(n=>n.x))-80, minY=Math.min(...state.nodes.map(n=>n.y))-80;
+  const maxX=Math.max(...state.nodes.map(n=>n.x+(n.compact?284:356)))+80, maxY=Math.max(...state.nodes.map(n=>n.y+(n.expanded?270:54)))+80;
+  const vw=viewport.clientWidth, vh=viewport.clientHeight;
+  const z=Math.max(.22,Math.min(1.1,Math.min(vw/(maxX-minX),vh/(maxY-minY))));
+  state.canvas.zoom=z; state.canvas.panX=-minX*z+(vw-(maxX-minX)*z)/2; state.canvas.panY=-minY*z+(vh-(maxY-minY)*z)/2;
+  updateTransform();
+}
+function focusGridCenter(){
+  state.canvas.panX=viewport.clientWidth/2-state.canvas.width*state.canvas.zoom/2;
+  state.canvas.panY=viewport.clientHeight/2-state.canvas.height*state.canvas.zoom/2;
+  updateTransform();
+}
+function setZoom(next,anchorX=viewport.clientWidth/2,anchorY=viewport.clientHeight/2){
+  next=Math.max(.25,Math.min(1.7,next));
+  const worldX=(anchorX-state.canvas.panX)/state.canvas.zoom;
+  const worldY=(anchorY-state.canvas.panY)/state.canvas.zoom;
+  state.canvas.panX=anchorX-worldX*next; state.canvas.panY=anchorY-worldY*next; state.canvas.zoom=next; updateTransform();
+}
+
+let paletteDragDepth=0;
+function hasCatalogPayload(dataTransfer){
+  // DataTransfer.types — DOMStringList в Firefox и массивоподобный объект в Chromium.
+  return Array.from(dataTransfer?.types||[]).includes(CATALOG_MIME)||activePaletteItem!==null;
+}
+viewport.addEventListener("dragenter",e=>{
+  if(!hasCatalogPayload(e.dataTransfer))return;
+  e.preventDefault();
+  paletteDragDepth++;
+  viewport.classList.add("drop-ready");
+});
+viewport.addEventListener("dragover",e=>{
+  if(!hasCatalogPayload(e.dataTransfer))return;
+  e.preventDefault();
+  e.dataTransfer.dropEffect="copy";
+  viewport.classList.add("drop-ready");
+});
+viewport.addEventListener("dragleave",e=>{
+  if(!hasCatalogPayload(e.dataTransfer))return;
+  paletteDragDepth=Math.max(0,paletteDragDepth-1);
+  if(paletteDragDepth===0)viewport.classList.remove("drop-ready");
+});
+viewport.addEventListener("drop",e=>{
+  const raw=e.dataTransfer.getData(CATALOG_MIME);
+  let item=activePaletteItem;
+  if(raw){
+    try{item=JSON.parse(raw);}
+    catch(err){toast("Не удалось прочитать капсулу");return;}
+  }
+  if(!item)return;
+  e.preventDefault();
+  paletteDragDepth=0;
+  viewport.classList.remove("drop-ready");
+  const dropPoint={clientX:e.clientX,clientY:e.clientY};
+  try{
+    if(item.customTemplate)openCustomModal(dropPoint);
+    else if(item.fileTemplate)openFileModal(dropPoint);
+    else addFromCatalog(item,dropPoint);
+  }
+  catch(err){toast("Не удалось добавить капсулу");}
+});
+
+canvas.addEventListener("pointerdown",e=>{
+  const nodeEl=e.target.closest(".node");
+  if(!nodeEl)return;
+  const port=e.target.closest(".port");
+  if(port){
+    e.stopPropagation();
+    if(port.dataset.port==="out"||port.dataset.port.startsWith("side-")){
+      connectionDrag={from:nodeEl.dataset.id,fromPort:port.dataset.port,pointerId:e.pointerId};
+      port.classList.add("connecting");
+      viewport.setPointerCapture(e.pointerId);
+      updateTemporaryConnection(pointerWorld(e));
+    }
+    return;
+  }
+  if(e.target.closest(".side-port-count")||e.target.closest(".file-link-btn"))return;
+  if(e.target.closest(".json-capsule"))return;
+  if(e.target.closest(".node-actions"))lastNodePress={id:null,time:0};
+  const id=nodeEl.dataset.id, n=getNode(id);
+  if(e.target.closest(".delete-btn")){e.stopPropagation();deleteNode(id);return}
+  if(e.target.closest(".edit-btn")){e.stopPropagation();openCustomModal(null,n);return}
+  if(e.target.closest(".files-btn")){e.stopPropagation();openFileModal(null,n);return}
+  if(e.target.closest(".template-btn")){e.stopPropagation();saveNodeAsTemplate(n);return}
+  if(e.target.closest(".json-btn")){e.stopPropagation();openJsonModal({kind:"node",nodeId:id});return}
+  if(e.target.closest(".duplicate-btn")){e.stopPropagation();duplicateNode(id);return}
+  if(e.target.closest(".expand-btn")){e.stopPropagation();n.expanded=!n.expanded;renderNodes();return}
+  const now=Date.now();
+  if(lastNodePress.id===id&&now-lastNodePress.time<420){
+    lastNodePress={id:null,time:0};
+    n.compact=!n.compact;
+    if(n.compact)n.expanded=false;
+    selectOnly(id);
+    renderNodes();
+    toast(n.compact?"Капсула свёрнута до названия":"Обычная ширина восстановлена");
+    return;
+  }
+  lastNodePress={id,time:now};
+  selectedConnectionIds.clear();
+  const isMulti=e.ctrlKey||e.metaKey;
+  if(isMulti){
+    if(selectedNodeIds.has(id))selectedNodeIds.delete(id);
+    else selectedNodeIds.add(id);
+    selectedNodeId=selectedNodeIds.values().next().value||null;
+  }else if(!selectedNodeIds.has(id)){
+    selectOnly(id);
+  }else{
+    selectedNodeId=id;
+  }
+  renderNodes();
+  if(e.target.closest(".node-head")&&!isMulti&&selectedNodeIds.has(id)){
+    const pX=(e.clientX-state.canvas.panX)/state.canvas.zoom;
+    const pY=(e.clientY-state.canvas.panY)/state.canvas.zoom;
+    const origins=new Map([...selectedNodeIds].map(selectedId=>{
+      const selected=getNode(selectedId);return [selectedId,{x:selected.x,y:selected.y}];
+    }));
+    drag={id,startX:pX,startY:pY,origins,pointerId:e.pointerId};
+    nodeEl.classList.add("dragging"); viewport.setPointerCapture(e.pointerId);
+  }
+});
+canvas.addEventListener("click",async e=>{
+  const button=e.target.closest(".file-link-btn");
+  if(!button||!window.desktopAPI)return;
+  e.stopPropagation();
+  const nodeEl=button.closest(".node");
+  const node=nodeEl&&getNode(nodeEl.dataset.id);
+  const asset=node?.attachments?.find(item=>item.id===button.dataset.assetId);
+  const sourcePath=asset&&fileAssetPath(node,asset);
+  if(!sourcePath)return;
+  if(button.dataset.fileAction==="open")await window.desktopAPI.openFile(sourcePath);
+  else await window.desktopAPI.revealFile(sourcePath);
+});
+canvas.addEventListener("click",e=>{
+  const capsule=e.target.closest(".json-capsule");
+  if(!capsule)return;
+  const nodeEl=e.target.closest(".node");
+  const node=nodeEl&&getNode(nodeEl.dataset.id);
+  const child=node&&getJsonChild(node,capsule.dataset.jsonPath);
+  if(!child)return;
+  if(e.target.closest(".json-child-import")){
+    openJsonModal({kind:"child",nodeId:node.id,path:capsule.dataset.jsonPath});
+  }else if(e.target.closest(".json-child-toggle")){
+    child.expanded=!child.expanded;
+    renderNodes();
+  }
+});
+inspectorContent.addEventListener("click",e=>{
+  const capsule=e.target.closest(".json-capsule");
+  if(!capsule||selectedNodeIds.size!==1)return;
+  const node=getNode([...selectedNodeIds][0]);
+  const child=node&&getJsonChild(node,capsule.dataset.jsonPath);
+  if(!child)return;
+  if(e.target.closest(".json-child-import")){
+    openJsonModal({kind:"child",nodeId:node.id,path:capsule.dataset.jsonPath});
+  }else if(e.target.closest(".json-child-toggle")){
+    child.expanded=!child.expanded;
+    renderNodes();
+  }
+});
+canvas.addEventListener("change",e=>{
+  const input=e.target.closest(".side-port-count");
+  if(!input)return;
+  const nodeEl=input.closest(".node");
+  const node=nodeEl&&getNode(nodeEl.dataset.id);
+  if(!node)return;
+  node.sidePortCount=Math.max(0,Math.min(8,Math.round(Number(input.value)||0)));
+  renderNodes();
+  toast(`Боковых портов с каждой стороны: ${node.sidePortCount}`);
+});
+viewport.addEventListener("pointerdown",e=>{
+  if(e.target.closest(".node"))return;
+  if(e.button===1||e.shiftKey){
+    panDrag={startX:e.clientX,startY:e.clientY,panX:state.canvas.panX,panY:state.canvas.panY,pointerId:e.pointerId};
+    viewport.setPointerCapture(e.pointerId);
+    return;
+  }
+  if(e.button!==0)return;
+  const rect=viewport.getBoundingClientRect();
+  selectionDrag={
+    startX:e.clientX,startY:e.clientY,rect,
+    additive:e.ctrlKey||e.metaKey,
+    initial:e.ctrlKey||e.metaKey?new Set(selectedNodeIds):new Set(),
+    moved:false,
+    pointerId:e.pointerId
+  };
+  selectionBox.style.display="block";
+  selectionBox.style.left=(e.clientX-rect.left)+"px";
+  selectionBox.style.top=(e.clientY-rect.top)+"px";
+  selectionBox.style.width="0px";selectionBox.style.height="0px";
+  viewport.setPointerCapture(e.pointerId);
+});
+viewport.addEventListener("pointermove",e=>{
+  if(connectionDrag){
+    updateTemporaryConnection(pointerWorld(e));
+    updateConnectionTargetHighlight(e);
+  }else if(drag){
+    const pX=(e.clientX-state.canvas.panX)/state.canvas.zoom;
+    const pY=(e.clientY-state.canvas.panY)/state.canvas.zoom;
+    for(const [id,origin] of drag.origins){
+      const n=getNode(id); if(!n)continue;
+      n.x=snapToGrid(origin.x+pX-drag.startX);
+      n.y=snapToGrid(origin.y+pY-drag.startY);
+      const el=canvas.querySelector(`[data-id="${CSS.escape(n.id)}"]`);
+      if(el){el.style.left=n.x+"px";el.style.top=n.y+"px"}
+    }
+    renderConnections();
+    statusEl.textContent=drag.origins.size>1?`Выбрано: ${drag.origins.size}`:`${getNode(drag.id).title} · x ${Math.round(getNode(drag.id).x)} · y ${Math.round(getNode(drag.id).y)}`;
+  }else if(panDrag){
+    state.canvas.panX=panDrag.panX+(e.clientX-panDrag.startX);
+    state.canvas.panY=panDrag.panY+(e.clientY-panDrag.startY);
+    updateTransform();
+  }else if(selectionDrag){
+    selectionDrag.moved=selectionDrag.moved||Math.abs(e.clientX-selectionDrag.startX)>2||Math.abs(e.clientY-selectionDrag.startY)>2;
+    const left=Math.min(selectionDrag.startX,e.clientX);
+    const top=Math.min(selectionDrag.startY,e.clientY);
+    const right=Math.max(selectionDrag.startX,e.clientX);
+    const bottom=Math.max(selectionDrag.startY,e.clientY);
+    selectionBox.style.left=(left-selectionDrag.rect.left)+"px";
+    selectionBox.style.top=(top-selectionDrag.rect.top)+"px";
+    selectionBox.style.width=(right-left)+"px";
+    selectionBox.style.height=(bottom-top)+"px";
+    const next=new Set(selectionDrag.initial);
+    for(const node of state.nodes){
+      const el=canvas.querySelector(`[data-id="${CSS.escape(node.id)}"]`);
+      if(!el)continue;
+      const r=el.getBoundingClientRect();
+      if(r.left<right&&r.right>left&&r.top<bottom&&r.bottom>top)next.add(node.id);
+    }
+    selectedNodeIds=next;
+    selectedNodeId=selectedNodeIds.values().next().value||null;
+    renderNodes();
+    statusEl.textContent=`Выбрано: ${selectedNodeIds.size}`;
+  }
+});
+function endPointerAction(e){
+  if(connectionDrag){
+    const targetPort=document.elementFromPoint(e.clientX,e.clientY)?.closest(".port");
+    const targetNode=targetPort?.closest(".node");
+    const targetPortName=targetPort?.dataset.port;
+    if(targetNode&&(targetPortName==="in"||targetPortName?.startsWith("side-")))addConnection(connectionDrag.from,connectionDrag.fromPort,targetNode.dataset.id,targetPortName);
+    canvas.querySelectorAll(".port.connecting").forEach(port=>port.classList.remove("connecting"));
+    canvas.querySelectorAll(".node.connection-target").forEach(node=>node.classList.remove("connection-target"));
+    canvas.querySelectorAll(".port.connection-target-port").forEach(port=>port.classList.remove("connection-target-port"));
+    temporaryConnection.hidden=true;
+    temporaryConnection.removeAttribute("d");
+    connectionDrag=null;
+  }
+  if(selectionDrag&&!selectionDrag.moved&&!selectionDrag.additive){
+    clearSelection();renderNodes();
+  }
+  drag=null;panDrag=null;selectionDrag=null;selectionBox.style.display="none";
+}
+viewport.addEventListener("pointerup",endPointerAction);
+viewport.addEventListener("pointercancel",endPointerAction);
+viewport.addEventListener("wheel",e=>{
+  e.preventDefault(); const r=viewport.getBoundingClientRect();
+  setZoom(state.canvas.zoom*(e.deltaY<0?1.1:.9),e.clientX-r.left,e.clientY-r.top);
+},{passive:false});
+
+document.getElementById("paletteSearch").addEventListener("input",e=>renderPalette(e.target.value));
+document.addEventListener("keydown",e=>{
+  if(e.key!=="Delete"||(!selectedNodeIds.size&&!selectedConnectionIds.size))return;
+  const active=document.activeElement;
+  if(active?.matches("input,textarea,select,[contenteditable='true']"))return;
+  e.preventDefault();
+  if(selectedConnectionIds.size)deleteSelectedConnections();
+  else deleteNodes([...selectedNodeIds]);
+});
+document.getElementById("openProject").onclick=openProject;
+document.getElementById("saveProject").onclick=saveProject;
+document.getElementById("downloadJson").onclick=downloadJson;
+document.getElementById("exportProject").onclick=exportProject;
+document.getElementById("zoomIn").onclick=()=>setZoom(state.canvas.zoom*1.12);
+document.getElementById("zoomOut").onclick=()=>setZoom(state.canvas.zoom/1.12);
+document.getElementById("fitView").onclick=fitView;
+document.getElementById("resetLayout").onclick=()=>{
+  if(confirm("Очистить полотно и потерять несохранённые капсулы?")){
+    activeProjectPath=null;fileAssets.clear();state=structuredClone(EMPTY_STATE);clearSelection();renderNodes();focusGridCenter();toast("Полотно очищено");
+  }
+};
+document.getElementById("importJson").addEventListener("change",async e=>{
+  const file=e.target.files[0]; if(!file)return;
+  try{
+    const imported=JSON.parse(await file.text());
+    if(!imported.nodes||!imported.canvas)throw new Error("bad");
+    alignNodesToGrid(imported.nodes);
+    activeProjectPath=null;fileAssets.clear();state=imported;restoreProjectFileLinks();clearSelection();renderNodes();fitView();toast("JSON импортирован и выровнен по сетке");
+  }catch(err){alert("Не удалось импортировать JSON: неверная структура файла.")}
+  e.target.value="";
+});
+document.getElementById("loadJsonCapsule").addEventListener("change",async e=>{
+  const file=e.target.files[0];if(!file)return;
+  try{
+    const parsed=JSON.parse(await file.text());
+    const fallback=file.name.replace(/\.json$/i,"")||"JSON-капсула";
+    const allowedTypes=new Set(["core","signal","system","subsystem","memory","micro"]);
+    const sourceType=parsed?.type||parsed?.тип;
+    const item={
+      title:jsonTitle(parsed,fallback),
+      category:parsed?.category||parsed?.категория||parsed?.["тип_сигнала"]||"JSON",
+      type:allowedTypes.has(sourceType)?sourceType:"subsystem",
+      description:impulseExplanation(parsed)||"Структура загружена из JSON-файла.",
+      details:[],
+      jsonRaw:parsed,
+      jsonChildren:jsonChildrenFromRoot(parsed)
+    };
+    const rect=viewport.getBoundingClientRect();
+    const node=addFromCatalog(item,{clientX:rect.left+rect.width/2,clientY:rect.top+rect.height/2});
+    node.expanded=true;
+    renderNodes();
+    toast("JSON-капсула добавлена на полотно");
+  }catch(error){alert("Не удалось прочитать JSON-файл капсулы.");}
+  e.target.value="";
+});
+
+const modal=document.getElementById("customModal");
+const customDescription=document.getElementById("customDescription");
+let customDropPoint=null;
+let editingNodeId=null;
+function openCustomModal(dropPoint=null,node=null){
+  customDropPoint=dropPoint;
+  editingNodeId=node?.id||null;
+  document.getElementById("customTitle").value=node?.title||"";
+  document.getElementById("customCategory").value=node?.category||"Своя категория";
+  document.getElementById("customType").value=node?.type||"core";
+  customDescription.innerHTML=node?renderDescription(node):"";
+  document.getElementById("customDetails").value=(node?.details||[]).join("\n");
+  const color=[...document.querySelectorAll('input[name="customColor"]')].find(input=>input.value===(node?.color||""));
+  (color||document.querySelector('input[name="customColor"][value=""]')).checked=true;
+  document.getElementById("customModalTitle").textContent=node?"Редактировать капсулу":"Новая капсула";
+  document.getElementById("createCustom").textContent=node?"Сохранить изменения":"Добавить";
+  modal.classList.add("show");
+  document.getElementById("customTitle").focus();
+}
+function closeCustomModal(){
+  customDropPoint=null;
+  editingNodeId=null;
+  modal.classList.remove("show");
+}
+document.getElementById("addCustom").onclick=()=>openCustomModal();
+document.getElementById("cancelCustom").onclick=closeCustomModal;
+document.querySelectorAll(".rich-toolbar button").forEach(button=>{
+  button.addEventListener("mousedown",e=>e.preventDefault());
+  button.addEventListener("click",()=>{
+    customDescription.focus();
+    document.execCommand(button.dataset.command,false,null);
+  });
+});
+document.getElementById("createCustom").onclick=()=>{
+  const title=document.getElementById("customTitle").value.trim();
+  if(!title){alert("Введите название");return}
+  const descriptionHtml=sanitizeRichHtml(customDescription.innerHTML);
+  const item={
+    title,category:document.getElementById("customCategory").value,type:document.getElementById("customType").value,
+    description:customDescription.innerText.trim(),descriptionHtml,
+    details:document.getElementById("customDetails").value.split("\n").map(x=>x.trim()).filter(Boolean),
+    color:document.querySelector('input[name="customColor"]:checked').value
+  };
+  if(editingNodeId){
+    const existing=getNode(editingNodeId);
+    if(existing){
+      Object.assign(existing,item,{catalogTitle:item.title});
+      selectOnly(existing.id);renderNodes();toast("Капсула обновлена");
+    }
+  }else addFromCatalog(item,customDropPoint);
+  closeCustomModal();
+};
+
+const fileModal=document.getElementById("fileModal");
+const fileCapsuleTitle=document.getElementById("fileCapsuleTitle");
+const fileSelectionSummary=document.getElementById("fileSelectionSummary");
+const fileCapsuleFiles=document.getElementById("fileCapsuleFiles");
+const fileCapsuleFolder=document.getElementById("fileCapsuleFolder");
+let fileDropPoint=null;
+let editingFileNodeId=null;
+let pendingFiles=[];
+function assetFromFile(file){
+  return {
+    id:"asset_"+Date.now()+"_"+Math.random().toString(36).slice(2,8),
+    name:file.name,
+    relativePath:chosenRelativePath(file),
+    size:file.size,
+    type:file.type||"",
+    lastModified:file.lastModified,
+    sourcePath:chosenSourcePath(file)
+  };
+}
+function fileTitleFromSelection(){
+  const first=pendingFiles[0];
+  if(!first)return "Файл-капсула";
+  const path=chosenRelativePath(first)||"";
+  return path?path.split("/")[0]:first.name;
+}
+function updateFileSelectionSummary(existingCount=0){
+  const total=existingCount+pendingFiles.length;
+  if(!total){fileSelectionSummary.textContent="Файлы пока не выбраны.";return;}
+  const folderCount=new Set(pendingFiles.map(file=>chosenRelativePath(file).split("/")[0]).filter(Boolean)).size;
+  fileSelectionSummary.textContent=`Выбрано новых: ${pendingFiles.length}${folderCount?` · папок: ${folderCount}`:""}${existingCount?` · уже в капсуле: ${existingCount}`:""}.`;
+}
+function openFileModal(dropPoint=null,node=null){
+  fileDropPoint=dropPoint;
+  editingFileNodeId=node?.id||null;
+  pendingFiles=[];
+  fileCapsuleFiles.value="";fileCapsuleFolder.value="";
+  fileCapsuleTitle.value=node?.title||"";
+  const existingCount=(node?.attachments||[]).length;
+  updateFileSelectionSummary(existingCount);
+  document.getElementById("fileModalTitle").textContent=node?"Добавить документы в капсулу":"Новая файл-капсула";
+  document.getElementById("applyFiles").textContent=node?"Добавить документы":"Добавить капсулу";
+  fileModal.classList.add("show");
+  fileCapsuleTitle.focus();
+}
+function closeFileModal(){
+  fileDropPoint=null;editingFileNodeId=null;pendingFiles=[];
+  fileCapsuleFiles.value="";fileCapsuleFolder.value="";
+  fileModal.classList.remove("show");
+}
+function addPendingFiles(files){
+  const known=new Set(pendingFiles.map(file=>`${chosenRelativePath(file)}|${file.size}|${file.lastModified}`));
+  for(const file of files){
+    const key=`${chosenRelativePath(file)}|${file.size}|${file.lastModified}`;
+    if(!known.has(key)){pendingFiles.push(file);known.add(key);}
+  }
+  const node=editingFileNodeId&&getNode(editingFileNodeId);
+  updateFileSelectionSummary((node?.attachments||[]).length);
+}
+document.getElementById("chooseFiles").onclick=async()=>{
+  if(window.desktopAPI)addPendingFiles(await window.desktopAPI.chooseFiles());
+  else fileCapsuleFiles.click();
+};
+document.getElementById("chooseFolder").onclick=async()=>{
+  if(window.desktopAPI)addPendingFiles(await window.desktopAPI.chooseFolder());
+  else fileCapsuleFolder.click();
+};
+fileCapsuleFiles.addEventListener("change",()=>{addPendingFiles([...fileCapsuleFiles.files]);fileCapsuleFiles.value="";});
+fileCapsuleFolder.addEventListener("change",()=>{addPendingFiles([...fileCapsuleFolder.files]);fileCapsuleFolder.value="";});
+document.getElementById("cancelFiles").onclick=closeFileModal;
+document.getElementById("applyFiles").onclick=()=>{
+  const existing=editingFileNodeId&&getNode(editingFileNodeId);
+  if(!existing&&!pendingFiles.length){alert("Выберите файл или папку с файлами.");return;}
+  const node=existing||addFromCatalog({...structuredClone(FILE_CARD_TEMPLATE),title:fileCapsuleTitle.value.trim()||fileTitleFromSelection()},fileDropPoint);
+  if(fileCapsuleTitle.value.trim()){
+    node.title=fileCapsuleTitle.value.trim();
+    node.catalogTitle=node.title;
+  }
+  node.fileCapsule=true;
+  node.attachments??=[];
+  const known=new Set(node.attachments.map(asset=>`${asset.relativePath}|${asset.size}|${asset.lastModified}`));
+  const stored=fileAssets.get(node.id)||new Map();
+  let added=0;
+  for(const file of pendingFiles){
+    const relativePath=chosenRelativePath(file);
+    const key=`${relativePath}|${file.size}|${file.lastModified}`;
+    if(known.has(key))continue;
+    const asset=assetFromFile(file);
+    node.attachments.push(asset);stored.set(asset.id,{file:file instanceof File?file:null,sourcePath:asset.sourcePath});known.add(key);added++;
+  }
+  if(stored.size)fileAssets.set(node.id,stored);
+  node.description=`Прикреплено документов: ${node.attachments.length}.`;
+  node.expanded=true;
+  selectOnly(node.id);renderNodes();
+  closeFileModal();
+  toast(added?`Прикреплено файлов: ${added}`:"Файлы уже есть в этой капсуле");
+};
+
+const jsonModal=document.getElementById("jsonModal");
+const jsonInput=document.getElementById("jsonInput");
+const jsonFileInput=document.getElementById("jsonFileInput");
+let jsonTarget=null;
+function openJsonModal(target){
+  jsonTarget=target;
+  const node=getNode(target.nodeId);
+  const child=node&&target.kind!=="node"?getJsonChild(node,target.path):null;
+  const data=target.kind==="node"?(node?.jsonRaw??jsonCapsuleEditorData(node)):jsonCapsuleEditorData(child);
+  jsonInput.value=data===undefined?"":JSON.stringify(data,null,2);
+  jsonModal.classList.add("show");
+  jsonInput.focus();
+}
+function closeJsonModal(){jsonTarget=null;jsonFileInput.value="";jsonModal.classList.remove("show");}
+document.getElementById("cancelJson").onclick=closeJsonModal;
+function applyJsonData(parsed,message="JSON загружен в капсулу"){
+  if(!jsonTarget)return;
+  const node=getNode(jsonTarget.nodeId);
+  if(!node)return;
+  if(jsonTarget.kind==="node"){
+    node.jsonRaw=parsed;
+    node.jsonChildren=jsonChildrenFromRoot(parsed);
+    node.expanded=true;
+  }else{
+    const child=getJsonChild(node,jsonTarget.path);
+    if(!child)return;
+    if(isImpulseCard(parsed)){
+      Object.assign(child,buildJsonCapsule(parsed,child.title),{expanded:true});
+    }else{
+      child.title=jsonTitle(parsed,child.title);
+      child.explanation=impulseExplanation(parsed)||"";
+      child.details=jsonPrimitiveLines(parsed);
+      child.children=jsonChildrenFromRoot(parsed);
+      child.jsonRaw=parsed;
+      child.expanded=true;
+    }
+  }
+  renderNodes();
+  closeJsonModal();
+  toast(message);
+};
+document.getElementById("applyJson").onclick=()=>{
+  let parsed;
+  try{parsed=JSON.parse(jsonInput.value);}
+  catch(error){alert("Не удалось прочитать JSON: проверьте запятые, кавычки и скобки.");return;}
+  applyJsonData(parsed);
+};
+jsonFileInput.addEventListener("change",async()=>{
+  const file=jsonFileInput.files[0];if(!file)return;
+  try{
+    const parsed=JSON.parse(await file.text());
+    jsonInput.value=JSON.stringify(parsed,null,2);
+    applyJsonData(parsed,"JSON загружен с компьютера");
+  }catch(error){alert("Не удалось прочитать файл JSON. Проверьте его структуру.");}
+  jsonFileInput.value="";
+});
+
+applyPanelLayout();
+renderPalette();
+renderNodes();
+setTimeout(()=>{if(state.nodes.length)fitView();else focusGridCenter();},60);
+</script>
+</body>
+</html>

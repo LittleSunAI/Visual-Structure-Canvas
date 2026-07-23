@@ -1,0 +1,26 @@
+{
+  "name": "visual-structure-canvas",
+  "version": "1.0.0",
+  "description": "Визуальный конструктор структур, капсул и связей",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win portable"
+  },
+  "build": {
+    "appId": "ru.visualstructure.canvas",
+    "productName": "Visual Structure Canvas",
+    "win": {
+      "target": [
+        "portable"
+      ]
+    },
+    "portable": {
+      "artifactName": "Visual-Structure-Canvas-Setup.exe"
+    }
+  },
+  "devDependencies": {
+    "electron": "^43.2.0",
+    "electron-builder": "^26.15.3"
+  }
+}
