@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "performed_at": "2026-07-21T18:55:00Z",
+  "active_specs_found": 0,
+  "active_tasks_found": 0,
+  "locks_reissued": [],
+  "evidence_marked_for_revalidation": [],
+  "historical_verdicts_reused": false,
+  "result": "NO_ACTIVE_LOCKS"
+}

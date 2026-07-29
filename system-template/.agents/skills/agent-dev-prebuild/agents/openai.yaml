@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pre-build audit"
+  short_description: "Проверить locked SPEC перед реализацией"
+  default_prompt: "Используй $agent-dev-prebuild для read-only проверки перед сборкой."

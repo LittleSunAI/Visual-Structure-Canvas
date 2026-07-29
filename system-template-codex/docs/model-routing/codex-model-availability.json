@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "tested_at": "2026-07-21T18:52:58Z",
+  "codex_cli_version": "0.145.0-alpha.18",
+  "probe_mode": "codex exec --ephemeral --skip-git-repo-check --sandbox read-only --json",
+  "expected_response": "MODEL_PROBE_OK",
+  "catalog": {
+    "source": "codex debug models",
+    "requested_slugs_present": true
+  },
+  "probes": [
+    {
+      "requested_model": "gpt-5.6-luna",
+      "catalog_visible": true,
+      "exit_code": 0,
+      "response_matched": true,
+      "availability_verified": true,
+      "actual_model_observed": null,
+      "fallback_used": false
+    },
+    {
+      "requested_model": "gpt-5.6-terra",
+      "catalog_visible": true,
+      "exit_code": 0,
+      "response_matched": true,
+      "availability_verified": true,
+      "actual_model_observed": null,
+      "fallback_used": false
+    },
+    {
+      "requested_model": "gpt-5.6-sol",
+      "catalog_visible": true,
+      "exit_code": 0,
+      "response_matched": true,
+      "availability_verified": true,
+      "actual_model_observed": null,
+      "fallback_used": false
+    }
+  ],
+  "truthfulness_note": "Successful requested-model execution confirms CLI availability, but the JSONL events did not expose backend model metadata; no actual model is claimed."
+}

@@ -1,16 +1,84 @@
 {
   "name": "visual-structure-canvas",
-  "version": "1.0.0",
-  "description": "Визуальный конструктор структур, капсул и связей",
+  "version": "0.5.0",
+  "description": "A Russian-language Windows desktop workspace for visualizing project structure, source-code relationships, ideas, and Codex-powered workflows.",
+  "author": "Visual Structure Canvas",
+  "license": "PolyForm-Noncommercial-1.0.0",
   "main": "main.js",
   "scripts": {
     "start": "electron .",
-    "dist": "electron-builder --win portable"
+    "build:analyzers": "dotnet build tools/code-map-roslyn/CodeMapRoslyn.csproj -c Release --nologo",
+    "pretest": "npm run build:analyzers",
+    "test": "node --test productivity-service.test.js application-log-service.test.js project-workspace-service.test.js task-execution-service.test.js task-projection-service.test.js managed-task-executor.test.js managed-task-ui.test.js llm-activity-service.test.js idea-layout.test.js guided-tour.test.js code-map-service.test.js code-map-description-queue.test.js code-map-view-model.test.js code-map-ui.test.js ipc/code-map.test.js codex/connection-state.test.js codex/jsonl-rpc-client.test.js codex/process-manager.test.js codex/project-context-service.test.js codex/permission-policy-service.test.js codex/message-stream-service.test.js codex/turn-request-builder.test.js codex/thread-history-service.test.js codex/canvas-context-service.test.js",
+    "test:ui:code-map": "node scripts/capture-code-map-screenshots.js",
+    "test:ui:idea-code-transition": "node scripts/idea-code-transition-smoke.js",
+    "test:ui:idea-layout": "node scripts/idea-layout-smoke.js",
+    "test:stable:idea-layout": "node scripts/idea-layout-smoke.js --stable",
+    "test:ui:idea-areas": "node scripts/idea-area-resize-smoke.js",
+    "test:stable:idea-areas": "node scripts/idea-area-resize-smoke.js --stable",
+    "test:ui:workspace-layer-transitions": "node scripts/workspace-layer-transition-smoke.js",
+    "test:ui:folder-projection": "node scripts/verify-folder-projection.js",
+    "test:ui:code-map-search": "node scripts/code-map-search-smoke.js",
+    "test:ui:code-map-representations": "node scripts/code-map-representations-smoke.js",
+    "test:ui:code-map-camera": "node scripts/code-map-camera-smoke.js",
+    "test:ui:project-create": "node scripts/project-item-create-smoke.js",
+    "test:integration:code-map-descriptions": "node scripts/description-job-smoke.js",
+    "test:integration:code-map-descriptions-real": "node scripts/description-job-real-smoke.js",
+    "test:integration:interface-settings": "node scripts/interface-settings-smoke.js",
+    "test:integration:managed-verification-preference": "node scripts/managed-verification-preference-smoke.js",
+    "test:ui:chat-control-strip": "node scripts/chat-control-strip-smoke.js",
+    "test:stable:chat-control-strip": "node scripts/chat-control-strip-smoke.js --stable",
+    "test:ui:guided-tour": "node scripts/guided-tour-smoke.js",
+    "test:stable:guided-tour": "node scripts/guided-tour-smoke.js --stable",
+    "test:integration:task-settings": "node scripts/task-settings-smoke.js",
+    "test:stable:task-settings": "node scripts/task-settings-smoke.js --stable",
+    "test:ui:interface-themes": "node scripts/interface-themes-smoke.js",
+    "test:ui:interface-theme-motion": "node scripts/interface-theme-motion-smoke.js",
+    "test:ui:interface-theme-windows": "node scripts/interface-theme-windows-smoke.js",
+    "test:ui:toolbar-view-switch": "node scripts/toolbar-view-switch-smoke.js",
+    "test:stable:toolbar-view-switch": "node scripts/toolbar-view-switch-smoke.js --stable",
+    "test:ui:task-center": "node scripts/capture-task-center-screenshot.js",
+    "test:ui:llm-task-center": "node scripts/llm-task-center-ui-smoke.js",
+    "test:integration:task-center-real-workbench": "node scripts/task-center-real-workbench-smoke.js",
+    "test:integration:app-shutdown": "node scripts/app-shutdown-smoke.js",
+    "test:integration:task-center-buttons": "node scripts/task-center-buttons-smoke.js",
+    "test:stable:task-center-buttons": "node scripts/task-center-buttons-smoke.js --stable",
+    "test:stable:app-shutdown": "node scripts/app-shutdown-smoke.js --stable",
+    "test:integration:journal": "node scripts/journal-electron-smoke.js",
+    "test:stable:journal": "node scripts/journal-electron-smoke.js",
+    "test:integration:task-center-codex": "node scripts/smoke-task-center-codex.js",
+    "test:stable:task-center": "node scripts/smoke-stable-task-center.js",
+    "test:integration:lifecycle": "node scripts/full-lifecycle-smoke.js",
+    "test:integration:productivity": "node scripts/productivity-suite-smoke.js",
+    "test:integration:chat-send-routes-real": "node scripts/chat-send-routes-real-smoke.js",
+    "test:recovery:interrupted-task": "node scripts/recover-interrupted-task-smoke.js",
+    "test:codex:model-catalog": "node scripts/inspect-codex-model-catalog.js",
+    "test:integration:real-task-write": "node scripts/real-task-write-ipc-smoke.js",
+    "test:stress:workspace-queue": "node scripts/stress-workspace-and-queue.js",
+    "test:performance:release": "node scripts/release-performance-smoke.js",
+    "test:performance:productivity": "node scripts/productivity-performance-smoke.js",
+    "dist": "electron-builder --win portable",
+    "release:stable": "node scripts/build-stable-release.js",
+    "release:quick": "node scripts/build-stable-release.js --quick"
   },
   "build": {
     "appId": "ru.visualstructure.canvas",
     "productName": "Visual Structure Canvas",
+    "files": [
+      "**/*",
+      "!dist{,/**}",
+      "!releases{,/**}",
+      "!artifacts{,/**}",
+      "!assets/app-icon-source.png",
+      "!**/*.test.js"
+    ],
+    "asarUnpack": [
+      "system-template-codex/**",
+      "tools/code-map-roslyn/**",
+      "tools/code-map-python/**"
+    ],
     "win": {
+      "icon": "assets/app-icon.png",
       "target": [
         "portable"
       ]
@@ -21,6 +89,16 @@
   },
   "devDependencies": {
     "electron": "^43.2.0",
-    "electron-builder": "^26.15.3"
+    "electron-builder": "^26.15.3",
+    "playwright-core": "^1.55.0"
+  },
+  "dependencies": {
+    "mammoth": "^1.11.0",
+    "monaco-editor": "^0.56.0",
+    "pdf-parse": "^1.1.1",
+    "typescript": "^5.9.3"
+  },
+  "overrides": {
+    "dompurify": "3.4.12"
   }
 }

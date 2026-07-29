@@ -1,0 +1,14 @@
+{
+  "schema_version": 4,
+  "phase": "locked",
+  "session_id": "9c96eac6-60ef-4e01-a165-9634df97ae12",
+  "session_generation": 1,
+  "task_incarnation_id": "e1545e16-1ecb-4b64-bd9a-519021353f4c",
+  "fix_cycle": 0,
+  "last_error": null,
+  "pending_model_reroute": false,
+  "locked_model_profile_hash": null,
+  "verification_revalidation_required": false,
+  "locked_at": "2026-07-25T14:17:23.358152+00:00",
+  "routing_sha256": "d6f5ff40cf88b5da92e2c01d4c50f051a5dd8f696d1ed73602d77c054a5f16e1"
+}

@@ -1,0 +1,297 @@
+{
+  "schema_version": 7,
+  "generated_at": "2026-07-25T14:17:23.209093+00:00",
+  "kind": "task",
+  "task_id": "TASK-001",
+  "task_incarnation_id": "e1545e16-1ecb-4b64-bd9a-519021353f4c",
+  "session_id": "9c96eac6-60ef-4e01-a165-9634df97ae12",
+  "session_generation": 1,
+  "source_spec_id": null,
+  "contract_sha256": "c661300f103d3815b0b58971b670f4be6191810107fd51f97f0ce7ad87cf115d",
+  "score": 4,
+  "reasons": [
+    "architecture_change",
+    "cross_module_count>=3"
+  ],
+  "process_profile": "strict",
+  "execution_profile": "smart",
+  "project_verification_policy": {
+    "mode": "auto",
+    "updated_at": null
+  },
+  "verification_level_requested": "standard",
+  "verification_level_source": "task_contract",
+  "verification_task_override": null,
+  "verification_level": "full",
+  "verification_escalated": true,
+  "verification_reasons": [
+    "process_profile=strict",
+    "architecture_change",
+    "task_contract_requested_standard_but_minimum_is_full"
+  ],
+  "execution_mode": "agent-routing",
+  "effective_profile": {
+    "profile_id": "builtin-complex",
+    "profile_hash": "7d9994b77d8a9fa4aa45bfc353751530fa8b1b512897a9a00d0dee97da464a08",
+    "source": "project",
+    "roles": {
+      "task_intake": {
+        "model": "sol",
+        "reasoning": "high"
+      },
+      "requirements_analysis": {
+        "model": "sol",
+        "reasoning": "high"
+      },
+      "context_inventory": {
+        "model": "terra",
+        "reasoning": "high"
+      },
+      "context_analysis": {
+        "model": "terra",
+        "reasoning": "xhigh"
+      },
+      "context_completeness": {
+        "model": "sol",
+        "reasoning": "high"
+      },
+      "decision_owner": {
+        "model": "sol",
+        "reasoning": "xhigh"
+      },
+      "change_planning": {
+        "model": "sol",
+        "reasoning": "high"
+      },
+      "mechanical_implementation": {
+        "model": "terra",
+        "reasoning": "medium"
+      },
+      "standard_implementation": {
+        "model": "terra",
+        "reasoning": "high"
+      },
+      "complex_implementation": {
+        "model": "sol",
+        "reasoning": "high"
+      },
+      "test_analysis": {
+        "model": "terra",
+        "reasoning": "high"
+      },
+      "technical_review": {
+        "model": "sol",
+        "reasoning": "high"
+      },
+      "adversarial_review": {
+        "model": "sol",
+        "reasoning": "xhigh"
+      },
+      "visual_review": {
+        "model": "sol",
+        "reasoning": "high"
+      },
+      "final_verification": {
+        "model": "sol",
+        "reasoning": "xhigh"
+      }
+    }
+  },
+  "role_routes": {
+    "task_intake": {
+      "model": "sol",
+      "reasoning": "high",
+      "model_id": "gpt-5.6-sol",
+      "capability": "readonly",
+      "execution_slot": "readonly_sol_high",
+      "executor": "custom-agent",
+      "allowed_escalation": []
+    },
+    "requirements_analysis": {
+      "model": "sol",
+      "reasoning": "high",
+      "model_id": "gpt-5.6-sol",
+      "capability": "readonly",
+      "execution_slot": "readonly_sol_high",
+      "executor": "custom-agent",
+      "allowed_escalation": []
+    },
+    "context_inventory": {
+      "model": "terra",
+      "reasoning": "high",
+      "model_id": "gpt-5.6-terra",
+      "capability": "readonly",
+      "execution_slot": "readonly_terra_high",
+      "executor": "custom-agent",
+      "allowed_escalation": [
+        {
+          "model": "sol",
+          "model_id": "gpt-5.6-sol",
+          "reasoning": "high",
+          "execution_slot": "readonly_sol_high"
+        }
+      ]
+    },
+    "context_analysis": {
+      "model": "terra",
+      "reasoning": "xhigh",
+      "model_id": "gpt-5.6-terra",
+      "capability": "readonly",
+      "execution_slot": "readonly_terra_xhigh",
+      "executor": "custom-agent",
+      "allowed_escalation": [
+        {
+          "model": "sol",
+          "model_id": "gpt-5.6-sol",
+          "reasoning": "xhigh",
+          "execution_slot": "readonly_sol_xhigh"
+        }
+      ]
+    },
+    "context_completeness": {
+      "model": "sol",
+      "reasoning": "high",
+      "model_id": "gpt-5.6-sol",
+      "capability": "readonly",
+      "execution_slot": "readonly_sol_high",
+      "executor": "custom-agent",
+      "allowed_escalation": []
+    },
+    "decision_owner": {
+      "model": "sol",
+      "reasoning": "xhigh",
+      "model_id": "gpt-5.6-sol",
+      "capability": "readonly",
+      "execution_slot": "readonly_sol_xhigh",
+      "executor": "custom-agent",
+      "allowed_escalation": []
+    },
+    "change_planning": {
+      "model": "sol",
+      "reasoning": "high",
+      "model_id": "gpt-5.6-sol",
+      "capability": "readonly",
+      "execution_slot": "readonly_sol_high",
+      "executor": "custom-agent",
+      "allowed_escalation": []
+    },
+    "mechanical_implementation": {
+      "model": "terra",
+      "reasoning": "medium",
+      "model_id": "gpt-5.6-terra",
+      "capability": "workspace",
+      "execution_slot": "workspace_terra_medium",
+      "executor": "custom-agent",
+      "allowed_escalation": [
+        {
+          "model": "sol",
+          "model_id": "gpt-5.6-sol",
+          "reasoning": "medium",
+          "execution_slot": "workspace_sol_medium"
+        }
+      ]
+    },
+    "standard_implementation": {
+      "model": "terra",
+      "reasoning": "high",
+      "model_id": "gpt-5.6-terra",
+      "capability": "workspace",
+      "execution_slot": "workspace_terra_high",
+      "executor": "custom-agent",
+      "allowed_escalation": [
+        {
+          "model": "sol",
+          "model_id": "gpt-5.6-sol",
+          "reasoning": "high",
+          "execution_slot": "workspace_sol_high"
+        }
+      ]
+    },
+    "complex_implementation": {
+      "model": "sol",
+      "reasoning": "high",
+      "model_id": "gpt-5.6-sol",
+      "capability": "workspace",
+      "execution_slot": "workspace_sol_high",
+      "executor": "custom-agent",
+      "allowed_escalation": []
+    },
+    "test_analysis": {
+      "model": "terra",
+      "reasoning": "high",
+      "model_id": "gpt-5.6-terra",
+      "capability": "workspace",
+      "execution_slot": "workspace_terra_high",
+      "executor": "custom-agent",
+      "allowed_escalation": [
+        {
+          "model": "sol",
+          "model_id": "gpt-5.6-sol",
+          "reasoning": "high",
+          "execution_slot": "workspace_sol_high"
+        }
+      ]
+    },
+    "technical_review": {
+      "model": "sol",
+      "reasoning": "high",
+      "model_id": "gpt-5.6-sol",
+      "capability": "readonly",
+      "execution_slot": "readonly_sol_high",
+      "executor": "custom-agent",
+      "allowed_escalation": []
+    },
+    "adversarial_review": {
+      "model": "sol",
+      "reasoning": "xhigh",
+      "model_id": "gpt-5.6-sol",
+      "capability": "readonly",
+      "execution_slot": "readonly_sol_xhigh",
+      "executor": "custom-agent",
+      "allowed_escalation": []
+    },
+    "visual_review": {
+      "model": "sol",
+      "reasoning": "high",
+      "model_id": "gpt-5.6-sol",
+      "capability": "visual",
+      "execution_slot": "visual_sol_high",
+      "executor": "custom-agent",
+      "allowed_escalation": []
+    },
+    "final_verification": {
+      "model": "sol",
+      "reasoning": "xhigh",
+      "model_id": "gpt-5.6-sol",
+      "capability": "readonly",
+      "execution_slot": "readonly_sol_xhigh",
+      "executor": "custom-agent",
+      "allowed_escalation": []
+    }
+  },
+  "escalation": {
+    "enabled": true,
+    "ceiling": "sol",
+    "max_hops": 2,
+    "preserve_reasoning": true
+  },
+  "model_execution_snapshot_sha256": "230df06ec104e9f76c933498061ba1a7a80a6e040318e9abb4299385428d0ff6",
+  "recommended_model_tier": "sol",
+  "recommended_model_name": "gpt-5.6-sol",
+  "requested_model_id": "gpt-5.6-sol",
+  "resolved_model_id": "gpt-5.6-sol",
+  "resolved_model_tier": "sol",
+  "model_reasoning_effort": "high",
+  "model_fallbacks": [],
+  "model_reasons": [
+    "effective_profile=builtin-complex",
+    "implementation_role=complex_implementation"
+  ],
+  "model_availability_verified": true,
+  "requested_model_availability_verified": true,
+  "model_fallback_used": false,
+  "missing_execution_slots": [],
+  "unavailable_role_models": [],
+  "routing_status": "READY",
+  "actual_model_observed": null
+}

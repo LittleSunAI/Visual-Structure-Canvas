@@ -1,0 +1,116 @@
+{
+  "schema_version": 1,
+  "completed_at": "2026-07-21T20:04:33.195359+00:00",
+  "verdict": "PASSED",
+  "suite_count": 12,
+  "suites": [
+    {
+      "suite": "system_audit",
+      "exit_code": 0,
+      "passed": true,
+      "stdout": "docs/codex-migration/test-results/system_audit.stdout.log",
+      "stdout_sha256": "f621414529975cc4a227860ea2735af55c7d52fe4de1e26fecad71d7b8976861",
+      "stderr": "docs/codex-migration/test-results/system_audit.stderr.log",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "suite": "codex_cli_self_test",
+      "exit_code": 0,
+      "passed": true,
+      "stdout": "docs/codex-migration/test-results/codex_cli_self_test.stdout.log",
+      "stdout_sha256": "724d09a867a590298d5a7d3aabe380e5b0c8a6d7a7e700baeeab70f4177cc4d7",
+      "stderr": "docs/codex-migration/test-results/codex_cli_self_test.stderr.log",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "suite": "skill_manifest_audit",
+      "exit_code": 0,
+      "passed": true,
+      "stdout": "docs/codex-migration/test-results/skill_manifest_audit.stdout.log",
+      "stdout_sha256": "918c56f30108859362488830f0c13255c4c21e84b7e0d4858713595d47281519",
+      "stderr": "docs/codex-migration/test-results/skill_manifest_audit.stderr.log",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "suite": "codex_native_self_test",
+      "exit_code": 0,
+      "passed": true,
+      "stdout": "docs/codex-migration/test-results/codex_native_self_test.stdout.log",
+      "stdout_sha256": "d20e69f87d815802dc679ba425aebdaf102efca1227676b93eb311d15d8244f4",
+      "stderr": "docs/codex-migration/test-results/codex_native_self_test.stderr.log",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "suite": "spec_self_test",
+      "exit_code": 0,
+      "passed": true,
+      "stdout": "docs/codex-migration/test-results/spec_self_test.stdout.log",
+      "stdout_sha256": "85851e19079aee97f2bd4caa9cc76b78109c437491a0557c9c1929c628b46966",
+      "stderr": "docs/codex-migration/test-results/spec_self_test.stderr.log",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "suite": "security_self_test",
+      "exit_code": 0,
+      "passed": true,
+      "stdout": "docs/codex-migration/test-results/security_self_test.stdout.log",
+      "stdout_sha256": "4467ba94c285b2851e1e9d3a97a523810e63b7f3c725e873609c915f197bac30",
+      "stderr": "docs/codex-migration/test-results/security_self_test.stderr.log",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "suite": "model_routing_self_test",
+      "exit_code": 0,
+      "passed": true,
+      "stdout": "docs/codex-migration/test-results/model_routing_self_test.stdout.log",
+      "stdout_sha256": "185b8e2ed27872df766cda71bd6c712e411bc6bbe391102164dcab95e1d88275",
+      "stderr": "docs/codex-migration/test-results/model_routing_self_test.stderr.log",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "suite": "migration_self_test",
+      "exit_code": 0,
+      "passed": true,
+      "stdout": "docs/codex-migration/test-results/migration_self_test.stdout.log",
+      "stdout_sha256": "6f2da4df5d2138b2e8ff096f9c48f5aaa2ed69b23f8cc9e3f76bc2494f005f64",
+      "stderr": "docs/codex-migration/test-results/migration_self_test.stderr.log",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "suite": "adoption_self_test",
+      "exit_code": 0,
+      "passed": true,
+      "stdout": "docs/codex-migration/test-results/adoption_self_test.stdout.log",
+      "stdout_sha256": "edfca517b578fd20017885a35749c9f248b3a43b24d8b61d4ab4bc85e56a9e9e",
+      "stderr": "docs/codex-migration/test-results/adoption_self_test.stderr.log",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "suite": "optimization_self_test",
+      "exit_code": 0,
+      "passed": true,
+      "stdout": "docs/codex-migration/test-results/optimization_self_test.stdout.log",
+      "stdout_sha256": "d3b5b2e927a50755b706d2e3a0b43fa139b30c358f849a9734b5f0d9c604d942",
+      "stderr": "docs/codex-migration/test-results/optimization_self_test.stderr.log",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "suite": "workflow_self_test",
+      "exit_code": 0,
+      "passed": true,
+      "stdout": "docs/codex-migration/test-results/workflow_self_test.stdout.log",
+      "stdout_sha256": "800145693186bb3d01681e04a7a57136194987f57296460145f50d6a3fa4133c",
+      "stderr": "docs/codex-migration/test-results/workflow_self_test.stderr.log",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "suite": "package_manifest",
+      "exit_code": 0,
+      "passed": true,
+      "stdout": "docs/codex-migration/test-results/package_manifest.stdout.log",
+      "stdout_sha256": "2ddc5119a06d2bc3ed9db3d346e28a69caeb1248d01bf2e34d97cae3914f1b07",
+      "stderr": "docs/codex-migration/test-results/package_manifest.stderr.log",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ]
+}

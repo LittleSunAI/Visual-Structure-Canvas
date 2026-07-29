@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "spec_id": "SPEC-000",
+  "gaps": [
+    {
+      "id": "GAP-001",
+      "question": "CHANGE_ME: material missing decision or remove this entry",
+      "impact": "nonblocking",
+      "resolution": "assumption",
+      "answer": "CHANGE_ME: safest reversible assumption",
+      "affected_requirement_ids": [
+        "REQ-001"
+      ]
+    }
+  ]
+}

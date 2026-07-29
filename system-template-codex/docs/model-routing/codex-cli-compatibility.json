@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "tested_at": "2026-07-21T19:13:48Z",
+  "codex_cli_version": "0.145.0-alpha.18",
+  "strict_config": {
+    "command_mode": "codex exec --strict-config --sandbox read-only --ephemeral",
+    "exit_code": 0,
+    "expected_response": "STRICT_CONFIG_OK",
+    "response_matched": true,
+    "result": "PASSED"
+  },
+  "model_catalog": {
+    "command": "codex debug models",
+    "required_slugs": [
+      "gpt-5.6-luna",
+      "gpt-5.6-terra",
+      "gpt-5.6-sol"
+    ],
+    "all_present": true,
+    "result": "PASSED"
+  },
+  "custom_agent_child_smoke": {
+    "requested_agent": "system_analyst",
+    "required_fork_turns": "none",
+    "attempts": 3,
+    "root_thread_started": true,
+    "receiver_thread_ids": [],
+    "child_completion_observed": false,
+    "root_text_accepted_as_evidence": false,
+    "result": "UNVERIFIED",
+    "diagnostic": "Codex exec emitted collaboration wait events with an empty receiver list; one earlier full-history attempt was rejected because a named agent type cannot be combined with a full-history fork. Skills now require fork_turns=none."
+  },
+  "overall": "PARTIAL",
+  "truthfulness_note": "Native schemas and strict config pass. Custom-agent runtime identity is not claimed until a real receiver thread is observed in a fresh Sidebar chat or a later CLI build."
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Аудит системы"
+  short_description: "Проверить и обновить control plane"
+  default_prompt: "Используй $agent-dev-audit для полного аудита управляющей системы."

@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "role_id": "standard_implementation",
+  "title": "Обычная реализация",
+  "purpose": "Implement ordinary related multi-file work within a locked plan.",
+  "capability": "workspace",
+  "allowed_inputs": [
+    "locked packet",
+    "direct dependencies",
+    "criteria"
+  ],
+  "required_outputs": [
+    "changed-file manifest",
+    "targeted check results",
+    "deviations"
+  ],
+  "forbidden_actions": [
+    "change locked contract",
+    "expand scope without escalation"
+  ],
+  "escalation_reason_codes": [
+    "REQUIRED_DECISION_OUTSIDE_PACKET",
+    "SCOPE_EXPANSION_REQUIRED",
+    "CONTRACT_CONFLICT",
+    "MISSING_ARCHITECTURAL_DECISION",
+    "SECURITY_DECISION_REQUIRED",
+    "DATA_MIGRATION_DECISION_REQUIRED",
+    "AMBIGUOUS_ACCEPTANCE_CRITERIA",
+    "IMPLEMENTATION_PLAN_INVALID",
+    "CONTEXT_INSUFFICIENT",
+    "UNSUPPORTED_TOOL_REQUIRED"
+  ],
+  "receipt_required_fields": [
+    "execution_mode",
+    "role_id",
+    "role_contract_sha256",
+    "configured_model",
+    "configured_reasoning",
+    "selected_execution_slot",
+    "receiver_thread_id",
+    "actual_model_observed",
+    "attempts",
+    "escalation_chain",
+    "input_packet_sha256",
+    "output_artifact_sha256"
+  ],
+  "contract_sha256": "4fde0e88d0cd90ac5235fe2856989f92c8483a698a793a9837942e25fa3e712a"
+}

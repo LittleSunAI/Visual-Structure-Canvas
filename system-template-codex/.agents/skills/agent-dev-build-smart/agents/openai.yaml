@@ -1,0 +1,4 @@
+interface:
+  display_name: "Smart Build"
+  short_description: "Реализовать TASK с умным model routing"
+  default_prompt: "Используй $agent-dev-build-smart для реализации следующей locked TASK."

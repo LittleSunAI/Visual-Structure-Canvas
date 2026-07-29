@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "integration_id": "visual-structure-canvas",
+  "display_name": "Visual Structure Canvas — встроенный Codex",
+  "project_layout": {
+    "control_plane_root": ".",
+    "project_root": "..",
+    "memory_system_folder": "Система памяти и управления",
+    "capsules_folder": "capsules",
+    "capsule_documents_folder": "capsules/documents",
+    "capsule_index_file": "capsules/project.json"
+  },
+  "initialization": {
+    "install_memory_system": "copy-missing",
+    "preserve_existing_memory_system": true,
+    "create_capsules_folder": true,
+    "create_capsule_documents_folder": true,
+    "create_capsule_index_file": false,
+    "create_capsule_files": false,
+    "import_capsules_from_project_files": false
+  },
+  "codex": {
+    "execution": "internal-to-visual-structure-canvas",
+    "working_directory": "control_plane_root",
+    "product_root": "project_root",
+    "nested_system_context": "native-working-directory",
+    "required_instruction_files": [
+      "AGENTS.md",
+      "CAPSULE-APP-CODEX-CONTEXT-RU.md"
+    ],
+    "model_settings_source": "agent-system.config.json"
+  },
+  "task_modes": {
+    "simple": {
+      "description": "Локальное обратимое действие, например переименование капсулы.",
+      "requires_full_workflow": false,
+      "requires_user_confirmation_for_write": true
+    },
+    "complex": {
+      "description": "Изменение нескольких файлов, анализ вложений или выполнение по этапам.",
+      "requires_full_workflow": true,
+      "requires_task_record": true,
+      "requires_user_confirmation_for_write": true
+    }
+  },
+  "data_safety": {
+    "preserve_previous_task_records": true,
+    "do_not_send_stale_attachments": true,
+    "attachment_snapshot_before_execution": true,
+    "allow_external_bridge": false
+  }
+}

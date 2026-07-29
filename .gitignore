@@ -1,0 +1,44 @@
+# Dependencies
+/node_modules/
+
+# Application builds and generated test evidence
+/dist/
+/releases/
+/artifacts/
+
+# Data created when this source folder is opened as a user project
+/capsules/
+/Система памяти и управления/
+/.visual-structure-canvas/
+/system-template-codex/artifacts/test-runs/
+/system-template-codex/artifacts/.runtime-test-runs/
+/system-template-codex/artifacts/model-execution/
+/system-template-codex/artifacts/upgrade-backups/
+/system-template-codex/.agent-system/
+
+# Compiled language helpers
+**/bin/
+**/obj/
+**/__pycache__/
+**/.pytest_cache/
+**/.mypy_cache/
+**/.ruff_cache/
+**/.cache/
+**/coverage/
+*.py[cod]
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+*.local.json
+*.log
+*.tmp
+
+# Editors and operating systems
+/.vs/
+/.idea/
+/.vscode/*.local.json
+.DS_Store
+Thumbs.db
+Desktop.ini

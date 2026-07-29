@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "role_id": "visual_review",
+  "title": "Visual Review",
+  "purpose": "Inspect real image evidence, states, viewports, dimensions and hashes.",
+  "capability": "visual",
+  "allowed_inputs": [
+    "visual criteria",
+    "reference images",
+    "actual images"
+  ],
+  "required_outputs": [
+    "image paths",
+    "dimensions",
+    "hashes",
+    "visual verdict"
+  ],
+  "forbidden_actions": [
+    "edit product source",
+    "approve from HTML, DOM or prose"
+  ],
+  "escalation_reason_codes": [
+    "REQUIRED_DECISION_OUTSIDE_PACKET",
+    "SCOPE_EXPANSION_REQUIRED",
+    "CONTRACT_CONFLICT",
+    "MISSING_ARCHITECTURAL_DECISION",
+    "SECURITY_DECISION_REQUIRED",
+    "DATA_MIGRATION_DECISION_REQUIRED",
+    "AMBIGUOUS_ACCEPTANCE_CRITERIA",
+    "IMPLEMENTATION_PLAN_INVALID",
+    "CONTEXT_INSUFFICIENT",
+    "UNSUPPORTED_TOOL_REQUIRED"
+  ],
+  "receipt_required_fields": [
+    "execution_mode",
+    "role_id",
+    "role_contract_sha256",
+    "configured_model",
+    "configured_reasoning",
+    "selected_execution_slot",
+    "receiver_thread_id",
+    "actual_model_observed",
+    "attempts",
+    "escalation_chain",
+    "input_packet_sha256",
+    "output_artifact_sha256"
+  ],
+  "contract_sha256": "6106b298ac4fbd9c41666019c298e094c88f6373533f94b29072a59ade62c1ac"
+}

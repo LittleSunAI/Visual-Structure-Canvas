@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "role_id": "technical_review",
+  "title": "Technical Review",
+  "purpose": "Review the diff, contract, regression risk, tests and scope.",
+  "capability": "readonly",
+  "allowed_inputs": [
+    "locked contract",
+    "changed files",
+    "machine evidence"
+  ],
+  "required_outputs": [
+    "review verdict",
+    "criteria verdicts",
+    "findings"
+  ],
+  "forbidden_actions": [
+    "edit product code",
+    "trust implementer prose over evidence"
+  ],
+  "escalation_reason_codes": [
+    "REQUIRED_DECISION_OUTSIDE_PACKET",
+    "SCOPE_EXPANSION_REQUIRED",
+    "CONTRACT_CONFLICT",
+    "MISSING_ARCHITECTURAL_DECISION",
+    "SECURITY_DECISION_REQUIRED",
+    "DATA_MIGRATION_DECISION_REQUIRED",
+    "AMBIGUOUS_ACCEPTANCE_CRITERIA",
+    "IMPLEMENTATION_PLAN_INVALID",
+    "CONTEXT_INSUFFICIENT",
+    "UNSUPPORTED_TOOL_REQUIRED"
+  ],
+  "receipt_required_fields": [
+    "execution_mode",
+    "role_id",
+    "role_contract_sha256",
+    "configured_model",
+    "configured_reasoning",
+    "selected_execution_slot",
+    "receiver_thread_id",
+    "actual_model_observed",
+    "attempts",
+    "escalation_chain",
+    "input_packet_sha256",
+    "output_artifact_sha256"
+  ],
+  "contract_sha256": "d09882057a22a34448c11f2c6c544688b1c7e6c8d65e684720aea0a7f886fc8a"
+}

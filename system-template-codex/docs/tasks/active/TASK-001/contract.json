@@ -1,0 +1,63 @@
+{
+  "schema_version": 6,
+  "task_id": "TASK-001",
+  "title": "Интеграция приложения капсул с Codex",
+  "task_incarnation_id": "e1545e16-1ecb-4b64-bd9a-519021353f4c",
+  "session_id": "9c96eac6-60ef-4e01-a165-9634df97ae12",
+  "session_generation": 1,
+  "source_spec_id": null,
+  "source_spec_lock_sha256": null,
+  "task_map_entry_sha256": null,
+  "source_spec_generation": null,
+  "execution_profile": "smart",
+  "task_type": "capsule_integration",
+  "model_execution_override": null,
+  "verification_level": "standard",
+  "reference_updates_authorized": false,
+  "criteria": [
+    {
+      "id": "AC-01",
+      "requirement": "В корне системы есть валидный машиночитаемый контракт интеграции приложения капсул.",
+      "verification": {
+        "type": "automated",
+        "command": "python -B scripts/check_capsule_integration.py",
+        "expected": "Проверка завершается с кодом 0 и сообщает, что контракт согласован."
+      },
+      "criticality": "critical",
+      "waivable": false
+    },
+    {
+      "id": "AC-02",
+      "requirement": "Контракт явно запрещает автоматическое создание капсул и задаёт разные режимы лёгких и сложных задач.",
+      "verification": {
+        "type": "automated",
+        "command": "python -B scripts/check_capsule_integration.py --strict",
+        "expected": "Проверка подтверждает правила папок, отсутствие авто-капсул и разделение режимов задач."
+      },
+      "criticality": "normal",
+      "waivable": true
+    },
+    {
+      "id": "AC-03",
+      "requirement": "README объясняет, что эта папка является полной копией для Codex и как она используется приложением капсул.",
+      "verification": {
+        "type": "automated",
+        "command": "python -B scripts/check_capsule_integration.py --strict",
+        "expected": "Проверка находит обязательный раздел в README и все связанные файлы."
+      },
+      "criticality": "normal",
+      "waivable": true
+    }
+  ],
+  "control_plane_upgrade": false,
+  "risk": {
+    "architecture_change": true,
+    "data_migration": false,
+    "security_sensitive": false,
+    "critical_visual": false,
+    "unclear_requirements": false,
+    "cross_module_count": 4,
+    "existing_tests": true,
+    "irreversible": false
+  }
+}

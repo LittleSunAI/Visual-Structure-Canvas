@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "role_id": "mechanical_implementation",
+  "title": "Простые изменения",
+  "purpose": "Apply exact repetitive edits from a locked packet.",
+  "capability": "workspace",
+  "allowed_inputs": [
+    "locked packet",
+    "allowed files",
+    "criteria"
+  ],
+  "required_outputs": [
+    "changed-file manifest",
+    "targeted check results",
+    "deviations"
+  ],
+  "forbidden_actions": [
+    "change architecture",
+    "expand scope",
+    "change locked contract"
+  ],
+  "escalation_reason_codes": [
+    "REQUIRED_DECISION_OUTSIDE_PACKET",
+    "SCOPE_EXPANSION_REQUIRED",
+    "CONTRACT_CONFLICT",
+    "MISSING_ARCHITECTURAL_DECISION",
+    "SECURITY_DECISION_REQUIRED",
+    "DATA_MIGRATION_DECISION_REQUIRED",
+    "AMBIGUOUS_ACCEPTANCE_CRITERIA",
+    "IMPLEMENTATION_PLAN_INVALID",
+    "CONTEXT_INSUFFICIENT",
+    "UNSUPPORTED_TOOL_REQUIRED"
+  ],
+  "receipt_required_fields": [
+    "execution_mode",
+    "role_id",
+    "role_contract_sha256",
+    "configured_model",
+    "configured_reasoning",
+    "selected_execution_slot",
+    "receiver_thread_id",
+    "actual_model_observed",
+    "attempts",
+    "escalation_chain",
+    "input_packet_sha256",
+    "output_artifact_sha256"
+  ],
+  "contract_sha256": "f2e400cc8ef69f40af74cdc66e6e35cc143a4f5af9354287ae0232d160cd7fdb"
+}

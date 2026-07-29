@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' data: blob:; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self'; object-src 'none'; base-uri 'self'">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Подтверждение удаления</title>
+<style>
+:root{color-scheme:dark;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;background:#0d1424;color:#eef3ff}*{box-sizing:border-box}html,body{width:100%;height:100%;overflow:hidden}body{margin:0;background:radial-gradient(circle at 88% 5%,rgba(78,101,163,.34) 0,transparent 38%),linear-gradient(155deg,#131d33,#0d1424 68%)}.dialog{display:flex;flex-direction:column;width:100%;height:100%;min-width:0;min-height:0;padding:18px 20px}.head{display:grid;grid-template-columns:44px minmax(0,1fr);align-items:center;gap:12px;min-width:0}.icon{display:grid;place-items:center;width:44px;height:44px;border:1px solid #c96d84;border-radius:13px;background:linear-gradient(145deg,#57283a,#3a1e2d);box-shadow:inset 0 1px rgba(255,255,255,.07),0 8px 20px rgba(0,0,0,.22);color:#ffe0e8;font-size:21px}.head>div:last-child{min-width:0}.head h1{overflow:hidden;margin:0;color:#f7f9ff;font-size:18px;line-height:1.2;text-overflow:ellipsis;white-space:nowrap}.head p{overflow:hidden;margin:4px 0 0;color:#aebdd9;font-size:12px;line-height:1.3;text-overflow:ellipsis;white-space:nowrap}.target{display:-webkit-box;min-height:38px;max-height:42px;margin:14px 0 9px;overflow:hidden;border:1px solid #506793;border-radius:9px;background:rgba(7,13,25,.82);padding:9px 11px;color:#f4f7ff;font:12px/1.35 ui-monospace,SFMono-Regular,Consolas,monospace;overflow-wrap:anywhere;-webkit-box-orient:vertical;-webkit-line-clamp:2}.notice{margin:0;color:#c2cee6;font-size:12px;line-height:1.4}.error{min-height:16px;max-height:32px;overflow:hidden;margin:5px 0 0;color:#ffb4c1;font-size:11px;line-height:1.35}.actions{display:flex;justify-content:flex-end;align-items:center;gap:8px;margin-top:auto;padding-top:7px}button{min-height:34px;border:1px solid #52658e;border-radius:9px;background:#1b2741;color:#eef3ff;padding:7px 13px;font-size:12px;font-weight:750;cursor:pointer;transition:border-color .14s ease,background-color .14s ease,box-shadow .14s ease,transform .08s ease}button:hover,button:focus-visible{border-color:#8ca8eb;background:#283b61;box-shadow:0 0 0 2px rgba(121,151,219,.18);outline:0}button:active{transform:translateY(1px)}button.danger{border-color:#cf7087;background:linear-gradient(145deg,#a94760,#8c384e);color:#fff;box-shadow:inset 0 1px rgba(255,255,255,.08)}button.danger:hover,button.danger:focus-visible{border-color:#f08aa1;background:linear-gradient(145deg,#bd526c,#9d3f57);box-shadow:0 0 0 2px rgba(222,105,132,.2)}button:disabled{opacity:.55;cursor:wait;transform:none}
+.icon{position:relative;font-size:0}.icon::before{content:"";position:absolute;top:15px;left:14px;width:12px;height:14px;border:2px solid currentColor;border-top:0;border-radius:0 0 3px 3px}.icon::after{content:"";position:absolute;top:11px;left:12px;width:20px;height:2px;border-radius:2px;background:currentColor;box-shadow:5px -4px 0 -1px currentColor}
+</style>
+<link rel="stylesheet" href="ui/interface-themes.css">
+</head>
+<body>
+<main class="dialog">
+  <div class="head"><div class="icon">⌫</div><div><h1 id="title">Удалить из проекта?</h1><p id="subtitle">Требуется отдельное подтверждение.</p></div></div>
+  <code id="target" class="target">Загрузка…</code>
+  <p class="notice">Объект будет отправлен в корзину Windows, а не удалён безвозвратно. Подтверждение действует только для этого объекта и только 30 секунд.</p>
+  <p id="error" class="error" role="alert"></p>
+  <div class="actions"><button id="cancel" type="button">Отмена</button><button id="confirm" class="danger" type="button" disabled>Отправить в корзину</button></div>
+</main>
+<script src="ui/interface-themes.js"></script>
+<script>
+const $=id=>document.getElementById(id);
+async function cancel(){try{await window.deleteConfirmation.cancel();}catch(error){window.close();}}
+async function confirm(){const button=$("confirm");button.disabled=true;try{await window.deleteConfirmation.confirm();}catch(error){$("error").textContent=error.message||"Не удалось выполнить удаление.";button.disabled=false;}}
+$("cancel").addEventListener("click",()=>void cancel());$("confirm").addEventListener("click",()=>void confirm());
+window.addEventListener("keydown",event=>{if(event.key==="Escape"){event.preventDefault();void cancel();}});
+(async()=>{try{const intent=await window.deleteConfirmation.getIntent();$("title").textContent=intent.kind==="folder"?"Удалить папку из проекта?":"Удалить файл из проекта?";$("subtitle").textContent=intent.kind==="folder"?"Вложенные объекты также будут отправлены в корзину.":"Файл будет отправлен в корзину.";$("target").textContent=intent.path;$("target").title=intent.path;$("confirm").disabled=false;$("confirm").focus();}catch(error){$("error").textContent=error.message||"Подтверждение недоступно.";}})();
+</script>
+</body>
+</html>

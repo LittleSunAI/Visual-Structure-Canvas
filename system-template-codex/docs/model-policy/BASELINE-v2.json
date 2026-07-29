@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "captured_at": "2026-07-25",
+  "git_head": "3e7378e41629dbb873edc97af1df4c4c63195464",
+  "worktree_before_changes": "clean",
+  "source_tz": "TZ_01_MODEL_EXECUTION_FINAL_RU_v2.0 (1).md",
+  "suites": {
+    "system_audit_strict": "PASSED",
+    "model_routing_self_test": "PASSED",
+    "workflow_self_test": "PASSED",
+    "package_manifest": "PASSED",
+    "skill_manifest_audit": "PASSED",
+    "codex_cli_self_test": "BLOCKED_EXTERNAL_AUTH_401",
+    "codex_native_self_test": "BASELINE_WINDOWS_PATH_FAILURE",
+    "spec_self_test": "BASELINE_WINDOWS_PATH_FAILURE",
+    "security_self_test": "BASELINE_WINDOWS_PATH_FAILURE",
+    "migration_self_test": "BASELINE_WINDOWS_PATH_FAILURE",
+    "adoption_self_test": "BASELINE_WINDOWS_PATH_FAILURE",
+    "optimization_self_test": "BASELINE_WINDOWS_PATH_FAILURE"
+  },
+  "notes": [
+    "The live Codex CLI catalog and version checks passed; strict runtime could not authenticate to api.openai.com.",
+    "The isolated-copy failures copy .git/refs/codex into a nested Windows path and exceed the platform path limit.",
+    "Historical migration logs were restored after the baseline run."
+  ],
+  "files": [
+    {"path": "agent-system.config.json", "sha256": "697ccf406626aed1fde43cd07c98151910a119350453bd6a2872d3c08600e119"},
+    {"path": "AGENTS.md", "sha256": "62c6694cdf17c4fc92cb06245bc6f0a7b9ae97f19d8d672a52de18dd7b0a3fdb"},
+    {"path": "MODEL-PROFILES-RU.md", "sha256": "07c3d13a689ae36bc40e8e16822f37d81180db9a4c58d2d8a5d5a6c7ff20a194"},
+    {"path": "HOW-IT-WORKS-RU.md", "sha256": "9e99e08192922ca222e0842a77c0f04da47aa805839353d8db2a4bc4d9bdbe3a"},
+    {"path": "COMMANDS-RU.md", "sha256": "74570ef9f95c1b6c9720ea268369f1b95a2b789b6c7943725a95448f3e52f711"},
+    {"path": "CODEX-SETUP-RU.md", "sha256": "6a7b7932c81f280ec372c3ed07126ec864c34154fc5f76af4cdf2e996294c18f"},
+    {"path": "PACKAGE-MANIFEST.json", "sha256": "caff757c3b12574b6a6ece64fba6c961dad006aad20367551590e411de5295d7"},
+    {"path": ".codex/config.toml", "sha256": "4e9b174dcca1ca3d10a6819e89840b31bf041a2f0bead58ab42317249f11c372"},
+    {"path": "scripts/route_work.py", "sha256": "709fa24f7b6d02c12187739894a6a3d919be6c9d3d257931d69c5e7da81f42d1"},
+    {"path": "scripts/record_agent_run.py", "sha256": "6e926d95aad7bb8f2001100b8c76160544557be58574745b62576654a7ce14ee"},
+    {"path": "scripts/task_gate.py", "sha256": "c72a87b14d4a6fe5ad6881679727e78dc061227dbcf00f9767a3dc2d34338be0"},
+    {"path": "scripts/write_review.py", "sha256": "c44a8d24c90c8174771a148bf4fb04813c1c96d87ea4bc033fa9db6bbbdc9fab"},
+    {"path": "scripts/final_verify.py", "sha256": "7661a3055ba6ccb016ef30feabc6fa84843c5dd4a4d198206db5b58d95cb7cb8"},
+    {"path": "scripts/model_recommendation.py", "sha256": "4401db3d72585387890d8f5a291592a24fc8ee6675134723a0834c731311fbbc"},
+    {"path": "scripts/model_routing_self_test.py", "sha256": "c61031764c28bdff3b7b5f4c7b2869429fb1b01e44a9857c96aae4039ce132fb"},
+    {"path": "scripts/build_context_pack.py", "sha256": "7d136a375c33bcf78f3a999b2dc9a898d4f26a1f942a5084adceaec62dcdb00a"},
+    {"path": "scripts/workflow_status.py", "sha256": "a04db3fc0280c88d418c5b5b8f5b8bad55bfb96cbb35562760cab7b0e1f66f9d"},
+    {"path": "scripts/task_report.py", "sha256": "a767c3132e2228b97cb14c01e59144876a3ea4bf0a0b34a504588b07bf7691"},
+    {"path": "scripts/upgrade_system.py", "sha256": "f0e9cbaa306ba7584cfb1d89839d608d1e02a8af4aa2515580aff9c5d415c39a"},
+    {"path": "scripts/system_audit.py", "sha256": "459a52b7d4efe4cf5776db13d7e0884136166777f0818b9f009e0cc7793906fb"},
+    {"path": "scripts/package_manifest.py", "sha256": "f4c83b8b3150361155d26358a77a0285ab6f46b2d2d5d0ee3afd68aaecd1e1b4"},
+    {"path": "docs/templates/TASK/contract.json", "sha256": "c9c3ee28ef2315a81cc93bf1ff2d07ace00ddf72c879e3afbd6d3eccf8efabb6"},
+    {"path": "docs/templates/TASK/state.json", "sha256": "e6a6f4526064edfd58a7ed99347cc4515bf9a623fed037cac86adf9fd94540bc"}
+  ]
+}

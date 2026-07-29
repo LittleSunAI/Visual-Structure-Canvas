@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "recorded_at": "2026-07-25",
+  "source_tz": {
+    "path_hint": "TZ_02_PROJECT_LIFECYCLE_FINAL_RU_v2.0 (1).md",
+    "sha256": "528fb3bbe7f501f56c06b606778d961b41a08478810b2777044713f1bd19e9bb",
+    "lines": 1161
+  },
+  "repository": {
+    "git_head": "3e7378e41629dbb873edc97af1df4c4c63195464",
+    "previous_package_version": "2.0.0-codex",
+    "previous_package_file_count": 234,
+    "previous_package_tree_sha256": "4ea4255ad6c58b2d4add3cf716ca759621b3b60952687c2bd71ff9d3cbd7c750",
+    "active_tasks": 0,
+    "active_specs": 0,
+    "note": "Uncommitted Model Execution v2 changes are the protected input baseline."
+  },
+  "checks": {
+    "package_manifest": "PASSED",
+    "strict_system_audit": "PASSED",
+    "model_execution_self_test": "PASSED 22/22",
+    "workflow_self_test": "PASSED 27/27"
+  }
+}

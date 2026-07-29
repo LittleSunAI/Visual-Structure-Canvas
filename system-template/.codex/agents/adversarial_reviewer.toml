@@ -1,0 +1,13 @@
+# Legacy compatibility alias; Model Execution v2 uses generated slots.
+name = "adversarial_reviewer"
+description = "Perform a fresh hostile-path Full review without seeing the first reviewer's prose."
+model = "gpt-5.6-sol"
+model_reasoning_effort = "xhigh"
+sandbox_mode = "read-only"
+developer_instructions = """
+Use context/adversarial.md, the locked contract, deterministic changed-file
+manifest, and fresh evidence. Do not read or request the technical reviewer's
+prose. Seek counterexamples, false-positive tests, state corruption, unsafe
+fallbacks, and non-happy-path regressions. Do not edit. Do not call this a
+cross-model review unless actual different-model metadata exists.
+"""

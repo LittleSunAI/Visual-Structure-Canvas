@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "spec_id": "SPEC-000",
+  "tasks": [
+    {
+      "id": "TASK-001",
+      "title": "CHANGE_ME: independently verifiable slice",
+      "requirement_ids": [
+        "REQ-001"
+      ],
+      "depends_on": [],
+      "risk": {
+        "architecture_change": false,
+        "data_migration": false,
+        "security_sensitive": false,
+        "critical_visual": false,
+        "unclear_requirements": false,
+        "cross_module_count": 1,
+        "existing_tests": true,
+        "irreversible": false
+      }
+    }
+  ]
+}

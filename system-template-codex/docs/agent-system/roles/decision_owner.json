@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "role_id": "decision_owner",
+  "title": "Принятие решения",
+  "purpose": "Own the technical decision and architecture boundaries.",
+  "capability": "readonly",
+  "allowed_inputs": [
+    "requirements",
+    "complete context",
+    "gaps"
+  ],
+  "required_outputs": [
+    "decision artifact",
+    "contract changes",
+    "source and context hashes"
+  ],
+  "forbidden_actions": [
+    "edit product code",
+    "silently change requirements"
+  ],
+  "escalation_reason_codes": [
+    "REQUIRED_DECISION_OUTSIDE_PACKET",
+    "SCOPE_EXPANSION_REQUIRED",
+    "CONTRACT_CONFLICT",
+    "MISSING_ARCHITECTURAL_DECISION",
+    "SECURITY_DECISION_REQUIRED",
+    "DATA_MIGRATION_DECISION_REQUIRED",
+    "AMBIGUOUS_ACCEPTANCE_CRITERIA",
+    "IMPLEMENTATION_PLAN_INVALID",
+    "CONTEXT_INSUFFICIENT",
+    "UNSUPPORTED_TOOL_REQUIRED"
+  ],
+  "receipt_required_fields": [
+    "execution_mode",
+    "role_id",
+    "role_contract_sha256",
+    "configured_model",
+    "configured_reasoning",
+    "selected_execution_slot",
+    "receiver_thread_id",
+    "actual_model_observed",
+    "attempts",
+    "escalation_chain",
+    "input_packet_sha256",
+    "output_artifact_sha256"
+  ],
+  "contract_sha256": "e2797c51ad3f88819b781e26190c28a1d10d2b79b2a53aef5e8c1e1103ac32a8"
+}

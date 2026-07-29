@@ -1,0 +1,4 @@
+interface:
+  display_name: "Full Sol Build"
+  short_description: "Выполнить TASK полностью через Sol"
+  default_prompt: "Используй $agent-dev-build-full для Full Sol реализации locked TASK."

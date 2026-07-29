@@ -1,0 +1,4 @@
+interface:
+  display_name: "Помощь по workflow"
+  short_description: "Подсказать skill без запуска действий"
+  default_prompt: "Используй $agent-dev-help и подскажи следующую команду."

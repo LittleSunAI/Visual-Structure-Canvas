@@ -1,0 +1,413 @@
+{
+  "version": 13,
+  "platform": "codex",
+  "project_name": "AUTO_DETECT",
+  "model": "gpt-5.6-sol",
+  "single_model": false,
+  "context_policy": {
+    "persist_large_specs_to_files": true,
+    "require_source_anchors": true,
+    "max_active_spec_sections_per_pass": 8,
+    "whole_spec_read_requires_reason": true,
+    "whole_repository_read_requires_reason": true,
+    "source_excerpt_chars_per_requirement": 1400,
+    "decision_excerpt_chars": 5000,
+    "role_budgets_estimated_tokens": {
+      "planner": 7000,
+      "implementer": 9000,
+      "reviewer": 7500,
+      "adversarial": 6500,
+      "visual": 4500
+    },
+    "role_context_rules": {
+      "planner": [
+        "task brief",
+        "task contract",
+        "linked requirements",
+        "linked gaps and decisions",
+        "direct dependencies"
+      ],
+      "implementer": [
+        "task brief",
+        "task contract",
+        "linked requirements",
+        "linked gaps and decisions",
+        "current failure summary on retry",
+        "changed-file scope"
+      ],
+      "reviewer": [
+        "task contract",
+        "linked requirements",
+        "changed-file manifest",
+        "machine evidence summary",
+        "manual and visual evidence metadata"
+      ],
+      "adversarial": [
+        "task contract and risk",
+        "linked requirements",
+        "changed-file manifest",
+        "fresh evidence summary",
+        "exclude first reviewer prose"
+      ],
+      "visual": [
+        "visual criteria only",
+        "required states",
+        "reference and actual image metadata",
+        "linked visual requirements"
+      ]
+    },
+    "context_pack_directory": "context",
+    "expansion_log": "context/expansions.jsonl"
+  },
+  "checks": [],
+  "visual": {
+    "enabled": true,
+    "artifact_directory": "artifacts/visual",
+    "fixed_viewports": [
+      "1920x1080",
+      "1280x720"
+    ],
+    "baseline_updates_require_locked_authorization": true,
+    "project_requirements_override_defaults": true
+  },
+  "review": {
+    "require_independent_reviewer": true,
+    "max_fix_cycles": 3,
+    "require_adversarial_pass_for_strict": true,
+    "allow_user_authorized_extra_retry": true
+  },
+  "process_profiles": {
+    "direct": {
+      "description": "Small mechanical task with precise contract and existing tests",
+      "planner_passes": 1,
+      "implementation_passes": 1,
+      "review_passes": 1
+    },
+    "standard": {
+      "description": "Normal task with planning, implementation and independent review",
+      "planner_passes": 1,
+      "implementation_passes": 1,
+      "review_passes": 1
+    },
+    "strict": {
+      "description": "Architecture, unclear requirements, migration, security or critical visual work",
+      "planner_passes": 2,
+      "implementation_passes": 1,
+      "review_passes": 2
+    }
+  },
+  "routing": {
+    "direct_max_score": 1,
+    "standard_max_score": 6,
+    "direct_requires_existing_tests": true,
+    "direct_max_modules": 2,
+    "direct_disallow_visual": true,
+    "luna_max_score": 1,
+    "terra_max_score": 6,
+    "luna_requires_existing_tests": true,
+    "luna_max_modules": 2,
+    "luna_disallow_visual": true,
+    "upward_fallback_only": true
+  },
+  "protected_paths": [
+    "AGENTS.md",
+    "agent-system.config.json",
+    "VERSION.txt",
+    "scripts/agentlib.py",
+    "scripts/task_gate.py",
+    "scripts/spec_gate.py",
+    "scripts/lock_task.py",
+    "scripts/lock_spec.py",
+    "scripts/route_work.py",
+    "scripts/run_checks.py",
+    "scripts/final_verify.py",
+    "scripts/write_review.py",
+    "scripts/record_manual_check.py",
+    "scripts/detect_project.py",
+    "scripts/new_task.py",
+    "scripts/new_spec.py",
+    "scripts/workflow_status.py",
+    "scripts/system_audit.py",
+    "scripts/self_test.py",
+    "docs/templates/TASK",
+    "docs/templates/SPEC",
+    "docs/quality",
+    "scripts/run_py.cmd",
+    "scripts/run_py.sh",
+    "README-RU.md",
+    "START-HERE-RU.md",
+    "COMMANDS-RU.md",
+    "HOW-IT-WORKS-RU.md",
+    "AUTONOMY-AND-TRUST-RU.md",
+    "FINAL-AUDIT-RU.md",
+    "TEST-REPORT-RU.md",
+    "scripts/record_quality_exception.py",
+    "scripts/workflow_control.py",
+    "scripts/upgrade_system.py",
+    "scripts/set_verification_level.py",
+    "scripts/set_project_verification_policy.py",
+    "scripts/set_task_verification_override.py",
+    "docs/verification-policy",
+    "scripts/build_context_pack.py",
+    "scripts/record_context_expansion.py",
+    "scripts/task_report.py",
+    "scripts/pre_build_audit.py",
+    "scripts/optimization_self_test.py",
+    "SAFE-OPTIMIZATION-RU.md",
+    ".vscode/settings.json",
+    ".vscode/tasks.json",
+    "MODEL-PROFILES-RU.md",
+    "scripts/model_recommendation.py",
+    "scripts/model_routing_self_test.py",
+    "scripts/adopt_existing_project.py",
+    "scripts/migration_self_test.py",
+    "CONTINUE-EXISTING-PROJECT-RU.md",
+    "CODEX-SETUP-RU.md",
+    "CODEX-COMMANDS-RU.md",
+    ".codex/config.toml",
+    ".codex/agents",
+    ".agents/skills",
+    "scripts/prepare_codex_migration.py",
+    "scripts/codex_native_self_test.py",
+    "scripts/skill_manifest_audit.py",
+    "scripts/security_self_test.py",
+    "scripts/package_manifest.py",
+    "scripts/verify_codex_migration.py",
+    "scripts/adoption_self_test.py",
+    "scripts/record_agent_run.py",
+    "scripts/spec_self_test.py",
+    "scripts/codex_cli_self_test.py",
+    "docs/model-routing/codex-cli-compatibility.json",
+    "PACKAGE-MANIFEST.json",
+    "scripts/model_execution.py",
+    "scripts/model_profile.py",
+    "scripts/generate_execution_slots.py",
+    "scripts/model_execution_self_test.py",
+    "scripts/model_execution_migration_test.py",
+    "scripts/model_execution_ui_test.mjs",
+    "docs/model-policy",
+    "docs/agent-system/roles",
+    "backend/model_execution",
+    "frontend/model-execution",
+    "scripts/lifecyclelib.py",
+    "scripts/project_lifecycle.py",
+    "scripts/install_control_plane.py",
+    "scripts/verify_installation.py",
+    "scripts/archive_work.py",
+    "scripts/prepare_new_task.py",
+    "scripts/reset_workflow.py",
+    "scripts/create_task_baseline.py",
+    "scripts/restore_task_baseline.py",
+    "scripts/lifecycle_self_test.py",
+    "scripts/lifecycle_security_self_test.py",
+    "docs/project-lifecycle",
+    "docs/agent-system/install-state.json",
+    "docs/agent-system/current-session.json",
+    "docs/agent-system/runtime-ownership.json",
+    "backend/project_lifecycle",
+    "frontend/project-lifecycle"
+  ],
+  "lifecycle": {
+    "schema_version": 1,
+    "install_state": "docs/agent-system/install-state.json",
+    "current_session": "docs/agent-system/current-session.json",
+    "runtime_ownership": "docs/agent-system/runtime-ownership.json",
+    "transaction_runtime": ".agent-system/lifecycle",
+    "task_baselines": ".agent-system/task-baselines",
+    "archive_reasons": [
+      "abandoned",
+      "superseded",
+      "cancelled",
+      "invalid",
+      "workflow-reset",
+      "user-request"
+    ],
+    "preserve_model_execution": true,
+    "preserve_verification_policy": true,
+    "allow_unc_projects": false,
+    "require_preview": true,
+    "require_verified_backup": true,
+    "blind_extract_allowed": false
+  },
+  "reporting": {
+    "default_mode": "compact",
+    "max_table_rows": 12,
+    "max_failure_items": 8,
+    "max_event_items": 10,
+    "success_log_tail_chars": 0,
+    "failure_log_tail_chars": 3500,
+    "persist_full_command_logs": true,
+    "include_full_logs_only_on_request": true,
+    "always_include_receipt_paths": true,
+    "show_process_distribution": true,
+    "do_not_claim_exact_cost_savings": true
+  },
+  "quality_exceptions": {
+    "enabled": true,
+    "defer_verdict": "PASSED_WITH_DEBT",
+    "waive_verdict": "ACCEPTED_WITH_WAIVER",
+    "critical_criteria_cannot_be_deferred_or_waived": true,
+    "required_project_checks_cannot_be_skipped": true,
+    "default_ambiguous_skip_action": "defer"
+  },
+  "verification": {
+    "default_level": "auto",
+    "levels": {
+      "quick": {
+        "description": "Small local reversible change with targeted evidence",
+        "max_fix_cycles": 1,
+        "require_independent_review": false,
+        "require_adversarial_review": false,
+        "run_project_checks_up_to": "quick"
+      },
+      "standard": {
+        "description": "Normal change with relevant project checks and independent review",
+        "max_fix_cycles": 2,
+        "require_independent_review": true,
+        "require_adversarial_review": false,
+        "run_project_checks_up_to": "standard"
+      },
+      "full": {
+        "description": "Risky, cross-cutting or release-level change with all checks and adversarial review",
+        "max_fix_cycles": 3,
+        "require_independent_review": true,
+        "require_adversarial_review": true,
+        "run_project_checks_up_to": "full"
+      }
+    },
+    "automatic_escalation": {
+      "security_sensitive": "full",
+      "data_migration": "full",
+      "irreversible": "full",
+      "architecture_change": "full",
+      "control_plane_upgrade": "full",
+      "critical_visual": "full",
+      "unclear_requirements": "standard",
+      "no_existing_tests": "standard",
+      "any_visual_criterion": "standard",
+      "cross_module_count_3": "standard",
+      "cross_module_count_6": "full"
+    },
+    "quick_limits": {
+      "max_modules": 2,
+      "max_criteria": 2,
+      "allow_visual": false,
+      "require_targeted_automated_or_integration_criterion": true
+    }
+  },
+  "project_verification_policy": {
+    "mode": "auto",
+    "task_overrides": {},
+    "risk_escalation": true,
+    "updated_at": null,
+    "updated_reason": null,
+    "history_file": "docs/verification-policy/history.jsonl",
+    "clear_task_overrides_on_bulk_assignment": true
+  },
+  "model_execution": {
+    "schema_version": 2,
+    "execution_mode": "agent-routing",
+    "active_template": "complex",
+    "active_profile_id": "builtin-complex",
+    "project_override": {},
+    "custom_profiles": {},
+    "task_type_assignments": {},
+    "task_overrides": {},
+    "global_default_snapshot": null,
+    "escalation": {
+      "enabled": true,
+      "ceiling": "sol",
+      "max_hops": 2,
+      "preserve_reasoning": true
+    },
+    "history_file": "docs/model-policy/history.jsonl"
+  },
+  "model_policy": {
+    "selection": "codex-custom-agent-routing",
+    "execution_mode": "agent-routing",
+    "active_profile_id": "builtin-complex",
+    "source_of_truth": "model_execution",
+    "hard_pin_model_names": true,
+    "smart_parent": "gpt-5.6-sol",
+    "full_parent": "gpt-5.6-sol",
+    "fallback_direction": "upward-only",
+    "record_observed_model_when_available": true,
+    "do_not_claim_cross_model_review_without_evidence": true,
+    "tiers": {
+      "luna": {
+        "model": "gpt-5.6-luna",
+        "resolved_model": "gpt-5.6-luna",
+        "reasoning_effort": "medium",
+        "availability_verified": true,
+        "fallback": [
+          "gpt-5.6-terra",
+          "gpt-5.6-sol"
+        ],
+        "use_for": "narrow mechanical low-risk implementation"
+      },
+      "terra": {
+        "model": "gpt-5.6-terra",
+        "resolved_model": "gpt-5.6-terra",
+        "reasoning_effort": "medium",
+        "availability_verified": true,
+        "fallback": [
+          "gpt-5.6-sol"
+        ],
+        "use_for": "ordinary well-planned multi-file implementation"
+      },
+      "sol": {
+        "model": "gpt-5.6-sol",
+        "resolved_model": "gpt-5.6-sol",
+        "reasoning_effort": "high",
+        "availability_verified": true,
+        "fallback": [],
+        "use_for": "specification, planning, review, architecture, security, migration and high-risk implementation"
+      }
+    },
+    "role_routing": {
+      "spec_architect": "sol",
+      "decision_architect": "sol",
+      "system_analyst": "terra",
+      "planner": "sol",
+      "implementer": {
+        "direct": "luna",
+        "standard": "terra",
+        "strict": "sol"
+      },
+      "technical_reviewer": "sol",
+      "adversarial_reviewer": "sol",
+      "visual_reviewer": "sol"
+    },
+    "full_sol": {
+      "force_all_roles_to_sol": true,
+      "allow_luna_or_terra": false,
+      "verification_level_default": "full"
+    },
+    "runtime_model_source": "codex-custom-agent"
+  },
+  "execution_profile": "smart",
+  "models": {
+    "smart_parent": "gpt-5.6-sol",
+    "full_parent": "gpt-5.6-sol",
+    "planning": "gpt-5.6-sol",
+    "specification": "gpt-5.6-sol",
+    "decision": "gpt-5.6-sol",
+    "system_analysis": [
+      "gpt-5.6-terra",
+      "gpt-5.6-sol"
+    ],
+    "implementation_light": [
+      "gpt-5.6-luna",
+      "gpt-5.6-terra",
+      "gpt-5.6-sol"
+    ],
+    "implementation_default": [
+      "gpt-5.6-terra",
+      "gpt-5.6-sol"
+    ],
+    "implementation_high_risk": "gpt-5.6-sol",
+    "technical_review": "gpt-5.6-sol",
+    "adversarial_review": "gpt-5.6-sol",
+    "visual_review": "gpt-5.6-sol"
+  }
+}

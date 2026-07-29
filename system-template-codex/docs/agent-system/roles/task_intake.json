@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "role_id": "task_intake",
+  "title": "Первичный разбор задания",
+  "purpose": "Build a source-anchored intake packet without deciding architecture.",
+  "capability": "readonly",
+  "allowed_inputs": [
+    "user request",
+    "source brief",
+    "active workflow state"
+  ],
+  "required_outputs": [
+    "goal",
+    "constraints",
+    "deliverables",
+    "source anchors",
+    "packet hash"
+  ],
+  "forbidden_actions": [
+    "edit product code",
+    "make architecture decisions"
+  ],
+  "escalation_reason_codes": [
+    "REQUIRED_DECISION_OUTSIDE_PACKET",
+    "SCOPE_EXPANSION_REQUIRED",
+    "CONTRACT_CONFLICT",
+    "MISSING_ARCHITECTURAL_DECISION",
+    "SECURITY_DECISION_REQUIRED",
+    "DATA_MIGRATION_DECISION_REQUIRED",
+    "AMBIGUOUS_ACCEPTANCE_CRITERIA",
+    "IMPLEMENTATION_PLAN_INVALID",
+    "CONTEXT_INSUFFICIENT",
+    "UNSUPPORTED_TOOL_REQUIRED"
+  ],
+  "receipt_required_fields": [
+    "execution_mode",
+    "role_id",
+    "role_contract_sha256",
+    "configured_model",
+    "configured_reasoning",
+    "selected_execution_slot",
+    "receiver_thread_id",
+    "actual_model_observed",
+    "attempts",
+    "escalation_chain",
+    "input_packet_sha256",
+    "output_artifact_sha256"
+  ],
+  "contract_sha256": "95c98cfb60621ab52a25642b7c6c19b54215f7129a5962dc069cde38c59e9a39"
+}

@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "role_id": "context_analysis",
+  "title": "Анализ связей и контекста",
+  "purpose": "Trace execution paths, dependencies, data flow and integration points.",
+  "capability": "readonly",
+  "allowed_inputs": [
+    "inventory",
+    "requirements"
+  ],
+  "required_outputs": [
+    "system map",
+    "dependency map",
+    "affected surfaces",
+    "unresolved facts"
+  ],
+  "forbidden_actions": [
+    "edit product code",
+    "treat assumptions as facts"
+  ],
+  "escalation_reason_codes": [
+    "REQUIRED_DECISION_OUTSIDE_PACKET",
+    "SCOPE_EXPANSION_REQUIRED",
+    "CONTRACT_CONFLICT",
+    "MISSING_ARCHITECTURAL_DECISION",
+    "SECURITY_DECISION_REQUIRED",
+    "DATA_MIGRATION_DECISION_REQUIRED",
+    "AMBIGUOUS_ACCEPTANCE_CRITERIA",
+    "IMPLEMENTATION_PLAN_INVALID",
+    "CONTEXT_INSUFFICIENT",
+    "UNSUPPORTED_TOOL_REQUIRED"
+  ],
+  "receipt_required_fields": [
+    "execution_mode",
+    "role_id",
+    "role_contract_sha256",
+    "configured_model",
+    "configured_reasoning",
+    "selected_execution_slot",
+    "receiver_thread_id",
+    "actual_model_observed",
+    "attempts",
+    "escalation_chain",
+    "input_packet_sha256",
+    "output_artifact_sha256"
+  ],
+  "contract_sha256": "dcdc1fd7e3b57abe8f28e511e3ca5586f13230ac403321aa65c63409db450577"
+}
