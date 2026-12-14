@@ -17,3 +17,7 @@
 *.dll binary
 *.exe binary
 
+# These manual revisions are verified byte for byte, including mixed line endings.
+/advisor/manual/CANVAS-ENCYCLOPEDIA-RU.md -text !eol whitespace=cr-at-eol
+/advisor/manual/encyclopedia/*.md -text !eol whitespace=cr-at-eol
+/locales/assistant-manual/**/*.md -text !eol whitespace=cr-at-eol

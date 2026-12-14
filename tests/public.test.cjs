@@ -50,3 +50,14 @@ test('The application can verify and load both interfaces and English instructio
   for (const locale of ['en', 'ru']) assert.ok(Object.keys(loader.load(locale)).length);
   assert.ok(Object.keys(new InstructionCatalog().load('en')).length);
 });
+test('English and Russian Assistant manuals match the packaged revision', ()=>{
+  const manual = require('../advisor/manual-catalog');
+  const {current, documents} = manual.verifyResources();
+  assert.ok(current);
+  assert.equal(documents, manual.CARD_IDS.length * manual.LOCALES.length);
+  const {resources} = require('../locales/assistant-manual/' + current + '/manifest.json');
+  for (const id of manual.CARD_IDS) {
+    const bytes = fs.readFileSync(path.join(require('../advisor/manual-root'), manual.nativeRelative(id)));
+    assert.equal(require('node:crypto').createHash('sha256').update(bytes).digest('hex'), resources[id].source, id);
+  }
+});
