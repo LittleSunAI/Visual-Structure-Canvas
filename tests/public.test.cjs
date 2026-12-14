@@ -26,3 +26,27 @@ test('Portable storage stays in the extracted folder', ()=>{
 test('No saved idea or code index is distributed with the application',()=>{
   assert.equal(fs.existsSync(path.resolve(__dirname,'../capsules/code-map/index.json')),false);
 });
+test('Advisor startup accepts Windows line endings without changing prompt lengths', t=>{
+  const read = fs.readFileSync;
+  const folder = path.join(require('../advisor/manual-root'), 'instructions');
+  t.mock.method(fs, 'readFileSync', (file, ...args)=>{
+    const value = read(file, ...args);
+    if (typeof file === 'string' && path.dirname(file) === folder && file.endsWith('.md') && typeof value === 'string') {
+      return value.replace(/\r?\n/g, '\r\n');
+    }
+    return value;
+  });
+  const {manifest, moduleText} = require('../advisor/instructions');
+  for (const {id, maxCharacters} of manifest.modules) {
+    const text = moduleText(id);
+    assert.ok(text.length > 0 && Array.from(text).length <= maxCharacters, id);
+    assert.ok(!text.includes('\r'), id);
+  }
+});
+test('The application can verify and load both interfaces and English instructions', ()=>{
+  const {CatalogLoader} = require('../localization/catalog-loader');
+  const {InstructionCatalog} = require('../localization/instruction-catalog');
+  const loader = new CatalogLoader();
+  for (const locale of ['en', 'ru']) assert.ok(Object.keys(loader.load(locale)).length);
+  assert.ok(Object.keys(new InstructionCatalog().load('en')).length);
+});

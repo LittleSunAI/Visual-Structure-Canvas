@@ -4,7 +4,7 @@ const ROOT=path.join(require("./manual-root"),"instructions");
 const manifest=JSON.parse(fs.readFileSync(path.join(ROOT,"manifest.json"),"utf8"));
 const modules=new Map(manifest.modules.map(item=>{
  const file=path.resolve(ROOT,item.path);if(path.dirname(file)!==ROOT)throw Error("Invalid instruction module path");
- const matches=[...fs.readFileSync(file,"utf8").matchAll(/```text\r?\n([\s\S]*?)\r?\n```/g)];
+ const matches=[...fs.readFileSync(file,"utf8").replace(/\r\n/g,"\n").matchAll(/```text\r?\n([\s\S]*?)\r?\n```/g)];
  if(matches.length!==1||Array.from(matches[0][1]).length>item.maxCharacters)throw Error("Invalid instruction module: "+item.id);
  return [item.id,matches[0][1]];
 }));
