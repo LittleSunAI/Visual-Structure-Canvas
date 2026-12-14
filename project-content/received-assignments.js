@@ -1,0 +1,37 @@
+"use strict";
+const {AtomicJsonStore}=require('../multi-project/atomic-json-store'),{invariant}=require('../multi-project/errors'),{fingerprint,recordData,recordPath}=require('./contracts'),{physicalPath}=require('../multi-project/model-source-permissions'),{importAssignments}=require('./import-assignments');
+const FILE_ID='receive-assignment-ack',CANCEL_FILE_ID='receive-cancel-assignment-ack';
+function assignmentFor(result,item){return {id:'ra-'+fingerprint({operationId:result.operationId,index:item.index}).slice(7,47),importRef:{operationId:result.operationId,resultHash:fingerprint(result),index:item.index},scope:item.scope};}
+function destinationExists(task,instructions,scope){return scope.kind==='task'||scope.kind==='material'&&(task.selectedMaterialIds.includes(scope.materialId)||task.groups.some(g=>g.materialIds?.includes(scope.materialId)))||scope.kind==='group'&&task.groups.some(g=>g.id===scope.groupId)||scope.kind==='new'&&task.instructionIds.includes(scope.instructionId)&&instructions.get(scope.instructionId)?.taskId===task.id&&instructions.get(scope.instructionId)?.scope?.kind==='new';}
+// Short addressed native metadata effect; no full draft-root writer. Cancel
+// retargets already written refs to its final saved-item proof, never appends.
+class ContentReceivedAssignments{
+ constructor({adapter,metadataAccess}){Object.assign(this,{adapter,metadataAccess});this.store=adapter.service.store;}
+ validate(value,ref,result){const expected=result.items.filter(i=>i.scope).map(i=>assignmentFor(result,i));invariant(value?.schemaVersion==='ContentReceiveAssignmentReceipt.v1'&&value.projectId===ref.projectId&&value.taskId===result.taskId&&value.operationId===ref.ownerId&&value.resultHash===fingerprint(result)&&['prepared','acknowledged'].includes(value.state)&&Number.isSafeInteger(value.taskRevision)&&value.taskRevision>0&&fingerprint(value.assignments)===fingerprint(expected)&&Array.isArray(value.outcomes)&&value.outcomes.length===expected.length&&value.outcomes.every((entry,index)=>entry.id===expected[index].id&&['planned','added','present','destination-removed','capacity','draft-changed','user-edited','cancelled'].includes(entry.state))&&(value.state==='prepared'||value.outcomes.every(e=>e.state!=='planned')),'CONTENT_RECEIVE_ASSIGNMENT_CHANGED','Automatic assignments lost their exact native result, targets or addressed ACK.');return value;}
+ async register(ref,result,{permit,signal=null}){
+  const saved=await require('./receiving-plan').resolveReceivingSaved(this.store,ref,await this.adapter.read(ref),{historical:true,allowIncomplete:true});require('./receive-results').ContentReceiveResults.prototype.validate.call(null,ref,saved,result);const cancelling=result.state==='cancelled',assignments=result.items.filter(i=>i.scope).map(i=>assignmentFor(result,i));importAssignments(assignments);if(!assignments.length)return null;
+  const check=()=>{invariant(!signal?.aborted,'OPERATION_STOPPED','Automatic assignment stopped.');const owner=permit.validate(saved.binding.claims,{requiresModel:false});invariant(owner?.projectId===ref.projectId&&owner.ownerType===ref.ownerType&&owner.ownerId===ref.ownerId,'TARGET_MISMATCH','Automatic assignment needs its own exact native parent.');return owner;};check();
+  const context=await this.metadataAccess.captureContext(ref.projectId),claims=[{resourceRoot:physicalPath(recordPath(saved.binding.owned.root,'tasks',saved.operation.taskId)),domain:'documents',namespace:'project-content-documents',mode:'write',confidence:'exact'},...assignments.filter(a=>a.scope.kind==='new').map(a=>({resourceRoot:physicalPath(recordPath(saved.binding.owned.root,'instructions',a.scope.instructionId)),domain:'documents',namespace:'project-content-documents',mode:'read',confidence:'exact'}))];
+  return this.metadataAccess.run(context,claims,async validate=>this.store.withProject(ref.projectId,async records=>{
+   await validate();check();const operation=await records.read('operations',ref.ownerId);invariant(operation?.inputHash===saved.operation.inputHash&&!operation.resultRef&&(cancelling?operation.controlRequest==='cancel'&&['running','paused'].includes(operation.status):operation.status==='running'&&!operation.controlRequest)&&fingerprint(operation.receivedItems||[])===fingerprint(result.items),'CONTENT_RECEIVE_ASSIGNMENT_CHANGED','Register only the current received native batch before whole linkage.');
+   const task=await records.read('tasks',operation.taskId);invariant(task?.currentOperationRef===operation.id,'CONTENT_TARGET_MISMATCH','Automatic assignment belongs to another task head.');const instructions=new Map();for(const id of new Set(assignments.filter(a=>a.scope.kind==='new').map(a=>a.scope.instructionId)))instructions.set(id,await records.read('instructions',id));
+   const fileId=cancelling?CANCEL_FILE_ID:FILE_ID,json=new AtomicJsonStore({filePath:await this.store.operationArtifactPath(ref.projectId,ref.ownerId,fileId)});let value=await json.read(null);
+   if(!value){value={schemaVersion:'ContentReceiveAssignmentReceipt.v1',projectId:ref.projectId,taskId:operation.taskId,operationId:operation.id,resultHash:fingerprint(result),state:'prepared',taskRevision:task.revision,assignments,outcomes:assignments.map(a=>({id:a.id,state:destinationExists(task,instructions,a.scope)?'planned':'destination-removed'}))};this.validate(value,ref,result);await validate();check();await json.write(value);}
+   this.validate(value,ref,result);if(value.state==='acknowledged')return {fileId,hash:fingerprint(value),resultHash:fingerprint(result)};
+   const existing=task.importAssignments||[],priorCompleteHash=fingerprint({...result,state:'completed',controlAction:null}),next=cancelling?existing.map(a=>a.importRef.operationId===ref.ownerId&&a.importRef.resultHash===priorCompleteHash&&result.items.some(i=>i.index===a.importRef.index)?{...a,importRef:{...a.importRef,resultHash:fingerprint(result)}}:a):[...existing],outcomes=value.outcomes.map(entry=>({...entry}));
+   for(const [index,assignment]of assignments.entries()){
+    const current=next.find(a=>a.id===assignment.id);if(current){outcomes[index].state=fingerprint(current)===fingerprint(assignment)?'present':'user-edited';continue;}
+    if(cancelling){outcomes[index].state='cancelled';continue;}
+    if(outcomes[index].state==='destination-removed'||!destinationExists(task,instructions,assignment.scope)){outcomes[index].state='destination-removed';continue;}
+    // A changed task after the prepared receipt cannot prove whether its
+    // earlier assignment was deliberately removed. Never re-add over edits.
+    if(task.revision!==value.taskRevision){outcomes[index].state='draft-changed';continue;}
+    if(next.length>=100){outcomes[index].state='capacity';continue;}
+    next.push(assignment);outcomes[index].state='added';
+   }
+   importAssignments(next);if(fingerprint(existing)!==fingerprint(next)){await validate();check();await records.save('tasks',task.id,{...recordData(task),importAssignments:next},task.revision);}
+   await validate();check();value={...value,state:'acknowledged',outcomes};this.validate(value,ref,result);await json.write(value);invariant(fingerprint(await json.read(null))===fingerprint(value),'CONTENT_RECEIVE_ASSIGNMENT_CHANGED','Read back the exact automatic assignment ACK.');await validate();check();return {fileId,hash:fingerprint(value),resultHash:fingerprint(result)};
+  }),null,{signal});
+ }
+}
+module.exports={ContentReceivedAssignments,assignmentFor,destinationExists,RECEIVE_ASSIGNMENT_FILE_ID:FILE_ID};

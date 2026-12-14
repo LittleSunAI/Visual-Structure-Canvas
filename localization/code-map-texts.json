@@ -1,0 +1,762 @@
+{
+ "codeMap.currentFolderPath": [
+  "Путь текущей папки",
+  "Current folder path"
+ ],
+  "codeMap.index": [
+    "Индекс",
+    "Index"
+  ],
+  "codeMap.dash": [
+    "—",
+    "—"
+  ],
+  "codeMap.metrics": [
+    "{files} · {symbols}",
+    "{files} · {symbols}"
+  ],
+  "codeMap.readyMetrics": [
+    "Готово · {files} · {symbols}",
+    "Ready · {files} · {symbols}"
+  ],
+  "codeMap.folderMetrics": [
+    "{folders} · {files}",
+    "{folders} · {files}"
+  ],
+  "codeMap.foldersUpdated": [
+    "Папки обновлены · {folders} · {files}",
+    "Folders updated · {folders} · {files}"
+  ],
+  "codeMap.refreshingFolders": [
+    "Обновляем папки…",
+    "Refreshing folders…"
+  ],
+  "codeMap.refreshFolders": [
+    "Обновить папки",
+    "Refresh folders"
+  ],
+  "codeMap.cancelScan": [
+    "Отменить сканирование",
+    "Cancel scan"
+  ],
+  "codeMap.scanAgain": [
+    "Сканировать снова",
+    "Scan again"
+  ],
+  "codeMap.retryScan": [
+    "Повторить сканирование",
+    "Retry scan"
+  ],
+  "codeMap.retryScanHelp": [
+    "Повторно прочитать проект и построить карту кода",
+    "Read the project again and build its code map"
+  ],
+  "codeMap.refreshFoldersHelp": [
+    "Быстро перечитать структуру папок и файлов без анализа исходного кода",
+    "Quickly reread the folder and file structure without analyzing source code"
+  ],
+  "codeMap.cancelScanHelp": [
+    "Остановить применение результата текущего сканирования",
+    "Stop applying the current scan result"
+  ],
+  "codeMap.scanAgainHelp": [
+    "Заново прочитать исходный код проекта",
+    "Read project source code again"
+  ],
+  "codeMap.structurePrimary": [
+    "Структура · только содержательные функции",
+    "Structure · substantive functions only"
+  ],
+  "codeMap.structureAll": [
+    "Структура папок, файлов и функций",
+    "Structure of folders, files and functions"
+  ],
+  "codeMap.functionMetrics": [
+    "Значимых функций: {functions} · точек входа: {entries}",
+    "Significant functions: {functions} · entry points: {entries}"
+  ],
+  "codeMap.settingsTitle": [
+    "Настройки · Карта кода",
+    "Settings · Code map"
+  ],
+  "codeMap.settingsAccessible": [
+    "Модель расшифровки карты кода",
+    "Code-map description model"
+  ],
+  "codeMap.settingsAction": [
+    "Настройки карты кода",
+    "Code map settings"
+  ],
+  "codeMap.tab.project": [
+    "Проект",
+    "Project"
+  ],
+  "codeMap.tab.details": [
+    "Сведения",
+    "Details"
+  ],
+  "codeMap.tab.relations": [
+    "Связи",
+    "Relations"
+  ],
+  "codeMap.tab.run": [
+    "Запуск",
+    "Run"
+  ],
+  "codeMap.panelAccessible": [
+    "Панель карты кода",
+    "Code map panel"
+  ],
+  "codeMap.help.decodeCode": [
+    "Расшифровка кода отдельно определяет назначение, понятное название и тип элементов. Обычные описания папок и файлов не изменяются.",
+    "Code descriptions separately identify each element’s purpose, readable name and type. Regular folder and file descriptions remain unchanged."
+  ],
+  "codeMap.help.decodeProject": [
+    "Расшифровка создаёт короткие описания файлов и папок. Кодовые типы и подписи хранятся отдельно.",
+    "Descriptions provide short summaries of files and folders. Code types and labels are stored separately."
+  ],
+  "codeMap.help.model": [
+    "Эта модель используется только для расшифровки карты кода и не меняет модель в чате Codex.",
+    "This model is used only for code-map descriptions and does not change the Codex chat model."
+  ],
+  "codeMap.help.reasoning": [
+    "Чем выше Reasoning, тем тщательнее анализ, но обычно дольше работа и больше расход токенов.",
+    "A higher reasoning level provides more thorough analysis, but usually takes longer and uses more tokens."
+  ],
+  "codeMap.help.changed": [
+    "Включено: изменившийся файл или папка с прежним описанием будут описаны заново. Выключено: любое уже существующее описание будет пропущено.",
+    "When on, a changed file or folder with an existing description is described again. When off, every existing description is skipped."
+  ],
+  "codeMap.help.scope": [
+    "«Выбранное» обрабатывает выбранный файл или папку со всем вложенным содержимым. «Весь проект» обрабатывает проект целиком.",
+    "“Selected items” processes the selected file or folder with all nested contents. “Entire project” processes the whole project."
+  ],
+  "codeMap.defaultReasoning": [
+    "По умолчанию",
+    "Default"
+  ],
+  "codeMap.modelsUnavailable": [
+    "Модели недоступны",
+    "Models unavailable"
+  ],
+  "codeMap.describeAll": [
+    "▶ Расшифровать весь проект",
+    "▶ Describe entire project"
+  ],
+  "codeMap.describeAllCodeHelp": [
+    "Последовательно расшифровать код всего проекта",
+    "Describe code throughout the project in sequence"
+  ],
+  "codeMap.describeAllFilesHelp": [
+    "Последовательно расшифровать папки и файлы всего проекта",
+    "Describe all project folders and files in sequence"
+  ],
+  "codeMap.describeSelectedCodeHelp": [
+    "Расшифровать код: {path}",
+    "Describe code: {path}"
+  ],
+  "codeMap.describeSelectedFilesHelp": [
+    "Расшифровать выбранное: {path}",
+    "Describe selection: {path}"
+  ],
+  "codeMap.selectFileOrFolder": [
+    "Выберите файл или папку",
+    "Select a file or folder"
+  ],
+  "codeMap.wholeProjectLower": [
+    "весь проект",
+    "entire project"
+  ],
+  "codeMap.projectLower": [
+    "проект",
+    "project"
+  ],
+  "codeMap.codeLower": [
+    "код",
+    "code"
+  ],
+  "codeMap.filesLower": [
+    "папки и файлы",
+    "folders and files"
+  ],
+  "codeMap.noCodeDescriptions": [
+    "Назначение кода ещё не расшифровано.",
+    "Code purposes have not been described yet."
+  ],
+  "codeMap.noFileDescriptions": [
+    "Описания ещё не созданы.",
+    "No descriptions have been created yet."
+  ],
+  "codeMap.job.running": [
+    "Расшифровка выполняется",
+    "Descriptions in progress"
+  ],
+  "codeMap.job.pausing": [
+    "Расшифровка ставится на паузу",
+    "Pausing descriptions"
+  ],
+  "codeMap.job.stopping": [
+    "Расшифровка останавливается",
+    "Stopping descriptions"
+  ],
+  "codeMap.phase.preparing": [
+    "готовим следующий объект",
+    "preparing the next item"
+  ],
+  "codeMap.phase.model": [
+    "модель формирует описание",
+    "model is creating a description"
+  ],
+  "codeMap.phase.saving": [
+    "сохраняем результат",
+    "saving the result"
+  ],
+  "codeMap.phase.waiting": [
+    "ожидание",
+    "waiting"
+  ],
+  "codeMap.jobLine": [
+    "{label}: {target} · {phase}{progress}{current} · область: {scope} · {elapsed} с{skipped}{tokens}",
+    "{label}: {target} · {phase}{progress}{current} · scope: {scope} · {elapsed} s{skipped}{tokens}"
+  ],
+  "codeMap.skipped": [
+    " · пропущено: {count}",
+    " · skipped: {count}"
+  ],
+  "codeMap.skippedChanged": [
+    " · пропущено: {count} (изменённых: {changed})",
+    " · skipped: {count} (changed: {changed})"
+  ],
+  "codeMap.tokens": [
+    " · {count} ток.",
+    " · {count} tokens"
+  ],
+  "codeMap.summaryCode": [
+    "Код: {files} · {symbols}{run} · {date}",
+    "Code: {files} · {symbols}{run} · {date}"
+  ],
+  "codeMap.summaryFiles": [
+    "Описания: {folders} · {files}{run} · {date}",
+    "Descriptions: {folders} · {files}{run} · {date}"
+  ],
+  "codeMap.summaryRun": [
+    " · последний запуск: {processed} обработано, {skipped} пропущено{changed}{failed}{tokens}",
+    " · last run: {processed} processed, {skipped} skipped{changed}{failed}{tokens}"
+  ],
+  "codeMap.runChanged": [
+    " ({count} изменённых)",
+    " ({count} changed)"
+  ],
+  "codeMap.runFailed": [
+    ", {errors}",
+    ", {errors}"
+  ],
+  "codeMap.unit.errors.one": [
+    "{count} ошибка",
+    "{count} error"
+  ],
+  "codeMap.unit.errors.few": [
+    "{count} ошибки",
+    "{count} errors"
+  ],
+  "codeMap.unit.errors.many": [
+    "{count} ошибок",
+    "{count} errors"
+  ],
+  "codeMap.unit.errors.other": [
+    "{count} ошибки",
+    "{count} errors"
+  ],
+  "codeMap.runTokens": [
+    ", {count} ток.",
+    ", {count} tokens"
+  ],
+  "codeMap.descriptionsUnavailable": [
+    "Описания недоступны: {error}",
+    "Descriptions unavailable: {error}"
+  ],
+  "codeMap.statusUnavailable": [
+    "Статус расшифровки недоступен: {error}",
+    "Description status unavailable: {error}"
+  ],
+  "codeMap.error": [
+    "ошибка",
+    "error"
+  ],
+  "codeMap.presentation": [
+    "Представление",
+    "View"
+  ],
+  "codeMap.mode": [
+    "Режим карты",
+    "Map mode"
+  ],
+  "codeMap.folders": [
+    "Папки",
+    "Folders"
+  ],
+  "codeMap.code": [
+    "Код",
+    "Code"
+  ],
+  "codeMap.functions": [
+    "Функции",
+    "Functions"
+  ],
+  "codeMap.detail": [
+    "Детализация",
+    "Detail level"
+  ],
+  "codeMap.elements": [
+    "Элементы",
+    "Elements"
+  ],
+  "codeMap.direction": [
+    "Направление",
+    "Direction"
+  ],
+  "codeMap.objects": [
+    "Объекты",
+    "Objects"
+  ],
+  "codeMap.color": [
+    "Цвет",
+    "Color"
+  ],
+  "codeMap.files": [
+    "Файлы",
+    "Files"
+  ],
+  "codeMap.groups": [
+    "Группы",
+    "Groups"
+  ],
+  "codeMap.columns": [
+    "Колонки",
+    "Columns"
+  ],
+  "codeMap.option.view.structure": [
+    "Структура проекта",
+    "Project structure"
+  ],
+  "codeMap.option.view.file": [
+    "Состав файла",
+    "File contents"
+  ],
+  "codeMap.option.view.calls": [
+    "Цепочки функций",
+    "Function chains"
+  ],
+  "codeMap.option.view.dependencies": [
+    "Зависимости",
+    "Dependencies"
+  ],
+  "codeMap.option.view.impact": [
+    "Влияние изменения",
+    "Change impact"
+  ],
+  "codeMap.option.view.cycles": [
+    "Циклы зависимостей",
+    "Dependency cycles"
+  ],
+  "codeMap.option.significance.primary": [
+    "Основные",
+    "Primary"
+  ],
+  "codeMap.option.significance.supporting": [
+    "Все содержательные",
+    "All substantive"
+  ],
+  "codeMap.option.significance.all": [
+    "Все",
+    "All"
+  ],
+  "codeMap.option.direction.outgoing": [
+    "Вызывает",
+    "Calls"
+  ],
+  "codeMap.option.direction.incoming": [
+    "Вызывается из",
+    "Called from"
+  ],
+  "codeMap.option.direction.both": [
+    "Оба направления",
+    "Both directions"
+  ],
+  "codeMap.option.scope.files": [
+    "Файлы",
+    "Files"
+  ],
+  "codeMap.option.scope.folders": [
+    "Папки",
+    "Folders"
+  ],
+  "codeMap.option.scope.modules": [
+    "Модули",
+    "Modules"
+  ],
+  "codeMap.option.color.role": [
+    "По роли",
+    "By role"
+  ],
+  "codeMap.option.color.kind": [
+    "По типу",
+    "By type"
+  ],
+  "codeMap.option.color.state": [
+    "По состоянию",
+    "By state"
+  ],
+  "codeMap.option.color.file": [
+    "По файлу",
+    "By file"
+  ],
+  "codeMap.option.color.none": [
+    "Без цветов",
+    "No colors"
+  ],
+  "codeMap.option.display.all": [
+    "Всё",
+    "Everything"
+  ],
+  "codeMap.option.display.folders": [
+    "Только папки",
+    "Folders only"
+  ],
+  "codeMap.option.display.code": [
+    "Код",
+    "Code"
+  ],
+  "codeMap.option.display.document": [
+    "Документы",
+    "Documents"
+  ],
+  "codeMap.option.display.image": [
+    "Изображения",
+    "Images"
+  ],
+  "codeMap.option.display.media": [
+    "Медиа",
+    "Media"
+  ],
+  "codeMap.option.display.other": [
+    "Прочее",
+    "Other"
+  ],
+  "codeMap.option.display.key-files": [
+    "Ключевые",
+    "Key files"
+  ],
+  "codeMap.option.grouping.auto": [
+    "Авто",
+    "Auto"
+  ],
+  "codeMap.option.grouping.none": [
+    "Не группировать",
+    "Do not group"
+  ],
+  "codeMap.option.columns.auto": [
+    "Авто",
+    "Auto"
+  ],
+  "codeMap.option.columns.1": [
+    "1 колонка",
+    "1 column"
+  ],
+  "codeMap.option.columns.2": [
+    "2 колонки",
+    "2 columns"
+  ],
+  "codeMap.option.columns.3": [
+    "3 колонки",
+    "3 columns"
+  ],
+  "codeMap.option.columns.4": [
+    "4 колонки",
+    "4 columns"
+  ],
+  "codeMap.option.columns.5": [
+    "5 колонок",
+    "5 columns"
+  ],
+  "codeMap.option.columns.6": [
+    "6 колонок",
+    "6 columns"
+  ],
+  "codeMap.option.columns.7": [
+    "7 колонок",
+    "7 columns"
+  ],
+  "codeMap.option.columns.8": [
+    "8 колонок",
+    "8 columns"
+  ],
+  "codeMap.hint.structure": [
+    "Путь по уровням: проект, папки, файл и символы.",
+    "Navigate by level: project, folders, file and symbols."
+  ],
+  "codeMap.hint.file": [
+    "Только выбранный файл: основные элементы, затем содержимое выбранного класса или функции.",
+    "Only the selected file: primary elements, then the contents of the selected class or function."
+  ],
+  "codeMap.hint.calls": [
+    "Статические вызовы выбранной функции. Раскрывается только активная цепочка.",
+    "Static calls for the selected function. Only the active chain is expanded."
+  ],
+  "codeMap.hint.dependencies": [
+    "Прямые архитектурные зависимости выбранного объекта.",
+    "Direct architectural dependencies of the selected object."
+  ],
+  "codeMap.hint.impact": [
+    "Что может быть затронуто изменением выбранного файла или области — до трёх шагов.",
+    "What a change to the selected file or scope may affect, up to three steps away."
+  ],
+  "codeMap.hint.cycles": [
+    "Замкнутые зависимости, из-за которых части проекта трудно изменять отдельно.",
+    "Circular dependencies that make parts of the project hard to change independently."
+  ],
+  "codeMap.hint.folder": [
+    "Папки и файлы выбранной области. Нажмите на корень проекта в хлебных крошках, чтобы показать весь проект.",
+    "Folders and files in the selected scope. Click the project root in the breadcrumbs to show the entire project."
+  ],
+  "codeMap.hint.project": [
+    "Все папки и файлы проекта. Нажмите на папку, чтобы открыть только её содержимое.",
+    "All project folders and files. Click a folder to open only its contents."
+  ],
+  "codeMap.description": [
+    "Расшифровка",
+    "Descriptions"
+  ],
+  "codeMap.describeFiles": [
+    "Описания файлов и папок",
+    "File and folder descriptions"
+  ],
+  "codeMap.describeCode": [
+    "Назначение элементов кода",
+    "Purpose of code elements"
+  ],
+  "codeMap.describe": [
+    "Расшифровать",
+    "Describe"
+  ],
+  "codeMap.descriptionTarget": [
+    "Что будет расшифровано",
+    "What will be described"
+  ],
+  "codeMap.descriptionHelp": [
+    "Что делает расшифровка?",
+    "What do descriptions do?"
+  ],
+  "codeMap.descriptionModelHelp": [
+    "Какая модель будет создавать описания?",
+    "Which model will create descriptions?"
+  ],
+  "codeMap.descriptionModel": [
+    "Модель только для расшифровки карты кода",
+    "Model used only for code-map descriptions"
+  ],
+  "codeMap.reasoningLabel": [
+    "Reasoning",
+    "Reasoning"
+  ],
+  "codeMap.reasoningHelp": [
+    "Насколько глубоко модель будет рассуждать?",
+    "How deeply should the model reason?"
+  ],
+  "codeMap.reasoningTitle": [
+    "Уровень рассуждения только для расшифровки",
+    "Reasoning level used only for descriptions"
+  ],
+  "codeMap.updateChanged": [
+    "Обновлять изменённые",
+    "Update changed items"
+  ],
+  "codeMap.updatePolicy": [
+    "Если выключено, объекты с существующим описанием не обновляются, даже когда их содержимое изменилось",
+    "When off, items with existing descriptions are not updated even if their contents have changed"
+  ],
+  "codeMap.updateHelp": [
+    "Когда обновлять уже существующие описания?",
+    "When should existing descriptions be updated?"
+  ],
+  "codeMap.scope": [
+    "Область",
+    "Scope"
+  ],
+  "codeMap.scopeHelp": [
+    "Что именно будет расшифровано?",
+    "What exactly will be described?"
+  ],
+  "codeMap.descriptionScope": [
+    "Область расшифровки",
+    "Description scope"
+  ],
+  "codeMap.selected": [
+    "Выбранное",
+    "Selected items"
+  ],
+  "codeMap.wholeProject": [
+    "Весь проект",
+    "Entire project"
+  ],
+  "codeMap.describeSelected": [
+    "▶ Расшифровать выбранное",
+    "▶ Describe selected items"
+  ],
+  "codeMap.startDescriptions": [
+    "Запустить расшифровку выбранной области",
+    "Start describing the selected scope"
+  ],
+  "codeMap.pauseDescriptions": [
+    "Поставить расшифровку на паузу",
+    "Pause descriptions"
+  ],
+  "codeMap.stopDescriptions": [
+    "Остановить расшифровку",
+    "Stop descriptions"
+  ],
+  "codeMap.projectDomain": [
+    "Папки и файлы",
+    "Folders and files"
+  ],
+  "codeMap.searchHeading": [
+    "Поиск",
+    "Search"
+  ],
+  "codeMap.searchDomain": [
+    "Где искать",
+    "Search in"
+  ],
+  "codeMap.searchProjectHelp": [
+    "Искать среди расшифрованных папок и файлов",
+    "Search described folders and files"
+  ],
+  "codeMap.searchCodeHelp": [
+    "Искать среди расшифрованных элементов кода",
+    "Search described code elements"
+  ],
+  "codeMap.closeSearch": [
+    "Закрыть поиск и вернуть прежний вид",
+    "Close search and restore the previous view"
+  ],
+  "codeMap.closeSearchAccessible": [
+    "Закрыть поиск",
+    "Close search"
+  ],
+  "codeMap.searchInputHelp": [
+    "Поиск файлов и папок по названию и описанию",
+    "Search files and folders by name and description"
+  ],
+  "codeMap.findHelp": [
+    "Показать найденные файлы и папки на полотне",
+    "Show matching files and folders on the canvas"
+  ],
+  "codeMap.search.count": [
+    "{total} найдено",
+    "{total} found"
+  ],
+  "codeMap.search.bannerQuery": [
+    "Поиск: «{query}»",
+    "Search: “{query}”"
+  ],
+  "codeMap.search.byCode": [
+    "по описаниям кода",
+    "by code descriptions"
+  ],
+  "codeMap.search.byNames": [
+    "по названиям и описаниям",
+    "by names and descriptions"
+  ],
+  "codeMap.search.codePlaceholder": [
+    "Название или назначение кода…",
+    "Code name or purpose…"
+  ],
+  "codeMap.search.projectPlaceholder": [
+    "Название или описание…",
+    "Name or description…"
+  ],
+  "codeMap.search.shown": [
+    "На полотне показано: {count}.",
+    "Shown on canvas: {count}."
+  ],
+  "codeMap.search.partial": [
+    "На полотне показано: {count} из {total}.",
+    "Shown on canvas: {count} of {total}."
+  ],
+  "codeMap.search.none": [
+    "Совпадений не найдено.",
+    "No matches found."
+  ],
+  "codeMap.search.codeOnly": [
+    "Только по расшифрованным названиям и назначениям элементов кода.",
+    "Only described names and purposes of code elements."
+  ],
+  "codeMap.search.projectOnly": [
+    "Только по расшифрованным названиям и описаниям.",
+    "Only described names and descriptions."
+  ],
+  "codeMap.unit.files.one": [
+    "{count} файл",
+    "{count} file"
+  ],
+  "codeMap.unit.folders.one": [
+    "{count} папка",
+    "{count} folder"
+  ],
+  "codeMap.unit.symbols.one": [
+    "{count} символ",
+    "{count} symbol"
+  ],
+  "codeMap.unit.elements.one": [
+    "{count} элемент",
+    "{count} element"
+  ],
+  "codeMap.unit.files.other": [
+    "{count} файла",
+    "{count} files"
+  ],
+  "codeMap.unit.folders.other": [
+    "{count} папки",
+    "{count} folders"
+  ],
+  "codeMap.unit.symbols.other": [
+    "{count} символа",
+    "{count} symbols"
+  ],
+  "codeMap.unit.elements.other": [
+    "{count} элемента",
+    "{count} elements"
+  ],
+  "codeMap.unit.files.few": [
+    "{count} файла",
+    "{count} files"
+  ],
+  "codeMap.unit.files.many": [
+    "{count} файлов",
+    "{count} files"
+  ],
+  "codeMap.unit.folders.few": [
+    "{count} папки",
+    "{count} folders"
+  ],
+  "codeMap.unit.folders.many": [
+    "{count} папок",
+    "{count} folders"
+  ],
+  "codeMap.unit.symbols.few": [
+    "{count} символа",
+    "{count} symbols"
+  ],
+  "codeMap.unit.symbols.many": [
+    "{count} символов",
+    "{count} symbols"
+  ],
+  "codeMap.unit.elements.few": [
+    "{count} элемента",
+    "{count} elements"
+  ],
+  "codeMap.unit.elements.many": [
+    "{count} элементов",
+    "{count} elements"
+  ]
+}

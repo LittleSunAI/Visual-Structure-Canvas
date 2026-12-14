@@ -1,0 +1,894 @@
+{
+  "cc.idea.names.technicalSectionPrepared": [
+    "Техническая часть подготовлена",
+    "Technical section prepared"
+  ],
+  "cc.idea.names.technicalDevelopmentInProgress": [
+    "Техническая проработка продолжается",
+    "Technical development in progress"
+  ],
+  "cc.idea.names.ideaPrepared": [
+    "Идея подготовлена",
+    "Idea prepared"
+  ],
+  "cc.idea.names.capsule": [
+    "Капсула",
+    "Capsule"
+  ],
+  "cc.idea.names.group": [
+    "Группа",
+    "Group"
+  ],
+  "cc.idea.names.foundation": [
+    "Основание",
+    "Foundation"
+  ],
+  "cc.idea.names.idea": [
+    "Идея",
+    "Idea"
+  ],
+  "cc.idea.names.technicalDevelopment": [
+    "Техническая проработка",
+    "Technical development"
+  ],
+  "cc.idea.names.ideaOutcome": [
+    "Итог идеи",
+    "Idea outcome"
+  ],
+  "cc.idea.names.planPreparation": [
+    "Подготовка плана",
+    "Plan preparation"
+  ],
+  "cc.idea.names.standardPlan": [
+    "Обычный план",
+    "Standard plan"
+  ],
+  "cc.idea.names.detailedPlan": [
+    "Подробный план",
+    "Detailed plan"
+  ],
+  "cc.idea.names.standard": [
+    "Обычный",
+    "Standard"
+  ],
+  "cc.idea.names.detailed": [
+    "Подробный",
+    "Detailed"
+  ],
+  "cc.idea.names.active": [
+    "Активна",
+    "Active"
+  ],
+  "cc.idea.names.archived": [
+    "Архивирована",
+    "Archived"
+  ],
+  "cc.idea.names.paused": [
+    "На паузе",
+    "Paused"
+  ],
+  "cc.idea.names.inProgress": [
+    "Выполняется",
+    "In progress"
+  ],
+  "cc.idea.names.preparation": [
+    "Подготовка",
+    "Preparation"
+  ],
+  "cc.idea.names.publishing": [
+    "Публикация",
+    "Publishing"
+  ],
+  "cc.idea.names.published": [
+    "Опубликовано",
+    "Published"
+  ],
+  "cc.idea.names.stopped": [
+    "Остановлена",
+    "Stopped"
+  ],
+  "cc.idea.names.error": [
+    "Ошибка",
+    "Error"
+  ],
+  "cc.idea.names.draft": [
+    "Черновик",
+    "Draft"
+  ],
+  "cc.idea.names.planStructure": [
+    "Структура плана",
+    "Plan structure"
+  ],
+  "cc.idea.names.structureValidation": [
+    "Проверка структуры",
+    "Structure validation"
+  ],
+  "cc.idea.names.groupPreparation": [
+    "Подготовка групп",
+    "Group preparation"
+  ],
+  "cc.idea.names.reviewOfTheFullPlan": [
+    "Проверка всего плана",
+    "Review of the full plan"
+  ],
+  "cc.idea.names.checkPlan": [
+    "Программа проверок",
+    "Check plan"
+  ],
+  "cc.idea.names.planPrepared": [
+    "План подготовлен",
+    "Plan prepared"
+  ],
+  "cc.idea.names.savedReady": [
+    "Сохранено: готов",
+    "Saved: ready"
+  ],
+  "cc.idea.names.outdated": [
+    "Устарел",
+    "Outdated"
+  ],
+  "cc.idea.names.blocked": [
+    "Заблокирован",
+    "Blocked"
+  ],
+  "cc.idea.names.savedReadyToProceed": [
+    "Сохранено: готов к переходу",
+    "Saved: ready to proceed"
+  ],
+  "cc.idea.names.needsRevision": [
+    "Требует доработки",
+    "Needs revision"
+  ],
+  "cc.idea.names.notStarted": [
+    "Не начата",
+    "Not started"
+  ],
+  "cc.idea.names.ideaDevelopment": [
+    "Проработка идеи",
+    "Idea development"
+  ],
+  "cc.idea.names.userLed": [
+    "Пользователь ведёт",
+    "User-led"
+  ],
+  "cc.idea.names.collaborative": [
+    "Совместно",
+    "Collaborative"
+  ],
+  "cc.idea.names.aiLed": [
+    "ИИ ведёт",
+    "AI-led"
+  ],
+  "cc.idea.names.autonomous": [
+    "Самостоятельно",
+    "Autonomous"
+  ],
+  "cc.idea.names.restricted": [
+    "Ограниченный",
+    "Restricted"
+  ],
+  "cc.idea.names.fullAccessWithPermission": [
+    "Полный по разрешению",
+    "Full access with permission"
+  ],
+  "cc.idea.names.pause": [
+    "Пауза",
+    "Pause"
+  ],
+  "cc.idea.names.stop": [
+    "Остановка",
+    "Stop"
+  ],
+  "cc.idea.names.resume": [
+    "Продолжение",
+    "Resume"
+  ],
+  "cc.idea.operation.noSpecificOperationSelected": [
+    "Отдельная операция не выбрана.",
+    "No specific operation selected."
+  ],
+  "cc.idea.operation.operationType": [
+    "Вид операции",
+    "Operation type"
+  ],
+  "cc.idea.operation.status": [
+    "Состояние",
+    "Status"
+  ],
+  "cc.idea.operation.stage": [
+    "Этап",
+    "Stage"
+  ],
+  "cc.idea.operation.currentStep": [
+    "Текущий шаг",
+    "Current step"
+  ],
+  "cc.idea.operation.expected": [
+    "Ожидается",
+    "Expected"
+  ],
+  "cc.idea.operation.requestedAction": [
+    "Запрошенное управление",
+    "Requested action"
+  ],
+  "cc.idea.operation.reason": [
+    "Причина",
+    "Reason"
+  ],
+  "cc.idea.operation.started": [
+    "Начата",
+    "Started"
+  ],
+  "cc.idea.operation.completed": [
+    "Завершена",
+    "Completed"
+  ],
+  "cc.idea.plan.noLinkedPlanWasRecorded": [
+    "Связанный план не записан.",
+    "No linked plan was recorded."
+  ],
+  "cc.idea.plan.profile": [
+    "Профиль",
+    "Profile"
+  ],
+  "cc.idea.plan.status": [
+    "Состояние",
+    "Status"
+  ],
+  "cc.idea.plan.outdated": [
+    "Устарел",
+    "Outdated"
+  ],
+  "cc.idea.plan.groupsInTheSavedPlan": [
+    "Групп в сохранённом плане",
+    "Groups in the saved plan"
+  ],
+  "cc.idea.plan.stepsInTheSavedPlan": [
+    "Шагов в сохранённом плане",
+    "Steps in the saved plan"
+  ],
+  "cc.idea.plan.planAcceptedVersionsReviewAndOriginalFoundation": [
+    "План, принятые версии, проверка и исходное основание",
+    "Plan, accepted versions, review and original foundation"
+  ],
+  "cc.idea.groups.groupNumber": [
+    "Группа {number}",
+    "Group {number}"
+  ],
+  "cc.idea.groups.number": [
+    "Номер",
+    "Number"
+  ],
+  "cc.idea.groups.version": [
+    "Версия",
+    "Version"
+  ],
+  "cc.idea.groups.status": [
+    "Состояние",
+    "Status"
+  ],
+  "cc.idea.groups.openThisGroupsSavedDocument": [
+    "Открыть точный документ группы",
+    "Open this group’s saved document"
+  ],
+  "cc.idea.groups.savedGroupAndItsLink": [
+    "Сохранённая группа и её привязка",
+    "Saved group and its link"
+  ],
+  "cc.idea.groups.noGroupsAreSavedInThisSectionThisDoesNotConfirmThatThePlanIsReady": [
+    "Группы не сохранены в этой части. Это не подтверждение готовности плана.",
+    "No groups are saved in this section. This does not confirm that the plan is ready."
+  ],
+  "cc.idea.settings.ideaDevelopmentConditions": [
+    "Условия Проработки идеи",
+    "Idea development conditions"
+  ],
+  "cc.idea.settings.conditions": [
+    "Условия",
+    "Conditions"
+  ],
+  "cc.idea.settings.operationAsIssued": [
+    "Выданная операция",
+    "Operation as issued"
+  ],
+  "cc.idea.settings.nextActions": [
+    "Следующие действия",
+    "Next actions"
+  ],
+  "cc.idea.settings.resourcesAndPauses": [
+    "Ресурсы и паузы",
+    "Resources and pauses"
+  ],
+  "cc.idea.settings.openIdeaDevelopmentSettings": [
+    "Параметры родной Проработки идеи",
+    "Open Idea development settings"
+  ],
+  "cc.idea.settings.ideaSettingsAreUnavailableTheNativeSourceReturnedNoConfirmedData": [
+    "Параметры идеи недоступны: native-источник не вернул подтверждённые данные.",
+    "Idea settings are unavailable: the native source returned no confirmed data."
+  ],
+  "cc.idea.settings.theFullConditionsForThisOperationWereNotSavedCurrentWorkspaceSettingsDoNotReplaceThem": [
+    "Полные условия этой операции не сохранены. Текущие параметры рабочей области их не заменяют.",
+    "The full conditions for this operation were not saved. Current workspace settings do not replace them."
+  ],
+  "cc.idea.settings.assignedOperationProfile": [
+    "Назначенный профиль операции",
+    "Assigned operation profile"
+  ],
+  "cc.idea.settings.modelAndReasoningEffort": [
+    "Модель и усилие",
+    "Model and reasoning effort"
+  ],
+  "cc.idea.settings.thisIsASavedAssignmentNotProofOfTheProvidersActualModelOrTheFullIssuedPrompt": [
+    "Это сохранённое назначение, а не доказательство фактической модели провайдера или полного выданного запроса.",
+    "This is a saved assignment, not proof of the provider’s actual model or the full issued prompt."
+  ],
+  "cc.idea.settings.currentWorkspaceSettings": [
+    "Текущие параметры рабочей области",
+    "Current workspace settings"
+  ],
+  "cc.idea.settings.settingsVersion": [
+    "Версия параметров",
+    "Settings version"
+  ],
+  "cc.idea.settings.participation": [
+    "Участие",
+    "Participation"
+  ],
+  "cc.idea.settings.accessMode": [
+    "Режим доступа",
+    "Access mode"
+  ],
+  "cc.idea.settings.instructionVersion": [
+    "Версия инструкций",
+    "Instruction version"
+  ],
+  "cc.idea.settings.theseSettingsApplyToTheNextActionsInThisWorkspaceTheAccessModeIsNotANativePermissionThatWasGranted": [
+    "Параметры применимы к следующим действиям этой рабочей области. Режим доступа не является выданным native-разрешением.",
+    "These settings apply to the next actions in this workspace. The access mode is not a native permission that was granted."
+  ],
+  "cc.idea.settings.exactSavedProfileAndSource": [
+    "Точный сохранённый профиль и источник",
+    "Exact saved profile and source"
+  ],
+  "cc.idea.journalBody.fileRecordsForTheEntireIdeaDevelopmentWorkspaceTheCompletenessOfChangesAndTheirAttributionToAnIndividualO": [
+    "Записи файлов всей рабочей области идеи. Полнота изменений и принадлежность отдельной операции не подтверждены.",
+    "File records for the entire Idea development workspace. The completeness of changes and their attribution to an individual operation are unconfirmed."
+  ],
+  "cc.idea.journalBody.savedWorkJournalForTheEntireIdeaTheseAreTheAvailableNativeRecordsNotACompleteHistoryOfAllOperations": [
+    "Сохранённый рабочий журнал всей идеи. Это доступные native-записи, а не полная хронология всех операций.",
+    "Saved work journal for the entire idea. These are the available native records, not a complete history of all operations."
+  ],
+  "cc.idea.journalBody.journalEntry": [
+    "Запись журнала",
+    "Journal entry"
+  ],
+  "cc.idea.journalBody.type": [
+    "Тип",
+    "Type"
+  ],
+  "cc.idea.journalBody.message": [
+    "Сообщение",
+    "Message"
+  ],
+  "cc.idea.journalBody.file": [
+    "Файл",
+    "File"
+  ],
+  "cc.idea.journalBody.check": [
+    "Проверка",
+    "Check"
+  ],
+  "cc.idea.journalBody.error": [
+    "Ошибка",
+    "Error"
+  ],
+  "cc.idea.journalBody.action": [
+    "Действие",
+    "Action"
+  ],
+  "cc.idea.journalBody.event": [
+    "Событие",
+    "Event"
+  ],
+  "cc.idea.journalBody.role": [
+    "Роль",
+    "Role"
+  ],
+  "cc.idea.journalBody.stage": [
+    "Этап",
+    "Stage"
+  ],
+  "cc.idea.journalBody.added": [
+    "Добавлен",
+    "Added"
+  ],
+  "cc.idea.journalBody.changed": [
+    "Изменён",
+    "Changed"
+  ],
+  "cc.idea.journalBody.deleted": [
+    "Удалён",
+    "Deleted"
+  ],
+  "cc.idea.journalBody.savedVersion": [
+    "Сохранённая версия",
+    "Saved version"
+  ],
+  "cc.idea.journalBody.transactionDocument": [
+    "Документ транзакции",
+    "Transaction document"
+  ],
+  "cc.idea.journalBody.noHistoricalTextIsPinnedToThisRecord": [
+    "Исторический текст не закреплён.",
+    "No historical text is pinned to this record."
+  ],
+  "cc.idea.journalBody.exactRecordRoleVersionAndTurnAssociation": [
+    "Точная запись, роль, версия и привязка хода",
+    "Exact record, role, version, and turn association"
+  ],
+  "cc.idea.journalBody.noRecordsWereFoundOnTheAvailablePageThisDoesNotProveThatNoEventsOrChangesOccurred": [
+    "В доступной странице записи не найдены. Это не доказательство отсутствия событий или изменений.",
+    "No records were found on the available page. This does not prove that no events or changes occurred."
+  ],
+  "cc.idea.foundation.ideaFoundation": [
+    "Основание идеи",
+    "Idea foundation"
+  ],
+  "cc.idea.foundation.theOriginalIntentHasNotBeenRecordedYet": [
+    "Замысел основания ещё не записан.",
+    "The original intent has not been recorded yet."
+  ],
+  "cc.idea.foundation.foundationStatus": [
+    "Состояние основания",
+    "Foundation status"
+  ],
+  "cc.idea.foundation.editable": [
+    "Можно редактировать",
+    "Editable"
+  ],
+  "cc.idea.foundation.ideaInPreparation": [
+    "Подготавливается идея",
+    "Idea in preparation"
+  ],
+  "cc.idea.foundation.sentToIdeaDevelopment": [
+    "Передано в проработку идеи",
+    "Sent to Idea development"
+  ],
+  "cc.idea.foundation.takeTheCurrentImplementationIntoAccount": [
+    "Учитывать текущую реализацию",
+    "Take the current implementation into account"
+  ],
+  "cc.idea.foundation.takeIntoAccount": [
+    "Учитывать",
+    "Take into account"
+  ],
+  "cc.idea.foundation.ignore": [
+    "Не учитывать",
+    "Ignore"
+  ],
+  "cc.idea.foundation.notRecorded": [
+    "Не записано",
+    "Not recorded"
+  ],
+  "cc.idea.foundation.foundationMaterials": [
+    "Материалы основания",
+    "Foundation materials"
+  ],
+  "cc.idea.foundation.attachedToTheSavedFoundation": [
+    "Прикреплены к сохранённому основанию",
+    "Attached to the saved foundation"
+  ],
+  "cc.idea.foundation.notAttached": [
+    "Не прикреплены",
+    "Not attached"
+  ],
+  "cc.idea.foundation.currentSavedFoundationVersionThisDocumentDoesNotConfirmTheImmutableConditionsOfTheIssuedTurn": [
+    "Текущая сохранённая версия основания. Неизменяемые условия выданного хода этим документом не подтверждены.",
+    "Current saved foundation version. This document does not confirm the immutable conditions of the issued turn."
+  ],
+  "cc.idea.foundation.exactFoundationVersionAndRunReceipts": [
+    "Точное основание,версия и квитанции запуска",
+    "Exact foundation, version and run receipts"
+  ],
+  "cc.idea.materialLink.foundationForTheSavedRun": [
+    "Основание сохранённого старта",
+    "Basis for the saved run"
+  ],
+  "cc.idea.materialLink.materialWasNotCopiedWhenTheTaskStarted": [
+    "Материал не был скопирован при старте",
+    "Material was not copied when the task started"
+  ],
+  "cc.idea.materialLink.fullPlan": [
+    "План целиком",
+    "Full plan"
+  ],
+  "cc.idea.materialLink.checkPlan": [
+    "Программа проверок",
+    "Check plan"
+  ],
+  "cc.idea.materialLink.ideaDocument": [
+    "Документ идеи",
+    "Idea document"
+  ],
+  "cc.idea.materialLink.ideaDecisions": [
+    "Решения идеи",
+    "Idea decisions"
+  ],
+  "cc.idea.materialLink.ideaNotes": [
+    "Заметки идеи",
+    "Idea notes"
+  ],
+  "cc.idea.materialLink.technicalContext": [
+    "Контекст технической части",
+    "Technical context"
+  ],
+  "cc.idea.materialLink.technicalDecisions": [
+    "Технические решения",
+    "Technical decisions"
+  ],
+  "cc.idea.materialLink.risksAndGaps": [
+    "Риски и пробелы",
+    "Risks and gaps"
+  ],
+  "cc.idea.materialLink.technicalChecks": [
+    "Проверки технической части",
+    "Technical checks"
+  ],
+  "cc.idea.materialLink.technicalSolution": [
+    "Техническое решение",
+    "Technical solution"
+  ],
+  "cc.idea.workBar.ideaDevelopmentProgress": [
+    "Ход проработки идеи",
+    "Idea development progress"
+  ],
+  "cc.idea.workBar.show": [
+    "Показывать",
+    "Show"
+  ],
+  "cc.idea.workBar.technicalSection": [
+    "Техническая часть",
+    "Technical section"
+  ],
+  "cc.idea.workBar.messageQueue": [
+    "Очередь сообщений",
+    "Message queue"
+  ],
+  "cc.idea.technical.technicalSolution": [
+    "Техническое решение",
+    "Technical solution"
+  ],
+  "cc.idea.technical.aCheckIsRecordedButTheScopeIsMarkedAsOutdated": [
+    "Есть сохранённая проверка, но область отмечена устаревшей.",
+    "A check is recorded, but the scope is marked as outdated."
+  ],
+  "cc.idea.technical.aSuccessfulCheckOfThisVersionIsRecorded": [
+    "Записана успешная проверка этой версии.",
+    "A successful check of this version is recorded."
+  ],
+  "cc.idea.technical.theSavedCheckAppliesToADifferentVersion": [
+    "Сохранённая проверка относится к другой версии.",
+    "The saved check applies to a different version."
+  ],
+  "cc.idea.technical.aSuccessfulCheckIsNotRecorded": [
+    "Успешная проверка не записана.",
+    "A successful check is not recorded."
+  ],
+  "cc.idea.technical.technicalSection": [
+    "Техническая часть",
+    "Technical section"
+  ],
+  "cc.idea.technical.readiness": [
+    "Готовность",
+    "Readiness"
+  ],
+  "cc.idea.technical.outOfDateRecheckNeeded": [
+    "Устарела · нужна перепроверка",
+    "Out of date · recheck needed"
+  ],
+  "cc.idea.technical.savedCheck": [
+    "Сохранённая проверка",
+    "Saved check"
+  ],
+  "cc.idea.technical.document": [
+    "Документ",
+    "Document"
+  ],
+  "cc.idea.technical.checkedOn": [
+    "Когда проверено",
+    "Checked on"
+  ],
+  "cc.idea.technical.thisViewShowsSavedInformationItHasNotRecheckedTheCurrentContentsOfTheSourceFilesOrTheDocument": [
+    "Это сохранённые сведения. Нынешние байты исходников и документа этим просмотром не перепроверены.",
+    "This view shows saved information. It has not rechecked the current contents of the source files or the document."
+  ],
+  "cc.idea.technical.technicalAreaVersionAndBasisForTheCheck": [
+    "Версия технической области и основание проверки",
+    "Technical area version and basis for the check"
+  ],
+  "cc.idea.savedCheck.noSeparateSuccessfulIdeaResultHasBeenRecorded": [
+    "Отдельный успешный результат идеи не записан.",
+    "No separate successful idea result has been recorded."
+  ],
+  "cc.idea.savedCheck.ideaCheck": [
+    "Проверка идеи",
+    "Idea check"
+  ],
+  "cc.idea.savedCheck.savedResult": [
+    "Сохранённый итог",
+    "Saved result"
+  ],
+  "cc.idea.savedCheck.aSuccessfulIdeaResultHasBeenRecorded": [
+    "Записан успешный результат идеи",
+    "A successful idea result has been recorded"
+  ],
+  "cc.idea.savedCheck.checkedOn": [
+    "Когда проверено",
+    "Checked on"
+  ],
+  "cc.idea.savedCheck.document": [
+    "Документ",
+    "Document"
+  ],
+  "cc.idea.savedCheck.ideaDocument": [
+    "Документ идеи",
+    "Idea document"
+  ],
+  "cc.idea.savedCheck.theSavedResultDoesNotConfirmTheDocumentsCurrentContents": [
+    "Сохранённый результат не подтверждает нынешние байты документа.",
+    "The saved result does not confirm the document’s current contents."
+  ],
+  "cc.idea.savedCheck.subjectAndFullIdeaCheckRecord": [
+    "Предмет и полная запись проверки идеи",
+    "Subject and full idea check record"
+  ],
+  "cc.idea.body.ideaWorkspace": [
+    "Рабочая область идеи",
+    "Idea workspace"
+  ],
+  "cc.idea.body.name": [
+    "Название",
+    "Name"
+  ],
+  "cc.idea.body.subject": [
+    "Предмет",
+    "Subject"
+  ],
+  "cc.idea.body.basis": [
+    "Основание",
+    "Basis"
+  ],
+  "cc.idea.body.savedBasis": [
+    "Сохранённое основание",
+    "Saved basis"
+  ],
+  "cc.idea.body.subjectType": [
+    "Вид предмета",
+    "Subject type"
+  ],
+  "cc.idea.body.state": [
+    "Состояние",
+    "State"
+  ],
+  "cc.idea.body.stage": [
+    "Этап",
+    "Stage"
+  ],
+  "cc.idea.body.ideaReadiness": [
+    "Готовность идеи",
+    "Idea readiness"
+  ],
+  "cc.idea.body.executionDetails": [
+    "Сведения о выполнении",
+    "Execution details"
+  ],
+  "cc.idea.body.currentExecution": [
+    "Выполнение сейчас",
+    "Current execution"
+  ],
+  "cc.idea.body.planHistoryExecutionAppearsInSeparateTasks": [
+    "История плана. Выполнение отражается в отдельных задачах.",
+    "Plan history. Execution appears in separate tasks."
+  ],
+  "cc.idea.body.confirmedNow": [
+    "Подтверждена сейчас",
+    "Confirmed now"
+  ],
+  "cc.idea.body.notCurrentlyRunning": [
+    "Сейчас не выполняется",
+    "Not currently running"
+  ],
+  "cc.idea.body.notConfirmedByThisSnapshot": [
+    "Не подтверждена этим снимком",
+    "Not confirmed by this snapshot"
+  ],
+  "cc.idea.body.technicalAreas": [
+    "Технических областей",
+    "Technical areas"
+  ],
+  "cc.idea.body.created": [
+    "Создана",
+    "Created"
+  ],
+  "cc.idea.body.lastRecordedEvent": [
+    "Последний факт",
+    "Last recorded event"
+  ],
+  "cc.idea.body.selectedNativeOperation": [
+    "Выбранная native-операция",
+    "Selected native operation"
+  ],
+  "cc.idea.body.linkedPlan": [
+    "Связанный план",
+    "Linked plan"
+  ],
+  "cc.idea.body.theOriginalInstructionIsNotPreservedInFullByThisSourceTheTitleDoesNotReplaceTheConversationText": [
+    "Исходное поручение целиком этим источником не сохранено. Название не подменяет текст переписки.",
+    "The original instruction is not preserved in full by this source. The title does not replace the conversation text."
+  ],
+  "cc.idea.body.workspaceStage": [
+    "Этап рабочей области",
+    "Workspace stage"
+  ],
+  "cc.idea.body.savedMessageQueue": [
+    "Сохранённая очередь сообщений",
+    "Saved message queue"
+  ],
+  "cc.idea.body.currentQueueStateReportedByTheTool": [
+    "Текущее наблюдение родной очереди.",
+    "Current queue state reported by the tool."
+  ],
+  "cc.idea.body.savedQueueCurrentDeliveryIsUnconfirmed": [
+    "Сохранённая очередь; доставка сейчас не подтверждена.",
+    "Saved queue. Current delivery is unconfirmed."
+  ],
+  "cc.idea.body.queueObservationNotConfirmed": [
+    "Наблюдение очереди не подтверждено.",
+    "Queue observation not confirmed."
+  ],
+  "cc.idea.body.thereAreNoMessagesOnThisQueuePageThisDoesNotConfirmThatThereIsNoActiveTurn": [
+    "В этой странице очереди нет сообщений. Это не подтверждает отсутствие активного хода.",
+    "There are no messages on this queue page. This does not confirm that there is no active turn."
+  ],
+  "cc.idea.body.queueAndLimitsOfSavedInformation": [
+    "Очередь и границы сохранённых сведений",
+    "Queue and limits of saved information"
+  ],
+  "cc.idea.body.exactContinuationPointAndBasis": [
+    "Точная точка продолжения и основание",
+    "Exact continuation point and basis"
+  ],
+  "cc.idea.body.theResponseFromTheSelectedPLANRoleHasNotYetBeenSavedThisIsNotAnEmptyCompletedResponse": [
+    "Ответ выбранной роли PLAN пока не сохранён. Это не пустой завершённый ответ.",
+    "The response from the selected PLAN role has not yet been saved. This is not an empty, completed response."
+  ],
+  "cc.idea.body.latestSavedRepliesFromThisPlansAuthorAndReviewerThisIsOnlyPartOfTheSelectedOperationsHistory": [
+    "Последние сохранённые ответы автора и проверяющего этого PLAN. Это не полная история выбранной операции.",
+    "Latest saved replies from this plan’s author and reviewer. This is only part of the selected operation’s history."
+  ],
+  "cc.idea.body.planAuthor": [
+    "Автор плана",
+    "Plan author"
+  ],
+  "cc.idea.body.planReviewer": [
+    "Проверяющий плана",
+    "Plan reviewer"
+  ],
+  "cc.idea.body.fullTextNotSaved": [
+    "Полный текст не сохранён.",
+    "Full text not saved."
+  ],
+  "cc.idea.body.thisSourceDoesNotConfirmTheFullRequestOrTheProvidersActualModel": [
+    "Полный запрос и фактическая модель провайдера этим источником не подтверждены.",
+    "This source does not confirm the full request or the provider’s actual model."
+  ],
+  "cc.idea.body.exactResponseUsageAndLink": [
+    "Точный ответ, usage и привязка",
+    "Exact response, usage and link"
+  ],
+  "cc.idea.body.savedTextForTheSelectedNativeChannelIsNotYetAvailableReadingDoesNotStartANewModelResponse": [
+    "Сохранённый текст выбранного native-канала пока недоступен. Чтение не запускает новый ответ модели.",
+    "Saved text for the selected native channel is not yet available. Reading does not start a new model response."
+  ],
+  "cc.idea.body.savedFoundationMaterialsAreUnavailableTheCurrentSourceFileIsNotSubstituted": [
+    "Замороженные материалы основания недоступны. Текущий исходный файл не подставляется.",
+    "Saved foundation materials are unavailable. The current source file is not substituted."
+  ],
+  "cc.idea.body.savedSubject": [
+    "Сохранённый предмет",
+    "Saved subject"
+  ],
+  "cc.idea.body.notRecorded": [
+    "Не записан",
+    "Not recorded"
+  ],
+  "cc.idea.body.materials": [
+    "Материалы",
+    "Materials"
+  ],
+  "cc.idea.body.ideaFoundation": [
+    "Основание идеи",
+    "Idea foundation"
+  ],
+  "cc.idea.body.theMaterialsSavedAtLaunchAreSeparateFromCurrentIdeaDocumentsTheCurrentSourceFileIsNotSubstituted": [
+    "Материалы сохранённого старта отделены от текущих документов идеи. Текущий исходный файл не подставляется.",
+    "The materials saved at launch are separate from current idea documents. The current source file is not substituted."
+  ],
+  "cc.idea.body.theDocumentIsReadThroughTheExactNativeLinkItsPresenceInTheListDoesNotConfirmThatTheFileExistsThatItsHashW": [
+    "Документ читается по точной native-ссылке. Наличие в перечне не подтверждает существование файла, принятый хеш или нынешние исходники.",
+    "The document is read through the exact native link. Its presence in the list does not confirm that the file exists, that its hash was accepted, or that it is a current source file."
+  ],
+  "cc.idea.body.linkedMaterialsAndOriginalFoundation": [
+    "Связанные материалы и исходное основание",
+    "Linked materials and original foundation"
+  ],
+  "cc.idea.body.savedPlan": [
+    "Сохранённый план",
+    "Saved plan"
+  ],
+  "cc.idea.body.thePlanStateAndLastCheckReferToTheSavedSubjectThisViewHasNotCheckedTheBytesOfAllCurrentArtifactsStalePart": [
+    "Состояние плана и последняя проверка относятся к сохранённому предмету. Байты всех нынешних артефактов этим просмотром не проверены; stale/partial не считаются пройденной проверкой.",
+    "The Plan state and last check refer to the saved subject. This view has not checked the bytes of all current artifacts; stale or incomplete records do not count as a passed check."
+  ],
+  "cc.idea.body.operationError": [
+    "Ошибка операции",
+    "Operation error"
+  ],
+  "cc.idea.body.planError": [
+    "Ошибка плана",
+    "Plan error"
+  ],
+  "cc.idea.body.staleAreas": [
+    "Устаревшие области",
+    "Stale areas"
+  ],
+  "cc.idea.body.noErrorsAreRecordedInTheseNativeFieldsThisDoesNotConfirmSuccessfulExecution": [
+    "Ошибки в этих native-полях не записаны. Это не подтверждение успешного выполнения.",
+    "No errors are recorded in these native fields. This does not confirm successful execution."
+  ],
+  "cc.idea.body.savedResult": [
+    "Сохранённый итог",
+    "Saved result"
+  ],
+  "cc.idea.body.workspaceStatus": [
+    "Состояние области",
+    "Workspace status"
+  ],
+  "cc.idea.body.readiness": [
+    "Готовность",
+    "Readiness"
+  ],
+  "cc.idea.body.implementationPackagesAndProvenance": [
+    "Пакеты внедрения и происхождение",
+    "Implementation packages and provenance"
+  ],
+  "cc.idea.body.anImplementationPackageAndAReadyPlanDoNotConfirmExecutionInTheReceivingProjectViewingLeavesAnyExplicitPau": [
+    "Пакет внедрения и готовый план не подтверждают исполнения downstream-проекта. Явная пауза не снимается просмотром.",
+    "An implementation package and a ready plan do not confirm execution in the receiving project. Viewing leaves any explicit pause in place."
+  ],
+  "cc.idea.body.theFullChronologyOfNativeEventsIsNotYetConnectedTheLastOperationDoesNotReplaceTheLog": [
+    "Полная хронология native-событий пока не подключена. Последняя операция не заменяет журнал.",
+    "The full chronology of native events is not yet connected. The last operation does not replace the log."
+  ],
+  "cc.idea.body.lastSavedTurn": [
+    "Последний сохранённый ход",
+    "Last saved turn"
+  ],
+  "cc.idea.body.theFullFileChangeLogForThisOperationIsNotYetConnectedDocumentsAndAcceptedHashesAreReadSeparatelyInMateria": [
+    "Полный журнал файловых изменений этой операции пока не подключён. Документы и принятые хеши читаются отдельно в Материалах.",
+    "The full file-change log for this operation is not yet connected. Documents and accepted hashes are read separately in Materials."
+  ],
+  "cc.idea.generated.detailedPlan": [
+    "Подробный план{suffix}",
+    "Detailed plan{suffix}"
+  ],
+  "cc.idea.generated.standardPlan": [
+    "Стандартный план{suffix}",
+    "Standard plan{suffix}"
+  ],
+  "cc.idea.groups.accepted": [
+    "Принята",
+    "Accepted"
+  ]
+}

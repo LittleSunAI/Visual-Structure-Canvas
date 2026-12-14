@@ -1,4 +1,0 @@
-interface:
-  display_name: "Создать SPEC"
-  short_description: "Создать и заблокировать SPEC без кода"
-  default_prompt: "Используй $agent-dev-spec для создания locked SPEC по моему ТЗ."

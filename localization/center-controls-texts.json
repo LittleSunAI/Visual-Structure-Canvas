@@ -1,0 +1,794 @@
+{
+  "cc.controls.checksBody.checks": [
+    "Проверки",
+    "Checks"
+  ],
+  "cc.controls.checksBody.findings": [
+    "Замечания",
+    "Findings"
+  ],
+  "cc.controls.checksBody.fixes": [
+    "Исправления",
+    "Fixes"
+  ],
+  "cc.controls.checksBody.attempts": [
+    "Попытки",
+    "Attempts"
+  ],
+  "cc.controls.checksBody.passed": [
+    "Пройдено",
+    "Passed"
+  ],
+  "cc.controls.checksBody.needsFixes": [
+    "Требует исправлений",
+    "Needs fixes"
+  ],
+  "cc.controls.checksBody.outdated": [
+    "Устарело",
+    "Outdated"
+  ],
+  "cc.controls.checksBody.pending": [
+    "Ожидает",
+    "Pending"
+  ],
+  "cc.controls.checksBody.inProgress": [
+    "Выполняется",
+    "In progress"
+  ],
+  "cc.controls.checksBody.unknown": [
+    "Неизвестно",
+    "Unknown"
+  ],
+  "cc.controls.checksBody.error": [
+    "Ошибка",
+    "Error"
+  ],
+  "cc.controls.checksBody.skipped": [
+    "Пропущено",
+    "Skipped"
+  ],
+  "cc.controls.checksBody.resolved": [
+    "Устранено",
+    "Resolved"
+  ],
+  "cc.controls.checksBody.open": [
+    "Открыто",
+    "Open"
+  ],
+  "cc.controls.checksBody.completed": [
+    "Завершено",
+    "Completed"
+  ],
+  "cc.controls.checksBody.countersNotSaved": [
+    "Счётчики не сохранены",
+    "Counters not saved"
+  ],
+  "cc.controls.checksBody.openTheSavedVerificationPlan": [
+    "Открыть сохранённую программу проверок",
+    "Open the saved verification plan"
+  ],
+  "cc.controls.checksBody.aSeparateVerificationPlanIsDisabledInTheSavedRun": [
+    "Отдельная программа проверок отключена в сохранённом запуске.",
+    "A separate verification plan is disabled in the saved run."
+  ],
+  "cc.controls.checksBody.theFullVerificationPlanWasNotSavedOrIsUnavailable": [
+    "Полная программа проверок не сохранена или недоступна.",
+    "The full verification plan was not saved or is unavailable."
+  ],
+  "cc.controls.checksBody.showCheckRecords": [
+    "Показать записи проверок",
+    "Show check records"
+  ],
+  "cc.controls.checksBody.unknownRecorded33": [
+    "неизвестно",
+    "unknown"
+  ],
+  "cc.controls.checksBody.currentSourceFilesVerifiedInASeparateCheck": [
+    "Текущие исходники подтверждены отдельной проверкой.",
+    "Current source files verified in a separate check."
+  ],
+  "cc.controls.checksBody.theseSavedResultsDoNotVerifyTheCurrentSourceFiles": [
+    "Текущие исходники этими сохранёнными результатами не подтверждены.",
+    "These saved results do not verify the current source files."
+  ],
+  "cc.controls.checksBody.checkSubjectAndVersion": [
+    "Предмет и версия проверки",
+    "Check target and version"
+  ],
+  "cc.controls.checksBody.versionOfTheResultUnderReview": [
+    "Версия проверяемого результата",
+    "Version of the result under review"
+  ],
+  "cc.controls.checksBody.hashOfTheResultUnderReview": [
+    "Хеш проверяемого результата",
+    "Hash of the result under review"
+  ],
+  "cc.controls.checksBody.planVersion": [
+    "Версия плана",
+    "Plan version"
+  ],
+  "cc.controls.checksBody.currentSourceFiles": [
+    "Текущие исходники",
+    "Current source files"
+  ],
+  "cc.controls.checksBody.verifiedInASeparateCheck": [
+    "Подтверждены отдельной проверкой",
+    "Verified in a separate check"
+  ],
+  "cc.controls.checksBody.notVerifiedByTheseSavedResults": [
+    "Этими сохранёнными результатами не подтверждены",
+    "Not verified by these saved results"
+  ],
+  "cc.controls.checksBody.functionality": [
+    "Функциональность",
+    "Functionality"
+  ],
+  "cc.controls.checksBody.security": [
+    "Безопасность",
+    "Security"
+  ],
+  "cc.controls.checksBody.performance": [
+    "Производительность",
+    "Performance"
+  ],
+  "cc.controls.checksBody.taskCompliance": [
+    "Соответствие заданию",
+    "Task compliance"
+  ],
+  "cc.controls.checksBody.interfaceQuality": [
+    "Качество интерфейса",
+    "Interface quality"
+  ],
+  "cc.controls.checksBody.recordIndex": [
+    "Запись {index}",
+    "Record {index}"
+  ],
+  "cc.controls.checksBody.savedVersionUnderReview": [
+    "Сохранённая проверяемая версия",
+    "Saved version under review"
+  ],
+  "cc.controls.checksBody.previousVersion": [
+    "Предыдущая версия",
+    "Previous version"
+  ],
+  "cc.controls.checksBody.linkToVersionNotVerified": [
+    "Связь с версией не подтверждена",
+    "Link to version not verified"
+  ],
+  "cc.controls.checksBody.expected": [
+    "Ожидалось",
+    "Expected"
+  ],
+  "cc.controls.checksBody.savedRoleResponse": [
+    "Сохранённый ответ роли",
+    "Saved role response"
+  ],
+  "cc.controls.checksBody.actual": [
+    "Фактически",
+    "Actual"
+  ],
+  "cc.controls.checksBody.versionUnderReview": [
+    "Проверяемая версия",
+    "Version under review"
+  ],
+  "cc.controls.checksBody.notRecorded": [
+    "Не записано",
+    "Not recorded"
+  ],
+  "cc.controls.checksBody.linkToResult": [
+    "Связь с результатом",
+    "Link to result"
+  ],
+  "cc.controls.checksBody.whoPerformedIt": [
+    "Кто выполнял",
+    "Who performed it"
+  ],
+  "cc.controls.checksBody.roleInTheLinkedAttempt": [
+    "Роль — в связанной попытке",
+    "Role — in the linked attempt"
+  ],
+  "cc.controls.checksBody.assignedModel": [
+    "Назначенная модель",
+    "Assigned model"
+  ],
+  "cc.controls.checksBody.actualModel": [
+    "Фактическая модель",
+    "Actual model"
+  ],
+  "cc.controls.checksBody.assignmentGeneration": [
+    "Поколение выдачи",
+    "Assignment generation"
+  ],
+  "cc.controls.checksBody.time": [
+    "Время",
+    "Time"
+  ],
+  "cc.controls.checksBody.settingsSnapshot": [
+    "Снимок настроек",
+    "Settings snapshot"
+  ],
+  "cc.controls.checksBody.versionRevision": [
+    "Версия {revision}",
+    "Version {revision}"
+  ],
+  "cc.controls.checksBody.evidence": [
+    "Доказательства",
+    "Evidence"
+  ],
+  "cc.controls.checksBody.originalInformationAndRelatedAttempts": [
+    "Исходные сведения и связанные попытки",
+    "Original information and related attempts"
+  ],
+  "cc.controls.checksBody.thereAreNoRecordsInThisSavedCategory": [
+    "В этой сохранённой категории записей нет.",
+    "There are no records in this saved category."
+  ],
+  "cc.controls.checksBody.completenessOriginalChecksAndUserAcceptance": [
+    "Полнота, исходные проверки и принятие пользователем",
+    "Completeness, original checks, and user acceptance"
+  ],
+  "cc.controls.readOutboxCapability.theQueueHasChangedRefreshTheInformation": [
+    "Очередь изменилась. Обновите сведения.",
+    "The queue has changed. Refresh the information."
+  ],
+  "cc.controls.libraryCleanupBody.waitingToStart": [
+    "Ожидает запуска",
+    "Waiting to start"
+  ],
+  "cc.controls.libraryCleanupBody.deletingFiles": [
+    "Удаляет файлы",
+    "Deleting files"
+  ],
+  "cc.controls.libraryCleanupBody.paused": [
+    "Приостановлена",
+    "Paused"
+  ],
+  "cc.controls.libraryCleanupBody.requiresRestorationConfirmation": [
+    "Требует подтверждения восстановления",
+    "Requires restoration confirmation"
+  ],
+  "cc.controls.libraryCleanupBody.finalizingTheResultSave": [
+    "Завершает сохранение результата",
+    "Finalizing the result save"
+  ],
+  "cc.controls.libraryCleanupBody.completed": [
+    "Завершена",
+    "Completed"
+  ],
+  "cc.controls.libraryCleanupBody.stopped": [
+    "Остановлена",
+    "Stopped"
+  ],
+  "cc.controls.libraryCleanupBody.technicalDetails": [
+    "Технические сведения",
+    "Technical details"
+  ],
+  "cc.controls.libraryCleanupBody.anErrorWasSavedForThisOperationMessage": [
+    "В этой операции сохранена ошибка: {message}",
+    "An error was saved for this operation: {message}"
+  ],
+  "cc.controls.libraryCleanupBody.noErrorWasRecordedForThisOperation": [
+    "В этой операции ошибка не записана.",
+    "No error was recorded for this operation."
+  ],
+  "cc.controls.libraryCleanupBody.savedState": [
+    "Сохранённое состояние",
+    "Saved state"
+  ],
+  "cc.controls.libraryCleanupBody.notConfirmed": [
+    "Не подтверждено",
+    "Not confirmed"
+  ],
+  "cc.controls.libraryCleanupBody.originalChat": [
+    "Исходный чат",
+    "Original chat"
+  ],
+  "cc.controls.libraryCleanupBody.reason": [
+    "Причина",
+    "Reason"
+  ],
+  "cc.controls.libraryCleanupBody.automaticCleanupOfOldMaterials": [
+    "Автоочистка старых материалов",
+    "Automatic cleanup of old materials"
+  ],
+  "cc.controls.libraryCleanupBody.manualCleanup": [
+    "Ручная очистка",
+    "Manual cleanup"
+  ],
+  "cc.controls.libraryCleanupBody.filesDeleted": [
+    "Удалено файлов",
+    "Files deleted"
+  ],
+  "cc.controls.libraryCleanupBody.deletedOfTotal": [
+    "{deleted} из {total}",
+    "{deleted} of {total}"
+  ],
+  "cc.controls.libraryCleanupBody.filesRemaining": [
+    "Осталось файлов",
+    "Files remaining"
+  ],
+  "cc.controls.libraryCleanupBody.dataDeleted": [
+    "Удалено данных",
+    "Data deleted"
+  ],
+  "cc.controls.libraryCleanupBody.bytesBytes": [
+    "{bytes} байт",
+    "{bytes} bytes"
+  ],
+  "cc.controls.libraryCleanupBody.currentlyProcessing": [
+    "Сейчас обрабатывается",
+    "Currently processing"
+  ],
+  "cc.controls.libraryCleanupBody.start": [
+    "Начало",
+    "Start"
+  ],
+  "cc.controls.libraryCleanupBody.completion": [
+    "Завершение",
+    "Completion"
+  ],
+  "cc.controls.libraryCleanupBody.file": [
+    "Файл",
+    "File"
+  ],
+  "cc.controls.libraryCleanupBody.savedResult": [
+    "Сохранённый результат",
+    "Saved result"
+  ],
+  "cc.controls.libraryCleanupBody.deleted": [
+    "Удалён",
+    "Deleted"
+  ],
+  "cc.controls.libraryCleanupBody.notProcessed": [
+    "Не обработан",
+    "Not processed"
+  ],
+  "cc.controls.libraryCleanupBody.size": [
+    "Размер",
+    "Size"
+  ],
+  "cc.controls.libraryCleanupBody.contentsOfTheSavedOperationThisViewDoesNotRecheckWhetherTheFilesAreCurrentlyPresent": [
+    "Состав сохранённой операции. Текущее наличие файлов этим просмотром не перепроверяется.",
+    "Contents of the saved operation. This view does not recheck whether the files are currently present."
+  ],
+  "cc.controls.sectionBody.theConditionsSavedForThisRunAndTheSettingsForFutureRunsAreShownSeparatelyChangingTheSettingsForFutureRuns": [
+    "Сохранённые условия этого запуска и настройки будущих запусков показаны раздельно. Изменение будущей формы не меняет историю.",
+    "The conditions saved for this run and the settings for future runs are shown separately. Changing the settings for future runs does not change the history."
+  ],
+  "cc.controls.sectionBody.accountWideLimits": [
+    "Общие ограничения аккаунта",
+    "Account-wide limits"
+  ],
+  "cc.controls.scopeActions.readingQueueStatus": [
+    "Читаю состояние очереди",
+    "Reading queue status"
+  ],
+  "cc.controls.historyCheckbox.selectTitle": [
+    "Выбрать {title}",
+    "Select {title}"
+  ],
+  "cc.controls.historyCheckbox.availabilityOfTheBuiltInCommandWillBeCheckedBeforeTheAction": [
+    "Доступность штатной команды будет проверена перед действием",
+    "Availability of the built-in command will be checked before the action."
+  ],
+  "cc.controls.toggleHistoryRow.theListHasChangedSelectTheTaskAgain": [
+    "Список изменился. Повторите выбор задачи.",
+    "The list has changed. Select the task again."
+  ],
+  "cc.controls.toggleHistoryRow.youCanSelectUpTo20TasksFromTheLoadedPortionOfTheHistory": [
+    "Можно выбрать до 20 задач из загруженной части истории.",
+    "You can select up to 20 tasks from the loaded portion of the history."
+  ],
+  "cc.controls.historyBulkToolbar.select": [
+    "Выбрать",
+    "Select"
+  ],
+  "cc.controls.historyBulkToolbar.selectCompleted": [
+    "Выбрать завершённые",
+    "Select completed"
+  ],
+  "cc.controls.historyBulkToolbar.upTo20TasksWithNativeTrashSupportFromTheLoadedPortionOnly": [
+    "До 20 задач с поддерживаемой родной корзиной, только из загруженной части",
+    "Up to 20 tasks with native trash support, from the loaded portion only"
+  ],
+  "cc.controls.historyBulkToolbar.restore": [
+    "Восстановить",
+    "Restore"
+  ],
+  "cc.controls.historyBulkToolbar.moveToTrash": [
+    "В корзину",
+    "Move to trash"
+  ],
+  "cc.controls.historyBulkToolbar.eachTaskIsCheckedAndConfirmedSeparatelyProjectFilesAreNotDeleted": [
+    "Каждая задача проверяется и подтверждается отдельно; файлы проекта не удаляются",
+    "Each task is checked and confirmed separately; project files are not deleted"
+  ],
+  "cc.controls.historyBulkToolbar.clearSelection": [
+    "Снять выбор",
+    "Clear selection"
+  ],
+  "cc.controls.historyBulkToolbar.clarifyCount": [
+    "Уточнить ({count})",
+    "Clarify ({count})"
+  ],
+  "cc.controls.historyBulkToolbar.retryTheOriginalUnconfirmedRequestsWithTheSameCommandIdAndTargets": [
+    "Повторить исходные неподтверждённые запросы с теми же commandId и целями",
+    "Retry the original unconfirmed requests with the same commandId and targets"
+  ],
+  "cc.controls.historyBulkToolbar.confirmationsForSelectedTasks": [
+    "Подтверждения выбранных задач",
+    "Confirmations for selected tasks"
+  ],
+  "cc.controls.historyBulk.theTaskHasChangedOrItsNativeCommandIsUnavailable": [
+    "Задача изменилась или её родная команда недоступна.",
+    "The task has changed or its native command is unavailable."
+  ],
+  "cc.controls.historyBulk.theSelectedTasksHaveChangedOrTheirCommandsAreUnavailableRefreshTheHistory": [
+    "Выбранные задачи изменились или их команды недоступны. Обновите историю.",
+    "The selected tasks have changed or their commands are unavailable. Refresh the history."
+  ],
+  "cc.controls.historyBulk.restoreTheSelectedTasksFromTrashCountEachCommandIsConfirmedSeparatelyProjectFilesAreKept": [
+    "Восстановить из корзины выбранные задачи: {count}? Каждая команда подтверждается отдельно. Файлы проекта сохраняются.",
+    "Restore the selected tasks from trash: {count}? Each command is confirmed separately. Project files are kept."
+  ],
+  "cc.controls.historyBulk.moveTheSelectedTasksToTrashCountEachCommandIsConfirmedSeparatelyProjectFilesAreKept": [
+    "Переместить в корзину выбранные задачи: {count}? Каждая команда подтверждается отдельно. Файлы проекта сохраняются.",
+    "Move the selected tasks to trash: {count}? Each command is confirmed separately. Project files are kept."
+  ],
+  "cc.controls.historyBulk.requestsAcceptedAcceptedOfTotalRejectedUnconfirmed": [
+    "Запросы приняты: {accepted} из {total}.{rejected}{unconfirmed}",
+    "Requests accepted: {accepted} of {total}.{rejected}{unconfirmed}"
+  ],
+  "cc.controls.historyBulk.notAcceptedCount": [
+    " Не приняты: {count}.",
+    " Not accepted: {count}."
+  ],
+  "cc.controls.historyBulk.needClarificationCount": [
+    " Требуют уточнения: {count}.",
+    " Need clarification: {count}."
+  ],
+  "cc.controls.queueOrderActions.inQueuePositionOfTotal": [
+    "В очереди: {position} из {total}",
+    "In queue: {position} of {total}"
+  ],
+  "cc.controls.queueOrderActions.higherInTheProjectQueue": [
+    "Выше в очереди проекта",
+    "Higher in the project queue"
+  ],
+  "cc.controls.queueOrderActions.lowerInTheProjectQueue": [
+    "Ниже в очереди проекта",
+    "Lower in the project queue"
+  ],
+  "cc.controls.reorderQueue.theQueueHasChangedRefreshTheInformationAndChooseThePositionAgain": [
+    "Очередь изменилась. Обновите сведения и выберите положение заново.",
+    "The queue has changed. Refresh the information and choose the position again."
+  ],
+  "cc.controls.reorderQueue.theQueueChangeIsNotConfirmed": [
+    "Изменение очереди не подтверждено.",
+    "The queue change is not confirmed."
+  ],
+  "cc.controls.reorderQueue.theQueueOrderHasChangedPausesAndLaunchConditionsHaveBeenPreserved": [
+    "Порядок очереди изменён. Паузы и условия запуска сохранены.",
+    "The queue order has changed. Pauses and launch conditions have been preserved."
+  ],
+  "cc.controls.reorderQueue.theQueueOrderHasChangedInformationCouldNotBeRefreshedMessage": [
+    "Порядок очереди изменён; обновление сведений недоступно: {message}",
+    "The queue order has changed; information could not be refreshed: {message}"
+  ],
+  "cc.controls.projectStatusCaption.informationIncomplete": [
+    "Сведения неполны",
+    "Information incomplete"
+  ],
+  "cc.controls.overviewCoverageBody.informationIncompleteCountToolsAvailableTasksAreShown": [
+    "Сведения неполны · {count} {tools}. Доступные задачи показаны.",
+    "Information incomplete · {count} {tools}. Available tasks are shown."
+  ],
+  "cc.controls.overviewCoverageBody.tool": [
+    "инструмент",
+    "tool"
+  ],
+  "cc.controls.overviewCoverageBody.tools": [
+    "инструмента",
+    "tools"
+  ],
+  "cc.controls.overviewCoverageBody.toolsRecorded151": [
+    "инструментов",
+    "tools"
+  ],
+  "cc.controls.overviewCoverageBody.sourceUnavailable": [
+    "Источник недоступен",
+    "Source unavailable"
+  ],
+  "cc.controls.overviewCoverageBody.dataRetrievedPartially": [
+    "Данные получены частично",
+    "Data retrieved partially"
+  ],
+  "cc.controls.overviewCoverageBody.activityNotConfirmed": [
+    " · активность не подтверждена",
+    " · activity not confirmed"
+  ],
+  "cc.controls.overviewCoverageBody.incompleteReadingDoesNotMeanThereAreNoTasksThatExecutionFailedOrThatItCompletedSuccessfully": [
+    "Неполнота чтения не означает отсутствие задач, ошибку выполнения или успешное завершение.",
+    "Incomplete reading does not mean there are no tasks, that execution failed, or that it completed successfully."
+  ],
+  "cc.controls.shutdownPanel.readyToContinueCount": [
+    "Готовы к продолжению · {count}",
+    "Ready to continue · {count}"
+  ],
+  "cc.controls.shutdownPanel.needReviewCount": [
+    "Требуют проверки · {count}",
+    "Need review · {count}"
+  ],
+  "cc.controls.shutdownPanel.awaitingAuthorizationCount": [
+    "Ожидают допуска · {count}",
+    "Awaiting authorization · {count}"
+  ],
+  "cc.controls.shutdownPanel.interruptedCount": [
+    "Прерваны · {count}",
+    "Interrupted · {count}"
+  ],
+  "cc.controls.shutdownPanel.awaitingAuthorization": [
+    "Ожидает допуска",
+    "Awaiting authorization"
+  ],
+  "cc.controls.shutdownPanel.ready": [
+    "Готово",
+    "Ready"
+  ],
+  "cc.controls.shutdownPanel.requiresReview": [
+    "Требует проверки",
+    "Requires review"
+  ],
+  "cc.controls.shutdownPanel.interrupted": [
+    "Прервано",
+    "Interrupted"
+  ],
+  "cc.controls.shutdownPanel.ordinaryChat": [
+    "Обычный чат",
+    "Ordinary chat"
+  ],
+  "cc.controls.shutdownPanel.checkStatus": [
+    "Проверить состояние",
+    "Check status"
+  ],
+  "cc.controls.shutdownPanel.openChat": [
+    "Открыть чат",
+    "Open chat"
+  ],
+  "cc.controls.shutdownPanel.workAfterClosing": [
+    "Работа после закрытия",
+    "Work after closing"
+  ],
+  "cc.controls.shutdownPanel.afterClosing": [
+    "После закрытия",
+    "After closing"
+  ],
+  "cc.controls.shutdownPanel.continueAfterClosing": [
+    "Продолжить после закрытия",
+    "Continue after closing"
+  ],
+  "cc.controls.ensureSession.thePreviousViewingAreaHasBeenClosed": [
+    "Предыдущая область просмотра закрыта.",
+    "The previous viewing area has been closed."
+  ],
+  "cc.controls.refresh.theControlResponsePertainsToADifferentAreaOrVersion": [
+    "Ответ управления относится к другой области или версии.",
+    "The control response pertains to a different area or version."
+  ],
+  "cc.controls.readSelectedDetail.theResponseBelongsToADifferentTaskOrRun": [
+    "Ответ относится к другой задаче или запуску.",
+    "The response belongs to a different task or run."
+  ],
+  "cc.controls.readonlyCall.tooManyReadsAreStillInProgressReopenThisSectionOnceTheyHaveFinished": [
+    "Слишком много незавершённых чтений. Повторите открытие раздела после их завершения.",
+    "Too many reads are still in progress. Reopen this section once they have finished."
+  ],
+  "cc.controls.loadTab.theResponseBelongsToADifferentTaskOrRun": [
+    "Ответ относится к другой задаче или запуску.",
+    "The response belongs to a different task or run."
+  ],
+  "cc.controls.loadTab.theResponseBelongsToADifferentPartOfTheNativeRun": [
+    "Ответ относится к другой части native-запуска.",
+    "The response belongs to a different part of the native run."
+  ],
+  "cc.controls.loadTab.theResponseBelongsToADifferentNativeChannel": [
+    "Ответ относится к другому native-каналу.",
+    "The response belongs to a different native channel."
+  ],
+  "cc.controls.loadTab.sectionSectionIsUnavailableMessage": [
+    "Раздел «{section}» недоступен: {message}",
+    "Section “{section}” is unavailable: {message}"
+  ],
+  "cc.controls.history.selectTheToolWhoseHistoryYouWantToLoad": [
+    "Выберите инструмент, историю которого нужно загрузить.",
+    "Select the tool whose history you want to load."
+  ],
+  "cc.controls.history.historyLoadedPartiallyTheOtherSourcesAndTasksAreAvailable": [
+    "История загружена частично. Остальные источники и задачи доступны.",
+    "History loaded partially. The other sources and tasks are available."
+  ],
+  "cc.controls.command.toManageTheTaskLeaveTheSavedOperationView": [
+    "Для управления задачей вернитесь из просмотра сохранённой операции.",
+    "To manage the task, leave the saved operation view."
+  ],
+  "cc.controls.command.thisActionIsUnavailableInTheCurrentNativeState": [
+    "Действие недоступно в текущем native-состоянии.",
+    "This action is unavailable in the current native state."
+  ],
+  "cc.controls.command.theTaskStateHasChangedRefreshTheDetailsBeforeTakingAction": [
+    "Состояние задачи изменилось. Обновите сведения перед действием.",
+    "The task state has changed. Refresh the details before taking action."
+  ],
+  "cc.controls.command.stopOnlyTheSelectedTask": [
+    "Остановить только выбранную задачу?",
+    "Stop only the selected task?"
+  ],
+  "cc.controls.command.moveTheSelectedTaskToTheTrashProjectFilesAndSavedMaterialsWillNotBeDeleted": [
+    "Переместить выбранную задачу в корзину? Файлы проекта и сохранённые материалы не удаляются.",
+    "Move the selected task to the trash? Project files and saved materials will not be deleted."
+  ],
+  "cc.controls.command.toContinueOpenTheProjectUsingTheStandardMethod": [
+    "Для продолжения нужно открыть проект штатным способом.",
+    "To continue, open the project using the standard method."
+  ],
+  "cc.controls.command.actionNotConfirmed": [
+    "Действие не подтверждено.",
+    "Action not confirmed."
+  ],
+  "cc.controls.command.taskArchived": [
+    "Задача помещена в архив.",
+    "Task archived."
+  ],
+  "cc.controls.command.taskIsInTheTrash": [
+    "Задача в корзине.",
+    "Task is in the trash."
+  ],
+  "cc.controls.command.requestToMoveTheTaskToTheTrashAccepted": [
+    "Запрос перемещения в корзину принят.",
+    "Request to move the task to the trash accepted."
+  ],
+  "cc.controls.command.taskRestoredExecutionHasNotStarted": [
+    "Задача восстановлена. Выполнение не запускается.",
+    "Task restored. Execution has not started."
+  ],
+  "cc.controls.command.nativeCommandAcceptedTheActualStateWillBeReadAgain": [
+    "Native-команда принята. Фактическое состояние будет перечитано.",
+    "Native command accepted. The actual state will be read again."
+  ],
+  "cc.controls.watchImmediateStop.stopConfirmedExecutionHasStopped": [
+    "Остановка подтверждена. Выполнение прекращено.",
+    "Stop confirmed. Execution has stopped."
+  ],
+  "cc.controls.watchImmediateStop.stoppingExecution": [
+    "Останавливаю выполнение…",
+    "Stopping execution…"
+  ],
+  "cc.controls.watchImmediateStop.stopSignalsSentConfirmationIsStillPendingFromCountOwnersDetails": [
+    "Сигналы остановки отправлены. Не подтверждено владельцев: {count}.{details}",
+    "Stop signals sent. Confirmation is still pending from {count} owners.{details}"
+  ],
+  "cc.controls.watchImmediateStop.confirmationFromSomeWorkersHasNotYetBeenReceived": [
+    " Подтверждение от части исполнителей пока не получено.",
+    " Confirmation from some workers has not yet been received."
+  ],
+  "cc.controls.watchImmediateStop.stopRequestSavedCouldNotUpdateConfirmationsMessage": [
+    "Запрос остановки сохранён. Не удалось обновить подтверждения: {message}",
+    "Stop request saved. Could not update confirmations: {message}"
+  ],
+  "cc.controls.scopeCommand.stopExecutionInAllApplicationProjects": [
+    "Остановить выполнение во всех проектах программы?",
+    "Stop execution in all application projects?"
+  ],
+  "cc.controls.scopeCommand.stopExecutionInTheSelectedProject": [
+    "Остановить выполнение выбранного проекта?",
+    "Stop execution in the selected project?"
+  ],
+  "cc.controls.scopeCommand.stopNotAccepted": [
+    "Остановка не принята.",
+    "Stop not accepted."
+  ],
+  "cc.controls.scopeCommand.stopRequestedWorkerConfirmationsAreUpdatedSeparately": [
+    "Остановка запрошена. Подтверждения исполнителей обновляются отдельно.",
+    "Stop requested. Worker confirmations are updated separately."
+  ],
+  "cc.controls.scopeCommand.theOriginalStopIsNoLongerAwaitingConfirmationInTheSelectedScopeRefreshTheDetails": [
+    "Исходная остановка больше не ожидает подтверждения в выбранной области. Обновите сведения.",
+    "The original stop is no longer awaiting confirmation in the selected scope. Refresh the details."
+  ],
+  "cc.controls.scopeCommand.commandUnavailableStateOrScopeCompletenessIsUnconfirmed": [
+    "Команда недоступна: состояние или полнота охвата не подтверждены.",
+    "Command unavailable: state or scope completeness is unconfirmed."
+  ],
+  "cc.controls.scopeCommand.checkAndCompleteThePreviouslyAcceptedStop": [
+    "Проверить и довести до конца ранее принятую остановку?",
+    "Check and complete the previously accepted stop?"
+  ],
+  "cc.controls.scopeCommand.commandNotAcceptedTheToolStateMustBeChecked": [
+    "Команда не принята; требуется проверить состояние инструмента.",
+    "Command not accepted; the tool state must be checked."
+  ],
+  "cc.controls.scopeCommand.stopConfirmedManualPausesRemainInEffect": [
+    "Остановка подтверждена. Ручные паузы сохраняются.",
+    "Stop confirmed. Manual pauses remain in effect."
+  ],
+  "cc.controls.scopeCommand.stopRequestSavedCompletionIsNotYetConfirmedRepeatTheConfirmationAfterTheResponsibleComponentsHaveStopped": [
+    "Запрос остановки сохранён; завершение ещё не подтверждено. Повторите подтверждение после остановки владельцев.",
+    "Stop request saved; completion is not yet confirmed. Repeat the confirmation after the responsible components have stopped."
+  ],
+  "cc.controls.scopeCommand.commandAcceptedByTheQueueManualPausesAtOtherLevelsRemainInEffectCompletionOfActiveWorkIsConfirmedSeparate": [
+    "Команда принята очередью. Ручные паузы других уровней сохраняются; завершение действующих работ подтверждается отдельно.",
+    "Command accepted by the queue. Manual pauses at other levels remain in effect; completion of active work is confirmed separately."
+  ],
+  "cc.controls.savedDocumentBody.conditionsAndLimitations": [
+    "Условия и ограничения",
+    "Conditions and limitations"
+  ],
+  "cc.controls.savedDocumentBody.groupIndex": [
+    "Группа {index}",
+    "Group {index}"
+  ],
+  "cc.controls.savedDocumentBody.schemaProfileAndCompleteSourceStructure": [
+    "Схема, профиль и полная исходная структура",
+    "Schema, profile, and complete source structure"
+  ],
+  "cc.controls.viewerHtml.bytesBytes": [
+    "{bytes} байт",
+    "{bytes} bytes"
+  ],
+  "cc.controls.openReference.theDocumentBelongsToADifferentTaskOrRun": [
+    "Документ относится к другой задаче или запуску.",
+    "The document belongs to a different task or run."
+  ],
+  "cc.controls.openReference.theViewBelongsToADifferentLinkFileOrVersion": [
+    "Просмотр относится к другой ссылке, файлу или версии.",
+    "The view belongs to a different link, file, or version."
+  ],
+  "cc.controls.openReference.couldNotReadTheSelectedPartRefreshTheSectionAndReopenTheMaterial": [
+    "Не удалось прочитать выбранную часть. Обновите раздел и откройте материал заново.",
+    "Could not read the selected part. Refresh the section and reopen the material."
+  ],
+  "cc.controls.historyBulkToolbar.actionCount": [
+    "{action} ({count})",
+    "{action} ({count})"
+  ],
+  "cc.controls.format.labeledCount": [
+    "{label}: {count}",
+    "{label}: {count}"
+  ],
+  "cc.controls.libraryNative.title": [
+    "Очистка файлов чата",
+    "Chat file cleanup"
+  ],
+  "cc.controls.libraryNative.defaultPurpose": [
+    "Локальные материалы и комплекты передачи разговора",
+    "Local materials and conversation handoff bundles"
+  ],
+  "cc.controls.libraryNative.deletedCount": [
+    "Удалено файлов: {count}",
+    "Files deleted: {count}"
+  ],
+  "cc.controls.libraryNative.chats": [
+    "Очистка файлов не ведёт разговор с моделью.",
+    "File cleanup does not have a conversation with a model."
+  ],
+  "cc.controls.libraryNative.checks": [
+    "Очистка файлов не выполняет проверку проекта.",
+    "File cleanup does not check the project."
+  ],
+  "cc.controls.libraryNative.events": [
+    "Отдельный журнал событий этой операции не сохраняется.",
+    "No separate event log is saved for this operation."
+  ],
+  "cc.controls.libraryNative.statistics": [
+    "Очистка файлов выполняется без вызова модели. Итог по файлам показан в обзоре.",
+    "File cleanup runs without calling a model. The file outcome is shown in the overview."
+  ],
+  "cc.controls.libraryNative.settings": [
+    "Параметры автоочистки относятся к исходному чату и меняются в его библиотеке.",
+    "Auto-cleanup settings apply to the source chat and are changed in its library."
+  ],
+  "cc.controls.overview.loadedTaskCountHelp": [
+    "Число показанных задач среди загруженных записей; это не полная история проекта. Состояние проекта: {status}.",
+    "The number of tasks shown among the loaded records; this is not the project's full history. Project status: {status}."
+  ]
+}

@@ -1,0 +1,176 @@
+{
+  "schemaVersion": 1,
+  "entries": {
+    "content.new": {
+      "label": [
+        "New content task"
+      ],
+      "text": [
+        "Opens creation of a project content task. Specify the goal and add the required materials. Preparing a result and applying it are separate actions."
+      ],
+      "sourceHash": "1444a0d18cdcb64ce07f09275f0b33dd99906d813c0a8dae239c6e313bc709d1"
+    },
+    "content.task": {
+      "label": [
+        "Content tasks"
+      ],
+      "text": [
+        "Opens the selected content task. Its materials, requirements and messages appear in its own context. Selecting a task does not start preparation again."
+      ],
+      "sourceHash": "d505b13112af32c0dd0bc7e7fc7cee97045da354237a18be082ca31e26a69eeb"
+    },
+    "content.materials": {
+      "label": [
+        "Materials"
+      ],
+      "text": [
+        "Shows materials for the selected task or group. Check the origin and suitability of each material. A material’s presence does not mean it has already been applied to the project."
+      ],
+      "sourceHash": "df75411267413f71a18193a2ac86f3f9ea553bc34aa42d82bbc664aa0ddb3184"
+    },
+    "content.url": {
+      "label": [
+        "Fetch from address"
+      ],
+      "text": [
+        "Adds material from the specified address through the standard mechanism. Check the address and selected task before fetching. A link address and a finished saved material are different states."
+      ],
+      "sourceHash": "7ae494c863f38aa0a2d60a0626a80a63f873cba757174a469ea788dacd21bbc6"
+    },
+    "content.selection": {
+      "label": [
+        "Add selected"
+      ],
+      "text": [
+        "Adds selected materials to the current set. Check the selection and recipient before acting. Materials from another task are not selected automatically."
+      ],
+      "sourceHash": "30c0c7cac69b0dfc60f69cf634dc24860bb11746c975978539d6de79b01a7f3f"
+    },
+    "content.requirement": {
+      "label": [
+        "Requirements"
+      ],
+      "text": [
+        "Refines the requirements for the content result. They apply to the task, group or material selected in the form. Check their scope before saving."
+      ],
+      "sourceHash": "b327967983e27ffec6c2b651fe4d5acc15a356a3339f24c075912cbb52f733a0"
+    },
+    "content.prepare": {
+      "label": [
+        "Prepare"
+      ],
+      "text": [
+        "Starts content preparation using the selected materials and requirements. Read the result before applying it further. Preparation and preparation with application have different consequences."
+      ],
+      "sourceHash": "97a281e713bce44447baf8027ce5934d9010dfe13d2a5cd25921da2b11cb3e2b"
+    },
+    "content.paired": {
+      "label": [
+        "Prepare and apply"
+      ],
+      "text": [
+        "Starts the supported preparation followed by application of the result. Check the task, requirements and change scope before starting. This command differs from preparation without application."
+      ],
+      "sourceHash": "5e3f449fe359da33cfd769ad0fcd389cf13adc183ba259b9908c5228524e0cb7"
+    },
+    "content.evaluate": {
+      "label": [
+        "Evaluate result"
+      ],
+      "text": [
+        "Starts evaluation of the selected result. Specify the evaluation type, scope and criteria in the provided fields. Evaluation is not the same as automatically correcting content."
+      ],
+      "sourceHash": "9522a6c0dfe9169d72661e86e13508497e7ed29b5b0a2a0c712ba05d63d091a2"
+    },
+    "content.analysis": {
+      "label": [
+        "Analysis"
+      ],
+      "text": [
+        "Starts analysis of the selected task’s materials. Check the set of materials and the question being asked. Analysis output is not an already applied project change."
+      ],
+      "sourceHash": "cfbddae30dd5816f4e443b19a6dc7577a9052055bfeaa2957cfc01a1f982df9e"
+    },
+    "content.models": {
+      "label": [
+        "Models"
+      ],
+      "text": [
+        "Opens model settings for content roles. Select a role and its available parameters. Check the selected model’s purpose before saving."
+      ],
+      "sourceHash": "6229c3db942a0b9a6e65aa79a42f8e9e45a28d3253584b5e65c28515b82841e6"
+    },
+    "content.right": {
+      "label": [
+        "Work, information and chats"
+      ],
+      "text": [
+        "Switches the selected content task’s right panel. The information tab shows details, while chats show internal conversations. This tool has its own set of tabs."
+      ],
+      "sourceHash": "32f4bed6afa4cd46b690b32d3234b1044a44ffc6ac0212f4df94d5ff8b0e809c"
+    },
+    "content.channel": {
+      "label": [
+        "Conversation channel"
+      ],
+      "text": [
+        "Selects an internal content conversation channel. The message goes to the channel specified in the current form. Changing channels does not create a new content task."
+      ],
+      "sourceHash": "b7a4ddf66daee13f3401ca5a8e392c652dc1c598e5050e72d6a63cabf2ea4466"
+    },
+    "content.search": {
+      "label": [
+        "Material search"
+      ],
+      "text": [
+        "Searches materials in the current content view. Use the query with type and scope filters. Searching does not fetch new materials from the network."
+      ],
+      "sourceHash": "d64ba75fae8b1657e6a6bc1e745ef65afc51458d4b5776dec153eb69a980040b"
+    },
+    "content.filter": {
+      "label": [
+        "Material type"
+      ],
+      "text": [
+        "Limits displayed materials to the selected type. This helps find an image, text or another supported material. The filter does not remove materials from the task."
+      ],
+      "sourceHash": "2fc657b28f8201a6e258d45914ddf734d9b37b8b8fdfcc837e06236f869f2a43"
+    },
+    "content.evaluation-scope": {
+      "label": [
+        "Evaluation scope"
+      ],
+      "text": [
+        "Determines which part of the content result to evaluate. Check the task, group or material in the current form. Evaluating one part does not count as evaluating the whole result."
+      ],
+      "sourceHash": "366bb02bf58e3d1e42bd7ee7ac85657a226f80a5126dca1dbadc03632328d997"
+    },
+    "content.evaluation-criteria": {
+      "label": [
+        "Evaluation criteria"
+      ],
+      "text": [
+        "Refines the requirements for evaluating the content result. Specify verifiable properties of the selected material. Evaluation criteria and the assignment to apply content serve different purposes."
+      ],
+      "sourceHash": "1b1b349bdaf8a996ce47f8eb6c12e08015a8f7c8db46b9a92a9562aa6ce57001"
+    },
+    "content.remove-material": {
+      "label": [
+        "Remove material from draft"
+      ],
+      "text": [
+        "Removes a material from the current message draft. Check that the selected material is the unwanted one. Do not use this action to delete the original file."
+      ],
+      "sourceHash": "5f9d445f4e7e57df17fb45b2e58cd972094d8d6643567ed8cc32a5aa453f174a"
+    },
+    "content.surface": {
+      "label": [
+        "Materials canvas"
+      ],
+      "text": [
+        "Brings together materials for the selected content task. Groups and filters help you work with the relevant set. Viewing a material does not apply it to the project."
+      ],
+      "sourceHash": "d28f4f8f74f66e83c9820eef09a9275f49c0ebe443c4750b674ffc5c79d3a197"
+    }
+  }
+}

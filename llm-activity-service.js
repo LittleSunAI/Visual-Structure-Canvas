@@ -1,49 +1,69 @@
+const crypto = require("crypto");
+
+// Lightweight runtime statistics for auxiliary model jobs (for example code-map
+// descriptions). These records are not workflow tasks and never ask a model to
+// fill service fields or create files in the product.
 class LlmActivityService {
-  constructor({workspaceService,onChanged=()=>{},clock=()=>Date.now(),progressIntervalMs=400}) {
-    this.workspaceService=workspaceService;
-    this.onChanged=onChanged;
-    this.clock=clock;
-    this.progressIntervalMs=progressIntervalMs;
-    this.active=new Map();
+  constructor({onChanged = () => {}, clock = () => Date.now(), progressIntervalMs = 400, operationService = null} = {}) {
+    this.onChanged = onChanged;
+    this.clock = clock;
+    this.progressIntervalMs = progressIntervalMs;
+    this.operationService = operationService;
+    this.active = new Map();
+    this.finished = new Map();
   }
-  async start(projectRoot,input={}) {
-    const operationType=String(input.operationType||"llm-request");
-    let task=await this.workspaceService.createTask(projectRoot,{
-      title:String(input.title||"Запрос к модели").trim().slice(0,160),
-      description:String(input.description||"Выполнение запроса языковой моделью.").trim(),
-      status:"draft",executionLevel:"idea",verification:"none",accessMode:input.accessMode||"readOnly",
-      modelId:input.modelId||null,reasoningEffort:input.reasoningEffort||null,action:"llm",
-      payload:{...(input.payload||{}),operationType,operationLabel:input.operationLabel||"Запрос к модели",source:input.source||operationType,correlationId:input.correlationId||null}
-    });
-    const startedAt=new Date(this.clock()).toISOString();
-    task=await this.workspaceService.updateTask(projectRoot,task.id,{status:"running",execution:{...(task.execution||{}),attempts:1,phase:"execution",startedAt,finishedAt:null,error:null,usage:null,progress:{total:Number(input.total||0),completed:0,percent:Number(input.total)>0?0:null,current:input.current||null},stages:{execution:{status:"running",startedAt,modelId:input.modelId||null,reasoningEffort:input.reasoningEffort||null,summary:input.current||null}}}});
-    this.active.set(task.id,{projectRoot,operationType,lastProgressAt:0,requestedAction:null});
-    this.onChanged();return task;
+
+  async start(projectRoot, input = {}) {
+    const id = `activity-${crypto.randomUUID()}`;
+    const startedAt = new Date(this.clock()).toISOString();
+    const jobType=input.operationType || "llm-request",jobId=input.payload?.descriptionJobId||id;
+    const operation=this.operationService&&projectRoot?await this.operationService.accepted(projectRoot,{owner:"auxiliary-llm",ownerRef:{jobId,jobType},correlation:{jobId,jobType}}).catch(()=>null):null;
+    const task = {
+      id,
+      projectRoot,
+      title: String(input.title || "Запрос к модели").trim().slice(0, 160),
+      status: "running",
+      action: "llm",
+      modelId: input.modelId || null,
+      reasoningEffort: input.reasoningEffort || null,
+      payload: {...(input.payload || {}), operationType: jobType}, operationId:operation?.operationId||null,...(operation?.attemptId?{attemptId:operation.attemptId}:{}),
+      execution: {startedAt, progress: {total: Number(input.total || 0), completed: 0, current: input.current || null}}
+    };
+    this.active.set(id, {task, lastProgressAt: 0, requestedAction: null});
+    if(operation)await this.operationService.confirmExecutor(projectRoot,operation.operationId,{jobId,jobType},{sourceEventId:`aux-start:${jobId}`,stage:"executing",action:"Локальный вспомогательный исполнитель запущен"}).catch(()=>null);
+    this.onChanged();
+    return task;
   }
-  requestAction(taskId,action) { const state=this.active.get(taskId);if(state)state.requestedAction=action; }
-  requestActionByType(operationType,action) { for(const [taskId,state] of this.active)if(state.operationType===operationType)this.requestAction(taskId,action); }
-  async progress(projectRoot,taskId,input={},options={}) {
-    const state=this.active.get(taskId);if(!state)return null;
-    const currentTime=this.clock();
-    if(!options.force&&currentTime-state.lastProgressAt<this.progressIntervalMs)return null;
-    state.lastProgressAt=currentTime;
-    const task=await this.workspaceService.findTask(projectRoot,taskId);if(!task||task.status!=="running")return null;
-    const total=Math.max(0,Number(input.total||0)),completed=Math.max(0,Number(input.completed||0)),percent=total?Math.min(100,Math.round(completed*100/total)):null,current=input.current?.path||input.current||null;
-    const execution={...(task.execution||{}),phase:"execution",usage:input.usage||task.execution?.usage||null,progress:{total,completed,percent,current},stages:{...(task.execution?.stages||{}),execution:{...(task.execution?.stages?.execution||{}),status:"running",modelId:task.modelId||task.execution?.stages?.execution?.modelId||null,reasoningEffort:task.reasoningEffort||task.execution?.stages?.execution?.reasoningEffort||null,summary:current?`Сейчас: ${current}`:`Выполнено ${completed} из ${total}`}}};
-    const updated=await this.workspaceService.updateTask(projectRoot,taskId,{execution});this.onChanged();return updated;
+
+  requestAction(taskId, action) { const record = this.active.get(taskId); if (record) {record.requestedAction = action;if(action==="stop"&&record.task.operationId)this.operationService?.event(record.task.projectRoot,record.task.operationId,{type:"stop-requested",sourceEventId:`aux-stop:${record.task.operationId}:${Date.now()}`}).catch(()=>null);} }
+  requestActionByType(operationType, action) { for (const [id, record] of this.active) if (record.task.payload.operationType === operationType) this.requestAction(id, action); }
+
+  async progress(_projectRoot, taskId, input = {}, options = {}) {
+    const record = this.active.get(taskId);
+    if (!record) return null;
+    const current = this.clock();
+    if (!options.force && current - record.lastProgressAt < this.progressIntervalMs) return null;
+    record.lastProgressAt = current;
+    record.task = {...record.task, execution: {...record.task.execution, usage: input.usage || record.task.execution.usage || null, progress: {total: Number(input.total || 0), completed: Number(input.completed || 0), current: input.current?.path || input.current || null}}};
+    // Progress is transient UI telemetry. Persisting every pulse turned a busy
+    // auxiliary job into a write/publish loop; accepted/start/terminal remain
+    // the durable semantic boundaries for crash recovery.
+    this.onChanged();
+    return record.task;
   }
-  async finish(projectRoot,taskId,input={}) {
-    const state=this.active.get(taskId);const task=await this.workspaceService.findTask(projectRoot,taskId);
-    if(!task||(!state&&["completed","failed","paused","interrupted","cancelled","superseded"].includes(task.status))){this.active.delete(taskId);return task;}
-    const requested=state?.requestedAction;
-    const requestedStatus=requested==="pause"?"paused":requested==="stop"?"interrupted":String(input.status||"completed");
-    const status=["completed","failed","paused","interrupted"].includes(requestedStatus)?requestedStatus:"failed",finishedAt=new Date(this.clock()).toISOString();
-    const stageStatus=status==="completed"?"completed":status;
-    const total=Math.max(0,Number(input.total??task.execution?.progress?.total??0)),completed=Math.max(0,Number(input.completed??task.execution?.progress?.completed??0));
-    const summary=String(input.summary||(status==="completed"?"Запрос модели завершён.":status==="paused"?"Запрос поставлен на паузу.":status==="interrupted"?"Запрос остановлен.":"Запрос завершился ошибкой."));
-    const execution={...(task.execution||{}),phase:status,finishedAt,error:status==="failed"?String(input.error||"Ошибка запроса модели."):null,usage:input.usage||task.execution?.usage||null,progress:{total,completed,percent:total?Math.min(100,Math.round(completed*100/total)):(status==="completed"?100:null),current:null},result:{summary,operationType:task.payload?.operationType||null,threadId:input.threadId||null},stages:{...(task.execution?.stages||{}),execution:{...(task.execution?.stages?.execution||{}),status:stageStatus,finishedAt,threadId:input.threadId||task.execution?.stages?.execution?.threadId||null,modelId:input.modelId||task.modelId||null,reasoningEffort:input.reasoningEffort||task.reasoningEffort||null,usage:input.usage||task.execution?.usage||null,summary,error:status==="failed"?String(input.error||"Ошибка запроса модели."):null}}};
-    const updated=await this.workspaceService.updateTask(projectRoot,taskId,{status,execution});this.active.delete(taskId);this.onChanged();return updated;
+
+  async finish(_projectRoot, taskId, input = {}) {
+    const record = this.active.get(taskId);
+    if (!record) return this.finished.get(taskId) || null;
+    const requested = record.requestedAction;
+    const status = requested === "pause" ? "paused" : requested === "stop" ? "interrupted" : (input.status || "completed");
+    const task = {...record.task, status, execution: {...record.task.execution, finishedAt: new Date(this.clock()).toISOString(), error: input.error || null, usage: input.usage || record.task.execution.usage || null, result: {summary: input.summary || null}}};
+    if(task.operationId){const result=status==="completed"?"success":status==="interrupted"?"stopped":"error";await this.operationService?.terminal(task.projectRoot,task.operationId,result,{sourceEventId:`aux-terminal:${task.payload?.descriptionJobId||task.id}:${result}`,action:result==="success"?"Вспомогательная операция завершена":result==="stopped"?"Вспомогательная операция остановлена":"Вспомогательная операция завершилась ошибкой",progress:{total:Number(input.total||0),completed:Number(input.completed||0),unit:"items"}}).catch(()=>null);}
+    this.active.delete(taskId);
+    this.finished.set(taskId, task);
+    this.onChanged();
+    return task;
   }
 }
 
-module.exports={LlmActivityService};
+module.exports = {LlmActivityService};

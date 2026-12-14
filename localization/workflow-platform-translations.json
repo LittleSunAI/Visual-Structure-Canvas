@@ -1,0 +1,155 @@
+{
+  "schemaVersion": "InstructionTranslations.v1",
+  "entries": {
+    "project-platform.plan-map.v1": {
+      "sourceHash": "sha256:593f79df1aafb9066338b619356d314f256efe28763b112ef9fb82f040dfc3af",
+      "sourceVersion": "project-platform.v1",
+      "translations": {
+        "en": {
+          "revision": 1,
+          "body": "# Readable PLAN.json\nThe route requires schemaVersion=PlanMap.v1, title and groups with file, title, purpose. Only the PLAN.json map is assigned now. The groups/NN.json files are created by separate subsequent assignments after the map is accepted; their absence is expected now and is not an issue. The map author must not create them in advance, and the map checker must neither require their existence nor check their contents. Additional explanatory fields are allowed."
+        }
+      }
+    },
+    "project-platform.plan-group.v1": {
+      "sourceHash": "sha256:a7d9f26683b16660c1a0c1be10233d026c74426ae1dc1fc1d11c4d6f2744b238",
+      "sourceVersion": "project-platform.v1",
+      "translations": {
+        "en": {
+          "revision": 1,
+          "body": "# Readable PLAN group\nThe route requires schemaVersion=PlanGroup.v1, title, purpose and a steps list with title and implementation. The group address comes from PLAN.json. Additional fields are allowed; a difference between title/purpose and the map is not, by itself, an issue."
+        }
+      }
+    },
+    "project-platform.plan-whole.v1": {
+      "sourceHash": "sha256:b0b48fa220b208e491f21e849ce69b11be9005ae0302f4eba5435b2578a48a40",
+      "sourceVersion": "project-platform.v1",
+      "translations": {
+        "en": {
+          "revision": 1,
+          "body": "# PLAN review\nAssess the meaning and executability of the map and groups. Additional harmless fields and differences in headings are not, by themselves, issues."
+        }
+      }
+    },
+    "project-platform.verification-plan.v1": {
+      "sourceHash": "sha256:b72ca09ee8abcc47ee872b91805ecb9b4c88a78068f30992590e0bb370e2fbaf",
+      "sourceVersion": "project-platform.v1",
+      "translations": {
+        "en": {
+          "revision": 1,
+          "body": "# Readable verification program\nVERIFICATION_PLAN.json must contain enough information for the selected route, for example:\n{\"schemaVersion\":\"VerificationPlan.v1\",\"checks\":[{\"title\":\"...\",\"procedure\":\"...\",\"expectedResult\":\"...\",\"technicalSections\":[{\"document\":\"<exact full path from accepted TECH manifest>\",\"headings\":[\"exact heading\"]}],\"requiresApplication\":false,\"requiresVisualEvidence\":false,\"userAcceptanceRequired\":false}]}\n\nSet userAcceptanceRequired=true only when the result objectively cannot be honestly verified using the available AI, tools and application execution (for example, a physical device, an inaccessible external service or subjective user acceptance). Do not use this flag for ordinary visual or programmatic checks. The user does not fill in technical fields: procedure becomes understandable instructions for what to do, and expectedResult describes what should happen.\nThe route requires schemaVersion and a readable checks list. Additional explanatory fields are allowed.\nCopy the document value and each heading literally from VERIFICATION TECH REFERENCES in the supplied context. Use only the canonical relative document from that block; absolute file paths from the allowed-read list are forbidden. Do not add Markdown # characters to heading. technicalSections must be nonempty.\nrequiresApplication=true only when procedure requires launching the application. requiresVisualEvidence=true is allowed only together with requiresApplication=true."
+        }
+      }
+    },
+    "project-platform.execution-step.v1": {
+      "sourceHash": "sha256:1c63daa6224e816983592e8e655a595c1e30bbd58bab0b7c39f22dd47fc6829e",
+      "sourceVersion": "project-platform.v1",
+      "translations": {
+        "en": {
+          "revision": 1,
+          "body": "Platform rule: Only the step object in ProjectAssignment authorizes mutations for the current WorkItem. Group, CURRENT TASK and TECH sections provide context, but the future steps and results they mention are explicitly forbidden in advance. Every path in group.protect and step.protect is untouchable in the current WorkItem: do not create, modify or delete it, even if it does not yet exist. Check commands must not create service files in the product tree. On retry, fix the supplied issues. Existing files may be modified or deleted when the assigned task requires it; preserve unrelated user work and explicitly protected paths."
+        }
+      }
+    },
+    "project-platform.execution-whole.v1": {
+      "sourceHash": "sha256:bf9b282f1bba6632a7f9c1da22a6403baac5210b765cb4387da87ea9e34b38f1",
+      "sourceVersion": "project-platform.v1",
+      "translations": {
+        "en": {
+          "revision": 1,
+          "body": "Platform rule: Execute the accepted whole-plan using the attached immutable SPECIFICATION as one assignment. PLAN and TECH provide context but do not extend the boundaries of this specification. Respect every protect path in the current assignment and plan. Check commands must not create service files in the product tree. On retry, fix the supplied issues. Existing files may be modified or deleted when the assigned task requires it; preserve unrelated user work and explicitly protected paths."
+        }
+      }
+    },
+    "project-platform.execution-task.v1": {
+      "sourceHash": "sha256:5a8d3a7a30e3a004e1c93debd9e9734cf9283c640df32fe681e3e8c21435676b",
+      "sourceVersion": "project-platform.v1",
+      "translations": {
+        "en": {
+          "revision": 1,
+          "body": "Platform rule: Execute only the current assignment without adding work from other tasks. Respect all protect paths in the current assignment. Check commands must not create service files in the product tree. On retry, fix the supplied issues. Existing files may be modified or deleted when the assigned task requires it; preserve unrelated user work and explicitly protected paths."
+        }
+      }
+    },
+    "project-platform.result-base.v1": {
+      "sourceHash": "sha256:7b68b1ad40a54ee98a115474ea5d111c7b3c292aa227afcca16077fcdb860dca",
+      "sourceVersion": "project-platform.v1",
+      "translations": {
+        "en": {
+          "revision": 1,
+          "body": "Carry out only the assigned substantive task. Do not create service ID, revisions, hashes or statuses. Return only a short result through the supplied Structured Output schema."
+        }
+      }
+    },
+    "project-platform.result-check.v1": {
+      "sourceHash": "sha256:8e4dfdc7dc03180da2211e052d8b93c979210f79daa86d0c0360ef0e6390fc48",
+      "sourceVersion": "project-platform.v1",
+      "translations": {
+        "en": {
+          "revision": 1,
+          "body": "If verdict=pass, issues must be an empty array []; put observations that do not require a fix in evidence. If at least one issue requires a fix, return verdict=revise and issues with a specific problem. Do not return pass together with issues."
+        }
+      }
+    },
+    "project-platform.result-screenshot.v1": {
+      "sourceHash": "sha256:8af49c9344df22787421cae030e1f056217aff9cde823fa9b3ee8664346ded0e",
+      "sourceVersion": "project-platform.v1",
+      "translations": {
+        "en": {
+          "revision": 1,
+          "body": "This verification turn requires a genuine HTML screenshot: call capture_project_screenshot with relative htmlPath and outputPath and wait for successful completion before pass. Do not report pass without a confirmed PNG."
+        }
+      }
+    },
+    "project-platform.read-only.v1": {
+      "sourceHash": "sha256:509a82dc846b7709e7813f94bb1aa94d24b8c1c585e95e12360ce1651d7a904e",
+      "sourceVersion": "project-platform.v1",
+      "translations": {
+        "en": {
+          "revision": 1,
+          "body": "Platform read-only rule: do not create command-output, temporary-data or evidence files in the product tree. Do not return the final verdict before all necessary checks finish. The actual output of the latest successful command takes precedence over earlier assumptions; response evidence must not contradict that output."
+        }
+      }
+    },
+    "project-platform.html-inspection.v1": {
+      "sourceHash": "sha256:e1cbc2f92f6b753bd0b354763c0e296f2e2fd01eb468c40b14ffc66c2920acb7",
+      "sourceVersion": "project-platform.v1",
+      "translations": {
+        "en": {
+          "revision": 1,
+          "body": "To check actual local HTML behavior, capture_project_screenshot supports inspectionScript: a DOM script in the standard single-use Electron instance without an external browser. Use relative paths inside the product; check real actions and return concise observations. This is a checking capability, not a requirement to change the product or implementation settings."
+        }
+      }
+    },
+    "project-platform.html-inspection-owned.v1": {
+      "sourceHash": "sha256:fefcf9153e9b14a0594ad4a190e377a016553a8ecc644f67f4973b91f4257d99",
+      "sourceVersion": "project-platform.v1",
+      "translations": {
+        "en": {
+          "revision": 1,
+          "body": "To check actual local HTML behavior, capture_project_screenshot supports inspectionScript: a DOM script in the standard single-use Electron instance without an external browser. htmlPath is a relative path inside the product; check real actions and return concise observations."
+        }
+      }
+    },
+    "project-platform.html-capability.v1": {
+      "sourceHash": "sha256:b81fd78db8356eb8f2f70314e411a0a7595515a1ca94577945b0a82d257faa90",
+      "sourceVersion": "project-platform.v1",
+      "translations": {
+        "en": {
+          "revision": 1,
+          "body": "This is a checking capability, not a requirement to change the product or implementation settings."
+        }
+      }
+    },
+    "project-platform.html-output.v1": {
+      "sourceHash": "sha256:a814c8bbb5888e559facdef47bce28e9766a479c635a8e9134ff9027f64147a2",
+      "sourceVersion": "project-platform.v1",
+      "translations": {
+        "en": {
+          "revision": 1,
+          "body": "outputPath is a relative path in the separate evidence directory {evidenceRoot}. The Tool saves its result there itself; the read-only check does not write files into the product."
+        }
+      }
+    }
+  }
+}

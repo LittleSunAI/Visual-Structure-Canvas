@@ -1,0 +1,538 @@
+{
+  "cc.chat.fullTaskUsageIsNotConfirmedOnlyTheKnownPortionBasedOnSavedUniqueTurnsIsShownBelow": [
+    "Полный расход задачи не подтверждён. Ниже показана только известная часть по сохранённым уникальным ходам.",
+    "Full task usage is not confirmed. Only the known portion based on saved unique turns is shown below."
+  ],
+  "cc.chat.availableMeasurements": [
+    "Доступные замеры",
+    "Available measurements"
+  ],
+  "cc.chat.turnsWithMeasurements": [
+    "Ходов с замерами",
+    "Turns with measurements"
+  ],
+  "cc.chat.expectedTurns": [
+    "Ожидалось ходов",
+    "Expected turns"
+  ],
+  "cc.chat.missingMeasurements": [
+    "Пропущенные замеры",
+    "Missing measurements"
+  ],
+  "cc.chat.executionTime": [
+    "Время выполнения",
+    "Execution time"
+  ],
+  "cc.chat.cost": [
+    "Стоимость",
+    "Cost"
+  ],
+  "cc.chat.notConfirmedInTheAvailableSource": [
+    "В доступном источнике не подтверждена.",
+    "Not confirmed in the available source."
+  ],
+  "cc.chat.savedUniqueTurnsCount": [
+    "Сохранённые уникальные ходы: {count}",
+    "Saved unique turns: {count}"
+  ],
+  "cc.chat.turnNumber": [
+    "Ход {number}",
+    "Turn {number}"
+  ],
+  "cc.chat.project": [
+    "Проект",
+    "Project"
+  ],
+  "cc.chat.chat": [
+    "Чат",
+    "Chat"
+  ],
+  "cc.chat.turn": [
+    "Ход",
+    "Turn"
+  ],
+  "cc.chat.measurementTime": [
+    "Время замера",
+    "Measurement time"
+  ],
+  "cc.chat.model": [
+    "Модель",
+    "Model"
+  ],
+  "cc.chat.effort": [
+    "Усилие",
+    "Effort"
+  ],
+  "cc.chat.exactMeasurementSource": [
+    "Точный источник замера",
+    "Exact measurement source"
+  ],
+  "cc.chat.cachedTokensAreIncludedInInputTokensReasoningTokensAreIncludedInOutputTokensSavedParentAndChildDataA": [
+    "Кеш входит во входные токены, рассуждения — в выходные. Сохранённые родительские и дочерние данные повторно не складываются в интерфейсе.",
+    "Cached tokens are included in input tokens; reasoning tokens are included in output tokens. Saved parent and child data are not added together again in the interface."
+  ],
+  "cc.chat.measurementCompletenessAndRawCounters": [
+    "Полнота замеров и исходные счётчики",
+    "Measurement completeness and raw counters"
+  ],
+  "cc.chat.channels": [
+    "Каналы",
+    "Channels"
+  ],
+  "cc.chat.taskConversation": [
+    "Диалог задачи",
+    "Task conversation"
+  ],
+  "cc.chat.channelRecords": [
+    "Записи канала",
+    "Channel records"
+  ],
+  "cc.chat.records": [
+    "Записи",
+    "Records"
+  ],
+  "cc.chat.messages": [
+    "Сообщения",
+    "Messages"
+  ],
+  "cc.chat.toolActions": [
+    "Действия инструмента",
+    "Tool actions"
+  ],
+  "cc.chat.theSavedHistoryForThisChannelIsUnavailableThisIsNotAConfirmedEmptyHistory": [
+    "Сохранённая история этого канала недоступна. Это не пустая подтверждённая история.",
+    "The saved history for this channel is unavailable. This is not a confirmed empty history."
+  ],
+  "cc.chat.actualChannelsForTheSelectedRunCountInTheSavedList": [
+    "Реальные каналы выбранного запуска · {count} в сохранённом списке",
+    "Actual channels for the selected run · {count} in the saved list"
+  ],
+  "cc.chat.currentBinding": [
+    "Текущая привязка",
+    "Current binding"
+  ],
+  "cc.chat.savedBinding": [
+    "Сохранённая привязка",
+    "Saved binding"
+  ],
+  "cc.chat.chatRecorded": [
+    "Чат сохранён",
+    "Chat recorded"
+  ],
+  "cc.chat.chatNotRecorded": [
+    "Чат не записан",
+    "Chat not recorded"
+  ],
+  "cc.chat.bindingAndIssuedParts": [
+    "Привязка и выданные части",
+    "Binding and issued parts"
+  ],
+  "cc.chat.thisSourcePageHasNoSavedChannels": [
+    "В этой странице источника нет сохранённых каналов.",
+    "This source page has no saved channels."
+  ],
+  "cc.chat.sourceAndHistoryCompleteness": [
+    "Источник и полнота истории",
+    "Source and history completeness"
+  ],
+  "cc.chat.searchTheLoadedPage": [
+    "Поиск в загруженной странице",
+    "Search the loaded page"
+  ],
+  "cc.chat.searchThisPage": [
+    "Поиск в этой странице",
+    "Search this page"
+  ],
+  "cc.chat.find": [
+    "Найти",
+    "Find"
+  ],
+  "cc.chat.command": [
+    "Команда",
+    "Command"
+  ],
+  "cc.chat.fileChanges": [
+    "Изменение файлов",
+    "File changes"
+  ],
+  "cc.chat.action": [
+    "Действие",
+    "Action"
+  ],
+  "cc.chat.request": [
+    "Запрос",
+    "Request"
+  ],
+  "cc.chat.submittedRequest": [
+    "Отправленный запрос",
+    "Submitted request"
+  ],
+  "cc.chat.message": [
+    "Сообщение",
+    "Message"
+  ],
+  "cc.chat.noTextSummaryWasRecordedTheStructuredResultIsAvailableInTheTurnReceipt": [
+    "Текстовое резюме не записано. Структурированный результат доступен в квитанции хода.",
+    "No text summary was recorded. The structured result is available in the turn receipt."
+  ],
+  "cc.chat.noSummaryWasRecordedTheFullSavedResponseIsAvailableInTheTurnDetails": [
+    "Резюме не записано. Полный сохранённый ответ доступен в подробностях хода.",
+    "No summary was recorded. The full saved response is available in the turn details."
+  ],
+  "cc.chat.theResponseTextIsNotSavedInThisNativeSource": [
+    "Текст ответа не сохранён в этом native-источнике.",
+    "The response text is not saved in this native source."
+  ],
+  "cc.chat.output": [
+    "Вывод",
+    "Output"
+  ],
+  "cc.chat.changes": [
+    "Изменения",
+    "Changes"
+  ],
+  "cc.chat.pathNotRecorded": [
+    "Путь не записан",
+    "Path not recorded"
+  ],
+  "cc.chat.showSavedText": [
+    "Показать сохранённый текст",
+    "Show saved text"
+  ],
+  "cc.chat.partialTextSaved": [
+    "Сохранён частичный текст",
+    "Partial text saved"
+  ],
+  "cc.chat.theRecordTextIsUnavailableInTheSavedSourceADeliveryReceiptDoesNotReplaceTheModelResponse": [
+    "Текст записи недоступен в сохранённом источнике. Квитанция доставки не заменяет ответ модели.",
+    "The record text is unavailable in the saved source. A delivery receipt does not replace the model response."
+  ],
+  "cc.chat.fullRequestCountCharacters": [
+    "Запрос целиком · {count} символов",
+    "Full request · {count} characters"
+  ],
+  "cc.chat.assistant": [
+    "Ассистент",
+    "Assistant"
+  ],
+  "cc.chat.diagnostician": [
+    "Диагност",
+    "Diagnostician"
+  ],
+  "cc.chat.reviewer": [
+    "Проверяющий",
+    "Reviewer"
+  ],
+  "cc.chat.reviewerPassNumber": [
+    "Проверяющий · проход {number}",
+    "Reviewer · pass {number}"
+  ],
+  "cc.chat.runNotLinked": [
+    "Запуск не привязан",
+    "Run not linked"
+  ],
+  "cc.chat.currentNativeSource": [
+    "Текущий native источник",
+    "Current native source"
+  ],
+  "cc.chat.outcomeUnconfirmed": [
+    "Исход не подтверждён",
+    "Outcome unconfirmed"
+  ],
+  "cc.chat.profileOfTheSavedStageTheFullIssuedRequestIsNotSavedByThisSource": [
+    "Профиль сохранённой стадии. Полный выданный запрос этим источником не сохранён.",
+    "Profile of the saved stage. The full issued request is not saved by this source."
+  ],
+  "cc.chat.assignmentAndTurnReceipt": [
+    "Назначение и квитанция хода",
+    "Assignment and turn receipt"
+  ],
+  "cc.chat.fullSavedResponse": [
+    "Полный сохранённый ответ",
+    "Full saved response"
+  ],
+  "cc.chat.theFullResponseTextIsNotSavedByThisSource": [
+    "Полный текст ответа этим источником не сохранён.",
+    "The full response text is not saved by this source."
+  ],
+  "cc.chat.messagesFromTheSavedTurn": [
+    "Сообщения сохранённого хода",
+    "Messages from the saved turn"
+  ],
+  "cc.chat.pinnedProfile": [
+    "Закреплённый профиль",
+    "Pinned profile"
+  ],
+  "cc.chat.notRecordedInThisReceipt": [
+    "Не записан в этой квитанции",
+    "Not recorded in this receipt"
+  ],
+  "cc.chat.instruction": [
+    "Инструкция",
+    "Instruction"
+  ],
+  "cc.chat.instructionVersion": [
+    "Версия инструкции",
+    "Instruction version"
+  ],
+  "cc.chat.accessMode": [
+    "Режим доступа",
+    "Access mode"
+  ],
+  "cc.chat.readOnly": [
+    "Только чтение",
+    "Read-only"
+  ],
+  "cc.chat.fullRequest": [
+    "Полный запрос",
+    "Full request"
+  ],
+  "cc.chat.notSavedByThisSource": [
+    "Не сохранён этим источником",
+    "Not saved by this source"
+  ],
+  "cc.chat.exactIdsAndOriginalReceipt": [
+    "Точные ID и исходная квитанция",
+    "Exact IDs and original receipt"
+  ],
+  "cc.chat.linkAndOriginalRecord": [
+    "Привязка и исходная запись",
+    "Link and original record"
+  ],
+  "cc.chat.savedResponsesNoFullConversation": [
+    "Сохранённые ответы · Без полного диалога",
+    "Saved responses · No full conversation"
+  ],
+  "cc.chat.logFragmentsFullConversationNotSaved": [
+    "Фрагменты журнала · Полный диалог здесь не сохранён",
+    "Log fragments · Full conversation not saved"
+  ],
+  "cc.chat.turnsOfTheSelectedWorkItem": [
+    "Ходы выбранной части",
+    "Turns of the selected work item"
+  ],
+  "cc.chat.taskConversationSharedHistoryAcrossRuns": [
+    "Диалог задачи · общая история между запусками",
+    "Task conversation · Shared history across runs"
+  ],
+  "cc.chat.mainChat": [
+    "Основной чат",
+    "Main chat"
+  ],
+  "cc.chat.projectRoleConversationsSeparateFromTestRuns": [
+    "Ролевые беседы проекта · отдельно от запусков тестов",
+    "Project role conversations · Separate from test runs"
+  ],
+  "cc.chat.projectRoleChatsLinkToSelectedRunUnconfirmed": [
+    "Чаты ролей проекта · связь с выбранным запуском не подтверждена",
+    "Project role chats · Link to selected run unconfirmed"
+  ],
+  "cc.chat.sharedProjectToolHistoryRunAssociationBasedOnTheRecordOnly": [
+    "Общая история инструмента проекта · принадлежность запуску только по записи",
+    "Shared project tool history · Run association based on the record only"
+  ],
+  "cc.chat.scopeViewOnly": [
+    "{scope} · Только просмотр",
+    "{scope} · View only"
+  ],
+  "cc.chat.noMatchesOnTheLoadedPage": [
+    "В загруженной странице совпадений нет.",
+    "No matches on the loaded page."
+  ],
+  "cc.chat.thisSourcePageHasNoSavedRecords": [
+    "В этой странице источника нет сохранённых записей.",
+    "This source page has no saved records."
+  ],
+  "cc.chat.currentUserVisibleRecordsCount": [
+    "Текущие публичные записи · {count}",
+    "Current user-visible records · {count}"
+  ],
+  "cc.chat.sourceAndHistoryBoundaries": [
+    "Источник и границы истории",
+    "Source and history boundaries"
+  ],
+  "cc.chat.deliveryNotConfirmedAfterRecovery": [
+    "Доставка не подтверждена после восстановления",
+    "Delivery not confirmed after recovery"
+  ],
+  "cc.chat.messageIsBeingEdited": [
+    "Сообщение редактируется",
+    "Message is being edited"
+  ],
+  "cc.chat.sendingAwaitsConfirmation": [
+    "Отправка ожидает подтверждения",
+    "Sending awaits confirmation"
+  ],
+  "cc.chat.awaitingSendConfirmation": [
+    "Ожидает подтверждения отправки",
+    "Awaiting send confirmation"
+  ],
+  "cc.chat.waitingToSend": [
+    "Ожидает отправки",
+    "Waiting to send"
+  ],
+  "cc.chat.sendingIsOnHold": [
+    "Отправка удерживается",
+    "Sending is on hold"
+  ],
+  "cc.chat.failedToSend": [
+    "Не удалось отправить",
+    "Failed to send"
+  ],
+  "cc.chat.savingBeforeSending": [
+    "Сохраняется перед отправкой",
+    "Saving before sending"
+  ],
+  "cc.chat.deliveryNotConfirmed": [
+    "Доставка не подтверждена",
+    "Delivery not confirmed"
+  ],
+  "cc.chat.queuePaused": [
+    "Очередь на паузе",
+    "Queue paused"
+  ],
+  "cc.chat.attachmentsCount": [
+    "Вложений: {count}",
+    "Attachments: {count}"
+  ],
+  "cc.chat.canvasContextAvailable": [
+    "Есть контекст Canvas",
+    "Canvas context available"
+  ],
+  "cc.chat.messageHasNoText": [
+    "Сообщение без текста.",
+    "Message has no text."
+  ],
+  "cc.chat.messageTextIsUnavailableInThisFragment": [
+    "Текст сообщения недоступен в этом фрагменте.",
+    "Message text is unavailable in this fragment."
+  ],
+  "cc.chat.messageTextWasNotReceivedFromTheAvailableSource": [
+    "Текст сообщения не получен в доступном источнике.",
+    "Message text was not received from the available source."
+  ],
+  "cc.chat.messageTextIsShownPartiallyThisFragmentDoesNotConfirmItsFullLength": [
+    "Текст показан частично. Полный размер этим фрагментом не подтверждён.",
+    "Message text is shown partially. This fragment does not confirm its full length."
+  ],
+  "cc.chat.openText": [
+    "Открыть текст",
+    "Open text"
+  ],
+  "cc.chat.exactQueueRecord": [
+    "Точная запись очереди",
+    "Exact queue record"
+  ],
+  "cc.chat.stageQueue": [
+    "Очередь этапа",
+    "Stage queue"
+  ],
+  "cc.chat.stage": [
+    "Этап",
+    "Stage"
+  ],
+  "cc.chat.queueNumber": [
+    "Очередь {number}",
+    "Queue {number}"
+  ],
+  "cc.chat.pauseQueue": [
+    "Пауза очереди",
+    "Pause queue"
+  ],
+  "cc.chat.resumeQueue": [
+    "Продолжить очередь",
+    "Resume queue"
+  ],
+  "cc.chat.manageDeliveryForThisQueueTheActiveTurnAndManualPausesAtOtherLevelsArePreserved": [
+    "Управление доставкой этой очереди. Активный ход и ручные паузы других уровней сохраняются.",
+    "Manage delivery for this queue. The active turn and manual pauses at other levels are preserved."
+  ],
+  "cc.chat.queueControlNotConfirmed": [
+    "Управление очередью не подтверждено",
+    "Queue control not confirmed"
+  ],
+  "cc.chat.remove": [
+    "Убрать",
+    "Remove"
+  ],
+  "cc.chat.removeOnlyThisPendingMessageTheActiveTurnWillNotStop": [
+    "Убрать только это ожидающее сообщение. Активный ход не останавливается.",
+    "Remove only this pending message. The active turn will not stop."
+  ],
+  "cc.chat.queueControlNotConfirmedRefreshTheInformation": [
+    "Управление очередью не подтверждено. Обновите сведения.",
+    "Queue control not confirmed. Refresh the information."
+  ],
+  "cc.chat.messageNotFoundOnTheSelectedQueuePage": [
+    "Сообщение не найдено в выбранной странице очереди.",
+    "Message not found on the selected queue page."
+  ],
+  "cc.chat.theQueueHasChangedRefreshTheInformationBeforeTakingAction": [
+    "Очередь изменилась. Обновите сведения перед действием.",
+    "The queue has changed. Refresh the information before taking action."
+  ],
+  "cc.chat.actionUnavailableDeliveryStatusIsUnconfirmedOrHasChanged": [
+    "Действие недоступно: состояние доставки не подтверждено или изменилось.",
+    "Action unavailable: delivery status is unconfirmed or has changed."
+  ],
+  "cc.chat.removeOnlyTheSelectedPendingMessageTheActiveTurnWillContinue": [
+    "Убрать только выбранное ожидающее сообщение? Активный ход продолжится.",
+    "Remove only the selected pending message? The active turn will continue."
+  ],
+  "cc.chat.toContinueOpenTheProjectUsingTheStandardMethod": [
+    "Для продолжения нужно открыть проект штатным способом.",
+    "To continue, open the project using the standard method."
+  ],
+  "cc.chat.queueCommandNotAcceptedRefreshTheInformation": [
+    "Команда очереди не принята. Обновите сведения.",
+    "Queue command not accepted. Refresh the information."
+  ],
+  "cc.chat.queueCommandAcceptedManualPausesAndSendConfirmationsArePreserved": [
+    "Команда очереди принята. Ручные паузы и подтверждения отправки сохраняются.",
+    "Queue command accepted. Manual pauses and send confirmations are preserved."
+  ],
+  "cc.chat.queueCommandAcceptedTheCurrentDeliveryDisplayIsNotYetConfirmedManualPausesAndSendConfirmationsArePre": [
+    "Команда очереди принята. Текущее отображение доставки ещё не подтверждено. Ручные паузы и подтверждения отправки сохраняются.",
+    "Queue command accepted. The current delivery display is not yet confirmed. Manual pauses and send confirmations are preserved."
+  ],
+  "cc.chat.nextPart": [
+    "Следующая часть",
+    "Next part"
+  ],
+  "cc.chat.fromTheBeginning": [
+    "С начала",
+    "From the beginning"
+  ],
+  "cc.chat.messageInQueue": [
+    "Сообщение в очереди",
+    "Message in queue"
+  ],
+  "cc.chat.fullMessageText": [
+    "Полный текст сообщения.",
+    "Full message text."
+  ],
+  "cc.chat.partOfTheMessageMoreIsAvailable": [
+    "Часть сообщения · есть продолжение.",
+    "Part of the message · more is available."
+  ],
+  "cc.chat.lastPartOfTheMessage": [
+    "Последняя часть сообщения.",
+    "Last part of the message."
+  ],
+  "cc.chat.exactSourceAndPartBoundaries": [
+    "Точный источник и границы части",
+    "Exact source and part boundaries"
+  ],
+  "cc.chat.receiptDataRefreshUnavailable": [
+    "{receipt} Обновление данных недоступно.",
+    "{receipt} Data refresh unavailable."
+  ],
+  "cc.chat.showReceivedExcerpt": [
+    "Показать полученный фрагмент",
+    "Show the received excerpt"
+  ],
+  "cc.chat.fullMessageCountCharacters": [
+    "Сообщение целиком · {count} символов",
+    "Full message · {count} characters"
+  ]
+}

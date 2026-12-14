@@ -1,0 +1,1350 @@
+{
+  "cc.testing.states.discussion": [
+    "Обсуждение",
+    "Discussion"
+  ],
+  "cc.testing.states.runningProbes": [
+    "Выполнение проб",
+    "Running probes"
+  ],
+  "cc.testing.states.probeResultsReady": [
+    "Результаты проб готовы",
+    "Probe results ready"
+  ],
+  "cc.testing.states.analysis": [
+    "Анализ",
+    "Analysis"
+  ],
+  "cc.testing.states.analysisSaved": [
+    "Анализ сохранён",
+    "Analysis saved"
+  ],
+  "cc.testing.states.preparingChanges": [
+    "Подготовка изменений",
+    "Preparing changes"
+  ],
+  "cc.testing.states.changesReady": [
+    "Изменения готовы",
+    "Changes ready"
+  ],
+  "cc.testing.states.incompleteResult": [
+    "Неполный результат",
+    "Incomplete result"
+  ],
+  "cc.testing.states.blocked": [
+    "Заблокировано",
+    "Blocked"
+  ],
+  "cc.testing.states.observations": [
+    "Наблюдения",
+    "Observations"
+  ],
+  "cc.testing.states.datasetFile": [
+    "Файл набора данных",
+    "Dataset file"
+  ],
+  "cc.testing.states.observed": [
+    "Наблюдено",
+    "Observed"
+  ],
+  "cc.testing.states.observationError": [
+    "Ошибка наблюдения",
+    "Observation error"
+  ],
+  "cc.testing.states.skipped": [
+    "Пропущено",
+    "Skipped"
+  ],
+  "cc.testing.states.unknown": [
+    "Неизвестно",
+    "Unknown"
+  ],
+  "cc.testing.states.ready": [
+    "Готова",
+    "Ready"
+  ],
+  "cc.testing.states.notPrepared": [
+    "Не подготовлена",
+    "Not prepared"
+  ],
+  "cc.testing.states.completed": [
+    "Завершено",
+    "Completed"
+  ],
+  "cc.testing.states.error": [
+    "Ошибка",
+    "Error"
+  ],
+  "cc.testing.states.stopped": [
+    "Остановлено",
+    "Stopped"
+  ],
+  "cc.testing.states.paused": [
+    "На паузе",
+    "Paused"
+  ],
+  "cc.testing.states.preparing": [
+    "Подготовка",
+    "Preparing"
+  ],
+  "cc.testing.states.inProgress": [
+    "Выполняется",
+    "In progress"
+  ],
+  "cc.testing.states.fast": [
+    "Быстрый",
+    "Fast"
+  ],
+  "cc.testing.states.balanced": [
+    "Сбалансированный",
+    "Balanced"
+  ],
+  "cc.testing.states.detailed": [
+    "Подробный",
+    "Detailed"
+  ],
+  "cc.testing.states.custom": [
+    "Свой",
+    "Custom"
+  ],
+  "cc.testing.states.onRequest": [
+    "По запросу",
+    "On request"
+  ],
+  "cc.testing.states.afterTheSeries": [
+    "После серии",
+    "After the series"
+  ],
+  "cc.testing.records.assistant": [
+    "Ассистент",
+    "Assistant"
+  ],
+  "cc.testing.records.dataCollector": [
+    "Сборщик данных",
+    "Data collector"
+  ],
+  "cc.testing.records.analyst": [
+    "Аналитик",
+    "Analyst"
+  ],
+  "cc.testing.records.executor": [
+    "Исполнитель",
+    "Executor"
+  ],
+  "cc.testing.records.roleNotRecorded": [
+    "Роль не записана",
+    "Role not recorded"
+  ],
+  "cc.testing.records.change": [
+    "Изменение",
+    "Change"
+  ],
+  "cc.testing.records.analysis": [
+    "Анализ",
+    "Analysis"
+  ],
+  "cc.testing.records.runProbes": [
+    "Запуск проб",
+    "Run probes"
+  ],
+  "cc.testing.records.recordedOperation": [
+    "Сохранённая операция",
+    "Recorded operation"
+  ],
+  "cc.testing.records.theResponseForThisOperationHasNotBeenSavedYet": [
+    "Ответ этой операции ещё не сохранён.",
+    "The response for this operation has not been saved yet."
+  ],
+  "cc.testing.records.started": [
+    "Начата",
+    "Started"
+  ],
+  "cc.testing.records.completed": [
+    "Завершена",
+    "Completed"
+  ],
+  "cc.testing.records.probes": [
+    "Проб",
+    "Probes"
+  ],
+  "cc.testing.records.observations": [
+    "Наблюдений",
+    "Observations"
+  ],
+  "cc.testing.records.facts": [
+    "Фактов",
+    "Facts"
+  ],
+  "cc.testing.records.probesAnalyzed": [
+    "Проанализировано проб",
+    "Probes analyzed"
+  ],
+  "cc.testing.records.probesRecommended": [
+    "Рекомендовано проб",
+    "Probes recommended"
+  ],
+  "cc.testing.records.changesProposed": [
+    "Предложено изменений",
+    "Changes proposed"
+  ],
+  "cc.testing.records.probeOutcomes": [
+    "Исход проб",
+    "Probe outcomes"
+  ],
+  "cc.testing.records.probeMethod": [
+    "Метод пробы",
+    "Probe method"
+  ],
+  "cc.testing.records.measurementBasis": [
+    "Основание измерений",
+    "Measurement basis"
+  ],
+  "cc.testing.records.reasonForIncompleteness": [
+    "Причина неполноты",
+    "Reason for incompleteness"
+  ],
+  "cc.testing.records.lines": [
+    "Строк",
+    "Lines"
+  ],
+  "cc.testing.records.modelInTheNativeRecord": [
+    "Модель native-записи",
+    "Model in the native record"
+  ],
+  "cc.testing.records.actualModel": [
+    "Фактическая модель",
+    "Actual model"
+  ],
+  "cc.testing.records.detailsAndConfirmations": [
+    "Подробности и подтверждения",
+    "Details and confirmations"
+  ],
+  "cc.testing.records.resultComparison": [
+    "Сравнение результатов",
+    "Result comparison"
+  ],
+  "cc.testing.records.savedEvidence": [
+    "Сохранённые свидетельства",
+    "Saved evidence"
+  ],
+  "cc.testing.records.observationSetIndex": [
+    "Набор наблюдений {index}",
+    "Observation set {index}"
+  ],
+  "cc.testing.records.theRoleInstructionsAreShownFromTheSavedConditionsThisSourceDoesNotConfirmTheFullRequestThatWasIssued": [
+    "Инструкция роли показана из сохранённых условий. Полный выданный запрос этим источником не подтверждён.",
+    "The role instructions are shown from the saved conditions. This source does not confirm the full request that was issued."
+  ],
+  "cc.testing.records.exactRunMeasurementsAssignmentsAndReceipt": [
+    "Точный запуск, измерения, назначения и квитанция",
+    "Exact run, measurements, assignments, and receipt"
+  ],
+  "cc.testing.records.recommendedProbeIndex": [
+    "Рекомендованная проба {index}",
+    "Recommended probe {index}"
+  ],
+  "cc.testing.records.proposedChanges": [
+    "Предложения изменений",
+    "Proposed changes"
+  ],
+  "cc.testing.records.noDescriptionRecorded": [
+    "Описание не записано",
+    "No description recorded"
+  ],
+  "cc.testing.records.openSavedRoleResponse": [
+    "Открыть сохранённый ответ роли",
+    "Open saved role response"
+  ],
+  "cc.testing.records.directedTo": [
+    "Кому направлено",
+    "Directed to"
+  ],
+  "cc.testing.records.savedRoleInstructions": [
+    "Сохранённая инструкция роли",
+    "Saved role instructions"
+  ],
+  "cc.testing.records.openAssignmentForRoleRole": [
+    "Открыть поручение для роли «{role}»",
+    "Open assignment for role “{role}”"
+  ],
+  "cc.testing.records.thisTurnsInstructionsAreNotSavedInTheAvailableSnapshot": [
+    "Инструкция этого хода не сохранена в доступном снимке.",
+    "This turn’s instructions are not saved in the available snapshot."
+  ],
+  "cc.testing.records.received": [
+    "Получено",
+    "Received"
+  ],
+  "cc.testing.records.operationError": [
+    "Ошибка операции",
+    "Operation error"
+  ],
+  "cc.testing.records.errorWithNoTextDescriptionDetailsAreAvailableInTheSavedRecord": [
+    "Ошибка без текстового описания. Подробности доступны в сохранённой записи.",
+    "Error with no text description. Details are available in the saved record."
+  ],
+  "cc.testing.records.theReasonForIncompletenessIsAvailableInTheDetails": [
+    "Причина неполноты доступна в подробностях.",
+    "The reason for incompleteness is available in the details."
+  ],
+  "cc.testing.records.noOperationsAreSavedOnThisPageTheAbsenceOfResultsDoesNotConfirmASuccessfulTest": [
+    "На этой странице нет сохранённых операций. Отсутствие результатов не подтверждает успешную проверку.",
+    "No operations are saved on this page. The absence of results does not confirm a successful test."
+  ],
+  "cc.testing.settings.conditions": [
+    "Условия",
+    "Conditions"
+  ],
+  "cc.testing.settings.selectedOperation": [
+    "Выбранная операция",
+    "Selected operation"
+  ],
+  "cc.testing.settings.nextOperations": [
+    "Следующие операции",
+    "Next operations"
+  ],
+  "cc.testing.settings.resourcesAndPauses": [
+    "Ресурсы и паузы",
+    "Resources and pauses"
+  ],
+  "cc.testing.settings.openTestingSettings": [
+    "Открыть родные настройки Тестирования",
+    "Open Testing settings"
+  ],
+  "cc.testing.settings.theConditionsForThisOperationAreNotSavedSelectAnExactRunAnalysisOrChangeInTheRelevantSectionTheTasksCurrentSettings": [
+    "Условия этой операции не сохранены. Выберите точный запуск, анализ или изменение в соответствующем разделе. Текущие настройки задачи их не заменяют.",
+    "The conditions for this operation are not saved. Select an exact run, analysis, or change in the relevant section. The task’s current settings do not replace them."
+  ],
+  "cc.testing.settings.assistant": [
+    "Ассистент",
+    "Assistant"
+  ],
+  "cc.testing.settings.dataCollector": [
+    "Сборщик данных",
+    "Data collector"
+  ],
+  "cc.testing.settings.analyst": [
+    "Аналитик",
+    "Analyst"
+  ],
+  "cc.testing.settings.executor": [
+    "Исполнитель",
+    "Executor"
+  ],
+  "cc.testing.settings.savedSnapshotOfTheSelectedOperationAModelAssignmentIsNotProofThatTheModelWasActuallyCalled": [
+    "Сохранённый снимок выбранной операции. Назначение модели не является квитанцией её фактического вызова.",
+    "Saved snapshot of the selected operation. A model assignment is not proof that the model was actually called."
+  ],
+  "cc.testing.settings.currentTaskSettingsForNextOperationsPastSnapshotsAreUnchanged": [
+    "Текущие параметры задачи для следующих операций. Прошлые снимки не меняются.",
+    "Current task settings for next operations. Past snapshots are unchanged."
+  ],
+  "cc.testing.settings.workflow": [
+    "Порядок работы",
+    "Workflow"
+  ],
+  "cc.testing.settings.profile": [
+    "Профиль",
+    "Profile"
+  ],
+  "cc.testing.settings.analysis": [
+    "Анализ",
+    "Analysis"
+  ],
+  "cc.testing.settings.effort": [
+    "Усилие",
+    "Effort"
+  ],
+  "cc.testing.settings.assignedRoles": [
+    "Назначенные роли",
+    "Assigned roles"
+  ],
+  "cc.testing.settings.noSeparateInstructionsRecorded": [
+    "Отдельная инструкция не записана.",
+    "No separate instructions recorded."
+  ],
+  "cc.testing.settings.theAnalysisModeAppliesToFutureProbesAnalysesAlreadyQueuedKeepTheirNativeStatusChangingTheModeDoesNotCancelThem": [
+    "Режим анализа относится к следующим пробам. Уже поставленные анализы сохраняют свой native-статус; смена режима их не отменяет.",
+    "The analysis mode applies to future probes. Analyses already queued keep their native status; changing the mode does not cancel them."
+  ],
+  "cc.testing.settings.savedFieldsWithoutANativeHandler": [
+    "Сохранённые поля без native-обработчика",
+    "Saved fields without a native handler"
+  ],
+  "cc.testing.settings.theseFieldsDoNotControlContinuationTheNumberOfProbesOrExecutionTimeInTheCurrentTool": [
+    "Эти поля не управляют продолжением, числом проб или временем выполнения в текущем инструменте.",
+    "These fields do not control continuation, the number of probes or execution time in the current tool."
+  ],
+  "cc.testing.settings.fullSavedSetOfConditions": [
+    "Полный сохранённый набор условий",
+    "Full saved set of conditions"
+  ],
+  "cc.testing.automatic.waitingToStart": [
+    "Ожидает запуска",
+    "Waiting to start"
+  ],
+  "cc.testing.automatic.submittingForRun": [
+    "Передаётся на запуск",
+    "Submitting for run"
+  ],
+  "cc.testing.automatic.launched": [
+    "Запущен",
+    "Launched"
+  ],
+  "cc.testing.automatic.analysisComplete": [
+    "Анализ завершён",
+    "Analysis complete"
+  ],
+  "cc.testing.automatic.canceled": [
+    "Отменён",
+    "Canceled"
+  ],
+  "cc.testing.automatic.stateCheckRequired": [
+    "Нужна проверка состояния",
+    "State check required"
+  ],
+  "cc.testing.automatic.launchError": [
+    "Ошибка запуска",
+    "Launch error"
+  ],
+  "cc.testing.automatic.automaticAnalysis": [
+    "Автоматический анализ",
+    "Automatic analysis"
+  ],
+  "cc.testing.automatic.queueStatus": [
+    "Состояние очереди",
+    "Queue status"
+  ],
+  "cc.testing.automatic.unknown": [
+    "Неизвестно",
+    "Unknown"
+  ],
+  "cc.testing.automatic.queued": [
+    "Поставлен в очередь",
+    "Queued"
+  ],
+  "cc.testing.automatic.analysisRecord": [
+    "Запись анализа",
+    "Analysis record"
+  ],
+  "cc.testing.automatic.saved": [
+    "Сохранена",
+    "Saved"
+  ],
+  "cc.testing.automatic.unavailable": [
+    "Недоступна",
+    "Unavailable"
+  ],
+  "cc.testing.automatic.unconfirmed": [
+    "Не подтверждена",
+    "Unconfirmed"
+  ],
+  "cc.testing.automatic.notAssignedYet": [
+    "Пока не назначен",
+    "Not assigned yet"
+  ],
+  "cc.testing.automatic.analysisStatus": [
+    "Состояние анализа",
+    "Analysis status"
+  ],
+  "cc.testing.automatic.analysisHistory": [
+    "История анализа",
+    "Analysis history"
+  ],
+  "cc.testing.automatic.recorded": [
+    "Записана",
+    "Recorded"
+  ],
+  "cc.testing.automatic.notYetConfirmed": [
+    "Ещё не подтверждена",
+    "Not yet confirmed"
+  ],
+  "cc.testing.automatic.error": [
+    "Ошибка",
+    "Error"
+  ],
+  "cc.testing.automatic.openRelatedAnalysis": [
+    "Открыть связанный анализ",
+    "Open related analysis"
+  ],
+  "cc.testing.automatic.exactProbeAndQueueRecord": [
+    "Точная проба и запись очереди",
+    "Exact probe and queue record"
+  ],
+  "cc.testing.events.fileApplication": [
+    "Применение файлов",
+    "File application"
+  ],
+  "cc.testing.events.revertApplication": [
+    "Отмена применения",
+    "Revert application"
+  ],
+  "cc.testing.events.sandboxRecovery": [
+    "Восстановление полигона",
+    "Sandbox recovery"
+  ],
+  "cc.testing.events.runProbes": [
+    "Запуск проб",
+    "Run probes"
+  ],
+  "cc.testing.events.analysis": [
+    "Анализ",
+    "Analysis"
+  ],
+  "cc.testing.events.sandboxChange": [
+    "Изменение полигона",
+    "Sandbox change"
+  ],
+  "cc.testing.events.prepared": [
+    "Подготовлено",
+    "Prepared"
+  ],
+  "cc.testing.events.writingFiles": [
+    "Файлы записываются",
+    "Writing files"
+  ],
+  "cc.testing.events.fileWritingComplete": [
+    "Запись файлов завершена",
+    "File writing complete"
+  ],
+  "cc.testing.events.rollbackInProgress": [
+    "Откат выполняется",
+    "Rollback in progress"
+  ],
+  "cc.testing.events.rollbackComplete": [
+    "Откат завершён",
+    "Rollback complete"
+  ],
+  "cc.testing.events.recoveryRequired": [
+    "Нужно восстановление",
+    "Recovery required"
+  ],
+  "cc.testing.events.savedOperationStatesAndFileReceiptsForThisTaskIntermediateTransitionsAndLogsWithoutASavedReferenceMayBeMissingTheCu": [
+    "Сохранённые состояния операций и файловые квитанции этой задачи. Промежуточные переходы и журналы без сохранённой ссылки могут отсутствовать. Текущие файлы этим чтением не проверены.",
+    "Saved operation states and file receipts for this task. Intermediate transitions and logs without a saved reference may be missing. The current files have not been checked by this read."
+  ],
+  "cc.testing.events.fileOperation": [
+    "Файловая операция",
+    "File operation"
+  ],
+  "cc.testing.events.receiptUnavailable": [
+    "Квитанция недоступна",
+    "Receipt unavailable"
+  ],
+  "cc.testing.events.created": [
+    "Создана",
+    "Created"
+  ],
+  "cc.testing.events.latestRecord": [
+    "Последняя запись",
+    "Latest record"
+  ],
+  "cc.testing.events.filesCommitted": [
+    "Файлы зафиксированы",
+    "Files committed"
+  ],
+  "cc.testing.events.files": [
+    "Файлов",
+    "Files"
+  ],
+  "cc.testing.events.metadataPublication": [
+    "Публикация метаданных",
+    "Metadata publication"
+  ],
+  "cc.testing.events.recorded": [
+    "Записана",
+    "Recorded"
+  ],
+  "cc.testing.events.unconfirmed": [
+    "Не подтверждена",
+    "Unconfirmed"
+  ],
+  "cc.testing.events.error": [
+    "Ошибка",
+    "Error"
+  ],
+  "cc.testing.events.recovery": [
+    "Восстановление",
+    "Recovery"
+  ],
+  "cc.testing.events.filesInReceipt": [
+    "Файлы в квитанции",
+    "Files in receipt"
+  ],
+  "cc.testing.events.hashBefore": [
+    "Хеш до",
+    "Hash before"
+  ],
+  "cc.testing.events.fileWasAbsent": [
+    "Файла не было",
+    "File was absent"
+  ],
+  "cc.testing.events.hashAfter": [
+    "Хеш после",
+    "Hash after"
+  ],
+  "cc.testing.events.fileDeleted": [
+    "Файл удалён",
+    "File deleted"
+  ],
+  "cc.testing.events.exactOperationBasisAndOriginalReceipt": [
+    "Точная операция, основание и исходная квитанция",
+    "Exact operation, basis, and original receipt"
+  ],
+  "cc.testing.events.savedCommandState": [
+    "Сохранённое состояние команды",
+    "Saved command state"
+  ],
+  "cc.testing.events.operation": [
+    "Операция",
+    "Operation"
+  ],
+  "cc.testing.events.state": [
+    "Состояние",
+    "State"
+  ],
+  "cc.testing.events.pauseRequested": [
+    "Пауза запрошена",
+    "Pause requested"
+  ],
+  "cc.testing.events.cancellationRequested": [
+    "Отмена запрошена",
+    "Cancellation requested"
+  ],
+  "cc.testing.events.exactToolCommand": [
+    "Точная native-команда",
+    "Exact tool command"
+  ],
+  "cc.testing.events.thereAreNoRecordsInThisPartOfTheSavedEventsThisDoesNotConfirmSuccessfulExecution": [
+    "В этой части сохранённых событий записей нет. Это не подтверждение успешного выполнения.",
+    "There are no records in this part of the saved events. This does not confirm successful execution."
+  ],
+  "cc.testing.body.testingTask": [
+    "Задача тестирования",
+    "Testing task"
+  ],
+  "cc.testing.body.instruction": [
+    "Поручение",
+    "Instruction"
+  ],
+  "cc.testing.body.state": [
+    "Состояние",
+    "State"
+  ],
+  "cc.testing.body.created": [
+    "Создана",
+    "Created"
+  ],
+  "cc.testing.body.lastRecordedEvent": [
+    "Последний факт",
+    "Last recorded event"
+  ],
+  "cc.testing.body.workingCopy": [
+    "Рабочая копия",
+    "Working copy"
+  ],
+  "cc.testing.body.archived": [
+    "Архивирована",
+    "Archived"
+  ],
+  "cc.testing.body.selectedSavedOperation": [
+    "Выбранная сохранённая операция",
+    "Selected saved operation"
+  ],
+  "cc.testing.body.exactTaskPreparationAndVariants": [
+    "Точная задача, подготовка и варианты",
+    "Exact task, preparation and variants"
+  ],
+  "cc.testing.body.sandboxEdits": [
+    "Правки полигона",
+    "Sandbox edits"
+  ],
+  "cc.testing.body.runAnalysis": [
+    "Анализ запусков",
+    "Run analysis"
+  ],
+  "cc.testing.body.selectedOperation": [
+    "Выбранная операция",
+    "Selected operation"
+  ],
+  "cc.testing.body.runningProbes": [
+    "Выполнение проб",
+    "Running probes"
+  ],
+  "cc.testing.body.taskState": [
+    "Состояние задачи",
+    "Task state"
+  ],
+  "cc.testing.body.selectedOperationState": [
+    "Состояние выбранной операции",
+    "Selected operation state"
+  ],
+  "cc.testing.body.planAppliesToTheSelectedRun": [
+    "План относится к выбранному запуску",
+    "Plan applies to the selected run"
+  ],
+  "cc.testing.body.confirmedByTheToolRecord": [
+    "Подтверждено native-записью",
+    "Confirmed by the tool record"
+  ],
+  "cc.testing.body.notConfirmed": [
+    "Не подтверждено",
+    "Not confirmed"
+  ],
+  "cc.testing.body.savedProbePlan": [
+    "Сохранённый план проб",
+    "Saved probe plan"
+  ],
+  "cc.testing.body.noProbePlanIsRequiredForThisOperation": [
+    "Для этой операции план проб не требуется.",
+    "No probe plan is required for this operation."
+  ],
+  "cc.testing.body.noProbePlanWasSavedForThisOperation": [
+    "План проб не сохранён для этой операции.",
+    "No probe plan was saved for this operation."
+  ],
+  "cc.testing.body.openNotebook": [
+    "Открыть блокнот",
+    "Open notebook"
+  ],
+  "cc.testing.body.openProbeList": [
+    "Открыть список проб",
+    "Open probe list"
+  ],
+  "cc.testing.body.theSavedAutomaticAnalysisQueueWasNotRecorded": [
+    "Сохранённая очередь автоматического анализа не записана.",
+    "The saved automatic analysis queue was not recorded."
+  ],
+  "cc.testing.body.automaticAnalysisError": [
+    "Ошибка автоматического анализа",
+    "Automatic analysis error"
+  ],
+  "cc.testing.body.historyOfTheSelectedRoleForThisTaskTheSavedResponseOpensViaTheExactNativeLinkTheFullRequestAndActualModelMayBeUnava": [
+    "История выбранной роли этой задачи. Сохранённый ответ открывается по точной native-ссылке; полный запрос и фактическая модель могут отсутствовать.",
+    "History of the selected role for this task. The saved response opens via the exact native link; the full request and actual model may be unavailable."
+  ],
+  "cc.testing.body.taskDocumentsInTheTool": [
+    "Родные документы задачи",
+    "Task documents in the tool"
+  ],
+  "cc.testing.body.notebook": [
+    "Блокнот",
+    "Notebook"
+  ],
+  "cc.testing.body.probeList": [
+    "Список проб",
+    "Probe list"
+  ],
+  "cc.testing.body.executionPlan": [
+    "План выполнения",
+    "Execution plan"
+  ],
+  "cc.testing.body.savedAnalysisDatasets": [
+    "Сохранённые наборы данных анализа",
+    "Saved analysis datasets"
+  ],
+  "cc.testing.body.probeSetRunId": [
+    "Набор проб {runId}",
+    "Probe set {runId}"
+  ],
+  "cc.testing.body.attachments": [
+    "Прикреплённые материалы",
+    "Attachments"
+  ],
+  "cc.testing.body.attachment": [
+    "Материал",
+    "Attachment"
+  ],
+  "cc.testing.body.noMaterialsWereSavedInThisPartOfTheList": [
+    "Материалы не сохранены в этой части списка.",
+    "No materials were saved in this part of the list."
+  ],
+  "cc.testing.body.datasetsAndStatesOfSavedProbesThisListDoesNotConfirmCurrentSourceFilesTheActiveVariantVersionOrFullAcceptance": [
+    "Наборы данных и состояния сохранённых проб. Текущие исходники, версия активного варианта и полная приёмка этим списком не подтверждены.",
+    "Datasets and states of saved probes. This list does not confirm current source files, the active variant version or full acceptance."
+  ],
+  "cc.testing.body.taskError": [
+    "Ошибка задачи",
+    "Task error"
+  ],
+  "cc.testing.body.selectedOperationError": [
+    "Ошибка выбранной операции",
+    "Selected operation error"
+  ],
+  "cc.testing.body.preparationError": [
+    "Ошибка подготовки",
+    "Preparation error"
+  ],
+  "cc.testing.body.fileRecovery": [
+    "Восстановление файлов",
+    "File recovery"
+  ],
+  "cc.testing.body.noAdditionalRecoveryErrorWasRecordedThisDoesNotConfirmSuccessfulCompletion": [
+    "Дополнительная ошибка восстановления не записана. Это не подтверждение успешного выполнения.",
+    "No additional recovery error was recorded. This does not confirm successful completion."
+  ],
+  "cc.testing.body.savedTaskOutcome": [
+    "Сохранённый итог задачи",
+    "Saved task outcome"
+  ],
+  "cc.testing.body.selectedDecision": [
+    "Выбранное решение",
+    "Selected decision"
+  ],
+  "cc.testing.body.probeAnalysisAndChangeResultsAreSeparateSavedOperationsTheirCompletionDoesNotConfirmThatChangesWereAppliedToTheSour": [
+    "Результаты проб, анализа и изменений — отдельные сохранённые операции. Их завершение не подтверждает применение к исходникам или полную приёмку.",
+    "Probe, analysis, and change results are separate saved operations. Their completion does not confirm that changes were applied to the source files or that full acceptance was achieved."
+  ],
+  "cc.testingExtra.selectButton.viewThisOperation": [
+    "Посмотреть эту операцию",
+    "View this operation"
+  ],
+  "cc.testingExtra.observations.savedObservationsSummary": [
+    "Сводка сохранённых наблюдений",
+    "Saved observations summary"
+  ],
+  "cc.testingExtra.observations.observation": [
+    "Наблюдение",
+    "Observation"
+  ],
+  "cc.testingExtra.observations.averageMeanUnit": [
+    " · среднее {mean}{unit}",
+    " · average {mean}{unit}"
+  ],
+  "cc.testingExtra.observations.records": [
+    "Записей",
+    "Records"
+  ],
+  "cc.testingExtra.observations.numericValues": [
+    "Числовых значений",
+    "Numeric values"
+  ],
+  "cc.testingExtra.observations.minimum": [
+    "Минимум",
+    "Minimum"
+  ],
+  "cc.testingExtra.observations.maximum": [
+    "Максимум",
+    "Maximum"
+  ],
+  "cc.testingExtra.observations.average": [
+    "Среднее",
+    "Average"
+  ],
+  "cc.testingExtra.observations.unit": [
+    "Единица",
+    "Unit"
+  ],
+  "cc.testingExtra.observations.onlyTheSavedPortionOfTheObservationGroupsIsShown": [
+    "Показана только сохранённая часть групп наблюдений.",
+    "Only the saved portion of the observation groups is shown."
+  ],
+  "cc.testingExtra.datasetViewer.savedObservationSet": [
+    "Сохранённый набор наблюдений",
+    "Saved observation set"
+  ],
+  "cc.testingExtra.datasetViewer.records": [
+    "Записей",
+    "Records"
+  ],
+  "cc.testingExtra.datasetViewer.facts": [
+    "Фактов",
+    "Facts"
+  ],
+  "cc.testingExtra.datasetViewer.groups": [
+    "Групп",
+    "Groups"
+  ],
+  "cc.testingExtra.datasetViewer.currentData": [
+    "Текущие данные",
+    "Current data"
+  ],
+  "cc.testingExtra.datasetViewer.notRecheckedInThisSnapshot": [
+    "Этим снимком не перепроверены",
+    "Not rechecked in this snapshot"
+  ],
+  "cc.testingExtra.datasetViewer.datasetSnapshotSavedByTheToolForTheSelectedAnalysisItDoesNotReplaceCurrentDataOrProjectAcceptance": [
+    "Родной снимок набора для выбранного анализа. Он не заменяет текущие данные или приёмку проекта.",
+    "Dataset snapshot saved by the tool for the selected analysis. It does not replace current data or project acceptance."
+  ],
+  "cc.testingExtra.datasetViewer.openObservations": [
+    "Открыть наблюдения",
+    "Open observations"
+  ],
+  "cc.testingExtra.datasetViewer.theSavedDatasetIsEmptyThisDoesNotConfirmASuccessfulProbe": [
+    "Сохранённый набор пуст. Это не подтверждение успешной пробы.",
+    "The saved dataset is empty. This does not confirm a successful probe."
+  ],
+  "cc.testingExtra.datasetViewer.observation": [
+    "Наблюдение",
+    "Observation"
+  ],
+  "cc.testingExtra.datasetViewer.value": [
+    "Значение",
+    "Value"
+  ],
+  "cc.testingExtra.datasetViewer.nullSaved": [
+    "null (сохранено)",
+    "null (saved)"
+  ],
+  "cc.testingExtra.datasetViewer.unit": [
+    "Единица",
+    "Unit"
+  ],
+  "cc.testingExtra.datasetViewer.note": [
+    "Примечание",
+    "Note"
+  ],
+  "cc.testingExtra.datasetViewer.nextObservations": [
+    "Следующие наблюдения",
+    "Next observations"
+  ],
+  "cc.testingExtra.datasetViewer.nextPartOfTheDataset": [
+    "Следующая часть набора",
+    "Next part of the dataset"
+  ],
+  "cc.testingExtra.datasetViewer.toDatasetSummary": [
+    "К сводке набора",
+    "To dataset summary"
+  ],
+  "cc.testingExtra.datasetViewer.exactAnalysisRunHashesAndSourceRecords": [
+    "Точный анализ, запуск, хеши и исходные записи",
+    "Exact analysis, run, hashes, and source records"
+  ],
+  "cc.testingExtra.evidence.file": [
+    "Файл",
+    "File"
+  ],
+  "cc.testingExtra.evidence.path": [
+    "Путь",
+    "Path"
+  ],
+  "cc.testingExtra.evidence.changeDescription": [
+    "Описание изменения",
+    "Change description"
+  ],
+  "cc.testingExtra.evidence.method": [
+    "Метод",
+    "Method"
+  ],
+  "cc.testingExtra.evidence.bytesReportedInTheRoleRecord": [
+    "Байты по записи роли",
+    "Bytes reported in the role record"
+  ],
+  "cc.testingExtra.evidence.savedOutput": [
+    "Сохранённый вывод",
+    "Saved output"
+  ],
+  "cc.testingExtra.evidence.standardOutput": [
+    "Стандартный вывод",
+    "Standard output"
+  ],
+  "cc.testingExtra.evidence.errorOutput": [
+    "Вывод ошибок",
+    "Error output"
+  ],
+  "cc.testingExtra.evidence.command": [
+    "Команда",
+    "Command"
+  ],
+  "cc.testingExtra.evidence.note": [
+    "Примечание",
+    "Note"
+  ],
+  "cc.testingExtra.evidence.structuredRoleRecordSaved": [
+    "Сохранена структурированная запись роли.",
+    "Structured role record saved."
+  ],
+  "cc.testingExtra.evidence.fullRoleEvidence": [
+    "Полное свидетельство роли",
+    "Full role evidence"
+  ],
+  "cc.testingExtra.changedFiles.sandboxChangesCount": [
+    "Изменения полигона · {count}",
+    "Sandbox changes · {count}"
+  ],
+  "cc.testingExtra.changedFiles.savedDifferencesBetweenSandboxVariantsApplicationInTheMainProjectIsConfirmedByASeparateReceipt": [
+    "Сохранённые отличия вариантов полигона. Применение в основном проекте подтверждается отдельной квитанцией.",
+    "Saved differences between sandbox variants. Application in the main project is confirmed by a separate receipt."
+  ],
+  "cc.testingExtra.changedFiles.pathNotRecorded": [
+    "Путь не записан",
+    "Path not recorded"
+  ],
+  "cc.testingExtra.changedFiles.added": [
+    "Добавлен",
+    "Added"
+  ],
+  "cc.testingExtra.changedFiles.deleted": [
+    "Удалён",
+    "Deleted"
+  ],
+  "cc.testingExtra.changedFiles.modified": [
+    "Изменён",
+    "Modified"
+  ],
+  "cc.testingExtra.changedFiles.typeNotRecorded": [
+    "Тип не записан",
+    "Type not recorded"
+  ],
+  "cc.testingExtra.changedFiles.hashBefore": [
+    "Хеш до",
+    "Hash before"
+  ],
+  "cc.testingExtra.changedFiles.fileDidNotExist": [
+    "Файла не было",
+    "File did not exist"
+  ],
+  "cc.testingExtra.changedFiles.notRecorded": [
+    "Не записан",
+    "Not recorded"
+  ],
+  "cc.testingExtra.changedFiles.hashAfter": [
+    "Хеш после",
+    "Hash after"
+  ],
+  "cc.testingExtra.changedFiles.fileDeleted": [
+    "Файл удалён",
+    "File deleted"
+  ],
+  "cc.testingExtra.changedFiles.openBefore": [
+    "Открыть до",
+    "Open before"
+  ],
+  "cc.testingExtra.changedFiles.openAfter": [
+    "Открыть после",
+    "Open after"
+  ],
+  "cc.testingExtra.changedFiles.hashesReferToTheSavedVariantsThisViewHasNotRecheckedTheCurrentFiles": [
+    "Хеши относятся к сохранённым вариантам. Текущие файлы этим просмотром не перепроверены.",
+    "Hashes refer to the saved variants. This view has not rechecked the current files."
+  ],
+  "cc.testingExtra.changedFiles.noSandboxFileDifferencesWereRecordedForThisOperation": [
+    "В этой операции не зафиксированы отличия файлов полигона.",
+    "No sandbox file differences were recorded for this operation."
+  ],
+  "cc.testingExtra.promotionVersionButtons.openBefore": [
+    "Открыть до",
+    "Open before"
+  ],
+  "cc.testingExtra.promotionVersionButtons.openAfter": [
+    "Открыть после",
+    "Open after"
+  ],
+  "cc.testingExtra.promotions.applicationReceiptNotConfirmed": [
+    "Квитанция применения не подтверждена",
+    "Application receipt not confirmed"
+  ],
+  "cc.testingExtra.promotions.readyToApply": [
+    "Готов к применению",
+    "Ready to apply"
+  ],
+  "cc.testingExtra.promotions.adaptationRequired": [
+    "Нужна адаптация",
+    "Adaptation required"
+  ],
+  "cc.testingExtra.promotions.sourceFilesChanged": [
+    "Исходники изменились",
+    "Source files changed"
+  ],
+  "cc.testingExtra.promotions.appliedAccordingToTheToolRecord": [
+    "Применён по native-записи",
+    "Applied according to the tool record"
+  ],
+  "cc.testingExtra.promotions.applicationReverted": [
+    "Применение отменено",
+    "Application reverted"
+  ],
+  "cc.testingExtra.promotions.recoveryRequired": [
+    "Нужно восстановление",
+    "Recovery required"
+  ],
+  "cc.testingExtra.promotions.error": [
+    "Ошибка",
+    "Error"
+  ],
+  "cc.testingExtra.promotions.application": [
+    "Применение",
+    "Application"
+  ],
+  "cc.testingExtra.promotions.candidate": [
+    "Кандидат",
+    "Candidate"
+  ],
+  "cc.testingExtra.promotions.candidateVersion": [
+    "Версия кандидата",
+    "Candidate version"
+  ],
+  "cc.testingExtra.promotions.taskSolutionVersion": [
+    "Версия решения задачи",
+    "Task solution version"
+  ],
+  "cc.testingExtra.promotions.totalDifferences": [
+    "Всего отличий",
+    "Total differences"
+  ],
+  "cc.testingExtra.promotions.filesInReceipt": [
+    "Файлов в квитанции",
+    "Files in receipt"
+  ],
+  "cc.testingExtra.promotions.selectedFiles": [
+    "Отобрано файлов",
+    "Selected files"
+  ],
+  "cc.testingExtra.promotions.created": [
+    "Создан",
+    "Created"
+  ],
+  "cc.testingExtra.promotions.updated": [
+    "Обновлён",
+    "Updated"
+  ],
+  "cc.testingExtra.promotions.applied": [
+    "Применён",
+    "Applied"
+  ],
+  "cc.testingExtra.promotions.reverted": [
+    "Отменён",
+    "Reverted"
+  ],
+  "cc.testingExtra.promotions.pathNotRecorded": [
+    "Путь не записан",
+    "Path not recorded"
+  ],
+  "cc.testingExtra.promotions.added": [
+    "Добавлен",
+    "Added"
+  ],
+  "cc.testingExtra.promotions.deleted": [
+    "Удалён",
+    "Deleted"
+  ],
+  "cc.testingExtra.promotions.changed": [
+    "Изменён",
+    "Changed"
+  ],
+  "cc.testingExtra.promotions.typeNotRecorded": [
+    "Тип не записан",
+    "Type not recorded"
+  ],
+  "cc.testingExtra.promotions.selection": [
+    "Отбор",
+    "Selection"
+  ],
+  "cc.testingExtra.promotions.included": [
+    "Включён",
+    "Included"
+  ],
+  "cc.testingExtra.promotions.excluded": [
+    "Исключён",
+    "Excluded"
+  ],
+  "cc.testingExtra.promotions.inApplicationRecord": [
+    "В записи применения",
+    "In application record"
+  ],
+  "cc.testingExtra.promotions.notRecorded": [
+    "Не записан",
+    "Not recorded"
+  ],
+  "cc.testingExtra.promotions.category": [
+    "Категория",
+    "Category"
+  ],
+  "cc.testingExtra.promotions.projectChange": [
+    "Изменение проекта",
+    "Project change"
+  ],
+  "cc.testingExtra.promotions.generatedFile": [
+    "Сгенерированный файл",
+    "Generated file"
+  ],
+  "cc.testingExtra.promotions.repositoryMetadata": [
+    "Служебные данные репозитория",
+    "Repository metadata"
+  ],
+  "cc.testingExtra.promotions.reason": [
+    "Основание",
+    "Reason"
+  ],
+  "cc.testingExtra.promotions.sizeAfterBytes": [
+    "Размер после, байт",
+    "Size after, bytes"
+  ],
+  "cc.testingExtra.promotions.hashBefore": [
+    "Хеш до",
+    "Hash before"
+  ],
+  "cc.testingExtra.promotions.fileDidNotExist": [
+    "Файла не было",
+    "File did not exist"
+  ],
+  "cc.testingExtra.promotions.hashAfter": [
+    "Хеш после",
+    "Hash after"
+  ],
+  "cc.testingExtra.promotions.fileDeleted": [
+    "Файл удалён",
+    "File deleted"
+  ],
+  "cc.testingExtra.promotions.noListOfDifferencesIsRecordedInThisEntry": [
+    "Перечень отличий в этой записи отсутствует.",
+    "No list of differences is recorded in this entry."
+  ],
+  "cc.testingExtra.promotions.originalProbe": [
+    "Исходная проба",
+    "Original probe"
+  ],
+  "cc.testingExtra.promotions.linkToSavedProbeNotConfirmed": [
+    "Связь с сохранённой пробой не подтверждена.",
+    "Link to saved probe not confirmed."
+  ],
+  "cc.testingExtra.promotions.exactToolReceiptVariantAndOriginalBasis": [
+    "Точная native-квитанция, вариант и исходное основание",
+    "Exact tool receipt, variant and original basis"
+  ],
+  "cc.testingExtra.promotions.thereAreNoRecordsInThisPartOfTheToolHistoryThisDoesNotIndicateSuccessfulVerification": [
+    "В этой части native-истории записей нет. Это не отметка об успешной проверке.",
+    "There are no records in this part of the tool history. This does not indicate successful verification."
+  ],
+  "cc.testingExtra.changesBody.records": [
+    "Записи",
+    "Records"
+  ],
+  "cc.testingExtra.changesBody.sandboxChanges": [
+    "Изменения полигона",
+    "Sandbox changes"
+  ],
+  "cc.testingExtra.changesBody.candidatesForApplication": [
+    "Кандидаты применения",
+    "Candidates for application"
+  ],
+  "cc.testingExtra.changesBody.applicationsAndReversals": [
+    "Применения и отмены",
+    "Applications and reversals"
+  ],
+  "cc.testingExtra.changesBody.preparingAChangeCheckingAVariantAndApplyingItToSourceFilesAreSeparateFactsInTheToolReceipt": [
+    "Подготовка изменения, проверка варианта и применение к исходникам — отдельные факты native-квитанции.",
+    "Preparing a change, checking a variant and applying it to source files are separate facts in the tool receipt."
+  ],
+  "cc.testingExtra.changesBody.applicationHistoryForTheEntireTaskACandidateBeingReadyDoesNotMeanItWasAppliedOrThatCurrentFilesWereCheckedActionsAr": [
+    "История применений всей задачи. Готовность кандидата не означает применение или проверку текущих файлов; действия доступны в родном Тестировании.",
+    "Application history for the entire task. A candidate being ready does not mean it was applied or that current files were checked; actions are available in Testing."
+  ],
+  "cc.testingExtra.changesBody.theToolApplicationHistoryWasNotSavedTheNumbersOfCandidatesAndApplicationsAreUnknown": [
+    "Native-история применений не сохранена. Количество кандидатов и применений неизвестно.",
+    "The tool application history was not saved. The numbers of candidates and applications are unknown."
+  ],
+  "cc.testingExtra.changesBody.variantsAndFileRecovery": [
+    "Варианты и восстановление файлов",
+    "Variants and file recovery"
+  ],
+  "cc.testingExtra.workRuns.countInTheLoadedPortion": [
+    "{count} в загруженной части",
+    "{count} in the loaded portion"
+  ],
+  "cc.testingExtra.workRuns.runsForThisTaskCount": [
+    "Запуски этой задачи · {count}",
+    "Runs for this task · {count}"
+  ],
+  "cc.testingExtra.preparationBody.preparingACopyDoesNotCreateATaskConversationOrAttachments": [
+    "Подготовка копии не создаёт диалог или вложения задачи.",
+    "Preparing a copy does not create a task conversation or attachments."
+  ],
+  "cc.testingExtra.preparationBody.preparingACopyDoesNotRunAModelParametersForTheFutureTaskAreSelectedInTheNativeForm": [
+    "Подготовка копии не запускает модель. Параметры будущей задачи выбираются в родной форме.",
+    "Preparing a copy does not run a model. Parameters for the future task are selected in the native form."
+  ],
+  "cc.testingExtra.preparationBody.newSandboxTaskSettings": [
+    "Параметры новой задачи Полигона",
+    "New sandbox task settings"
+  ],
+  "cc.testingExtra.preparationBody.preparationError": [
+    "Ошибка подготовки",
+    "Preparation error"
+  ],
+  "cc.testingExtra.preparationBody.errorDescriptionNotSaved": [
+    "Описание ошибки не сохранено.",
+    "Error description not saved."
+  ],
+  "cc.testingExtra.preparationBody.noErrorRecordedForThisOperation": [
+    "В этой операции ошибка не записана.",
+    "No error recorded for this operation."
+  ],
+  "cc.testingExtra.preparationBody.preparingAWorkingCopy": [
+    "Подготовка рабочей копии",
+    "Preparing a working copy"
+  ],
+  "cc.testingExtra.preparationBody.purpose": [
+    "Назначение",
+    "Purpose"
+  ],
+  "cc.testingExtra.preparationBody.operationStatus": [
+    "Состояние операции",
+    "Operation status"
+  ],
+  "cc.testingExtra.preparationBody.acceptedIntoQueue": [
+    "Принято в очередь",
+    "Accepted into queue"
+  ],
+  "cc.testingExtra.preparationBody.running": [
+    "Выполняется",
+    "Running"
+  ],
+  "cc.testingExtra.preparationBody.paused": [
+    "На паузе",
+    "Paused"
+  ],
+  "cc.testingExtra.preparationBody.workingCopy": [
+    "Рабочая копия",
+    "Working copy"
+  ],
+  "cc.testingExtra.preparationBody.files": [
+    "Файлов",
+    "Files"
+  ],
+  "cc.testingExtra.preparationBody.bytes": [
+    "Байт",
+    "Bytes"
+  ],
+  "cc.testingExtra.preparationBody.effectExecutionStopped": [
+    "Эффект остановлен",
+    "Effect execution stopped"
+  ],
+  "cc.testingExtra.preparationBody.pauseRequested": [
+    "Пауза запрошена",
+    "Pause requested"
+  ],
+  "cc.testingExtra.preparationBody.thePreparedCopyAllowsYouToCreateATaskThisOperationDoesNotRunAnExperiment": [
+    "Готовая копия позволяет создать задачу. Эксперимент этой операцией не выполняется.",
+    "The prepared copy allows you to create a task. This operation does not run an experiment."
+  ],
+  "cc.testing.literal": [
+    "{value}",
+    "{value}"
+  ],
+  "cc.testing.titleDate": [
+    "{title} · {date}",
+    "{title} · {date}"
+  ],
+  "cc.testing.aria.settings": [
+    "Условия тестирования",
+    "Testing settings"
+  ],
+  "cc.testing.aria.changes": [
+    "Изменения и применение Тестирования",
+    "Testing changes and application"
+  ],
+  "cc.testing.preparation.title": [
+    "Подготовка рабочей копии Полигона",
+    "Preparing the sandbox working copy"
+  ],
+  "cc.testing.preparation.purpose": [
+    "Подготовка изолированной рабочей копии проекта; не результат эксперимента.",
+    "Preparing an isolated working copy of the project; this is not an experiment result."
+  ],
+  "cc.testing.preparation.reason": [
+    "Подготовка копирует проект и не создаёт диалог или вложения задачи.",
+    "Preparation copies the project and does not create a task conversation or attachments."
+  ]
+}

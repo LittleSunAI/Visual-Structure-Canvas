@@ -1,0 +1,1342 @@
+{
+  "cc.logging.roles.operationDiscussion": [
+    "Обсуждение операции",
+    "Operation discussion"
+  ],
+  "cc.logging.roles.loggingAssistant": [
+    "Ассистент логирования",
+    "Logging assistant"
+  ],
+  "cc.logging.roles.loggingAnalyst": [
+    "Аналитик логирования",
+    "Logging analyst"
+  ],
+  "cc.logging.roles.planReviewer": [
+    "Проверяющий план",
+    "Plan reviewer"
+  ],
+  "cc.logging.roles.implementationReviewer": [
+    "Проверяющий внедрение",
+    "Implementation reviewer"
+  ],
+  "cc.logging.states.analysis": [
+    "Анализ",
+    "Analysis"
+  ],
+  "cc.logging.states.planReview": [
+    "Проверка плана",
+    "Plan review"
+  ],
+  "cc.logging.states.planning": [
+    "Планирование",
+    "Planning"
+  ],
+  "cc.logging.states.implementation": [
+    "Внедрение",
+    "Implementation"
+  ],
+  "cc.logging.states.implementationReview": [
+    "Проверка внедрения",
+    "Implementation review"
+  ],
+  "cc.logging.states.paused": [
+    "На паузе",
+    "Paused"
+  ],
+  "cc.logging.states.stopping": [
+    "Останавливается",
+    "Stopping"
+  ],
+  "cc.logging.states.stopped": [
+    "Остановлено",
+    "Stopped"
+  ],
+  "cc.logging.states.completed": [
+    "Завершено",
+    "Completed"
+  ],
+  "cc.logging.states.error": [
+    "Ошибка",
+    "Error"
+  ],
+  "cc.logging.states.unconfirmed": [
+    "Не подтверждено",
+    "Unconfirmed"
+  ],
+  "cc.logging.states.inProgress": [
+    "Выполняется",
+    "In progress"
+  ],
+  "cc.logging.states.completedRecorded": [
+    "Завершён",
+    "Completed"
+  ],
+  "cc.logging.states.interrupted": [
+    "Прерван",
+    "Interrupted"
+  ],
+  "cc.logging.text.no": [
+    "Нет",
+    "No"
+  ],
+  "cc.logging.conditions.settingsNotRecorded": [
+    "Условия не записаны.",
+    "Settings not recorded."
+  ],
+  "cc.logging.conditions.preset": [
+    "Набор",
+    "Preset"
+  ],
+  "cc.logging.conditions.detailLevel": [
+    "Подробность",
+    "Detail level"
+  ],
+  "cc.logging.conditions.categoryFilter": [
+    "Отбор категорий",
+    "Category filter"
+  ],
+  "cc.logging.conditions.categories": [
+    "Категории",
+    "Categories"
+  ],
+  "cc.logging.conditions.excludedCategories": [
+    "Исключённые категории",
+    "Excluded categories"
+  ],
+  "cc.logging.conditions.scope": [
+    "Область",
+    "Scope"
+  ],
+  "cc.logging.conditions.selectedPaths": [
+    "Выбранные пути",
+    "Selected paths"
+  ],
+  "cc.logging.conditions.excludedPaths": [
+    "Исключённые пути",
+    "Excluded paths"
+  ],
+  "cc.logging.conditions.acceptanceBeforeImplementation": [
+    "Приёмка перед внедрением",
+    "Acceptance before implementation"
+  ],
+  "cc.logging.conditions.preLaunchCheck": [
+    "Сверка перед запуском",
+    "Pre-launch check"
+  ],
+  "cc.logging.conditions.convertExistingLogPoints": [
+    "Переводить существующие точки",
+    "Convert existing log points"
+  ],
+  "cc.logging.conditions.selectedPoints": [
+    "Выбранные точки",
+    "Selected points"
+  ],
+  "cc.logging.conditions.loggingSettings": [
+    "Условия логирования",
+    "Logging settings"
+  ],
+  "cc.logging.conditions.selectedCount": [
+    "Выбрано: {count}",
+    "Selected: {count}"
+  ],
+  "cc.logging.conditions.assignedRoles": [
+    "Назначенные роли",
+    "Assigned roles"
+  ],
+  "cc.logging.conditions.noSeparateInstructionRecorded": [
+    "Отдельная инструкция не записана.",
+    "No separate instruction recorded."
+  ],
+  "cc.logging.conditions.actualModel": [
+    "Фактическая модель",
+    "Actual model"
+  ],
+  "cc.logging.conditions.theAssignedModelDoesNotEstablishWhichModelRanTheTurn": [
+    "Назначение не заменяет квитанцию хода",
+    "The assigned model does not establish which model ran the turn."
+  ],
+  "cc.logging.conditions.noRolesRecorded": [
+    "Роли не записаны.",
+    "No roles recorded."
+  ],
+  "cc.logging.conditions.categoriesInstructionsAndFullSnapshot": [
+    "По категориям, инструкции и полный снимок",
+    "Categories, instructions and full snapshot"
+  ],
+  "cc.logging.turns.turn": [
+    "Ход",
+    "Turn"
+  ],
+  "cc.logging.turns.recordedModel": [
+    "Записанная модель",
+    "Recorded model"
+  ],
+  "cc.logging.turns.profileSource": [
+    "Источник профиля",
+    "Profile source"
+  ],
+  "cc.logging.turns.reportedByTheToolExecutor": [
+    "Получен native-исполнителем",
+    "Reported by the tool executor"
+  ],
+  "cc.logging.turns.assignedConditions": [
+    "Назначенные условия",
+    "Assigned conditions"
+  ],
+  "cc.logging.turns.started": [
+    "Начат",
+    "Started"
+  ],
+  "cc.logging.turns.completed": [
+    "Завершён",
+    "Completed"
+  ],
+  "cc.logging.turns.userAssignment": [
+    "Поручение пользователя",
+    "User assignment"
+  ],
+  "cc.logging.turns.issuedRequest": [
+    "Выданный запрос",
+    "Issued request"
+  ],
+  "cc.logging.turns.theFullRequestWasNotSavedInThisRecord": [
+    "Полный запрос в этой записи не сохранён.",
+    "The full request was not saved in this record."
+  ],
+  "cc.logging.turns.fullRequestToExecutor": [
+    "Полный запрос исполнителю",
+    "Full request to executor"
+  ],
+  "cc.logging.turns.savedResponse": [
+    "Сохранённый ответ",
+    "Saved response"
+  ],
+  "cc.logging.turns.turnError": [
+    "Ошибка хода",
+    "Turn error"
+  ],
+  "cc.logging.turns.code": [
+    "Код",
+    "Code"
+  ],
+  "cc.logging.turns.message": [
+    "Сообщение",
+    "Message"
+  ],
+  "cc.logging.turns.attemptTurnInstructionAndSourceRecord": [
+    "Попытка, ход, инструкция и исходная запись",
+    "Attempt, turn, instruction, and source record"
+  ],
+  "cc.logging.turns.attempt": [
+    "Попытка",
+    "Attempt"
+  ],
+  "cc.logging.turns.chat": [
+    "Чат",
+    "Chat"
+  ],
+  "cc.logging.turns.inputHash": [
+    "Хеш входа",
+    "Input hash"
+  ],
+  "cc.logging.turns.thereAreNoSavedAttemptsOnThisPageReadingDoesNotTriggerAModelRequest": [
+    "Сохранённых попыток на этой странице нет. Запрос модели чтением не запускается.",
+    "There are no saved attempts on this page. Reading does not trigger a model request."
+  ],
+  "cc.logging.verdict.verdictNotRecorded": [
+    "Вердикт не записан",
+    "Verdict not recorded"
+  ],
+  "cc.logging.verdict.unconfirmedFindingsRecorded": [
+    "Не подтверждён: есть замечания",
+    "Unconfirmed: findings recorded"
+  ],
+  "cc.logging.verdict.sourceBasisUnconfirmed": [
+    "Основание не подтверждено",
+    "Source basis unconfirmed"
+  ],
+  "cc.logging.verdict.passed": [
+    "Пройдена",
+    "Passed"
+  ],
+  "cc.logging.verdict.rejectedPointsExist": [
+    "Есть отклонённые точки",
+    "Rejected points exist"
+  ],
+  "cc.logging.verdict.errorDetected": [
+    "Обнаружена ошибка",
+    "Error detected"
+  ],
+  "cc.logging.verdict.insufficientEvidence": [
+    "Недостаточно подтверждений",
+    "Insufficient evidence"
+  ],
+  "cc.logging.verdict.subjectChanged": [
+    "Предмет изменён",
+    "Subject changed"
+  ],
+  "cc.logging.verdict.savedVerdict": [
+    "Сохранённый вердикт",
+    "Saved verdict"
+  ],
+  "cc.logging.verdict.subject": [
+    "Предмет",
+    "Subject"
+  ],
+  "cc.logging.verdict.matchesTheSavedRecord": [
+    "Совпадает в сохранённых данных",
+    "Matches the saved record"
+  ],
+  "cc.logging.verdict.savedSubjectChanged": [
+    "Сохранённый предмет изменён",
+    "Saved subject changed"
+  ],
+  "cc.logging.verdict.notConfirmed": [
+    "Не подтверждён",
+    "Not confirmed"
+  ],
+  "cc.logging.verdict.findings": [
+    "Замечаний",
+    "Findings"
+  ],
+  "cc.logging.verdict.message": [
+    "Сообщение",
+    "Message"
+  ],
+  "cc.logging.verdict.subjectVersionFindingsAndOriginalVerdict": [
+    "Версия предмета, замечания и исходный вердикт",
+    "Subject version, findings and original verdict"
+  ],
+  "cc.logging.roleFacts.started": [
+    "Начат",
+    "Started"
+  ],
+  "cc.logging.roleFacts.completed": [
+    "Завершён",
+    "Completed"
+  ],
+  "cc.logging.roleFacts.modelAttemptAndExactAssociation": [
+    "Модель, попытка и точная привязка",
+    "Model, attempt, and exact association"
+  ],
+  "cc.logging.roleFacts.recordedModel": [
+    "Записанная модель",
+    "Recorded model"
+  ],
+  "cc.logging.roleFacts.profileSource": [
+    "Источник профиля",
+    "Profile source"
+  ],
+  "cc.logging.roleFacts.reportedByTheToolExecutor": [
+    "Получен native-исполнителем",
+    "Reported by the tool executor"
+  ],
+  "cc.logging.roleFacts.assignedConditions": [
+    "Назначенные условия",
+    "Assigned conditions"
+  ],
+  "cc.logging.roleFacts.noSavedRoleTurns": [
+    "Сохранённых ходов ролей нет.",
+    "No saved role turns."
+  ],
+  "cc.logging.plan.noSavedPlanYet": [
+    "Сохранённого плана ещё нет.",
+    "No saved plan yet."
+  ],
+  "cc.logging.plan.rejectedPoints": [
+    "Отклонено точек",
+    "Rejected points"
+  ],
+  "cc.logging.plan.unsupportedPoints": [
+    "Не поддержано точек",
+    "Unsupported points"
+  ],
+  "cc.logging.plan.analysisFindings": [
+    "Замечаний анализа",
+    "Analysis findings"
+  ],
+  "cc.logging.plan.logPointPlan": [
+    "План точек",
+    "Log point plan"
+  ],
+  "cc.logging.plan.points": [
+    "Точек",
+    "Points"
+  ],
+  "cc.logging.plan.inPlan": [
+    "В плане",
+    "In plan"
+  ],
+  "cc.logging.plan.planContentsAndVersion": [
+    "Состав и версия плана",
+    "Plan contents and version"
+  ],
+  "cc.logging.plan.version": [
+    "Версия",
+    "Version"
+  ],
+  "cc.logging.plan.rejected": [
+    "Отклонено",
+    "Rejected"
+  ],
+  "cc.logging.plan.other": [
+    "Иные",
+    "Other"
+  ],
+  "cc.logging.plan.skipped": [
+    "Пропущено",
+    "Skipped"
+  ],
+  "cc.logging.plan.unsupported": [
+    "Не поддержано",
+    "Unsupported"
+  ],
+  "cc.logging.plan.planPointsDoNotIndicateCompletedLoggingOrCurrentActivityRoleResponseHistoryIsInTheChatsTab": [
+    "Точки плана не означают выполненную запись или текущую активность. История ответов ролей — во вкладке «Чаты».",
+    "Plan points do not indicate completed logging or current activity. Role response history is in the “Chats” tab."
+  ],
+  "cc.logging.plan.planPoint": [
+    "Точка плана",
+    "Plan point"
+  ],
+  "cc.logging.plan.rejectedByCheck": [
+    "Отклонена проверкой",
+    "Rejected by check"
+  ],
+  "cc.logging.plan.stateNotRecorded": [
+    "Состояние не записано",
+    "State not recorded"
+  ],
+  "cc.logging.plan.file": [
+    "Файл",
+    "File"
+  ],
+  "cc.logging.plan.line": [
+    "Строка",
+    "Line"
+  ],
+  "cc.logging.plan.category": [
+    "Категория",
+    "Category"
+  ],
+  "cc.logging.plan.detailLevel": [
+    "Подробность",
+    "Detail level"
+  ],
+  "cc.logging.plan.arguments": [
+    "Аргументы",
+    "Arguments"
+  ],
+  "cc.logging.plan.reason": [
+    "Обоснование",
+    "Reason"
+  ],
+  "cc.logging.plan.type": [
+    "Вид",
+    "Type"
+  ],
+  "cc.logging.plan.conversionOfAnExistingLogCall": [
+    "Перевод прежней записи",
+    "Conversion of an existing log call"
+  ],
+  "cc.logging.plan.functionEntry": [
+    "Вход в функцию",
+    "Function entry"
+  ],
+  "cc.logging.plan.exactIDAnchorAndPointVersion": [
+    "Точный ID, якорь и версия точки",
+    "Exact ID, anchor, and point version"
+  ],
+  "cc.logging.commandChecks.command": [
+    "Команда",
+    "Command"
+  ],
+  "cc.logging.commandChecks.notSet": [
+    "Не задана",
+    "Not set"
+  ],
+  "cc.logging.commandChecks.outcome": [
+    "Исход",
+    "Outcome"
+  ],
+  "cc.logging.commandChecks.completedWithoutError": [
+    "Выполнена без ошибки",
+    "Completed without error"
+  ],
+  "cc.logging.commandChecks.error": [
+    "Ошибка",
+    "Error"
+  ],
+  "cc.logging.commandChecks.timedOut": [
+    "Превышено время",
+    "Timed out"
+  ],
+  "cc.logging.commandChecks.checkNotPerformed": [
+    "Проверка не проводилась",
+    "Check not performed"
+  ],
+  "cc.logging.commandChecks.skipped": [
+    "Пропущена",
+    "Skipped"
+  ],
+  "cc.logging.commandChecks.notConfirmed": [
+    "Не подтверждён",
+    "Not confirmed"
+  ],
+  "cc.logging.commandChecks.exitCode": [
+    "Код завершения",
+    "Exit code"
+  ],
+  "cc.logging.commandChecks.output": [
+    "Вывод",
+    "Output"
+  ],
+  "cc.logging.commandChecks.commandResultsWereNotRecorded": [
+    "Результаты команд не записаны.",
+    "Command results were not recorded."
+  ],
+  "cc.logging.runtimeProfile.queueCapacityRecords": [
+    "Размер очереди, записей",
+    "Queue capacity, records"
+  ],
+  "cc.logging.runtimeProfile.entrySizeBytes": [
+    "Размер записи, байт",
+    "Entry size, bytes"
+  ],
+  "cc.logging.runtimeProfile.segmentSizeBytes": [
+    "Размер сегмента, байт",
+    "Segment size, bytes"
+  ],
+  "cc.logging.runtimeProfile.storageSizeBytes": [
+    "Размер хранилища, байт",
+    "Storage size, bytes"
+  ],
+  "cc.logging.runtimeProfile.retentionDays": [
+    "Хранить, дней",
+    "Retention, days"
+  ],
+  "cc.logging.runtimeProfile.textLengthCharacters": [
+    "Длина текста, знаков",
+    "Text length, characters"
+  ],
+  "cc.logging.runtimeProfile.fieldsPerValue": [
+    "Полей значения",
+    "Fields per value"
+  ],
+  "cc.logging.runtimeProfile.valueDepth": [
+    "Глубина значения",
+    "Value depth"
+  ],
+  "cc.logging.runtimeProfile.allCalls": [
+    "Все вызовы",
+    "All calls"
+  ],
+  "cc.logging.runtimeProfile.off": [
+    "Выключено",
+    "Off"
+  ],
+  "cc.logging.runtimeProfile.changesOnly": [
+    "Только изменения",
+    "Changes only"
+  ],
+  "cc.logging.runtimeProfile.summarizeRepeatedCalls": [
+    "Сводить повторы",
+    "Summarize repeated calls"
+  ],
+  "cc.logging.runtimeProfile.theCurrentLogCollectionProfileIsUnavailableSavedOperationSettingsAndFutureSettingsCannotSupplyThisProfile": [
+    "Текущий профиль сбора не получен. Выданные условия и будущие настройки его не заменяют.",
+    "The current log collection profile is unavailable. Saved operation settings and future settings cannot supply this profile."
+  ],
+  "cc.logging.runtimeProfile.theCurrentProductProfileForThisProjectItIsSeparateFromTheIssuedOperationAndFutureModelSettingsTheRulesBelowApplyToP": [
+    "Текущий профиль продукта в этом проекте. Он отделён от выданной операции и будущих настроек моделей; правила ниже относятся к точкам выбранной установки.",
+    "The current product profile for this project. It is separate from the issued operation and future model settings; the rules below apply to points in the selected installation."
+  ],
+  "cc.logging.runtimeProfile.currentLogCollection": [
+    "Текущий сбор",
+    "Current log collection"
+  ],
+  "cc.logging.runtimeProfile.collection": [
+    "Сбор",
+    "Collection"
+  ],
+  "cc.logging.runtimeProfile.enabled": [
+    "Включён",
+    "Enabled"
+  ],
+  "cc.logging.runtimeProfile.disabled": [
+    "Выключен",
+    "Disabled"
+  ],
+  "cc.logging.runtimeProfile.overallDetailLevel": [
+    "Общая подробность",
+    "Overall detail level"
+  ],
+  "cc.logging.runtimeProfile.categories": [
+    "Категории",
+    "Categories"
+  ],
+  "cc.logging.runtimeProfile.noneSelected": [
+    "Не выбраны",
+    "None selected"
+  ],
+  "cc.logging.runtimeProfile.eventsPerPointPerMinute": [
+    "Событий на точку в минуту",
+    "Events per point per minute"
+  ],
+  "cc.logging.runtimeProfile.updated": [
+    "Обновлён",
+    "Updated"
+  ],
+  "cc.logging.runtimeProfile.pointsInSelectedInstallation": [
+    "Точек выбранной установки",
+    "Points in selected installation"
+  ],
+  "cc.logging.runtimeProfile.category": [
+    "Категория",
+    "Category"
+  ],
+  "cc.logging.runtimeProfile.pointRule": [
+    "Правило точки",
+    "Point rule"
+  ],
+  "cc.logging.runtimeProfile.limit": [
+    "Ограничение",
+    "Limit"
+  ],
+  "cc.logging.runtimeProfile.enabledRecorded": [
+    "Включена",
+    "Enabled"
+  ],
+  "cc.logging.runtimeProfile.detail": [
+    "Подробность",
+    "Detail"
+  ],
+  "cc.logging.runtimeProfile.level": [
+    "Уровень",
+    "Level"
+  ],
+  "cc.logging.runtimeProfile.categoryOverride": [
+    "Отдельно для категории",
+    "Category override"
+  ],
+  "cc.logging.runtimeProfile.projectWide": [
+    "Общий для проекта",
+    "Project-wide"
+  ],
+  "cc.logging.runtimeProfile.rule": [
+    "Правило",
+    "Rule"
+  ],
+  "cc.logging.runtimeProfile.basis": [
+    "Основание",
+    "Basis"
+  ],
+  "cc.logging.runtimeProfile.explicitPointRule": [
+    "Явное правило точки",
+    "Explicit point rule"
+  ],
+  "cc.logging.runtimeProfile.defaultRuleAllCalls": [
+    "Штатное правило: все вызовы",
+    "Default rule: all calls"
+  ],
+  "cc.logging.runtimeProfile.file": [
+    "Файл",
+    "File"
+  ],
+  "cc.logging.runtimeProfile.line": [
+    "Строка",
+    "Line"
+  ],
+  "cc.logging.runtimeProfile.value": [
+    "Значение",
+    "Value"
+  ],
+  "cc.logging.runtimeProfile.exactKeyAndSavedValue": [
+    "Точный ключ и сохранённое значение",
+    "Exact key and saved value"
+  ],
+  "cc.logging.runtimeProfile.openLogCollectionControls": [
+    "Открыть управление сбором в Логировании",
+    "Open log collection controls"
+  ],
+  "cc.logging.body.savedLoggingOperation": [
+    "Сохранённая операция логирования",
+    "Saved logging operation"
+  ],
+  "cc.logging.body.status": [
+    "Состояние",
+    "Status"
+  ],
+  "cc.logging.body.stage": [
+    "Этап",
+    "Stage"
+  ],
+  "cc.logging.body.lastResult": [
+    "Последний итог",
+    "Last result"
+  ],
+  "cc.logging.body.created": [
+    "Создана",
+    "Created"
+  ],
+  "cc.logging.body.latestRecordedEvent": [
+    "Последний факт",
+    "Latest recorded event"
+  ],
+  "cc.logging.body.completed": [
+    "Завершена",
+    "Completed"
+  ],
+  "cc.logging.body.itemsRecorded": [
+    "Зафиксировано пунктов",
+    "Items recorded"
+  ],
+  "cc.logging.body.totalInCurrentStage": [
+    "Всего в текущем этапе",
+    "Total in current stage"
+  ],
+  "cc.logging.body.pausesStopAndError": [
+    "Паузы, остановка и ошибка",
+    "Pauses, stop, and error"
+  ],
+  "cc.logging.body.conditions": [
+    "Условия",
+    "Conditions"
+  ],
+  "cc.logging.body.loggingSettings": [
+    "Условия логирования",
+    "Logging settings"
+  ],
+  "cc.logging.body.issuedOperation": [
+    "Выданная операция",
+    "Issued operation"
+  ],
+  "cc.logging.body.futureOperations": [
+    "Будущие операции",
+    "Future operations"
+  ],
+  "cc.logging.body.currentCollectionInTheProduct": [
+    "Текущий сбор в продукте",
+    "Current collection in the product"
+  ],
+  "cc.logging.body.resourcesAndPauses": [
+    "Ресурсы и паузы",
+    "Resources and pauses"
+  ],
+  "cc.logging.body.modelsAndInstructionsInLogging": [
+    "Модели и инструкции в родном Логировании",
+    "Models and instructions in Logging"
+  ],
+  "cc.logging.body.currentToolDefaultsThePreferencesFileIsAbsentTheseValuesAreSeparateFromTheOperationHistory": [
+    "Текущие native-значения по умолчанию. Файл предпочтений отсутствует; это не история операции.",
+    "Current tool defaults. The preferences file is absent. These values are separate from the operation history."
+  ],
+  "cc.logging.body.savedProjectConditionsForFutureOperations": [
+    "Сохранённые условия проекта для следующих операций.",
+    "Saved project conditions for future operations."
+  ],
+  "cc.logging.body.conditionsForTheSelectedOperationSeparateFromFuturePreferences": [
+    "Условия выбранной операции, отдельно от будущих предпочтений.",
+    "Conditions for the selected operation, separate from future preferences."
+  ],
+  "cc.logging.body.preferenceVersionAndSelectedAttempt": [
+    "Версия предпочтений и выбранная попытка",
+    "Preference version and selected attempt"
+  ],
+  "cc.logging.body.stageAndSavedProgress": [
+    "Этап и сохранённый прогресс",
+    "Stage and saved progress"
+  ],
+  "cc.logging.body.stageProgress": [
+    "Прогресс этапа",
+    "Stage progress"
+  ],
+  "cc.logging.body.shownOfTotal": [
+    "{shown} из {total}",
+    "{shown} of {total}"
+  ],
+  "cc.logging.body.latestRoleTurns": [
+    "Последние ходы ролей",
+    "Latest role turns"
+  ],
+  "cc.logging.body.assignmentsAndReplies": [
+    "Поручения и ответы",
+    "Assignments and replies"
+  ],
+  "cc.logging.body.planAndImplementationCheck": [
+    "Проверка плана и внедрения",
+    "Plan and implementation check"
+  ],
+  "cc.logging.body.savedChecksReferToTheOriginalSubjectCurrentFilesWereNotRecheckedInThisView": [
+    "Сохранённые проверки относятся к исходному предмету. Текущие файлы этим просмотром не перепроверены.",
+    "Saved checks refer to the original subject. Current files were not rechecked in this view."
+  ],
+  "cc.logging.body.planCheck": [
+    "Проверка плана",
+    "Plan check"
+  ],
+  "cc.logging.body.implementationCheck": [
+    "Проверка внедрения",
+    "Implementation check"
+  ],
+  "cc.logging.body.exactSubjectAndVerificationRetry": [
+    "Точный предмет и повтор проверки",
+    "Exact subject and verification retry"
+  ],
+  "cc.logging.body.originalScope": [
+    "Исходная область",
+    "Original scope"
+  ],
+  "cc.logging.body.scope": [
+    "Область",
+    "Scope"
+  ],
+  "cc.logging.body.selectedPaths": [
+    "Выбрано путей",
+    "Selected paths"
+  ],
+  "cc.logging.body.inspectedByTheTool": [
+    "Осмотрено native-владельцем",
+    "Inspected by the tool"
+  ],
+  "cc.logging.body.fullListOfSelectedPaths": [
+    "Полный состав выбранных путей",
+    "Full list of selected paths"
+  ],
+  "cc.logging.body.pathsNotRecorded": [
+    "Пути не записаны",
+    "Paths not recorded"
+  ],
+  "cc.logging.body.sourceFile": [
+    "Исходный файл",
+    "Source file"
+  ],
+  "cc.logging.body.hash": [
+    "Хеш",
+    "Hash"
+  ],
+  "cc.logging.body.language": [
+    "Язык",
+    "Language"
+  ],
+  "cc.logging.body.size": [
+    "Размер",
+    "Size"
+  ],
+  "cc.logging.body.codeSymbolsAndExactInventoryRecord": [
+    "Символы и точная запись инвентаря",
+    "Code symbols and exact inventory record"
+  ],
+  "cc.logging.body.savedFileInventoryUnavailableOrNotYetReceived": [
+    "Сохранённый инвентарь файлов недоступен или ещё не получен.",
+    "Saved file inventory unavailable or not yet received."
+  ],
+  "cc.logging.body.plannedPointsAndExcludedSources": [
+    "План точек и исключённые источники",
+    "Planned points and excluded sources"
+  ],
+  "cc.logging.body.savedRequestsAndResponsesForTheSelectedRoleViewingThemDoesNotResumeTheProcessOrReconstructTheCompleteExternalThread": [
+    "Сохранённые native-запросы и ответы выбранной роли. Это не восстановление процесса и не полная переписка внешнего thread.",
+    "Saved requests and responses for the selected role. Viewing them does not resume the process or reconstruct the complete external thread."
+  ],
+  "cc.logging.body.lastError": [
+    "Последняя ошибка",
+    "Last error"
+  ],
+  "cc.logging.body.code": [
+    "Код",
+    "Code"
+  ],
+  "cc.logging.body.message": [
+    "Сообщение",
+    "Message"
+  ],
+  "cc.logging.body.noGeneralErrorWasRecordedThisDoesNotConfirmThatTheHistoryIsComplete": [
+    "Общая ошибка не записана. Полнота истории этим не подтверждена.",
+    "No general error was recorded. This does not confirm that the history is complete."
+  ],
+  "cc.logging.body.productEventsFromLogPointsInTheSelectedInstallationTheProfileAndRuntimeStateDescribeTheCurrentProjectTheToolExecuti": [
+    "События продукта от точек выбранной установки. Профиль и состояние runtime относятся к проекту сейчас; история выполнения инструмента показана отдельно в ходе работы.",
+    "Product events from log points in the selected installation. The profile and runtime state describe the current project. The tool execution history is available under Work progress."
+  ],
+  "cc.logging.body.inProductCollection": [
+    "Сбор в продукте",
+    "In-product collection"
+  ],
+  "cc.logging.body.collection": [
+    "Сбор",
+    "Collection"
+  ],
+  "cc.logging.body.enabled": [
+    "Включён",
+    "Enabled"
+  ],
+  "cc.logging.body.disabled": [
+    "Выключен",
+    "Disabled"
+  ],
+  "cc.logging.body.detail": [
+    "Подробность",
+    "Detail"
+  ],
+  "cc.logging.body.categories": [
+    "Категории",
+    "Categories"
+  ],
+  "cc.logging.body.noneSelected": [
+    "Не выбраны",
+    "None selected"
+  ],
+  "cc.logging.body.pointsInSelectedInstallation": [
+    "Точек выбранной установки",
+    "Points in selected installation"
+  ],
+  "cc.logging.body.totalEvents": [
+    "Всего событий",
+    "Total events"
+  ],
+  "cc.logging.body.totalVolumeNotCalculated": [
+    "Полный объём не подсчитан",
+    "Total volume not calculated"
+  ],
+  "cc.logging.body.currentProfileUnavailable": [
+    "Текущий профиль недоступен.",
+    "Current profile unavailable."
+  ],
+  "cc.logging.body.repeatedCallSummaryCount": [
+    "Сводка повторов · {count}",
+    "Repeated-call summary · {count}"
+  ],
+  "cc.logging.body.productEvent": [
+    "Событие продукта",
+    "Product event"
+  ],
+  "cc.logging.body.category": [
+    "Категория",
+    "Category"
+  ],
+  "cc.logging.body.completeness": [
+    "Полнота",
+    "Completeness"
+  ],
+  "cc.logging.body.observation": [
+    "Наблюдение",
+    "Observation"
+  ],
+  "cc.logging.body.functionEntry": [
+    "Вход в функцию",
+    "Function entry"
+  ],
+  "cc.logging.body.repeatedCallSummary": [
+    "Сводка повторов",
+    "Repeated-call summary"
+  ],
+  "cc.logging.body.logCall": [
+    "Вызов журнала",
+    "Log call"
+  ],
+  "cc.logging.body.repeatedCalls": [
+    "Повторных вызовов",
+    "Repeated calls"
+  ],
+  "cc.logging.body.values": [
+    "Значения",
+    "Values"
+  ],
+  "cc.logging.body.pointProcessAndOriginalEvent": [
+    "Точка, процесс и исходное событие",
+    "Point, process, and original event"
+  ],
+  "cc.logging.body.noEventsFromTheseLogPointsAppearInThePortionOfTheLogThatWasRead": [
+    "В прочитанной части журнала событий этих точек нет.",
+    "No events from these log points appear in the portion of the log that was read."
+  ],
+  "cc.logging.body.productEventsUnavailable": [
+    "События продукта недоступны.",
+    "Product events unavailable."
+  ],
+  "cc.logging.body.runtimeState": [
+    "Состояние runtime",
+    "Runtime state"
+  ],
+  "cc.logging.body.collectionEnabled": [
+    "Сбор включён",
+    "Collection enabled"
+  ],
+  "cc.logging.body.queued": [
+    "В очереди",
+    "Queued"
+  ],
+  "cc.logging.body.notReceived": [
+    "Не получено",
+    "Not received"
+  ],
+  "cc.logging.body.reportedLosses": [
+    "Сообщённые потери",
+    "Reported losses"
+  ],
+  "cc.logging.body.profileError": [
+    "Ошибка профиля",
+    "Profile error"
+  ],
+  "cc.logging.body.writeError": [
+    "Ошибка записи",
+    "Write error"
+  ],
+  "cc.logging.body.sessionLossesAndLimitations": [
+    "Сессия, потери и ограничения",
+    "Session, losses and limitations"
+  ],
+  "cc.logging.body.runtimeStateNotReceived": [
+    "Состояние runtime не получено.",
+    "Runtime state not received."
+  ],
+  "cc.logging.body.implementation": [
+    "Внедрение",
+    "Implementation"
+  ],
+  "cc.logging.body.removal": [
+    "Снятие",
+    "Removal"
+  ],
+  "cc.logging.body.bindingUpdate": [
+    "Обновление привязок",
+    "Binding update"
+  ],
+  "cc.logging.body.restorePreviousInstallation": [
+    "Возврат прежней установки",
+    "Restore previous installation"
+  ],
+  "cc.logging.body.prepared": [
+    "Подготовлено",
+    "Prepared"
+  ],
+  "cc.logging.body.applicationIncomplete": [
+    "Применение не завершено",
+    "Application incomplete"
+  ],
+  "cc.logging.body.committed": [
+    "Зафиксировано",
+    "Committed"
+  ],
+  "cc.logging.body.rollbackIncomplete": [
+    "Возврат не завершён",
+    "Rollback incomplete"
+  ],
+  "cc.logging.body.rolledBack": [
+    "Возвращено",
+    "Rolled back"
+  ],
+  "cc.logging.body.latestNativeActionLogsThisViewHasNotCheckedTheFullHistoryOrCurrentFilesNoReadAuditIsCollected": [
+    "Последние native-журналы действий. Полная хронология и текущие файлы этим просмотром не проверены; аудит чтения не собирается.",
+    "Latest native action logs. This view has not checked the full history or current files; no read audit is collected."
+  ],
+  "cc.logging.body.fileActions": [
+    "Файловые действия",
+    "File actions"
+  ],
+  "cc.logging.body.filesInAction": [
+    "Файлов в действии",
+    "Files in action"
+  ],
+  "cc.logging.body.receiptAndExactActionVersion": [
+    "Квитанция и точная версия действия",
+    "Receipt and exact action version"
+  ],
+  "cc.logging.body.noSavedFileActions": [
+    "Сохранённых файловых действий нет.",
+    "No saved file actions."
+  ],
+  "cc.logging.body.sourceFileRecorded": [
+    "Исходник",
+    "Source file"
+  ],
+  "cc.logging.body.loggingData": [
+    "Данные логирования",
+    "Logging data"
+  ],
+  "cc.logging.body.action": [
+    "Действие",
+    "Action"
+  ],
+  "cc.logging.body.fileWrite": [
+    "Запись файла",
+    "File write"
+  ],
+  "cc.logging.body.recordedAsCompletedInTheLog": [
+    "Выполнена по журналу",
+    "Recorded as completed in the log"
+  ],
+  "cc.logging.body.startedCompletionNotRecorded": [
+    "Начата, завершение не записано",
+    "Started; completion not recorded"
+  ],
+  "cc.logging.body.notStarted": [
+    "Не начата",
+    "Not started"
+  ],
+  "cc.logging.body.openBefore": [
+    "Открыть до",
+    "Open before"
+  ],
+  "cc.logging.body.openAfter": [
+    "Открыть после",
+    "Open after"
+  ],
+  "cc.logging.body.beforeFileDidNotExist": [
+    "До: файла не было",
+    "Before: file did not exist"
+  ],
+  "cc.logging.body.afterFileDidNotExist": [
+    "После: файла не было",
+    "After: file did not exist"
+  ],
+  "cc.logging.body.sourceAndAppliedHashesExactRecord": [
+    "Исходный и применённый хеш, точная запись",
+    "Source and applied hashes, exact record"
+  ],
+  "cc.logging.body.savedRollback": [
+    "Сохранённый возврат",
+    "Saved rollback"
+  ],
+  "cc.logging.body.savedResult": [
+    "Сохранённый итог",
+    "Saved result"
+  ],
+  "cc.logging.body.completedRecorded": [
+    "Завершено",
+    "Completed"
+  ],
+  "cc.logging.body.userAcceptance": [
+    "Принятие пользователем",
+    "User acceptance"
+  ],
+  "cc.logging.body.notRecordedByThisSource": [
+    "Не зафиксировано этим источником",
+    "Not recorded by this source"
+  ],
+  "cc.logging.body.installationReceipt": [
+    "Квитанция установки",
+    "Installation receipt"
+  ],
+  "cc.logging.body.pointsInstalled": [
+    "Установлено точек",
+    "Points installed"
+  ],
+  "cc.logging.body.filesInReceipt": [
+    "Файлов в квитанции",
+    "Files in receipt"
+  ],
+  "cc.logging.body.registryVersion": [
+    "Версия реестра",
+    "Registry version"
+  ],
+  "cc.logging.body.originalCheckCommands": [
+    "Исходные команды проверок",
+    "Original check commands"
+  ],
+  "cc.logging.body.commandsAfterInstallation": [
+    "Команды после установки",
+    "Commands after installation"
+  ],
+  "cc.logging.body.installationReceiptNotSaved": [
+    "Квитанция установки не сохранена.",
+    "Installation receipt not saved."
+  ],
+  "cc.logging.body.savedImplementationCheck": [
+    "Сохранённая проверка внедрения",
+    "Saved implementation check"
+  ],
+  "cc.logging.body.completionOfANativeOperationDoesNotReplaceAcceptanceOfTheResultThisViewHasNotRecheckedTheCurrentFilesExactVersionsA": [
+    "Завершение native-операции не заменяет приёмку результата. Текущие файлы этим просмотром не перепроверены; точные версии доступны в «Изменениях».",
+    "Completion of a native operation does not replace acceptance of the result. This view has not rechecked the current files; exact versions are available under “Changes”."
+  ],
+  "cc.logging.body.receiptRollbackAndExactSourceDetails": [
+    "Квитанция, возврат и точные исходные сведения",
+    "Receipt, rollback, and exact source details"
+  ],
+  "cc.logging.name.inventory": [
+    "Обзор исходников",
+    "Source overview"
+  ],
+  "cc.logging.name.plan": [
+    "Подготовка плана",
+    "Plan preparation"
+  ],
+  "cc.logging.name.review": [
+    "Приёмка плана",
+    "Plan acceptance"
+  ],
+  "cc.logging.name.apply": [
+    "Внедрение",
+    "Implementation"
+  ],
+  "cc.logging.name.verify": [
+    "Проверка внедрения",
+    "Implementation review"
+  ],
+  "cc.logging.name.reconcile": [
+    "Сверка точек",
+    "Log point reconciliation"
+  ],
+  "cc.logging.name.errors": [
+    "Ошибки",
+    "Errors"
+  ],
+  "cc.logging.name.lifecycle": [
+    "Жизненный цикл",
+    "Lifecycle"
+  ],
+  "cc.logging.name.actions": [
+    "Действия",
+    "Actions"
+  ],
+  "cc.logging.name.data": [
+    "Данные",
+    "Data"
+  ],
+  "cc.logging.name.external": [
+    "Внешние операции",
+    "External operations"
+  ],
+  "cc.logging.name.performance": [
+    "Производительность",
+    "Performance"
+  ],
+  "cc.logging.name.security": [
+    "Доступ и безопасность",
+    "Access and safety"
+  ],
+  "cc.logging.name.domain": [
+    "Предметные события",
+    "Domain events"
+  ],
+  "cc.logging.name.behavior": [
+    "Поведение",
+    "Behavior"
+  ],
+  "cc.logging.name.full": [
+    "Полная диагностика",
+    "Full diagnostics"
+  ],
+  "cc.logging.name.essential": [
+    "Главное",
+    "Essential"
+  ],
+  "cc.logging.name.normal": [
+    "Обычный",
+    "Normal"
+  ],
+  "cc.logging.name.detailed": [
+    "Подробный",
+    "Detailed"
+  ],
+  "cc.logging.name.complete": [
+    "Полный",
+    "Complete"
+  ],
+  "cc.logging.name.all": [
+    "Все категории",
+    "All categories"
+  ],
+  "cc.logging.name.explicit": [
+    "Выбранные категории",
+    "Selected categories"
+  ],
+  "cc.logging.name.selected": [
+    "Выбранные пути",
+    "Selected paths"
+  ],
+  "cc.logging.name.whole-project": [
+    "Весь проект",
+    "Entire project"
+  ],
+  "cc.logging.phase.inventory": [
+    "Обзор исходников",
+    "Source overview"
+  ],
+  "cc.logging.phase.catalog": [
+    "Выбор точек",
+    "Point selection"
+  ],
+  "cc.logging.phase.review": [
+    "Приёмка плана",
+    "Plan acceptance"
+  ],
+  "cc.logging.phase.apply": [
+    "Внедрение",
+    "Implementation"
+  ],
+  "cc.logging.phase.verify": [
+    "Проверка внедрения",
+    "Implementation review"
+  ],
+  "cc.logging.phase.reconcile": [
+    "Сверка точек",
+    "Log point reconciliation"
+  ],
+  "cc.logging.phase.complete": [
+    "Завершено",
+    "Completed"
+  ],
+  "cc.logging.join": [
+    "{values}",
+    "{values}"
+  ],
+  "cc.logging.labelCount": [
+    "{label} · {count}",
+    "{label} · {count}"
+  ],
+  "cc.logging.labelColonCount": [
+    "{label}: {count}",
+    "{label}: {count}"
+  ],
+  "cc.logging.repeatedEvent": [
+    "Сводка повторов · {event}",
+    "Repeated-call summary · {event}"
+  ],
+  "cc.numberValue": [
+    "{value}",
+    "{value}"
+  ],
+  "cc.logging.error.advisorEmpty": [
+    "Советчик не вернул ответ.",
+    "The Logging assistant did not return a reply."
+  ],
+  "cc.logging.error.analyzerNoSelection": [
+    "Ответ не содержит однозначно выбранных реальных мест.",
+    "The response does not clearly identify any of the available log points."
+  ],
+  "cc.logging.error.reviewUnclear": [
+    "Нет однозначного итога проверки плана или замечания не привязаны к местам.",
+    "The plan review lacks a clear verdict or has findings that do not identify specific log points."
+  ],
+  "cc.logging.error.actionUnclear": [
+    "Ответ сохранён, но действие не определено.",
+    "The response was saved, but no action could be determined."
+  ],
+  "cc.logging.summary.inventory": [
+    "Найдено {files} исходных файлов, {excluded} исключено.",
+    "Source files found: {files}; excluded: {excluded}."
+  ],
+  "cc.logging.summary.prepared": [
+    "Подготовлено {points} точек.",
+    "Prepared log points: {points}."
+  ],
+  "cc.logging.summary.evidenceGap": [
+    "Добавление сохранено выключенным: недостаточно подтверждений. Можно повторить проверку.",
+    "The instrumentation remains disabled: evidence is insufficient. Verification can be retried."
+  ],
+  "cc.logging.summary.verificationIncomplete": [
+    "Добавление сохранено выключенным; проверка не завершена.",
+    "The instrumentation remains disabled; verification is incomplete."
+  ],
+  "cc.logging.summary.installed": [
+    "Установлено {points} точек; независимая проверка установки пройдена. Работа продукта и получение событий требуют его запуска.",
+    "Installed log points: {points}; independent installation verification passed. The product must be run to confirm its behavior and receive events."
+  ],
+  "cc.logging.summary.empty": [
+    "Новых поддержанных мест для установки нет. Исходники не изменены.",
+    "No new supported locations for instrumentation. Source files were not changed."
+  ]
+}

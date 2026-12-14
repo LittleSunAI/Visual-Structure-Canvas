@@ -1,0 +1,176 @@
+{
+  "schemaVersion": 1,
+  "entries": {
+    "checks.new": {
+      "sourceHash": "eb5f4262eab4d2981f1de6804379e957d4eb33e115708e082baf9930b5b838fe",
+      "label": [
+        "New review"
+      ],
+      "text": [
+        "Opens preparation of a new project review. Select the scope and reviewers before starting. This is not an implementation task and does not start when the form opens."
+      ]
+    },
+    "checks.list": {
+      "sourceHash": "8eb6dd7ee32e113e4b3eeea26d61f3dc50a9d50c8c473ae37295afeb383ad304",
+      "label": [
+        "Reviews"
+      ],
+      "text": [
+        "Shows saved project reviews. A card lets you return to a specific run and its results. The status on the card belongs to that particular review."
+      ]
+    },
+    "checks.scope": {
+      "sourceHash": "c24700d1b5defd5a5020cbbc6743ebf6ad22bc974b425e4efc8f4e2841f730e9",
+      "label": [
+        "Review scope"
+      ],
+      "text": [
+        "Limits the part of the project under review. Select the scope supported by the form and check included paths. Reviewing the whole project and a selected capsule may produce different findings."
+      ]
+    },
+    "checks.checker": {
+      "sourceHash": "0eeddd919deab146f6e466d0f6c8336caa92b3b3757bf65a6327d29027dfeb9d",
+      "label": [
+        "Reviewers"
+      ],
+      "text": [
+        "Defines the reviewers for this project review. Each reviewer has its own purpose and settings. The selected team applies to the current review."
+      ]
+    },
+    "checks.criteria": {
+      "sourceHash": "2d0a1874341cb5e913b67b64f0963440b10eb645dbceae8535bac22abc4d68d8",
+      "label": [
+        "Review criteria"
+      ],
+      "text": [
+        "Refines the requirements used to evaluate the result. Give each enabled criterion a clear passing condition. An inactive criterion should not be considered a completed check."
+      ]
+    },
+    "checks.profile": {
+      "sourceHash": "3949c6eef630d3c945403f225a26b41adc28c5ab74ea6da8bb1424103acfc13d",
+      "label": [
+        "Reviewer settings"
+      ],
+      "text": [
+        "Sets parameters for the selected reviewer. The model, reasoning level and instructions apply to the specified role. Check the role before saving changes."
+      ]
+    },
+    "checks.quick": {
+      "sourceHash": "148391eefe0af1bde53e2cbcc26dafbc95f6cd1348a7a8504d8bdbf0adbc4fe4",
+      "label": [
+        "Quick review"
+      ],
+      "text": [
+        "Opens the standard quick project review method. Check settings and scope before starting. Quick review and detailed finding analysis have different stages."
+      ]
+    },
+    "checks.finding-filter": {
+      "sourceHash": "093be78d58cd0b25c6779d7dad258305818cec87ed7886446a96b2b96c2405b3",
+      "label": [
+        "Finding filters"
+      ],
+      "text": [
+        "Limits the list of displayed findings. The filter helps focus on the required states and results. An entry hidden by a filter is not deleted from the review."
+      ]
+    },
+    "checks.evidence": {
+      "sourceHash": "62993be58393a05319c1d443cc53a6549ed39901721814c14cfae95fa569fec6",
+      "label": [
+        "Finding source"
+      ],
+      "text": [
+        "Opens the source associated with the selected finding. Compare the finding with the file’s current state and saved evidence. Outdated evidence does not automatically verify a new version’s state."
+      ]
+    },
+    "checks.finding-decision": {
+      "sourceHash": "6a023ac72c0ea9dbee9e5324bea68f12a34dad95ed6dabc11e859ccda9ac1bf0",
+      "label": [
+        "Finding decision"
+      ],
+      "text": [
+        "Sets a decision for a specific finding. Check its content and source before choosing. This decision does not replace the review’s other findings."
+      ]
+    },
+    "checks.fix-plan": {
+      "sourceHash": "9ef21dfa8aa687745119cb96139d342834f52b9dfd30f22488a71d1c2fd53216",
+      "label": [
+        "Fix plan"
+      ],
+      "text": [
+        "Opens analysis of the plan for fixing the discovered errors. The plan applies to findings of the selected project review. Final check settings for an implementation task are in Implementation."
+      ]
+    },
+    "checks.scope-delta": {
+      "sourceHash": "919e79c25627c93e310fd621e20ea3a9c9a54d63ca2ec13bad1cc8a1585ca702",
+      "label": [
+        "Scope change"
+      ],
+      "text": [
+        "Shows proposed changes to the work scope. Compare new paths with the original permitted set. Additional access requires a separate decision."
+      ]
+    },
+    "checks.restore": {
+      "sourceHash": "ae609ede309539441bc78516a666f0742d726c66efb7e064e95ab2556a0a1bc8",
+      "label": [
+        "Restore original state"
+      ],
+      "text": [
+        "Starts standard restoration of the review’s saved original state. Check the selected review and available recovery information. Opening help does not execute this command."
+      ]
+    },
+    "checks.recheck": {
+      "sourceHash": "e48a5a7f16b122935ec477b69295db5a878f5360325d3c05d35a974d69c3005d",
+      "label": [
+        "Recheck"
+      ],
+      "text": [
+        "Starts the supported recheck of correction results. Make sure the required review and current changes are selected. An old report alone does not replace a new result."
+      ]
+    },
+    "checks.report": {
+      "sourceHash": "e05758068bc01bc593d6e40f5089fe176d580c33c98811e9cf158a323ac9b751",
+      "label": [
+        "Export report"
+      ],
+      "text": [
+        "Saves the selected review’s report using the standard command. Check the run and included information before exporting. Exporting does not perform an additional project review."
+      ]
+    },
+    "checks.work": {
+      "sourceHash": "a12c320df5d29d8b29382c58d8735501abb5f042dff4c0a1f76aba469093a5e2",
+      "label": [
+        "Work"
+      ],
+      "text": [
+        "Shows the selected review’s current work. Its state and available next actions appear here. Selecting the tab does not start a fix."
+      ]
+    },
+    "checks.chats": {
+      "sourceHash": "ff3626d2ccdf188d1232d904a2a881a0e352a34f60cd0f33b3518c53d4de731f",
+      "label": [
+        "Chats"
+      ],
+      "text": [
+        "Opens the selected review’s internal conversations. Select a participant or stage to read its messages. Conversation history and the findings list remain separate views."
+      ]
+    },
+    "checks.history": {
+      "sourceHash": "81e18caca6cddf0669e0499afffd130c31ee9623828e96cfcd74a16cd11b3feb",
+      "label": [
+        "History"
+      ],
+      "text": [
+        "Shows saved review history materials. Refresh the list and open a specific entry. Refreshing the list does not rerun the review."
+      ]
+    },
+    "checks.surface": {
+      "sourceHash": "d40191155b8a2acb7e708a9157007f0123cb026049775cdbd359ed52d7307bf7",
+      "label": [
+        "Project review canvas"
+      ],
+      "text": [
+        "The canvas shows available information for the selected project review. Its contents depend on scope, stage and work results. An empty state is not filled with fabricated findings."
+      ]
+    }
+  }
+}

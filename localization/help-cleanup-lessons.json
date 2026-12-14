@@ -1,0 +1,18 @@
+{
+ "help.locale.lesson.tour.cleanup.setup.title": [
+  "Что и как очищать",
+  "What to clean and how"
+ ],
+ "help.locale.lesson.tour.cleanup.setup.text": [
+  "Набор и категории определяют предмет очистки. Пути и защита ограничивают область изменений. Проверьте условия подтверждения и продолжения перед запуском.",
+  "The preset and categories define what to clean. Paths and protection limit the area of changes. Check confirmation and continuation conditions before starting."
+ ],
+ "help.locale.lesson.tour.cleanup.work.title": [
+  "Анализ и решения",
+  "Analysis and decisions"
+ ],
+ "help.locale.lesson.tour.cleanup.work.text": [
+  "Кандидат на очистку ещё не означает удалённый файл. Изучите основание и примите решение по нужной записи. Этапы анализа, изменений и проверки результата показываются отдельно.",
+  "A cleanup candidate does not yet mean a deleted file. Examine the grounds and decide on the required entry. Analysis, changes and result verification are shown as separate stages."
+ ]
+}

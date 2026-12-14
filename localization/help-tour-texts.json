@@ -1,0 +1,106 @@
+{
+ "help.tour.close": [
+  "Закрыть обучение",
+  "Close tutorial"
+ ],
+ "help.tour.escape": [
+  "Esc — закрыть",
+  "Esc — close"
+ ],
+ "help.tour.back": [
+  "Назад",
+  "Back"
+ ],
+ "help.tour.article": [
+  "Статья",
+  "Article"
+ ],
+ "help.tour.host": [
+  "Открыть окно",
+  "Open window"
+ ],
+ "help.tour.nextGroup": [
+  "Следующая тема",
+  "Next topic"
+ ],
+ "help.tour.next": [
+  "Далее",
+  "Next"
+ ],
+ "help.tour.done": [
+  "Готово",
+  "Done"
+ ],
+ "help.tour.counter": [
+  "Шаг {current} из {total}",
+  "Step {current} of {total}"
+ ],
+ "help.tour.state.preparing": [
+  "Открываю нужную область интерфейса…",
+  "Opening the relevant interface area…"
+ ],
+ "help.tour.state.optional-absent": [
+  "Сейчас нет выбранного проекта. Этот элемент появится после открытия проекта.",
+  "No project is selected. This element will appear after a project is opened."
+ ],
+ "help.tour.state.unavailable": [
+  "Этот элемент сейчас недоступен. Условия его использования описаны в статье.",
+  "This element is currently unavailable. Its conditions of use are described in the article."
+ ],
+ "help.tour.state.binding-error": [
+  "Не удалось показать элемент на текущем экране. Можно открыть статью или перейти к другой теме.",
+  "Could not show the element on this screen. Open an article or choose another topic."
+ ],
+ "help.targets.noEntry": [
+  "Пояснение не связано с элементом интерфейса.",
+  "The explanation is not linked to an interface element."
+ ],
+ "help.targets.openTool": [
+  "Откройте соответствующий инструмент текущего проекта.",
+  "Open the corresponding tool for the current project."
+ ],
+ "help.targets.openSpace": [
+  "Откройте соответствующий инструмент или пространство текущего проекта.",
+  "Open the corresponding tool or space for the current project."
+ ],
+ "help.targets.realization": [
+  "Этот элемент находится в пространстве «Реализация» карты идей.",
+  "This element is in the Implementation map space of the idea map."
+ ],
+ "help.targets.multiple": [
+  "Найдено несколько элементов. Выберите конкретный объект или роль.",
+  "Several elements were found. Select a specific object or role."
+ ],
+ "help.targets.conditional": [
+  "Элемент появится при выборе нужного объекта, раздела или доступного режима. Обучение не создаёт его автоматически.",
+  "The element appears when you select the relevant object, section or available mode. The tutorial does not create it automatically."
+ ],
+ "help.targets.notFound": [
+  "Этот элемент не найден в текущем окне.",
+  "This element was not found in the current window."
+ ],
+ "help.targets.center": [
+  "Этот раздел находится в отдельном окне Центра управления. Откройте его кнопкой ниже.",
+  "This section is in the separate Control Center window. Open it with the button below."
+ ],
+ "help.targets.journal": [
+  "Этот раздел находится в отдельном окне журнала. Откройте его кнопкой ниже.",
+  "This section is in the separate journal window. Open it with the button below."
+ ],
+ "help.targets.ownerChanged": [
+  "Рабочая область изменилась. Вернитесь к темам обучения.",
+  "The workspace changed. Return to tutorial topics."
+ ],
+ "help.targets.objectChanged": [
+  "Выбранный объект изменился. Вернитесь к теме, чтобы показать новый объект.",
+  "The selected object changed. Return to the topic to show the new object."
+ ],
+ "help.targets.clipped": [
+  "Элемент скрыт или находится за пределами доступной области.",
+  "The element is hidden or outside the available area."
+ ],
+ "help.hover.stepOnly": [
+  " Доступно при наличии плана внедрения и выполнении по шагам.",
+  " Available with an implementation plan and step-by-step execution."
+ ]
+}

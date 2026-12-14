@@ -1,0 +1,65 @@
+{
+  "schemaVersion": "InstructionTranslations.v1",
+  "entries": {
+    "project-platform.content-preparation-source-image.v1": {
+      "sourceVersion": "content-preparation.v1",
+      "sourceHash": "sha256:57832f06f4be3f4384b21ec88f9a758b14057b54d77ba78168a724a6a707f14b",
+      "translations": {
+        "en": {
+          "revision": 1,
+          "body": "For addressed existing image jobs, baseline-* is the original addressed source and reference-* identifies owned replacement options. Read text/source-image-references.json and text/import-references.json. Match each jobId, assignmentId and name to the actual attached pixels. The baseline is the reference source. It is neither a prepared replacement nor an import. "
+        }
+      }
+    },
+    "project-platform.content-preparation-source-image-review.v1": {
+      "sourceVersion": "content-preparation.v1",
+      "sourceHash": "sha256:28a66af00bcd3242be3bead7a2c7ef233e164c0a464cc02c0662410813a7b87f",
+      "translations": {
+        "en": {
+          "revision": 1,
+          "body": "Compare the prepared replacement against the requirements and original pixels. The source file is unchanged. Direct access to source files and writes are unavailable. "
+        }
+      }
+    },
+    "project-platform.content-preparation-source-image-editor.v1": {
+      "sourceVersion": "content-preparation.v1",
+      "sourceHash": "sha256:159e2d4458b3ab253b70fdcc5c040daea87a0f2cd6265667fa2192023fb1eadf",
+      "translations": {
+        "en": {
+          "revision": 1,
+          "body": "Save the chosen owned image through content_prepare_image under the same existing jobId. Do not create a new material or save the image as text. "
+        }
+      }
+    },
+    "project-platform.content-preparation-source-media-baseline.v1": {
+      "sourceVersion": "content-preparation.v1",
+      "sourceHash": "sha256:0fc3dcfd5afa56ba36e3571c65d8faf07ce1df005e001022c3d3215b4651c616",
+      "translations": {
+        "en": {
+          "revision": 1,
+          "body": "For an existing audio or video job, source-media-references.json records the original baseline hash and byte count that the host checked. An owned-media-file reference is a replacement option. Keep the same existing jobId and materialId. The baseline is neither an import nor a result. A replacement keeps the existing document identity. Neither original nor replacement content was decoded. Review the exact intended use of the prepared file. "
+        }
+      }
+    },
+    "project-platform.content-preparation-owned-file-review.v1": {
+      "sourceVersion": "content-preparation.v1",
+      "sourceHash": "sha256:b6e3a551ec3dba30a73f37319a44f6f679d234b1600e91c5862db76d10d56f90",
+      "translations": {
+        "en": {
+          "revision": 1,
+          "body": "For a typed owned-media-file, verify the exact jobId, assignmentId, resourceType, hash and byteLength. Check its intended use against the instruction. Canvas verifies the native source and actual owned bytes. Audio and video were neither decoded nor sent as model input. Do not claim playback or visual inspection. Lack of playback evidence is acceptable for an instruction to attach a ready file. Explicitly required quality, codec or content criteria remain inaccessible and require revise. "
+        }
+      }
+    },
+    "project-platform.content-preparation-owned-file-editor.v1": {
+      "sourceVersion": "content-preparation.v1",
+      "sourceHash": "sha256:ae9d0d22a5bf666888e09699a49b3b2d477a9bc17bcc1cc6b285962bef63a73c",
+      "translations": {
+        "en": {
+          "revision": 1,
+          "body": "For an assigned owned-media-file connection, read the exact assignmentId, jobIds, resourceType, hash and byteLength in text/import-references.json. Save the existing audio or video attachment with content_prepare_file({jobId,assignmentId,description}). Use description only for its brief intended use. Do not transcribe or recreate its content there. Canvas checks the frozen native source and actual bytes itself. Do not provide paths or raw binary, download anything or generate a file. Codec, content, quality and actual display have yet to be checked. In a correction, use replaceHash for the previous prepared version. "
+        }
+      }
+    }
+  }
+}

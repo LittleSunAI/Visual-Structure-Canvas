@@ -1,0 +1,974 @@
+{
+  "cc.workflow.finalChecks.requirements": [
+    "Требования",
+    "Requirements"
+  ],
+  "cc.workflow.finalChecks.interface": [
+    "Интерфейс",
+    "Interface"
+  ],
+  "cc.workflow.finalChecks.safety": [
+    "Безопасность",
+    "Safety"
+  ],
+  "cc.workflow.finalChecks.performance": [
+    "Производительность",
+    "Performance"
+  ],
+  "cc.workflow.finalChecks.functionality": [
+    "Работоспособность",
+    "Functionality"
+  ],
+  "cc.workflow.finalChecks.evidenceNotConfirmed": [
+    "Основание не подтверждено",
+    "Evidence not confirmed"
+  ],
+  "cc.workflow.finalChecks.fromAnotherVersion": [
+    "От другой версии",
+    "From another version"
+  ],
+  "cc.workflow.finalChecks.passedForThisVersion": [
+    "Прошла для этой версии",
+    "Passed for this version"
+  ],
+  "cc.workflow.finalChecks.fixedForThisVersion": [
+    "Исправлено для этой версии",
+    "Fixed for this version"
+  ],
+  "cc.workflow.finalChecks.needsRework": [
+    "Нужна доработка",
+    "Needs rework"
+  ],
+  "cc.workflow.finalChecks.issuesReported": [
+    "Есть замечания",
+    "Issues reported"
+  ],
+  "cc.workflow.finalChecks.checkRecordedAsInProgress": [
+    "Сохранена выполнявшаяся проверка",
+    "Check recorded as in progress"
+  ],
+  "cc.workflow.finalChecks.awaitingCheck": [
+    "Ожидает проверки",
+    "Awaiting check"
+  ],
+  "cc.workflow.finalChecks.skipped": [
+    "Пропущена",
+    "Skipped"
+  ],
+  "cc.workflow.finalChecks.checkBlocked": [
+    "Проверка заблокирована",
+    "Check blocked"
+  ],
+  "cc.workflow.finalChecks.statusNotConfirmed": [
+    "Состояние не подтверждено",
+    "Status not confirmed"
+  ],
+  "cc.workflow.finalChecks.unknownCheck": [
+    "Неизвестная проверка",
+    "Unknown check"
+  ],
+  "cc.workflow.finalChecks.saved": [
+    "Сохранено",
+    "Saved"
+  ],
+  "cc.workflow.finalChecks.checkTimeNotRecorded": [
+    "Время проверки не записано",
+    "Check time not recorded"
+  ],
+  "cc.workflow.finalChecks.commentWithoutADescription": [
+    "Замечание без описания",
+    "Comment without a description"
+  ],
+  "cc.workflow.finalChecks.commentOnTheSelectedResultVersion": [
+    "Замечание к выбранной версии результата",
+    "Comment on the selected result version"
+  ],
+  "cc.workflow.finalChecks.expected": [
+    "Ожидается",
+    "Expected"
+  ],
+  "cc.workflow.finalChecks.scope": [
+    "Область",
+    "Scope"
+  ],
+  "cc.workflow.finalChecks.acceptanceCriterion": [
+    "Пункт приёмки",
+    "Acceptance criterion"
+  ],
+  "cc.workflow.finalChecks.awaitingUser": [
+    "Ожидает пользователя",
+    "Awaiting user"
+  ],
+  "cc.workflow.finalChecks.userConfirmed": [
+    "Пользователь подтвердил",
+    "User confirmed"
+  ],
+  "cc.workflow.finalChecks.userSkipped": [
+    "Пользователь пропустил",
+    "User skipped"
+  ],
+  "cc.workflow.finalChecks.notConfirmed": [
+    "Не подтверждено",
+    "Not confirmed"
+  ],
+  "cc.workflow.finalChecks.expectedRecorded": [
+    "Ожидалось",
+    "Expected"
+  ],
+  "cc.workflow.finalChecks.userAcceptance": [
+    "Приёмка пользователем",
+    "User acceptance"
+  ],
+  "cc.workflow.finalChecks.theBasisForUserAcceptanceIsNotConfirmedForThisVersion": [
+    "Основание приёмки пользователем не подтверждено для этой версии.",
+    "The basis for user acceptance is not confirmed for this version."
+  ],
+  "cc.workflow.finalChecks.finalChecks": [
+    "Итоговые проверки",
+    "Final checks"
+  ],
+  "cc.workflow.finalChecks.finalChecksNotSaved": [
+    "Итоговые проверки не сохранены.",
+    "Final checks not saved."
+  ],
+  "cc.workflow.finalChecks.theSelectionOfFinalChecksWasNotRecordedSavedVerdictsDoNotReplaceTheConditionsOfTheRun": [
+    "Выбор итоговых проверок не записан. Сохранённые вердикты не заменяют условия запуска.",
+    "The selection of final checks was not recorded. Saved verdicts do not replace the conditions of the run."
+  ],
+  "cc.workflow.finalChecks.commentsForThisVersion": [
+    "Замечания этой версии",
+    "Comments for this version"
+  ],
+  "cc.workflow.finalChecks.moreIssuesForThisVersionCountSeeTheSourceDetailsForTheFullRecords": [
+    "Ещё замечаний этой версии: {count}. Полные записи — в подробностях источника.",
+    "More issues for this version: {count}. See the source details for the full records."
+  ],
+  "cc.workflow.checksBody.savedResultsFromTheSelectedRunResultVersionRevisionTheCurrentSourceFilesHaveNotBeenRecheckedHere": [
+    "Сохранённые итоги выбранного запуска · версия результата {revision}. Текущие исходники этими результатами не перепроверены.",
+    "Saved results from the selected run · result version {revision}. The current source files have not been rechecked here."
+  ],
+  "cc.workflow.checksBody.savedResultsFromTheSelectedRunResultVersionNotRecordedTheCurrentSourceFilesHaveNotBeenRecheckedHere": [
+    "Сохранённые итоги выбранного запуска · версия результата не записана. Текущие исходники этими результатами не перепроверены.",
+    "Saved results from the selected run · result version not recorded. The current source files have not been rechecked here."
+  ],
+  "cc.workflow.checksBody.checkSubjectAndVersion": [
+    "Предмет и версия проверки",
+    "Check target and version"
+  ],
+  "cc.workflow.checksBody.versionOfTheResultBeingChecked": [
+    "Версия проверяемого результата",
+    "Version of the result being checked"
+  ],
+  "cc.workflow.checksBody.hashOfTheResultBeingChecked": [
+    "Хеш проверяемого результата",
+    "Hash of the result being checked"
+  ],
+  "cc.workflow.checksBody.currentSourceFiles": [
+    "Текущие исходники",
+    "Current source files"
+  ],
+  "cc.workflow.checksBody.notConfirmedByTheseSavedResults": [
+    "Этими сохранёнными результатами не подтверждены",
+    "Not confirmed by these saved results"
+  ],
+  "cc.workflow.checksBody.openTheAcceptedCheckPlan": [
+    "Открыть принятую программу проверок",
+    "Open the accepted check plan"
+  ],
+  "cc.workflow.checksBody.separateCheckPlanDisabledForThisRun": [
+    "Отдельная программа отключена в этом запуске.",
+    "Separate check plan disabled for this run."
+  ],
+  "cc.workflow.checksBody.theAcceptedPlanWasNotSavedOrIsUnavailable": [
+    "Принятая программа не сохранена или недоступна.",
+    "The accepted plan was not saved or is unavailable."
+  ],
+  "cc.workflow.checksBody.countItemsInTheAcceptedPlan": [
+    "{count} пунктов в принятой программе",
+    "{count} items in the accepted plan"
+  ],
+  "cc.workflow.checksBody.numberOfItemsNotConfirmed": [
+    "Число пунктов не подтверждено",
+    "Number of items not confirmed"
+  ],
+  "cc.workflow.checksBody.showingFirstLast": [
+    " · показаны {first}–{last}",
+    " · showing {first}–{last}"
+  ],
+  "cc.workflow.checksBody.itemNumber": [
+    "Пункт {number}",
+    "Item {number}"
+  ],
+  "cc.workflow.checksBody.appRequired": [
+    "Нужно приложение",
+    "App required"
+  ],
+  "cc.workflow.checksBody.visualCheckRequired": [
+    "Нужна визуальная проверка",
+    "Visual check required"
+  ],
+  "cc.workflow.checksBody.userDecisionRequired": [
+    "Нужно решение пользователя",
+    "User decision required"
+  ],
+  "cc.workflow.checksBody.resultNotConfirmed": [
+    "Результат не подтверждён",
+    "Result not confirmed"
+  ],
+  "cc.workflow.checksBody.whatToCheck": [
+    "Что проверить",
+    "What to check"
+  ],
+  "cc.workflow.checksBody.expected": [
+    "Ожидалось",
+    "Expected"
+  ],
+  "cc.workflow.checksBody.actual": [
+    "Фактически",
+    "Actual"
+  ],
+  "cc.workflow.checksBody.noIndividualResultForThisItemIsLinkedInTheAvailableSource": [
+    "Индивидуальный результат этого пункта не связан в доступном источнике.",
+    "No individual result for this item is linked in the available source."
+  ],
+  "cc.workflow.checksBody.checkConditionsAndBasis": [
+    "Условия и основания проверки",
+    "Check conditions and basis"
+  ],
+  "cc.workflow.checksBody.theNumberOfItemsDoesNotIndicateTheNumberOfSuccessfulChecks": [
+    "· число пунктов не означает число успешных проверок",
+    "· the number of items does not indicate the number of successful checks"
+  ],
+  "cc.workflow.checksBody.theAcceptedCheckPlanHasNoItems": [
+    "В принятой программе нет пунктов.",
+    "The accepted check plan has no items."
+  ],
+  "cc.workflow.checksBody.theFullListHasNotBeenReadSavedResultsHaveNotBeenReplacedWithZerosOrSuccessfulAcceptance": [
+    "Полный список не прочитан. Сохранённые результаты не заменены нулями или успешной приёмкой.",
+    "The full list has not been read. Saved results have not been replaced with zeros or successful acceptance."
+  ],
+  "cc.workflow.checksBody.completeFinalChecksAndNativeBinding": [
+    "Полные итоговые проверки и native-привязка",
+    "Complete final checks and native binding"
+  ],
+  "cc.workflow.overviewConditions.issuedConditions": [
+    "Выданные условия",
+    "Issued conditions"
+  ],
+  "cc.workflow.overviewConditions.noConditionsSnapshotWasRecordedForThisRunFutureSettingsDoNotReplaceIt": [
+    "Снимок условий этого запуска не записан. Будущие настройки его не заменяют.",
+    "No conditions snapshot was recorded for this run. Future settings do not replace it."
+  ],
+  "cc.workflow.overviewConditions.howToExecute": [
+    "Как выполнять",
+    "How to execute"
+  ],
+  "cc.workflow.overviewConditions.withAPlan": [
+    "С планом",
+    "With a plan"
+  ],
+  "cc.workflow.overviewConditions.withoutAPlan": [
+    "Без плана",
+    "Without a plan"
+  ],
+  "cc.workflow.overviewConditions.planSource": [
+    "Источник плана",
+    "Plan source"
+  ],
+  "cc.workflow.overviewConditions.checkSteps": [
+    "Проверять шаги",
+    "Check steps"
+  ],
+  "cc.workflow.overviewConditions.checkPlan": [
+    "Программа проверок",
+    "Check plan"
+  ],
+  "cc.workflow.overviewConditions.notIncluded": [
+    "Не предусмотрена",
+    "Not included"
+  ],
+  "cc.workflow.overviewConditions.included": [
+    "Предусмотрена",
+    "Included"
+  ],
+  "cc.workflow.overviewConditions.notRecorded": [
+    "Не записано",
+    "Not recorded"
+  ],
+  "cc.workflow.overviewConditions.finalCheck": [
+    "Итоговая проверка",
+    "Final check"
+  ],
+  "cc.workflow.overviewConditions.off": [
+    "Выключена",
+    "Off"
+  ],
+  "cc.workflow.overviewConditions.areas": [
+    "Направления",
+    "Areas"
+  ],
+  "cc.workflow.overviewConditions.notSelectedInThisSnapshot": [
+    "Не выбраны в этом снимке",
+    "Not selected in this snapshot"
+  ],
+  "cc.workflow.overviewConditions.userInvolvement": [
+    "Участие пользователя",
+    "User involvement"
+  ],
+  "cc.workflow.overviewConditions.involvementInChecks": [
+    "Участие в проверке",
+    "Involvement in checks"
+  ],
+  "cc.workflow.overviewConditions.accessPolicy": [
+    "Политика доступа",
+    "Access policy"
+  ],
+  "cc.workflow.overviewConditions.modelsAssignedByRoleCount": [
+    "Назначенные модели ролей · {count}",
+    "Models assigned by role · {count}"
+  ],
+  "cc.workflow.overviewConditions.snapshotOfTheSelectedRunAssignedModelsAreShownSeparatelyFromActualTurnReceipts": [
+    "Снимок выбранного запуска. Назначенные модели отделены от фактических квитанций ходов.",
+    "Snapshot of the selected run. Assigned models are shown separately from actual turn receipts."
+  ],
+  "cc.workflow.overviewConditions.allRunConditions": [
+    "Все условия запуска",
+    "All run conditions"
+  ],
+  "cc.workflow.settingsBody.settingsSection": [
+    "Раздел настроек",
+    "Settings section"
+  ],
+  "cc.workflow.settingsBody.conditions": [
+    "Условия",
+    "Conditions"
+  ],
+  "cc.workflow.settingsBody.runAsIssued": [
+    "Выданный запуск",
+    "Run as issued"
+  ],
+  "cc.workflow.settingsBody.futureRuns": [
+    "Будущие запуски",
+    "Future runs"
+  ],
+  "cc.workflow.settingsBody.resourcesAndPauses": [
+    "Ресурсы и паузы",
+    "Resources and pauses"
+  ],
+  "cc.workflow.settingsBody.openNativeImplementation": [
+    "Открыть родное Внедрение",
+    "Open native Implementation"
+  ],
+  "cc.workflow.settingsBody.settingsUnavailableTheNativeSourceDidNotReturnConfirmedDataRefreshTheSectionOnceReadingIsRestored": [
+    "Настройки недоступны: native-источник не вернул подтверждённые данные. Обновите раздел после восстановления чтения.",
+    "Settings unavailable: the native source did not return confirmed data. Refresh the section once reading is restored."
+  ],
+  "cc.workflow.settingsBody.theConditionsSnapshotForThisRunWasNotSavedFutureSettingsAreNotInsertedIntoHistory": [
+    "Снимок условий этого запуска не сохранён. Будущие настройки не подставляются в историю.",
+    "The conditions snapshot for this run was not saved. Future settings are not inserted into history."
+  ],
+  "cc.workflow.settingsBody.futureRunSettingsAreUnavailableInTheNativeSource": [
+    "Настройки будущих запусков недоступны в native-источнике.",
+    "Future run settings are unavailable in the native source."
+  ],
+  "cc.workflow.settingsBody.preparationAndExecution": [
+    "Подготовка и выполнение",
+    "Preparation and execution"
+  ],
+  "cc.workflow.settingsBody.projectSettingsVersion": [
+    "Версия настроек проекта",
+    "Project settings version"
+  ],
+  "cc.workflow.settingsBody.decisionMode": [
+    "Режим решений",
+    "Decision mode"
+  ],
+  "cc.workflow.settingsBody.decisionModeVersion": [
+    "Версия режима решений",
+    "Decision mode version"
+  ],
+  "cc.workflow.settingsBody.processProfile": [
+    "Профиль процесса",
+    "Process profile"
+  ],
+  "cc.workflow.settingsBody.planPreparation": [
+    "Подготовка плана",
+    "Plan preparation"
+  ],
+  "cc.workflow.settingsBody.planIncluded": [
+    "План предусмотрен",
+    "Plan included"
+  ],
+  "cc.workflow.settingsBody.planDetailLevel": [
+    "Подробность плана",
+    "Plan detail level"
+  ],
+  "cc.workflow.settingsBody.detailProfile": [
+    "Профиль подробности",
+    "Detail profile"
+  ],
+  "cc.workflow.settingsBody.executionOrder": [
+    "Порядок выполнения",
+    "Execution order"
+  ],
+  "cc.workflow.settingsBody.stepVerification": [
+    "Проверка шага",
+    "Step verification"
+  ],
+  "cc.workflow.settingsBody.stepByStepVerification": [
+    "Пошаговая проверка",
+    "Step-by-step verification"
+  ],
+  "cc.workflow.settingsBody.specificationConsistency": [
+    "Согласованность спецификации",
+    "Specification consistency"
+  ],
+  "cc.workflow.settingsBody.checksAndParticipation": [
+    "Проверки и участие",
+    "Checks and participation"
+  ],
+  "cc.workflow.settingsBody.finalChecks": [
+    "Итоговые проверки",
+    "Final checks"
+  ],
+  "cc.workflow.settingsBody.requiredAreas": [
+    "Обязательные направления",
+    "Required areas"
+  ],
+  "cc.workflow.settingsBody.finalCheckScope": [
+    "Область итоговой проверки",
+    "Final check scope"
+  ],
+  "cc.workflow.settingsBody.checkOrFix": [
+    "Проверять или исправлять",
+    "Check or fix"
+  ],
+  "cc.workflow.settingsBody.checkPlan": [
+    "Программа проверок",
+    "Check plan"
+  ],
+  "cc.workflow.settingsBody.checkPlanPreparation": [
+    "Подготовка программы",
+    "Check plan preparation"
+  ],
+  "cc.workflow.settingsBody.howToWorkThroughTheCheckPlan": [
+    "Как проходить программу",
+    "How to work through the check plan"
+  ],
+  "cc.workflow.settingsBody.passLimit": [
+    "Предел проходов",
+    "Pass limit"
+  ],
+  "cc.workflow.settingsBody.interfaceScreenshots": [
+    "Снимки интерфейса",
+    "Interface screenshots"
+  ],
+  "cc.workflow.settingsBody.participationInVerification": [
+    "Участие в проверке",
+    "Participation in verification"
+  ],
+  "cc.workflow.settingsBody.accessAndRules": [
+    "Доступ и правила",
+    "Access and rules"
+  ],
+  "cc.workflow.settingsBody.helperAgents": [
+    "Вспомогательные агенты",
+    "Helper agents"
+  ],
+  "cc.workflow.settingsBody.selectedAccessPolicy": [
+    "Выбранная политика доступа",
+    "Selected access policy"
+  ],
+  "cc.workflow.settingsBody.previousRulesIntegration": [
+    "Прежнее подключение правил",
+    "Previous rules integration"
+  ],
+  "cc.workflow.settingsBody.assignedRolesAndModels": [
+    "Назначенные роли и модели",
+    "Assigned roles and models"
+  ],
+  "cc.workflow.settingsBody.assignedProfileTheActualModelIsConfirmedByASeparateTurnReceiptTheModelCatalogDoesNotReplaceThatReceipt": [
+    "Назначенный профиль. Фактическая модель подтверждается отдельной квитанцией хода; каталог моделей не заменяет такую квитанцию.",
+    "Assigned profile. The actual model is confirmed by a separate turn receipt; the model catalog does not replace that receipt."
+  ],
+  "cc.workflow.settingsBody.preparationInstructions": [
+    "Указания подготовке",
+    "Preparation instructions"
+  ],
+  "cc.workflow.settingsBody.executionInstructions": [
+    "Указания выполнению",
+    "Execution instructions"
+  ],
+  "cc.workflow.settingsBody.verificationInstructions": [
+    "Указания проверке",
+    "Verification instructions"
+  ],
+  "cc.workflow.settingsBody.screenshotInstructions": [
+    "Указания снимкам",
+    "Screenshot instructions"
+  ],
+  "cc.workflow.settingsBody.conditionsLockedWhenTheSelectedRunWasIssued": [
+    "Условия, закреплённые при выдаче выбранного запуска.",
+    "Conditions locked when the selected run was issued."
+  ],
+  "cc.workflow.settingsBody.currentConditionsForFutureProjectRunsSavedRunsAreUnchanged": [
+    "Текущие условия будущих запусков проекта; сохранённые запуски не меняются.",
+    "Current conditions for future project runs; saved runs are unchanged."
+  ],
+  "cc.workflow.settingsBody.instructionsForSpecificationRoles": [
+    "Указания ролям спецификации",
+    "Instructions for specification roles"
+  ],
+  "cc.workflow.settingsBody.pinnedPromptSet": [
+    "Закреплённый набор промптов",
+    "Pinned prompt set"
+  ],
+  "cc.workflow.settingsBody.thePromptSetForThisRunWasNotRecordedCurrentInstructionsDoNotReplaceIt": [
+    "Набор промптов этой выдачи не записан. Текущие инструкции его не заменяют.",
+    "The prompt set for this run was not recorded. Current instructions do not replace it."
+  ],
+  "cc.workflow.settingsBody.exactConditionsCheckPolicyAndMaps": [
+    "Точные условия, политика проверок и карты",
+    "Exact conditions, check policy and maps"
+  ],
+  "cc.workflow.materialsBody.assistantHandoff": [
+    "Поручение ассистента",
+    "Assistant handoff"
+  ],
+  "cc.workflow.materialsBody.acceptedIdea": [
+    "Принятая идея",
+    "Accepted idea"
+  ],
+  "cc.workflow.materialsBody.technicalSpecificationsSet": [
+    "Комплект технических заданий",
+    "Technical specifications set"
+  ],
+  "cc.workflow.materialsBody.planSet": [
+    "Комплект планов",
+    "Plan set"
+  ],
+  "cc.workflow.materialsBody.originalTask": [
+    "Исходное задание",
+    "Original task"
+  ],
+  "cc.workflow.materialsBody.technicalSpecification": [
+    "Техническое задание",
+    "Technical specification"
+  ],
+  "cc.workflow.materialsBody.acceptedPlan": [
+    "Принятый план",
+    "Accepted plan"
+  ],
+  "cc.workflow.materialsBody.checkPlan": [
+    "Программа проверок",
+    "Check plan"
+  ],
+  "cc.workflow.materialsBody.executionLog": [
+    "Журнал выполнения",
+    "Execution log"
+  ],
+  "cc.workflow.materialsBody.basisForExecution": [
+    "Основание выполнения",
+    "Basis for execution"
+  ],
+  "cc.workflow.materialsBody.documentsForTheSelectedRunWhenOpenedTheNativeOwnerChecksTheExactSavedReferenceAndVersionTheCurrentFileIsN": [
+    "Документы выбранного запуска. При открытии native-владелец проверяет точную сохранённую ссылку и версию; текущий файл не подставляется вместо документа.",
+    "Documents for the selected run. When opened, the native owner checks the exact saved reference and version; the current file is not substituted for the document."
+  ],
+  "cc.workflow.materialsBody.linkSaved": [
+    "Ссылка сохранена",
+    "Link saved"
+  ],
+  "cc.workflow.materialsBody.notRecorded": [
+    "Не записан",
+    "Not recorded"
+  ],
+  "cc.workflow.materialsBody.viewSavedDocument": [
+    "Просмотреть сохранённый документ",
+    "View saved document"
+  ],
+  "cc.workflow.materialsBody.thisRunDidNotPinTheDocument": [
+    "Документ этим запуском не закреплён.",
+    "This run did not pin the document."
+  ],
+  "cc.workflow.materialsBody.exactVersion": [
+    "Точная версия",
+    "Exact version"
+  ],
+  "cc.workflow.materialsBody.documentLinksForThisRunWereNotSaved": [
+    "Ссылки на документы этого запуска не сохранены.",
+    "Document links for this run were not saved."
+  ],
+  "cc.workflow.materialsBody.acceptedInputsAndExecutionBasis": [
+    "Принятые входы и основание выполнения",
+    "Accepted inputs and execution basis"
+  ],
+  "cc.workflow.changesBody.savedFileLogForTheEntireTaskThisRecordDoesNotProveThatItBelongsToTheSelectedRunOrIncludesEveryChangedFile": [
+    "Сохранённый журнал файлов всей задачи. Запись не доказывает принадлежность выбранному запуску или полноту изменённых файлов; сравнение «до/после» не выдумывается.",
+    "Saved file log for the entire task. This record does not prove that it belongs to the selected run or includes every changed file; no before-and-after comparison is inferred."
+  ],
+  "cc.workflow.changesBody.savedFileRecord": [
+    "Сохранённая запись файлов",
+    "Saved file record"
+  ],
+  "cc.workflow.changesBody.file": [
+    "Файл",
+    "File"
+  ],
+  "cc.workflow.changesBody.recordedChange": [
+    "Записанное изменение",
+    "Recorded change"
+  ],
+  "cc.workflow.changesBody.added": [
+    "Добавлен",
+    "Added"
+  ],
+  "cc.workflow.changesBody.changed": [
+    "Изменён",
+    "Changed"
+  ],
+  "cc.workflow.changesBody.deleted": [
+    "Удалён",
+    "Deleted"
+  ],
+  "cc.workflow.changesBody.expectedHash": [
+    "Ожидаемый хеш",
+    "Expected hash"
+  ],
+  "cc.workflow.changesBody.savedVersion": [
+    "Сохранённая версия",
+    "Saved version"
+  ],
+  "cc.workflow.changesBody.openSavedVersion": [
+    "Открыть сохранённую версию",
+    "Open saved version"
+  ],
+  "cc.workflow.changesBody.readCurrentFile": [
+    "Прочитать текущий файл",
+    "Read current file"
+  ],
+  "cc.workflow.changesBody.theSavedTextIsNotPinnedTheCurrentRootForThisVersionIsUnverified": [
+    "Сохранённый текст не закреплён; текущий корень этой версии не подтверждён.",
+    "The saved text is not pinned; the current root for this version is unverified."
+  ],
+  "cc.workflow.changesBody.exactRecordRoleAndTurnBinding": [
+    "Точная запись, роль и привязка хода",
+    "Exact record, role and turn binding"
+  ],
+  "cc.workflow.changesBody.noSavedFileRecordsAreAvailableOnThisPageThisDoesNotProveThatNoChangesWereMade": [
+    "В доступной странице нет сохранённых записей файлов. Это не доказательство отсутствия изменений.",
+    "No saved file records are available on this page. This does not prove that no changes were made."
+  ],
+  "cc.workflow.errorsBody.userDecisionRequired": [
+    "Требуется решение пользователя",
+    "User decision required"
+  ],
+  "cc.workflow.errorsBody.theQuestionTextWasNotSavedInThisSnapshot": [
+    "Текст вопроса этим снимком не сохранён.",
+    "The question text was not saved in this snapshot."
+  ],
+  "cc.workflow.errorsBody.channel": [
+    "Канал",
+    "Channel"
+  ],
+  "cc.workflow.errorsBody.questionVersion": [
+    "Версия вопроса",
+    "Question version"
+  ],
+  "cc.workflow.errorsBody.benefits": [
+    "Преимущества",
+    "Benefits"
+  ],
+  "cc.workflow.errorsBody.constraints": [
+    "Ограничения",
+    "Constraints"
+  ],
+  "cc.workflow.errorsBody.consequences": [
+    "Последствия",
+    "Consequences"
+  ],
+  "cc.workflow.errorsBody.openTheQuestionInImplementation": [
+    "Открыть вопрос в родном Внедрении",
+    "Open the question in Implementation"
+  ],
+  "cc.workflow.errorsBody.mostRecentlySavedIncident": [
+    "Последний сохранённый инцидент",
+    "Most recently saved incident"
+  ],
+  "cc.workflow.errorsBody.currentIncident": [
+    "Текущий инцидент",
+    "Current incident"
+  ],
+  "cc.workflow.errorsBody.type": [
+    "Вид",
+    "Type"
+  ],
+  "cc.workflow.errorsBody.deliveryFailed": [
+    "Не удалось выполнить выдачу",
+    "Delivery failed"
+  ],
+  "cc.workflow.errorsBody.recoveryRequired": [
+    "Требуется восстановление",
+    "Recovery required"
+  ],
+  "cc.workflow.errorsBody.nativeWorkResultIsUnknown": [
+    "Результат native-работы неизвестен",
+    "Native work result is unknown"
+  ],
+  "cc.workflow.errorsBody.status": [
+    "Состояние",
+    "Status"
+  ],
+  "cc.workflow.errorsBody.open": [
+    "Открыт",
+    "Open"
+  ],
+  "cc.workflow.errorsBody.needsReview": [
+    "Требует сверки",
+    "Needs review"
+  ],
+  "cc.workflow.errorsBody.resolved": [
+    "Устранён",
+    "Resolved"
+  ],
+  "cc.workflow.errorsBody.created": [
+    "Создан",
+    "Created"
+  ],
+  "cc.workflow.errorsBody.basis": [
+    "Основание",
+    "Basis"
+  ],
+  "cc.workflow.errorsBody.keepPausedAfterResolution": [
+    "Сохранить паузу после устранения",
+    "Keep paused after resolution"
+  ],
+  "cc.workflow.errorsBody.savedIssue": [
+    "Сохранённое замечание",
+    "Saved issue"
+  ],
+  "cc.workflow.errorsBody.openRecorded": [
+    "Открыто",
+    "Open"
+  ],
+  "cc.workflow.errorsBody.resolvedRecorded": [
+    "Устранено",
+    "Resolved"
+  ],
+  "cc.workflow.errorsBody.descriptionNotRecorded": [
+    "Описание не записано",
+    "Description not recorded"
+  ],
+  "cc.workflow.errorsBody.expectedFix": [
+    "Ожидаемое исправление",
+    "Expected fix"
+  ],
+  "cc.workflow.errorsBody.scope": [
+    "Область",
+    "Scope"
+  ],
+  "cc.workflow.errorsBody.severity": [
+    "Серьёзность",
+    "Severity"
+  ],
+  "cc.workflow.errorsBody.low": [
+    "Низкая",
+    "Low"
+  ],
+  "cc.workflow.errorsBody.medium": [
+    "Средняя",
+    "Medium"
+  ],
+  "cc.workflow.errorsBody.high": [
+    "Высокая",
+    "High"
+  ],
+  "cc.workflow.errorsBody.critical": [
+    "Критическая",
+    "Critical"
+  ],
+  "cc.workflow.errorsBody.exactSubjectAndEvidence": [
+    "Точный предмет и свидетельства",
+    "Exact subject and evidence"
+  ],
+  "cc.workflow.errorsBody.noIssuesWereSavedInTheSelectedSnapshotThisSectionDoesNotConfirmTheCompleteErrorHistory": [
+    "В выбранном снимке нет сохранённых замечаний. Полная история ошибок этим разделом не подтверждена.",
+    "No issues were saved in the selected snapshot. This section does not confirm the complete error history."
+  ],
+  "cc.workflow.errorsBody.viewingDoesNotStartRecoveryRetryTheModelOrClearManualPauses": [
+    "Просмотр не запускает восстановление, повтор модели и не снимает ручные паузы.",
+    "Viewing does not start recovery, retry the model, or clear manual pauses."
+  ],
+  "cc.workflow.resultBody.basisNotConfirmed": [
+    "Основание не подтверждено",
+    "Basis not confirmed"
+  ],
+  "cc.workflow.resultBody.candidateCheckedByTheVerdict": [
+    "Кандидат вердикта",
+    "Candidate checked by the verdict"
+  ],
+  "cc.workflow.resultBody.resultCandidate": [
+    "Кандидат результата",
+    "Result candidate"
+  ],
+  "cc.workflow.resultBody.exactBasisMatches": [
+    "Точное основание совпадает",
+    "Exact basis matches"
+  ],
+  "cc.workflow.resultBody.evidence": [
+    "Свидетельство",
+    "Evidence"
+  ],
+  "cc.workflow.resultBody.time": [
+    "Время",
+    "Time"
+  ],
+  "cc.workflow.resultBody.originalVerdictAndItemResults": [
+    "Исходный вердикт и результаты пунктов",
+    "Original verdict and item results"
+  ],
+  "cc.workflow.resultBody.savedRunOutcome": [
+    "Сохранённый итог запуска",
+    "Saved run outcome"
+  ],
+  "cc.workflow.resultBody.status": [
+    "Состояние",
+    "Status"
+  ],
+  "cc.workflow.resultBody.candidateVersion": [
+    "Версия кандидата",
+    "Candidate version"
+  ],
+  "cc.workflow.resultBody.finalDocument": [
+    "Итоговый документ",
+    "Final document"
+  ],
+  "cc.workflow.resultBody.actualAcceptanceOfTheCurrentFiles": [
+    "Фактическая приёмка текущих файлов",
+    "Actual acceptance of the current files"
+  ],
+  "cc.workflow.resultBody.notConfirmedByThisView": [
+    "Этим просмотром не подтверждена",
+    "Not confirmed by this view"
+  ],
+  "cc.workflow.resultBody.finalNativeVerdictsWereNotSaved": [
+    "Итоговые native-вердикты не сохранены.",
+    "Final native verdicts were not saved."
+  ],
+  "cc.workflow.resultBody.resultCandidateUserAcceptanceAndDocuments": [
+    "Результат, кандидат, пользовательская приёмка и документы",
+    "Result, candidate, user acceptance and documents"
+  ],
+  "cc.workflow.modes.fast": [
+    "Быстрый",
+    "Fast"
+  ],
+  "cc.workflow.modes.balanced": [
+    "Сбалансированный",
+    "Balanced"
+  ],
+  "cc.workflow.modes.detailed": [
+    "Подробный",
+    "Detailed"
+  ],
+  "cc.workflow.modes.custom": [
+    "Собственный",
+    "Custom"
+  ],
+  "cc.workflow.modes.notProvided": [
+    "Не предусмотрено",
+    "Not provided"
+  ],
+  "cc.workflow.modes.useTheAcceptedVersion": [
+    "Использовать принятое",
+    "Use the accepted version"
+  ],
+  "cc.workflow.modes.prepareANewOne": [
+    "Подготовить новое",
+    "Prepare a new one"
+  ],
+  "cc.workflow.modes.allAtOnce": [
+    "Целиком",
+    "All at once"
+  ],
+  "cc.workflow.modes.stepByStep": [
+    "По шагам",
+    "Step by step"
+  ],
+  "cc.workflow.modes.itemByItem": [
+    "По пунктам",
+    "Item by item"
+  ],
+  "cc.workflow.modes.standard": [
+    "Стандартная",
+    "Standard"
+  ],
+  "cc.workflow.modes.withDetailedInstructions": [
+    "С подробными указаниями",
+    "With detailed instructions"
+  ],
+  "cc.workflow.modes.independentReview": [
+    "Независимая проверка",
+    "Independent review"
+  ],
+  "cc.workflow.modes.reviewAndFix": [
+    "Проверка и исправление",
+    "Review and fix"
+  ],
+  "cc.workflow.modes.disabled": [
+    "Выключены",
+    "Disabled"
+  ],
+  "cc.workflow.modes.asNeeded": [
+    "По необходимости",
+    "As needed"
+  ],
+  "cc.workflow.modes.required": [
+    "Обязательны",
+    "Required"
+  ],
+  "cc.workflow.modes.ai": [
+    "ИИ",
+    "AI"
+  ],
+  "cc.workflow.modes.userAndAI": [
+    "Пользователь и ИИ",
+    "User and AI"
+  ],
+  "cc.workflow.modes.prohibited": [
+    "Запрещены",
+    "Prohibited"
+  ],
+  "cc.workflow.modes.allowed": [
+    "Разрешены",
+    "Allowed"
+  ],
+  "cc.workflow.modes.writeAccessToProject": [
+    "Изменения в проекте",
+    "Write access to project"
+  ],
+  "cc.workflow.modes.fullComputerAccess": [
+    "Полный доступ компьютера",
+    "Full computer access"
+  ],
+  "cc.workflow.modes.userDecides": [
+    "Решает пользователь",
+    "User decides"
+  ],
+  "cc.workflow.modes.jointDecisions": [
+    "Совместные решения",
+    "Joint decisions"
+  ],
+  "cc.workflow.modes.aiProposes": [
+    "Предлагает ИИ",
+    "AI proposes"
+  ],
+  "cc.workflow.modes.autonomously": [
+    "Самостоятельно",
+    "Autonomously"
+  ],
+  "cc.workflow.captionList": [
+    "{items}",
+    "{items}"
+  ]
+}

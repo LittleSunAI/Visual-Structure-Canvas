@@ -1,0 +1,194 @@
+{
+  "schemaVersion": 1,
+  "entries": {
+    "center.overview": {
+      "label": [
+        "Work overview"
+      ],
+      "text": [
+        "Shows an overview of tasks and pending actions. Check each record’s project, tool and state. The overview is not a command to resume every paused task."
+      ],
+      "sourceHash": "cca75f41a8c642d2b86eb3cea5fedd312286369613796ab75e04df46b39dba06"
+    },
+    "center.work": {
+      "label": [
+        "Work progress"
+      ],
+      "text": [
+        "Shows progress for the selected record. The current stage and actual state matter here. Viewing a stage does not resume paused work."
+      ],
+      "sourceHash": "1fa4a8758840156bddd9774b7031520bdc6a2c8ea790d65b55f3ea73ed6e4725"
+    },
+    "center.chats": {
+      "label": [
+        "Chats"
+      ],
+      "text": [
+        "Shows available conversations for the selected record. Choose a channel and check its owner. A chat from another task is not substituted for a missing conversation."
+      ],
+      "sourceHash": "196977fdba23d8eee55af022bb1aefb9c001e53f8f6e7f37361e3cafb4e70423"
+    },
+    "center.changes": {
+      "label": [
+        "Changes"
+      ],
+      "text": [
+        "Shows available change information for the selected work. Compare proposed changes with those actually applied. Opening the tab does not apply them again."
+      ],
+      "sourceHash": "ff52cc3d434c35d4acd0573f747ab53ee281b6ab5ac408ad53cdd0bae184b85e"
+    },
+    "center.checks": {
+      "label": [
+        "Checks"
+      ],
+      "text": [
+        "Shows checks associated with the selected work. Check their type and state. A missing result does not count as a pass."
+      ],
+      "sourceHash": "9419662ae1774dfc249f180a3a6ddf564a75aa7420cae79a3f8977570f7ee1af"
+    },
+    "center.materials": {
+      "label": [
+        "Materials"
+      ],
+      "text": [
+        "Shows materials for the selected record. Open documents or attachments in their owner’s context. The materials list does not grant permission to change source files."
+      ],
+      "sourceHash": "e2fb96eb407aa876ed885cb7e497d6e195a4786037a4e0404096c8ed3ad5c8bc"
+    },
+    "center.errors": {
+      "label": [
+        "Errors"
+      ],
+      "text": [
+        "Shows available errors for the selected work. Read each message together with its stage and source. A historical error does not necessarily mean the task is currently stopped."
+      ],
+      "sourceHash": "1ddcdc500d236f8c16921853e3d4660cdf73e557e33ea81ec7bf03e4b0e035dd"
+    },
+    "center.events": {
+      "label": [
+        "Events"
+      ],
+      "text": [
+        "Shows events for the selected record from available history. Compare times and sources to understand the sequence. Viewing an event does not repeat the action."
+      ],
+      "sourceHash": "d8739fb4ec4827a8971b055adc881813dd779c6dd8885c2322bd3d68cd7dc110"
+    },
+    "center.result": {
+      "label": [
+        "Result"
+      ],
+      "text": [
+        "Shows the available result of the selected work. Compare the outcome with the status and saved materials. Result text alone does not confirm that all changes were applied."
+      ],
+      "sourceHash": "1ab5f20863cb94b4796de92098e01ce11fbfd1a46c1e3709821f23051432ce8a"
+    },
+    "center.statistics": {
+      "label": [
+        "Statistics"
+      ],
+      "text": [
+        "Shows available metrics for the selected work. They belong to its owner and saved data. A missing value must not be treated as zero."
+      ],
+      "sourceHash": "13919b7b8e2c60a9b18c6247c46ea57843fa4a64f6dd090ebe194b1696d9a427"
+    },
+    "center.settings": {
+      "label": [
+        "Settings"
+      ],
+      "text": [
+        "Shows available settings information for the selected record. Distinguish conditions of an issued run from settings for future work. Editing uses the tool’s standard settings window."
+      ],
+      "sourceHash": "499095399f3a4e16f6a3dbd05c05603ec02df25d96fc5b35c3d59e5c1d8b09f5"
+    },
+    "center.queue": {
+      "label": [
+        "Queue"
+      ],
+      "text": [
+        "Shows assignments accepted by the standard queue. Check their owners and current state. A saved draft is not the same as an assignment accepted into the queue."
+      ],
+      "sourceHash": "976f4867d025520b0c7de0ae4fdaa1e012cca101cb0b74f60053f4a6db8cc3d8"
+    },
+    "center.queue-mode": {
+      "label": [
+        "Assignments and drafts"
+      ],
+      "text": [
+        "Switches between accepted assignments and explicitly saved drafts. These lists represent different preparation states. The presence of a draft does not mean a task has started."
+      ],
+      "sourceHash": "831a8dfe00054f7586bc0ff4eb6f66309947d9b5e1e2d6b8dce29c1004d93167"
+    },
+    "center.attention": {
+      "label": [
+        "Attention"
+      ],
+      "text": [
+        "Shows records that need the user’s attention. Check the specific question, error or pending action. Opening the list does not make decisions automatically."
+      ],
+      "sourceHash": "ef00552020d72cbebe21704a5fe5bda9714742a187dd5df10ba403127dc275f1"
+    },
+    "center.history": {
+      "label": [
+        "Control Center history"
+      ],
+      "text": [
+        "Shows the history of available work and events in the overview. Check the project and owner before opening a record. Historical status does not replace the current work state."
+      ],
+      "sourceHash": "365568405de38c7b06aab05e03a762f38aa1a22d49bb87e2129da45d184cf1e4"
+    },
+    "center.search": {
+      "label": [
+        "Control Center search"
+      ],
+      "text": [
+        "Searches records in the selected Control Center scope. Refine the scope and query. Filtering does not cancel or hide tasks in their own tools."
+      ],
+      "sourceHash": "77493d78f131a7238facdf8bb87050f17845d985e748289185f4e84ee238f7a3"
+    },
+    "center.scope": {
+      "label": [
+        "Control Center search scope"
+      ],
+      "text": [
+        "Determines which Control Center area to search. Check this choice together with the query. Empty results may be caused by a restricted scope."
+      ],
+      "sourceHash": "e170929ebd7ddb94111976a21813ac445838e4f575071a77f6985224b51393c5"
+    },
+    "center.native": {
+      "label": [
+        "Open in tool"
+      ],
+      "text": [
+        "Opens the selected record in its standard tool. Navigation preserves its link to the project and work owner. It does not create a new task in its place."
+      ],
+      "sourceHash": "669e54cb0f26e2930faf34ee4a43f1a1e7efbb08a6d5434b889bcf13615097b6"
+    },
+    "center.settings-view": {
+      "label": [
+        "Work conditions"
+      ],
+      "text": [
+        "Switches between information about the issued run, future runs and resources. These sections describe different work moments and conditions. Changing future settings does not rewrite an already issued run’s conditions."
+      ],
+      "sourceHash": "eeccee69db60ff78aac82c1cc3fd65a65a34a294bf88734d091fcee9e90ddd70"
+    },
+    "center.scope-control": {
+      "label": [
+        "Pause and resume scope"
+      ],
+      "text": [
+        "Pauses or resumes issuing new assignments in the specified scope. Already running work is stopped separately. Manual pauses at other levels remain in effect."
+      ],
+      "sourceHash": "6e03d5b20e3a7689895ee9faadbc39cf154a48cc55d68f7166a96aba26dbfe04"
+    },
+    "center.shutdown": {
+      "label": [
+        "Check stop completion"
+      ],
+      "text": [
+        "Rechecks the state of the selected unfinished stop. First match the record to its project and work. Checking state is not the same as starting a new task."
+      ],
+      "sourceHash": "54c7e25ce5f071369dfd0a357038ca853c3eb561f377ffeb987ee496ca2f839e"
+    }
+  }
+}

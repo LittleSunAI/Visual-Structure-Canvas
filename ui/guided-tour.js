@@ -1,249 +1,90 @@
-(function(root,factory){
-  const api=factory();
-  if(typeof module==="object"&&module.exports)module.exports=api;
-  if(root)root.GuidedTour=api;
-})(typeof window!=="undefined"?window:null,function(){
-  "use strict";
-
-  const clamp=(value,min,max)=>Math.min(Math.max(value,min),Math.max(min,max));
-
-  function computePlacement(target,card,viewport,options={}){
-    const margin=Number(options.margin)||14,gap=Number(options.gap)||22;
-    const spaces={
-      right:viewport.width-target.right-margin,
-      left:target.left-margin,
-      bottom:viewport.height-target.bottom-margin,
-      top:target.top-margin
-    };
-    const required={right:card.width+gap,left:card.width+gap,bottom:card.height+gap,top:card.height+gap};
-    const preferred=["right","left","bottom","top"];
-    const fitting=preferred.filter(side=>spaces[side]>=required[side]);
-    const side=(fitting.length?fitting:preferred).sort((a,b)=>(spaces[b]-required[b])-(spaces[a]-required[a]))[0];
-    let left=margin,top=margin;
-    if(side==="right"){left=target.right+gap;top=target.top+(target.height-card.height)/2;}
-    if(side==="left"){left=target.left-card.width-gap;top=target.top+(target.height-card.height)/2;}
-    if(side==="bottom"){left=target.left+(target.width-card.width)/2;top=target.bottom+gap;}
-    if(side==="top"){left=target.left+(target.width-card.width)/2;top=target.top-card.height-gap;}
-    left=clamp(left,margin,viewport.width-card.width-margin);
-    top=clamp(top,margin,viewport.height-card.height-margin);
-    return {side,left,top};
+(function(root,factory){const api=factory();if(typeof module==='object'&&module.exports)module.exports=api;if(root)root.GuidedTour=api;})(typeof window!=='undefined'?window:null,function(){
+ 'use strict';
+ const clamp=(v,a,b)=>Math.min(Math.max(v,a),Math.max(a,b));
+ function computePlacement(t,c,v,{margin=14,gap=22}={}){const spaces={right:v.width-t.right-margin,left:t.left-margin,bottom:v.height-t.bottom-margin,top:t.top-margin},need={right:c.width+gap,left:c.width+gap,bottom:c.height+gap,top:c.height+gap};const sides=['right','left','bottom','top'],fit=sides.filter(s=>spaces[s]>=need[s]);const side=(fit.length?fit:sides).sort((a,b)=>(spaces[b]-need[b])-(spaces[a]-need[a]))[0];const left=side==='right'?t.right+gap:side==='left'?t.left-c.width-gap:t.left+(t.width-c.width)/2,top=side==='bottom'?t.bottom+gap:side==='top'?t.top-c.height-gap:t.top+(t.height-c.height)/2;return {side,left:clamp(left,margin,v.width-c.width-margin),top:clamp(top,margin,v.height-c.height-margin)};}
+ function arrowEndpoint(r,side){const x=Math.min(15,(r.right-r.left)/2),y=Math.min(15,(r.bottom-r.top)/2),gap=3;return side==='right'?{x:r.right+gap,y:r.top+y}:side==='left'?{x:r.left-gap,y:r.top+y}:side==='bottom'?{x:r.left+x,y:r.bottom+gap}:{x:r.left+x,y:r.top-gap};}
+ function flattenGroups(groups=[]){return groups.flatMap((g,gi)=>(g.steps||[]).map((s,si)=>({...s,groupId:g.id||`group-${gi+1}`,groupTitle:g.title||'Раздел',groupIndex:gi,stepIndex:si})));}
+ function normalizeProgress(value){const s=value&&typeof value==='object'?value:{};return {version:2,contexts:s.contexts&&typeof s.contexts==='object'&&!Array.isArray(s.contexts)?s.contexts:{},...(s.migration?.unresolved?{migration:s.migration}:{})};}
+ function migrateLegacyProgress(value){const result={version:2,contexts:{},migration:{from:1,unresolved:[]}},shared={'open-project':'projects','save-project':'save','import-export':'file','task-center':'center','zoom':'zoom-in','interface-settings':'settings','tutorial-help':'help','view-switch':'tool-ideas'},local={ideas:{'idea-sidebar':'spaces','idea-palette':'create','idea-layout':'organize','idea-node':'capsule','idea-inspector':'search','idea-sidebars':'spaces'},code:{'code-index-state':'structure','code-description':'read','code-search':'read','code-workspace':'surface','code-right-tabs':'right-panel','code-project-tree':'right-panel'},settings:{'settings-header':'interface','settings-tabs':'services','settings-scale':'interface','settings-text':'interface','settings-codex-response-text':'interface','settings-card':'interface','settings-codex-layout':'interface','settings-behavior':'interface','settings-save':'dismiss'},journal:{'journal-header':'source','journal-settings':'source','journal-filters':'filters','journal-list':'actions'}};
+  for(const [context,old]of Object.entries(value?.contexts||{})){const id=old?.lastStepId;if(!id)continue;let route,step;if(shared[id]){route='shell';step='tour.shell.'+shared[id];}else if(local[context]?.[id]){route=context;step='tour.'+context+'.'+local[context][id];}if(!step||id==='code-presentation'){result.migration.unresolved.push({context,stepId:id});continue;}const key='screen:'+route,previous=result.contexts[key];if(previous&&String(previous.updatedAt||'')>String(old.updatedAt||''))continue;result.contexts[key]={lastStepId:step,completed:false,visited:{},migratedFrom:{context,stepId:id},updatedAt:old.updatedAt||null};}return result;
+ }
+ function nextGroupIndex(steps,i,d=1,available=()=>true){if(!steps[i])return -1;for(let j=i+d;j>=0&&j<steps.length;j+=d)if(steps[j].groupIndex!==steps[i].groupIndex&&available(steps[j]))return j;return -1;}
+ function clippedRect(node){
+  if(!node?.isConnected||node.closest('[hidden],.canvas-ui-native-store'))return null;
+  const closed=node.closest('details:not([open]):not([data-help-expanded])');if(closed&&closed!==node&&!closed.querySelector(':scope>summary')?.contains(node))return null;
+  const style=getComputedStyle(node),r=node.getBoundingClientRect();if(style.display==='none'||style.visibility==='hidden'||Number(style.opacity)===0||!r.width||!r.height)return null;
+  let left=Math.max(0,r.left),top=Math.max(0,r.top),right=Math.min(innerWidth,r.right),bottom=Math.min(innerHeight,r.bottom);
+  for(let p=node.parentElement;p;p=p.parentElement){const s=getComputedStyle(p);if(s.display==='none'||s.visibility==='hidden'||Number(s.opacity)===0)return null;const b=p.getBoundingClientRect();if(/auto|scroll|hidden|clip/.test(s.overflowX)){left=Math.max(left,b.left+p.clientLeft);right=Math.min(right,b.left+p.clientLeft+p.clientWidth);}if(/auto|scroll|hidden|clip/.test(s.overflowY)){top=Math.max(top,b.top+p.clientTop);bottom=Math.min(bottom,b.top+p.clientTop+p.clientHeight);}}
+  // These native map layers lie beneath the floating sidebars/chat. Their DOM
+  // rectangle spans the workspace, but only its uncovered center is a map target.
+  if(node.matches('#viewport,#implementationCanvasLayer,.workspace-mode-canvas-slot,.ia-workbench')){
+   const visibleRect=id=>{const n=document.getElementById(id);if(!n||n.hidden)return null;const s=getComputedStyle(n),r=n.getBoundingClientRect();return s.display!=='none'&&s.visibility!=='hidden'&&r.width>1&&r.height>1?r:null;};
+   const l=visibleRect('leftSidebar'),r=visibleRect('inspector'),c=visibleRect('codexChatPanel');
+   if(l&&l.bottom>top&&l.top<bottom&&l.left<=left+1)left=Math.max(left,l.right);
+   if(r&&r.bottom>top&&r.top<bottom&&r.right>=right-1)right=Math.min(right,r.left);
+   if(c&&c.right>left&&c.left<right&&c.bottom>=bottom-1)bottom=Math.min(bottom,c.top);
   }
-
-  function flattenGroups(groups=[]){
-    const result=[];
-    groups.forEach((group,groupIndex)=>{
-      (group.steps||[]).forEach((step,stepIndex)=>result.push({...step,groupId:group.id||`group-${groupIndex+1}`,groupTitle:group.title||"Раздел",groupIndex,stepIndex}));
-    });
-    return result;
+  if(right-left<1||bottom-top<1)return null;const modal=[...document.querySelectorAll('dialog[open],#interfaceSettingsModal.show,#capsuleReaderModal.show,#advisorCabinet:not([hidden]),#filePreviewOverlay:not([hidden]),.ia-dialog-overlay,.productivity-overlay')].filter(n=>!n.closest('.canvas-help-center')&&n.getClientRects().length&&getComputedStyle(n).visibility!=='hidden'&&Number(getComputedStyle(n).opacity)!==0).at(-1);if(modal&&!modal.contains(node)&&!node.contains(modal))return null;
+  return {left,top,right,bottom,width:right-left,height:bottom-top};
+ }
+ function create(options={}){
+  const tours=options.tours||{},storageKey=options.storageKey||'vsc-guided-tour-progress-v2',resolveContext=options.resolveContext||(()=>Object.keys(tours)[0]);
+  let root,card,ring,arrow,title,description,label,counter,bar,back,next,groupButton,articleButton,hostButton;const diagnostics=[];
+  let active=false,context='',steps=[],index=-1,target=null,status='idle',generation=0,frame=0,ro=null,mo=null,disposeStep=null,focusBefore=null,owner=null,startOptions={},memory=normalizeProgress({}),destroyed=false,settleTimer=0,settleUntil=0,targetIdentity=null,identityRetired=false;
+  let lastState=null,beforeCalls=0;
+  const translated=(key,fallback,args={})=>options.translate?.(key,args)??fallback;
+  function stateText(result){const fallback=result.reason||({preparing:'Открываю нужную область интерфейса…','optional-absent':'Сейчас нет выбранного проекта. Этот элемент появится после открытия проекта.',unavailable:'Этот элемент сейчас недоступен. Условия его использования описаны в статье.','binding-error':'Не удалось показать элемент на текущем экране. Можно открыть статью или перейти к другой теме.'}[result.status]||'');return result.reasonKey?translated(result.reasonKey,fallback,result.reasonArgs):result.reason?result.reason:fallback?translated('help.tour.state.'+result.status,fallback):'';}
+  function relabel(){if(!root)return;root.setAttribute('aria-label',translated('help.locale.messages.help.learningTab','Обучение'));root.querySelector('.guided-tour-close').setAttribute('aria-label',translated('help.tour.close','Закрыть обучение'));root.querySelector('.guided-tour-meta > span:last-child').textContent=translated('help.tour.escape','Esc — закрыть');for(const [node,key,fallback]of [[back,'back','Назад'],[articleButton,'article','Статья'],[hostButton,'host','Открыть окно'],[groupButton,'nextGroup','Следующая тема']])node.textContent=translated('help.tour.'+key,fallback);
+   const s=steps[index];if(s){const presentation=options.stepPresentation?.(s)||s;label.textContent=presentation.groupTitle||s.groupTitle;title.textContent=presentation.title||'';description.textContent=presentation.description||presentation.text||'';counter.textContent=translated('help.tour.counter',`Шаг ${index+1} из ${steps.length}`,{current:index+1,total:steps.length});next.textContent=index===steps.length-1?translated('help.tour.done','Готово'):translated('help.tour.next','Далее');}if(lastState)root.querySelector('.guided-tour-state').textContent=stateText(lastState);if(status!=='preparing')schedule();}
+  const ownerKey=()=>JSON.stringify(options.owner?.()??null);
+  const readProgress=()=>{try{const stored=localStorage.getItem(storageKey);if(stored)return normalizeProgress(JSON.parse(stored));if(options.legacyStorageKey){const legacy=localStorage.getItem(options.legacyStorageKey);if(legacy){const migrated=migrateLegacyProgress(JSON.parse(legacy));memory=migrated;try{localStorage.setItem(storageKey,JSON.stringify(migrated));}catch{}return migrated;}}return memory;}catch{return memory;}};
+  function write(patch){const p=readProgress();p.contexts[context]={...p.contexts[context],...patch,contentVersion:options.contentVersion||'2',updatedAt:new Date().toISOString()};memory=p;try{localStorage.setItem(storageKey,JSON.stringify(p));return true;}catch{return false;}}
+  const valid=token=>active&&generation===token&&owner===ownerKey();
+  function clearGeometry(){clearTimeout(settleTimer);settleTimer=0;settleUntil=0;target?.classList.remove('guided-tour-target');target=null;if(ring)ring.hidden=true;if(arrow)arrow.hidden=true;ro?.disconnect();mo?.disconnect();ro=mo=null;cancelAnimationFrame(frame);frame=0;}
+  function release(){const clean=disposeStep;disposeStep=null;try{clean?.();}catch(error){options.onDiagnostic?.({status:'cleanup-error',error:String(error)});}}
+  function mount(){if(root)return;root=document.createElement('div');root.className='guided-tour';root.hidden=true;root.setAttribute('popover','manual');root.setAttribute('role','dialog');root.setAttribute('aria-modal','true');root.setAttribute('aria-label','Обучение');
+   root.innerHTML=`<div class="guided-tour-focus" aria-hidden="true" hidden></div><svg class="guided-tour-arrow" aria-hidden="true" hidden><defs><marker id="guidedTourArrowHead" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto"><path d="M0,0 L9,4 L0,8 Z"></path></marker></defs><path class="guided-tour-arrow-path" marker-end="url(#guidedTourArrowHead)"></path><circle class="guided-tour-arrow-dot" r="4"></circle></svg><article class="guided-tour-card" tabindex="-1"><button class="guided-tour-close" type="button" aria-label="Закрыть обучение">×</button><div class="guided-tour-group"></div><h2 class="guided-tour-title"></h2><p class="guided-tour-description"></p><p class="guided-tour-state" role="status"></p><div class="guided-tour-progress"><i></i></div><div class="guided-tour-meta"><span class="guided-tour-counter"></span><span>Esc — закрыть</span></div><footer><button class="guided-tour-back" type="button">Назад</button><button class="guided-tour-article" type="button">Статья</button><button class="guided-tour-host" type="button" hidden>Открыть окно</button><button class="guided-tour-next-group" type="button">Следующая тема</button><button class="guided-tour-next primary" type="button">Далее</button></footer></article>`;
+   document.body.append(root);card=root.querySelector('.guided-tour-card');ring=root.querySelector('.guided-tour-focus');arrow=root.querySelector('svg');title=root.querySelector('h2');description=root.querySelector('.guided-tour-description');label=root.querySelector('.guided-tour-group');counter=root.querySelector('.guided-tour-counter');bar=root.querySelector('.guided-tour-progress i');back=root.querySelector('.guided-tour-back');next=root.querySelector('.guided-tour-next');groupButton=root.querySelector('.guided-tour-next-group');articleButton=root.querySelector('.guided-tour-article');hostButton=root.querySelector('.guided-tour-host');hostButton.onclick=()=>{const step=steps[index];close({restore:false});options.onHost?.(step);};
+   root.querySelector('.guided-tour-close').onclick=()=>close();back.onclick=()=>move(-1);next.onclick=()=>move(1);groupButton.onclick=()=>moveGroup();articleButton.onclick=()=>{const s=steps[index];close({restore:false});options.onArticle?.(s);};
+   for(const type of ['pointerdown','click'])root.addEventListener(type,e=>{if(!e.target.closest('.guided-tour-card')){e.preventDefault();e.stopImmediatePropagation();}},true);root.addEventListener('wheel',e=>{if(!e.target.closest('.guided-tour-card'))e.preventDefault();},{passive:false});
   }
-
-  function normalizeProgress(value){
-    const source=value&&typeof value==="object"?value:{};
-    return {version:1,contexts:source.contexts&&typeof source.contexts==="object"&&!Array.isArray(source.contexts)?source.contexts:{}};
+  function resolve(s){try{let result;if(options.resolveTarget)result=options.resolveTarget(s);else if(typeof s.target==='function')result=s.target();else {const matches=[...document.querySelectorAll(s.selector)].filter(n=>clippedRect(n));if(matches.length>1)return {status:'binding-error',reason:'Найдено несколько элементов вместо одной цели.'};result=matches[0];}if(result?.status)return result;return result?{status:'ready',element:result}:{status:'binding-error'};}catch(error){return {status:'binding-error',reason:String(error.message||error)};}}
+  function state(result){lastState=result;if(status!==result.status){diagnostics.push({at:Date.now(),status:result.status,index});if(diagnostics.length>24)diagnostics.shift();}status=result.status;root.dataset.targetState=status;root.querySelector('.guided-tour-state').textContent=stateText(result);options.onDiagnostic?.({context,stepId:steps[index]?.id,status,reason:result.reason||null});}
+  function showInDialog(node){
+   const dialog=node?.closest('dialog:modal');
+   if(!dialog||root.parentElement===dialog)return;
+   try{root.hidePopover?.();}catch{}
+   dialog.append(root);
+   try{root.showPopover?.();}catch{}
+   card.focus({preventScroll:true});
   }
-
-  function nextGroupIndex(steps,currentIndex,direction=1,isAvailable=()=>true){
-    const current=steps[currentIndex];
-    if(!current)return-1;
-    if(direction>=0){
-      for(let index=currentIndex+1;index<steps.length;index++)if(steps[index].groupIndex>current.groupIndex&&isAvailable(steps[index]))return index;
-    }else{
-      for(let index=currentIndex-1;index>=0;index--)if(steps[index].groupIndex<current.groupIndex&&isAvailable(steps[index]))return index;
-    }
-    return-1;
+  function layout(){cancelAnimationFrame(frame);frame=0;if(!active)return;if(owner!==ownerKey()){clearGeometry();state({status:'unavailable',reasonKey:'help.targets.ownerChanged',reason:'Рабочая область изменилась. Вернитесь к темам обучения.'});return;}
+   clearTimeout(settleTimer);if(Date.now()<settleUntil){const token=generation;settleTimer=setTimeout(()=>{if(valid(token))layout();},50);}
+   const fresh=resolve(steps[index]),node=fresh.element;const identity=node?options.identity?.(steps[index],node):null;if(node&&targetIdentity!==null&&identity!==targetIdentity)identityRetired=true;const r=!identityRetired&&fresh.status==='ready'?clippedRect(node):null;if(!r){target?.classList.remove('guided-tour-target');target=null;ring.hidden=true;arrow.hidden=true;state(identityRetired?{status:'unavailable',reasonKey:'help.targets.objectChanged',reason:'Выбранный объект изменился. Вернитесь к теме, чтобы показать новый объект.'}:fresh.status==='ready'?{status:'unavailable',reasonKey:'help.targets.clipped',reason:'Элемент скрыт или находится за пределами доступной области.'}:fresh);return;}
+   showInDialog(node);
+   if(targetIdentity===null&&identity!==undefined)targetIdentity=identity;clearTimeout(settleTimer);settleUntil=0;if(status!=='ready'){const s=steps[index],p=readProgress().contexts[context]||{};write({lastStepId:s.id,visited:{...p.visited,[s.id]:true},completed:false,mode:startOptions.mode||'screen'});}
+   if(target!==node)target?.classList.remove('guided-tour-target');target=node;if(!target.classList.contains('guided-tour-target'))target.classList.add('guided-tour-target');state({status:'ready'});const t={left:Math.max(4,r.left-6),top:Math.max(4,r.top-6),right:Math.min(innerWidth-4,r.right+6),bottom:Math.min(innerHeight-4,r.bottom+6)};
+   Object.assign(ring.style,{left:t.left+'px',top:t.top+'px',width:t.right-t.left+'px',height:t.bottom-t.top+'px'});ring.hidden=false;
+   const m=card.getBoundingClientRect(),placement=computePlacement(r,m,{width:innerWidth,height:innerHeight});Object.assign(card.style,{left:placement.left+'px',top:placement.top+'px'});card.dataset.side=placement.side;const c=card.getBoundingClientRect(),end=arrowEndpoint(t,placement.side);let x,y;
+   if(placement.side==='right'||placement.side==='left'){x=placement.side==='right'?c.left:c.right;y=clamp(end.y,c.top+18,c.bottom-18);}else{x=clamp(end.x,c.left+18,c.right-18);y=placement.side==='bottom'?c.top:c.bottom;}
+   arrow.querySelector('.guided-tour-arrow-path').setAttribute('d',`M ${x} ${y} Q ${(x+end.x)/2} ${(y+end.y)/2+14} ${end.x} ${end.y}`);arrow.querySelector('circle').setAttribute('cx',x);arrow.querySelector('circle').setAttribute('cy',y);arrow.hidden=false;
   }
-
-  function create(options={}){
-    if(typeof document==="undefined")throw new Error("Guided tour requires a document.");
-    const tours=options.tours||{};
-    const storageKey=options.storageKey||"vsc-guided-tour-progress";
-    const resolveContext=typeof options.resolveContext==="function"?options.resolveContext:()=>Object.keys(tours)[0];
-    let root=null,focus=null,card=null,arrow=null,title=null,description=null,groupLabel=null,counter=null,progressBar=null,backButton=null,nextButton=null,nextGroupButton=null;
-    let context="",steps=[],index=-1,target=null,resizeObserver=null,positionFrame=0,active=false;
-
-    function readProgress(){
-      try{return normalizeProgress(JSON.parse(localStorage.getItem(storageKey)||"{}"));}catch(_){return normalizeProgress({});}
-    }
-    function writeProgress(patch){
-      const progress=readProgress(),previous=progress.contexts[context]||{};
-      progress.contexts[context]={...previous,...patch,updatedAt:new Date().toISOString()};
-      try{localStorage.setItem(storageKey,JSON.stringify(progress));}catch(_){}
-      return progress.contexts[context];
-    }
-    function visible(element){
-      if(!element||!element.isConnected)return false;
-      const style=getComputedStyle(element),rect=element.getBoundingClientRect();
-      return style.display!=="none"&&style.visibility!=="hidden"&&Number(style.opacity)!==0&&rect.width>0&&rect.height>0;
-    }
-    function resolveTarget(step){
-      try{
-        const candidate=typeof step.target==="function"?step.target():document.querySelector(step.selector);
-        return visible(candidate)?candidate:null;
-      }catch(_){return null;}
-    }
-    function available(step){return(!step.when||step.when())&&Boolean(resolveTarget(step));}
-    function findAvailable(from,direction){
-      for(let cursor=from;cursor>=0&&cursor<steps.length;cursor+=direction)if(available(steps[cursor]))return cursor;
-      return-1;
-    }
-    function groupStepCount(step){
-      const members=steps.filter(item=>item.groupIndex===step.groupIndex&&available(item));
-      return {position:Math.max(1,members.findIndex(item=>item.id===step.id)+1),total:Math.max(1,members.length)};
-    }
-    function ensureDom(){
-      if(root)return;
-      root=document.createElement("div");
-      root.className="guided-tour";
-      root.hidden=true;
-      root.setAttribute("popover","manual");
-      root.setAttribute("role","dialog");
-      root.setAttribute("aria-modal","true");
-      root.setAttribute("aria-label","Самоучитель");
-      root.innerHTML=`<div class="guided-tour-focus" aria-hidden="true"></div>
-        <svg class="guided-tour-arrow" aria-hidden="true"><defs><marker id="guidedTourArrowHead" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto"><path d="M0,0 L9,4 L0,8 Z"></path></marker></defs><path class="guided-tour-arrow-path" marker-end="url(#guidedTourArrowHead)"></path><circle class="guided-tour-arrow-dot" r="4"></circle></svg>
-        <article class="guided-tour-card" tabindex="-1">
-          <button class="guided-tour-close" type="button" aria-label="Закрыть самоучитель" title="Закрыть">×</button>
-          <div class="guided-tour-group"></div>
-          <h2 class="guided-tour-title"></h2>
-          <p class="guided-tour-description"></p>
-          <div class="guided-tour-progress"><i></i></div>
-          <div class="guided-tour-meta"><span class="guided-tour-counter"></span><span>Esc — закрыть</span></div>
-          <footer><button class="guided-tour-back" type="button">Назад</button><button class="guided-tour-next-group" type="button">Следующая тема</button><button class="guided-tour-next primary" type="button">Далее</button></footer>
-        </article>`;
-      document.body.append(root);
-      focus=root.querySelector(".guided-tour-focus");
-      card=root.querySelector(".guided-tour-card");
-      arrow=root.querySelector(".guided-tour-arrow");
-      title=root.querySelector(".guided-tour-title");
-      description=root.querySelector(".guided-tour-description");
-      groupLabel=root.querySelector(".guided-tour-group");
-      counter=root.querySelector(".guided-tour-counter");
-      progressBar=root.querySelector(".guided-tour-progress i");
-      backButton=root.querySelector(".guided-tour-back");
-      nextButton=root.querySelector(".guided-tour-next");
-      nextGroupButton=root.querySelector(".guided-tour-next-group");
-      root.querySelector(".guided-tour-close").addEventListener("click",()=>close());
-      backButton.addEventListener("click",()=>move(-1));
-      nextButton.addEventListener("click",()=>move(1));
-      nextGroupButton.addEventListener("click",()=>moveGroup());
-      root.addEventListener("pointerdown",event=>{if(!event.target.closest(".guided-tour-card")){event.preventDefault();event.stopPropagation();}},true);
-      root.addEventListener("click",event=>{if(!event.target.closest(".guided-tour-card")){event.preventDefault();event.stopPropagation();}},true);
-      root.addEventListener("wheel",event=>{if(!event.target.closest(".guided-tour-card"))event.preventDefault();},{passive:false,capture:true});
-    }
-    function rectObject(rect){return {left:rect.left,right:rect.right,top:rect.top,bottom:rect.bottom,width:rect.width,height:rect.height};}
-    function updatePosition(){
-      cancelAnimationFrame(positionFrame);
-      positionFrame=requestAnimationFrame(()=>{
-        if(!active||!target||!visible(target))return;
-        const targetRect=target.getBoundingClientRect(),padding=7;
-        const ring={left:clamp(targetRect.left-padding,4,innerWidth-8),top:clamp(targetRect.top-padding,4,innerHeight-8),right:clamp(targetRect.right+padding,8,innerWidth-4),bottom:clamp(targetRect.bottom+padding,8,innerHeight-4)};
-        focus.style.left=`${ring.left}px`;focus.style.top=`${ring.top}px`;focus.style.width=`${Math.max(8,ring.right-ring.left)}px`;focus.style.height=`${Math.max(8,ring.bottom-ring.top)}px`;
-        card.style.left="0px";card.style.top="0px";
-        const cardRect=card.getBoundingClientRect();
-        const placement=computePlacement(rectObject(targetRect),{width:cardRect.width,height:cardRect.height},{width:innerWidth,height:innerHeight});
-        card.style.left=`${placement.left}px`;card.style.top=`${placement.top}px`;card.dataset.side=placement.side;
-        const finalCard=card.getBoundingClientRect(),targetX=clamp(targetRect.left+targetRect.width/2,8,innerWidth-8),targetY=clamp(targetRect.top+targetRect.height/2,8,innerHeight-8);
-        let startX,startY;
-        if(placement.side==="right"){startX=finalCard.left;startY=clamp(targetY,finalCard.top+18,finalCard.bottom-18);}
-        else if(placement.side==="left"){startX=finalCard.right;startY=clamp(targetY,finalCard.top+18,finalCard.bottom-18);}
-        else if(placement.side==="bottom"){startX=clamp(targetX,finalCard.left+18,finalCard.right-18);startY=finalCard.top;}
-        else{startX=clamp(targetX,finalCard.left+18,finalCard.right-18);startY=finalCard.bottom;}
-        const bendX=(startX+targetX)/2,bendY=(startY+targetY)/2+(placement.side==="left"||placement.side==="right"?Math.sign(targetY-startY||1)*18:0);
-        arrow.querySelector(".guided-tour-arrow-path").setAttribute("d",`M ${startX} ${startY} Q ${bendX} ${bendY} ${targetX} ${targetY}`);
-        arrow.querySelector(".guided-tour-arrow-dot").setAttribute("cx",String(startX));
-        arrow.querySelector(".guided-tour-arrow-dot").setAttribute("cy",String(startY));
-      });
-    }
-    async function show(requestedIndex){
-      if(!active)return false;
-      const next=findAvailable(requestedIndex,requestedIndex<index?-1:1);
-      if(next<0)return false;
-      index=next;
-      const step=steps[index];
-      if(step.before)await step.before();
-      target=resolveTarget(step);
-      if(!target){
-        const fallback=findAvailable(index+1,1);
-        if(fallback<0)return false;
-        return show(fallback);
-      }
-      target.scrollIntoView?.({block:"nearest",inline:"nearest",behavior:"instant"});
-      target.classList.add("guided-tour-target");
-      const groups=[...new Set(steps.map(item=>item.groupId))],within=groupStepCount(step);
-      groupLabel.textContent=`Тема ${step.groupIndex+1} из ${groups.length} · ${step.groupTitle}`;
-      title.textContent=step.title;
-      description.textContent=step.description;
-      counter.textContent=`Шаг ${within.position} из ${within.total}`;
-      progressBar.style.width=`${Math.round(((index+1)/steps.length)*100)}%`;
-      backButton.disabled=findAvailable(index-1,-1)<0;
-      const following=findAvailable(index+1,1);
-      nextButton.textContent=following<0?"Готово":"Далее";
-      nextButton.dataset.finish=String(following<0);
-      nextGroupButton.hidden=nextGroupIndex(steps,index,1,available)<0;
-      writeProgress({lastStepId:step.id,completed:false});
-      resizeObserver?.disconnect();
-      resizeObserver=new ResizeObserver(updatePosition);
-      resizeObserver.observe(target);resizeObserver.observe(card);
-      updatePosition();
-      card.focus({preventScroll:true});
-      return true;
-    }
-    async function move(direction){
-      if(!active)return;
-      target?.classList.remove("guided-tour-target");
-      const next=findAvailable(index+direction,direction);
-      if(next<0&&direction>0){writeProgress({lastStepId:steps[index]?.id||null,completed:true});close({keepProgress:true});return;}
-      if(next>=0)await show(next);
-    }
-    async function moveGroup(){
-      if(!active)return;
-      const next=nextGroupIndex(steps,index,1,available);
-      if(next<0)return;
-      target?.classList.remove("guided-tour-target");
-      await show(next);
-    }
-    async function start(requestedContext){
-      ensureDom();
-      if(active)close({keepProgress:true});
-      context=requestedContext||resolveContext();
-      steps=flattenGroups(tours[context]||[]);
-      if(!steps.length)return false;
-      const saved=readProgress().contexts[context]||{};
-      const savedIndex=saved.completed?-1:steps.findIndex(step=>step.id===saved.lastStepId);
-      const activeDialog=document.querySelector("dialog[open]");
-      (activeDialog||document.body).append(root);
-      index=-1;active=true;root.hidden=false;
-      if(typeof root.showPopover==="function"){try{root.showPopover()}catch{}}
-      root.dataset.context=context;document.documentElement.dataset.guidedTour="active";
-      addEventListener("resize",updatePosition);document.addEventListener("scroll",updatePosition,true);
-      const opened=await show(savedIndex>=0?savedIndex:0);
-      if(!opened)close({keepProgress:true});
-      return opened;
-    }
-    function close({keepProgress=false}={}){
-      if(!active)return;
-      if(!keepProgress&&steps[index])writeProgress({lastStepId:steps[index].id,completed:false});
-      active=false;target?.classList.remove("guided-tour-target");target=null;
-      resizeObserver?.disconnect();resizeObserver=null;cancelAnimationFrame(positionFrame);
-      removeEventListener("resize",updatePosition);document.removeEventListener("scroll",updatePosition,true);
-      if(typeof root?.hidePopover==="function"){try{root.hidePopover()}catch{}}
-      if(root)root.hidden=true;
-      delete document.documentElement.dataset.guidedTour;
-    }
-    function reset(requestedContext){
-      const key=requestedContext||resolveContext(),progress=readProgress();
-      delete progress.contexts[key];
-      try{localStorage.setItem(storageKey,JSON.stringify(progress));}catch(_){}
-    }
-    function onKeydown(event){
-      if(!active)return;
-      if(event.key==="Escape"){event.preventDefault();close();}
-      else if(event.key==="ArrowRight"){event.preventDefault();move(1);}
-      else if(event.key==="ArrowLeft"){event.preventDefault();move(-1);}
-    }
-    document.addEventListener("keydown",onKeydown,true);
-    return {start,close,reset,isActive:()=>active,current:()=>({context,index,step:steps[index]||null}),readProgress};
+  function schedule(){if(active&&!frame)frame=requestAnimationFrame(layout);}
+  function observe(s,node){settleUntil=Date.now()+3000;ro=new ResizeObserver(schedule);ro.observe(card);if(node)ro.observe(node);const observerRoot=options.observeRoot?.(s,node)||node?.parentElement;mo=new MutationObserver(records=>{if(records.some(r=>!r.target.closest?.('.guided-tour')))schedule();});if(observerRoot){ro.observe(observerRoot);mo.observe(observerRoot,{childList:true,subtree:true,attributes:true,attributeFilter:['hidden','aria-selected','aria-pressed','class','style']});}}
+  async function show(i){if(!active||i<0||i>=steps.length)return false;const token=++generation;clearGeometry();release();targetIdentity=null;identityRetired=false;index=i;const s=steps[i];label.textContent=s.groupTitle;title.textContent=s.title||'';description.textContent=s.description||s.text||'';counter.textContent=`Шаг ${i+1} из ${steps.length}`;bar.style.width=((i+1)/steps.length*100)+'%';back.disabled=i===0;next.textContent=i===steps.length-1?'Готово':'Далее';groupButton.hidden=nextGroupIndex(steps,i)<0;articleButton.hidden=!options.onArticle;hostButton.hidden=!options.canOpenHost?.(s);state({status:'preparing'});relabel();card.style.left='14px';card.style.top='14px';card.focus({preventScroll:true});
+   try{if(typeof s.before==='function')beforeCalls++;const result=await s.before?.({isCurrent:()=>valid(token),signal:startOptions.signal});if(!valid(token)){if(typeof result==='function')result();return false;}disposeStep=typeof result==='function'?result:result?.dispose||null;const found=s.when&&!s.when()?{status:'unavailable'}:resolve(s);state(found);if(found.status==='ready')targetIdentity=options.identity?.(s,found.element)??null;observe(s,found.element);if(found.status!=='ready'){schedule();return true;}found.element.scrollIntoView?.({block:'nearest',inline:'nearest',behavior:'instant'});if(!valid(token))return false;
+    const p=readProgress().contexts[context]||{};write({lastStepId:s.id,visited:{...p.visited,[s.id]:true},completed:false,mode:startOptions.mode||'screen'});target=found.element;schedule();return true;
+   }catch(error){if(valid(token)){clearGeometry();state({status:'binding-error',reason:'Не удалось открыть область обучения: '+String(error.message||error)});}return false;}
   }
-
-  return {create,computePlacement,flattenGroups,normalizeProgress,nextGroupIndex};
+  async function move(d){if(!active)return;if(index+d>=steps.length){const p=readProgress().contexts[context]||{};write({completed:steps.every(s=>p.visited?.[s.id]),lastStepId:steps[index]?.id});close({keepProgress:true});return;}if(index+d>=0)await show(index+d);}
+  async function moveGroup(){const n=nextGroupIndex(steps,index);if(n>=0)return show(n);}
+  async function start(requestedContext,params={}){if(destroyed)return false;if(active)close({restore:false});mount();context=requestedContext||resolveContext();steps=flattenGroups(tours[context]||[]);if(!steps.length)return false;startOptions=params;owner=ownerKey();focusBefore=document.activeElement;active=true;generation++;root.hidden=false;(document.querySelector('dialog[open]:not(.canvas-help-center)')||document.body).append(root);try{root.showPopover?.();}catch{}document.documentElement.dataset.guidedTour='active';window.SidebarHelp?.hide?.();window.CanvasDetailedHelp?.hide?.();document.addEventListener('keydown',onKey,true);document.addEventListener('scroll',schedule,true);window.addEventListener('resize',schedule);for(const e of ['vsc-workspace-navigation-requested','vsc-selected-project-committed','vsc-project-opened'])window.addEventListener(e,onOwnerChange);const saved=readProgress().contexts[context],old=saved?.lastStepId,n=params.fromStart?0:old&&old!=='code-presentation'?steps.findIndex(s=>s.id===old):0;if(old&&n<0&&!params.fromStart){close({restore:false});options.onUnknownProgress?.(context);return false;}return show(n>=0?n:0);}
+  function onOwnerChange(e){if(e.type==='vsc-workspace-navigation-requested'||owner!==ownerKey()){close({restore:false});options.onInvalidated?.();}}
+  function close({restore=true}={}){if(!active)return;active=false;generation++;clearGeometry();release();try{root.hidePopover?.();}catch{}root.hidden=true;delete document.documentElement.dataset.guidedTour;document.removeEventListener('keydown',onKey,true);document.removeEventListener('scroll',schedule,true);window.removeEventListener('resize',schedule);for(const e of ['vsc-workspace-navigation-requested','vsc-selected-project-committed','vsc-project-opened'])window.removeEventListener(e,onOwnerChange);options.onClose?.({restore,context,step:steps[index]});if(restore&&focusBefore?.isConnected&&!focusBefore.closest('[hidden],.canvas-help-center:not([open])'))focusBefore.focus?.({preventScroll:true});}
+  function onKey(e){if(!active||e.defaultPrevented)return;if(e.key==='Escape'){e.preventDefault();e.stopImmediatePropagation();close();return;}if(e.key==='Tab'){const list=[...card.querySelectorAll('button:not(:disabled):not([hidden])')],at=list.indexOf(document.activeElement);e.preventDefault();list[(at+(e.shiftKey?-1:1)+list.length)%list.length]?.focus();return;}if(e.target.closest?.('input,textarea,select,[contenteditable=true]'))return;if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();e.stopImmediatePropagation();void move(e.key==='ArrowRight'?1:-1);}}
+  function reset(ctx){const p=readProgress();delete p.contexts[ctx||resolveContext()];memory=p;try{localStorage.setItem(storageKey,JSON.stringify(p));}catch{}}
+  function destroy(){close({restore:false});destroyed=true;root?.remove();}
+  return {start,close,reset,destroy,relabel,isActive:()=>active,current:()=>({context,index,step:steps[index]||null,status,target}),debug:()=>({active,generation,beforeCalls,frame,settleUntil,now:Date.now(),diagnostics:[...diagnostics]}),readProgress,refresh:schedule,move};
+ }
+ return {create,computePlacement,arrowEndpoint,clippedRect,flattenGroups,normalizeProgress,migrateLegacyProgress,nextGroupIndex};
 });

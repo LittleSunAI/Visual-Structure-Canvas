@@ -1,0 +1,81 @@
+.codex-composer-context > .codex-workflow-stage-capsule {
+  --workflow-stage-background: linear-gradient(135deg, rgba(39, 58, 99, .96), rgba(22, 33, 57, .96));
+  --workflow-stage-border: rgba(111, 145, 224, .72);
+  display: inline-flex;
+  align-items: center;
+  flex: 0 1 auto;
+  box-sizing: border-box;
+  height: 26px;
+  min-width: 0;
+  max-width: 260px;
+  gap: 7px;
+  padding: 0 10px 0 6px;
+  overflow: hidden;
+  border: 1px solid var(--workflow-stage-border) !important;
+  border-radius: 999px;
+  background: var(--workflow-stage-background) !important;
+  box-shadow: inset 0 1px rgba(255, 255, 255, .07), 0 4px 14px rgba(4, 10, 24, .22);
+  color: #eef4ff !important;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: border-color .14s ease, background .14s ease, box-shadow .14s ease, filter .14s ease;
+}
+
+.codex-composer-context > .codex-workflow-stage-capsule[hidden] { display: none !important; }
+.codex-composer-context > .codex-workflow-stage-capsule:hover {
+  border-color: #91aeff !important;
+  background: var(--workflow-stage-background) !important;
+  box-shadow: inset 0 0 0 1px rgba(176, 198, 255, .14), inset 0 1px rgba(255, 255, 255, .09);
+  filter: brightness(1.12);
+}
+.codex-composer-context > .codex-workflow-stage-capsule:focus-visible { outline: 2px solid #a8beff; outline-offset: 1px; }
+.codex-workflow-stage-icon {
+  display: grid;
+  place-items: center;
+  flex: 0 0 16px;
+  width: 16px;
+  height: 16px;
+  border: 1px solid rgba(139, 174, 255, .62);
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 28%, #92c7ff 0 12%, #4b78d0 38%, #263e78 100%);
+  box-shadow: 0 0 0 3px rgba(89, 132, 231, .1), 0 0 9px rgba(88, 143, 255, .38);
+  color: #fff;
+  font-size: 8px;
+  font-weight: 900;
+  line-height: 1;
+}
+.codex-workflow-stage-copy { display: flex; align-items: baseline; min-width: 0; gap: 4px; overflow: hidden; }
+.codex-workflow-stage-copy strong,
+.codex-workflow-stage-copy small { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.codex-workflow-stage-copy strong { flex: 0 1 auto; min-width: 0; color: #f4f7ff; font-size: 10px; font-weight: 820; }
+.codex-workflow-stage-copy small { flex: 0 1 auto; min-width: 0; color: #aebfe0; font-size: 9px; font-weight: 650; }
+.codex-workflow-stage-copy small:not(:empty)::before { content: "·"; margin-right: 4px; color: #657ca9; }
+.codex-workflow-stage-capsule[data-state="running"] .codex-workflow-stage-icon { animation: codex-workflow-stage-pulse 2.2s ease-in-out infinite; }
+.codex-composer-context > .codex-workflow-stage-capsule[data-state="confirming"] { --workflow-stage-border: rgba(145, 126, 225, .75); --workflow-stage-background: linear-gradient(135deg, rgba(57, 47, 105, .96), rgba(29, 27, 60, .96)); }
+.codex-workflow-stage-capsule[data-state="confirming"] .codex-workflow-stage-icon { border-color: #a995ef; background: radial-gradient(circle at 35% 28%, #d7c9ff, #7563cc 45%, #3a306e); }
+.codex-composer-context > .codex-workflow-stage-capsule[data-state="recovering"] { --workflow-stage-border: rgba(189, 131, 226, .75); --workflow-stage-background: linear-gradient(135deg, rgba(72, 43, 91, .96), rgba(34, 27, 52, .96)); }
+.codex-workflow-stage-capsule[data-state="recovering"] .codex-workflow-stage-icon { background: radial-gradient(circle at 35% 28%, #efc9ff, #9c59bd 48%, #513062); }
+.codex-composer-context > .codex-workflow-stage-capsule[data-state="paused"] { --workflow-stage-border: rgba(113, 130, 164, .67); --workflow-stage-background: linear-gradient(135deg, rgba(38, 47, 67, .96), rgba(24, 31, 46, .96)); }
+.codex-workflow-stage-capsule[data-state="paused"] .codex-workflow-stage-icon { border-color: #7184a6; background: #485873; box-shadow: none; }
+.codex-composer-context > .codex-workflow-stage-capsule[data-state="waiting"] { --workflow-stage-border: rgba(204, 160, 75, .76); --workflow-stage-background: linear-gradient(135deg, rgba(83, 61, 25, .92), rgba(45, 37, 23, .96)); }
+.codex-workflow-stage-capsule[data-state="waiting"] .codex-workflow-stage-icon { border-color: #d8ac5a; background: #8c672b; box-shadow: 0 0 9px rgba(216, 172, 90, .25); }
+.codex-composer-context > .codex-workflow-stage-capsule[data-state="attention"] { --workflow-stage-border: rgba(220, 94, 115, .8); --workflow-stage-background: linear-gradient(135deg, rgba(91, 38, 50, .94), rgba(49, 25, 33, .97)); }
+.codex-workflow-stage-capsule[data-state="attention"] .codex-workflow-stage-icon { border-color: #f08ba0; background: #a94458; box-shadow: 0 0 9px rgba(240, 96, 125, .3); }
+.codex-composer-context > .codex-workflow-stage-capsule[data-state="completed"] { --workflow-stage-border: rgba(91, 182, 142, .75); --workflow-stage-background: linear-gradient(135deg, rgba(29, 79, 62, .92), rgba(20, 48, 41, .97)); }
+.codex-workflow-stage-capsule[data-state="completed"] .codex-workflow-stage-icon { border-color: #78d1ad; background: #327e60; box-shadow: 0 0 9px rgba(91, 210, 163, .25); }
+
+@keyframes codex-workflow-stage-pulse {
+  0%, 100% { box-shadow: 0 0 0 3px rgba(89, 132, 231, .08), 0 0 7px rgba(88, 143, 255, .28); }
+  50% { box-shadow: 0 0 0 4px rgba(89, 132, 231, .14), 0 0 12px rgba(88, 143, 255, .48); }
+}
+
+:root[data-codex-panel-layout="left"] .codex-workflow-stage-capsule { max-width: 190px; }
+:root[data-codex-panel-layout="left"] .codex-workflow-stage-copy small { display: none; }
+@media (max-width: 760px) {
+  .codex-workflow-stage-capsule { max-width: 180px; }
+  .codex-workflow-stage-copy small { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .codex-workflow-stage-capsule,
+  .codex-workflow-stage-capsule[data-state="running"] .codex-workflow-stage-icon { animation: none; transition: none; }
+}

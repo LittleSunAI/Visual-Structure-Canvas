@@ -1,0 +1,333 @@
+{
+ "voice.recorder.requesting": ["Подключаю микрофон…", "Connecting microphone…"],
+ "voice.recorder.recording": ["Идёт запись", "Recording"],
+ "voice.recorder.preparing": ["Подготавливаю запись…", "Preparing recording…"],
+ "voice.recorder.transcribing": ["Распознаю запись…", "Transcribing recording…"],
+ "voice.recorder.cancelling": ["Отменяю запись…", "Canceling recording…"],
+ "voice.recorder.denied": ["Windows не разрешила доступ к микрофону. Проверьте параметры конфиденциальности.", "Windows denied microphone access. Check your privacy settings."],
+ "voice.recorder.notFound": ["Микрофон не найден.", "No microphone found."],
+ "voice.recorder.unavailable": ["Выбранный микрофон больше недоступен. Выберите другой в настройках.", "The selected microphone is unavailable. Choose another in Settings."],
+ "voice.recorder.localModel": ["Сначала загрузите выбранную локальную модель Whisper.", "Download the selected local Whisper model first."],
+ "voice.recorder.failed": ["Не удалось записать или распознать голос.", "Could not record or transcribe audio."],
+ "voice.recorder.empty": ["Речь в записи не распознана.", "No speech was recognized in the recording."],
+ "voice.recorder.timeout": ["Сервис распознавания не ответил вовремя.", "The speech recognition service did not respond in time."],
+ "voice.recorder.network": ["Не удалось подключиться к сервису распознавания.", "Could not connect to the speech recognition service."],
+ "voice.recorder.rateLimit": ["Превышен лимит запросов на распознавание.", "The speech recognition request limit was reached."],
+ "voice.recorder.authentication": ["Проверьте вход в аккаунт или ключ сервиса распознавания.", "Check your sign-in or speech recognition API key."],
+ "voice.recorder.billing": ["Недостаточно средств на счёте сервиса распознавания.", "The speech recognition service account has insufficient funds."],
+ "voice.recorder.serviceUnavailable": ["Сервис распознавания временно недоступен.", "The speech recognition service is temporarily unavailable."],
+ "voice.recorder.tooLarge": ["Запись превышает допустимый размер.", "The recording exceeds the size limit."],
+ "voice.recorder.codexUnavailable": ["Диктовка Codex пока недоступна.", "Codex dictation is currently unavailable."],
+ "voice.recorder.accountChanged": ["Во время распознавания изменился аккаунт. Текст записи не вставлен.", "The account changed during recognition. The transcript was not inserted."],
+ "voice.recorder.forbidden": ["У аккаунта нет доступа к диктовке ChatGPT.", "This account has no access to ChatGPT dictation."],
+ "voice.recorder.localRuntimeMissing": ["В этой сборке Canvas отсутствует локальный движок Whisper.", "This Canvas build is missing the local Whisper engine."],
+ "voice.recorder.retry": ["{error} Аудио не потеряно — нажмите ↻, чтобы повторить распознавание, или начните новую запись.", "{error} Your recording is still available. Press ↻ to retry transcription, or start a new recording."],
+ "voice.recognition": [
+  "Распознавание речи",
+  "Speech recognition"
+ ],
+ "voice.provider.codex": [
+  "ChatGPT — аккаунт Codex",
+  "ChatGPT — Codex account"
+ ],
+ "voice.provider.local": [
+  "Локальное распознавание",
+  "Local recognition"
+ ],
+ "voice.localPrivacy": [
+  "Локальный режим не отправляет запись в интернет. Автоматического перехода в облако нет.",
+  "Local mode does not send recordings over the internet. There is no automatic switch to the cloud."
+ ],
+ "voice.localModel": [
+  "Локальная модель",
+  "Local model"
+ ],
+ "voice.openaiModel": [
+  "Модель OpenAI",
+  "OpenAI model"
+ ],
+ "voice.openrouterModel": [
+  "Модель OpenRouter",
+  "OpenRouter model"
+ ],
+ "voice.openaiPrivacy": [
+  "Для облачного распознавания используется сохранённый ключ OpenAI из вкладки «Подключения».",
+  "Cloud recognition uses the OpenAI key saved in the Connections tab."
+ ],
+ "voice.openrouterPrivacy": [
+  "Для облачного распознавания используется сохранённый ключ OpenRouter из вкладки «Подключения».",
+  "Cloud recognition uses the OpenRouter key saved in the Connections tab."
+ ],
+ "voice.language": [
+  "Язык",
+  "Language"
+ ],
+ "voice.language.ru": [
+  "Русский",
+  "Russian"
+ ],
+ "voice.language.auto": [
+  "Определять автоматически",
+  "Detect automatically"
+ ],
+ "voice.microphone": [
+  "Микрофон",
+  "Microphone"
+ ],
+ "voice.defaultMicrophone": [
+  "Системный микрофон",
+  "System microphone"
+ ],
+ "voice.savedMicrophone": [
+  "Сохранённый микрофон ({id}…)",
+  "Saved microphone ({id}…)"
+ ],
+ "voice.microphoneHelp": [
+  "Доступ запрашивается после вашего нажатия. Системное окно Windows подтверждает сам пользователь.",
+  "Access is requested after you click. You confirm the Windows system prompt yourself."
+ ],
+ "voice.glossary": [
+  "Слова и названия для подсказки",
+  "Words and names to aid recognition"
+ ],
+ "voice.glossaryPlaceholder": [
+  "Названия проекта, фамилии, технические термины…",
+  "Project names, surnames, technical terms…"
+ ],
+ "voice.glossaryHelp": [
+  "Необязательно. Помогает точнее распознавать редкие слова.",
+  "Optional. Helps recognize uncommon words more accurately."
+ ],
+ "voice.recordingHelp": [
+  "Запись ограничена пятью минутами. Текст добавляется в конец поля ввода и никогда не отправляется автоматически.",
+  "Recording is limited to five minutes. Text is appended to the input field and is never sent automatically."
+ ],
+ "voice.verified": [
+  "Загружена и проверена",
+  "Downloaded and verified"
+ ],
+ "voice.downloaded": [
+  "Загружена",
+  "Downloaded"
+ ],
+ "voice.downloading": [
+  "Загрузка {percent}%",
+  "Downloading {percent}%"
+ ],
+ "voice.corrupt": [
+  "Файл повреждён",
+  "File is damaged"
+ ],
+ "voice.missing": [
+  "Не загружена",
+  "Not downloaded"
+ ],
+ "voice.modelSize": [
+  "{status} · {size} МБ",
+  "{status} · {size} MB"
+ ],
+ "voice.cancelDownload": [
+  "Отменить загрузку",
+  "Cancel download"
+ ],
+ "voice.verify": [
+  "Проверить",
+  "Verify"
+ ],
+ "voice.redownload": [
+  "Скачать заново",
+  "Download again"
+ ],
+ "voice.download": [
+  "Скачать",
+  "Download"
+ ],
+ "voice.removeModel": [
+  "Удалить модель «{name}»?",
+  "Delete model “{name}”?"
+ ],
+ "voice.cancelFailed": [
+  "Не удалось отменить загрузку.",
+  "Could not cancel the download."
+ ],
+ "voice.devicesUpdated": [
+  "Список микрофонов обновлён.",
+  "Microphone list updated."
+ ],
+ "voice.permissionDenied": [
+  "Windows не разрешила доступ к микрофону.",
+  "Windows did not allow microphone access."
+ ],
+ "voice.unnamedMicrophone": [
+  "Микрофон {number}",
+  "Microphone {number}"
+ ],
+ "voice.devicesFailed": [
+  "Не удалось получить список микрофонов.",
+  "Could not get the microphone list."
+ ],
+ "voice.modelWorking": [
+  "Выполняю операцию с моделью…",
+  "Working on the model…"
+ ],
+ "voice.modelDone": [
+  "Операция с локальной моделью завершена.",
+  "Local model operation completed."
+ ],
+ "voice.modelFailed": [
+  "Операция с моделью не выполнена.",
+  "The model operation failed."
+ ],
+ "voice.model.base": [
+  "Base multilingual Q5 — быстрее",
+  "Base multilingual Q5 — faster"
+ ],
+ "voice.model.small": [
+  "Small multilingual Q5 — точнее (рекомендуется)",
+  "Small multilingual Q5 — more accurate (recommended)"
+ ],
+ "voice.model.gptTranscribe": [
+  "GPT Transcribe — точнее (рекомендуется)",
+  "GPT Transcribe — more accurate (recommended)"
+ ],
+ "voice.model.gptMiniTranscribe": [
+  "GPT-4o mini Transcribe — экономичнее",
+  "GPT-4o mini Transcribe — lower cost"
+ ],
+ "voice.loading": [
+  "Загружаю настройки…",
+  "Loading settings…"
+ ],
+ "voice.loadFailed": [
+  "Не удалось загрузить настройки голоса.",
+  "Could not load voice settings."
+ ],
+ "voice.saving": [
+  "Сохраняю настройки…",
+  "Saving settings…"
+ ],
+ "voice.defaultsPrepared": [
+  "Исходные голосовые настройки подготовлены. Ключи и модели не удаляются.",
+  "Default voice settings are ready to apply. Keys and models are not deleted."
+ ],
+ "voice.loadingOpenRouter": [
+  "Загружаю модели OpenRouter…",
+  "Loading OpenRouter models…"
+ ],
+ "voice.modelsFound": [
+  "Найдено моделей: {count}.",
+  "Models found: {count}."
+ ],
+ "voice.openrouterFailed": [
+  "Не удалось загрузить модели OpenRouter.",
+  "Could not load OpenRouter models."
+ ],
+ "voice.wakeTraining.title": [
+  "Своё обращение · OpenWakeWord",
+  "Custom wake phrase · OpenWakeWord"
+ ],
+ "voice.wakeTraining.instructions": [
+  "Произнесите фразу ровно 5 раз, делая паузы около секунды. Говорите своим обычным голосом.",
+  "Say the phrase exactly 5 times, pausing for about a second between repetitions. Use your normal speaking voice."
+ ],
+ "voice.wakeTraining.phrase": [
+  "Фраза обращения",
+  "Wake phrase"
+ ],
+ "voice.wakeTraining.placeholder": [
+  "Например: Друг, проснись",
+  "Example: Wake up, buddy"
+ ],
+ "voice.wakeTraining.record": [
+  "Записать 5 повторов",
+  "Record 5 repetitions"
+ ],
+ "voice.wakeTraining.recordAgain": [
+  "Записать заново",
+  "Record again"
+ ],
+ "voice.wakeTraining.rerecord": [
+  "Перезаписать",
+  "Re-record"
+ ],
+ "voice.wakeTraining.stop": [
+  "Закончить запись",
+  "Stop recording"
+ ],
+ "voice.wakeTraining.cancel": [
+  "Отменить обучение",
+  "Cancel training"
+ ],
+ "voice.wakeTraining.train": [
+  "Обучить модель",
+  "Train model"
+ ],
+ "voice.wakeTraining.tip": [
+  "Короткое обращение из нескольких слогов обычно различается лучше одного короткого слова.",
+  "A short phrase with several syllables is usually easier to detect than a single short word."
+ ],
+ "voice.wakeTraining.sayFive": [
+  "Произнесите фразу ровно 5 раз с паузами около секунды.",
+  "Say the phrase exactly 5 times, pausing for about a second between repetitions."
+ ],
+ "voice.wakeTraining.sayOnce": [
+  "Произнесите фразу один раз.",
+  "Say the phrase once."
+ ],
+ "voice.wakeTraining.review": [
+  "Прослушайте примеры, проверьте фразу и нажмите «Обучить модель».",
+  "Listen to the samples, check the phrase, and select Train model."
+ ],
+ "voice.wakeTraining.sampleCount": [
+  "Записано {count} из 5. Можно записать ещё раз.",
+  "Recorded {count} of 5. You can record again."
+ ],
+ "voice.wakeTraining.recordFailed": [
+  "Не удалось записать примеры обращения.",
+  "Could not record wake phrase samples."
+ ],
+ "voice.wakeTraining.recognizing": [
+  "Распознаю текст обращения… Его можно ввести вручную.",
+  "Transcribing the wake phrase… You can also type it."
+ ],
+ "voice.wakeTraining.reviewPhrase": [
+  "Проверьте распознанную фразу. При необходимости исправьте её перед обучением.",
+  "Check the transcribed phrase and edit it if needed before training."
+ ],
+ "voice.wakeTraining.noPhrase": [
+  "Текст не распознан. Введите фразу вручную; все пять записей сохранены.",
+  "The phrase could not be transcribed. Enter it manually. All five recordings are still available."
+ ],
+ "voice.wakeTraining.recognitionFailed": [
+  "Не удалось распознать текст. Введите фразу вручную; все пять записей сохранены.",
+  "Transcription failed. Enter the phrase manually. All five recordings are still available."
+ ],
+ "voice.wakeTraining.preparing": [
+  "Подготовка примеров…",
+  "Preparing samples…"
+ ],
+ "voice.wakeTraining.progress": [
+  "Обучение · {percent}%",
+  "Training · {percent}%"
+ ],
+ "voice.wakeTraining.trainingFailed": [
+  "Не удалось обучить модель обращения.",
+  "Could not train the wake phrase model."
+ ],
+ "voice.wakeTraining.cancelled": [
+  "Обучение отменено. Предыдущая модель сохранена.",
+  "Training canceled. The previous model is still available."
+ ],
+ "voice.wakeTraining.interrupted": [
+  "Предыдущее обучение прервано. Запишите пять примеров заново. Выбранная модель сохранена.",
+  "The previous training was interrupted. Record five samples again. The selected model is still available."
+ ],
+ "voice.wakeTraining.complete": [
+  "Обучение завершено. Проверьте распознавание перед сохранением.",
+  "Training complete. Test detection before saving."
+ ],
+ "voice.wakeTraining.readyToTest": [
+  "Модель обучена. Нажмите «Проверить распознавание», затем произнесите обращение.",
+  "The model is trained. Select Test recognition, then say the wake phrase."
+ ]
+}

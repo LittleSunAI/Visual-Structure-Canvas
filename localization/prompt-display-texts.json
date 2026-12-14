@@ -1,0 +1,102 @@
+{
+ "project.prompt.groupDiscussion": [
+  "Обсуждение и подготовка",
+  "Discussion and preparation"
+ ],
+ "project.prompt.groupSpecs": [
+  "Спецификации исполнения",
+  "Execution specifications"
+ ],
+ "project.prompt.groupExecution": [
+  "Внедрение и сопровождение",
+  "Implementation and maintenance"
+ ],
+ "project.prompt.groupChecks": [
+  "Проверки",
+  "Reviews"
+ ],
+ "project.prompt.groupReviewers": [
+  "Проверяющие",
+  "Reviewers"
+ ],
+ "project.prompt.groupPlanning": [
+  "Планирование",
+  "Planning"
+ ],
+ "project.prompt.roleDescription": [
+  "Инструкция для роли «{role}». Применяется, когда эта роль участвует в выбранном режиме.",
+  "Instructions for the “{role}” role. Used when this role participates in the selected mode."
+ ],
+ "project.spec.set": [
+  "Проверка набора",
+  "Set review"
+ ],
+ "project.spec.analyze": [
+  "Анализ пересечений",
+  "Overlap analysis"
+ ],
+ "project.spec.edit": [
+  "Редакция набора",
+  "Set revision"
+ ],
+ "project.spec.check": [
+  "Проверка спецификации",
+  "Specification review"
+ ],
+ "project.spec.prepare": [
+  "Подготовка спецификации",
+  "Specification preparation"
+ ],
+ "project.spec.description": [
+  "{action} между принятым планом и непосредственным внедрением.",
+  "{action} between the accepted plan and implementation itself."
+ ],
+ "project.plan.standard.coverage.title": [
+  "Обычный план · проверка полноты",
+  "Standard plan · coverage review"
+ ],
+ "project.plan.standard.execution.title": [
+  "Обычный план · проверка исполнимости",
+  "Standard plan · feasibility review"
+ ],
+ "project.plan.standard.author.title": [
+  "Обычный план · составление",
+  "Standard plan · authoring"
+ ],
+ "project.plan.detailed.coverage.title": [
+  "Подробный план · проверка полноты",
+  "Detailed plan · coverage review"
+ ],
+ "project.plan.detailed.execution.title": [
+  "Подробный план · проверка исполнимости",
+  "Detailed plan · feasibility review"
+ ],
+ "project.plan.detailed.author.title": [
+  "Подробный план · составление",
+  "Detailed plan · authoring"
+ ],
+ "project.plan.standard.coverage.description": [
+  "Проверка полноты плана внедрения. Используется при обычной детализации нового плана.",
+  "Reviews implementation-plan coverage. Used for standard detail when creating a new plan."
+ ],
+ "project.plan.standard.execution.description": [
+  "Проверка исполнимости плана внедрения. Используется при обычной детализации нового плана.",
+  "Reviews implementation-plan feasibility. Used for standard detail when creating a new plan."
+ ],
+ "project.plan.standard.author.description": [
+  "Составление плана внедрения. Используется при обычной детализации нового плана.",
+  "Creates an implementation plan. Used for standard detail when creating a new plan."
+ ],
+ "project.plan.detailed.coverage.description": [
+  "Проверка полноты плана внедрения. Используется при подробной детализации нового плана.",
+  "Reviews implementation-plan coverage. Used for high detail when creating a new plan."
+ ],
+ "project.plan.detailed.execution.description": [
+  "Проверка исполнимости плана внедрения. Используется при подробной детализации нового плана.",
+  "Reviews implementation-plan feasibility. Used for high detail when creating a new plan."
+ ],
+ "project.plan.detailed.author.description": [
+  "Составление плана внедрения. Используется при подробной детализации нового плана.",
+  "Creates an implementation plan. Used for high detail when creating a new plan."
+ ]
+}

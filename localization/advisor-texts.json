@@ -1,0 +1,618 @@
+{
+  "advisor.rolesAria": [
+    "Чаты ролей",
+    "Role chats"
+  ],
+  "advisor.modeAria": [
+    "Режим ассистента",
+    "Assistant mode"
+  ],
+  "advisor.search": [
+    "Поиск по истории…",
+    "Search history…"
+  ],
+  "advisor.resumeLive": [
+    "Возобновить Live",
+    "Resume Live"
+  ],
+  "advisor.overlay": [
+    "Мини-панель ассистента",
+    "Assistant mini panel"
+  ],
+  "advisor.settings": [
+    "Настройки ассистента",
+    "Assistant settings"
+  ],
+  "advisor.close": [
+    "Закрыть кабинет",
+    "Close workspace"
+  ],
+  "advisor.closeSettings": [
+    "Закрыть настройки ассистента",
+    "Close assistant settings"
+  ],
+  "advisor.settingsSections": [
+    "Разделы настроек",
+    "Settings sections"
+  ],
+  "advisor.modelsTab": [
+    "Режим и модели",
+    "Mode and models"
+  ],
+  "advisor.speechTab": [
+    "Озвучка",
+    "Speech playback"
+  ],
+  "advisor.otherTab": [
+    "Уведомления и история",
+    "Notifications and history"
+  ],
+  "advisor.mode.live": [
+    "Live · голос",
+    "Live · voice"
+  ],
+  "advisor.mode.codex": [
+    "Codex · текст и ручная диктовка",
+    "Codex · text and manual dictation"
+  ],
+  "advisor.mode.codex-wake": [
+    "Codex · локальное обращение",
+    "Codex · local wake phrase"
+  ],
+  "advisor.model": [
+    "Модель ассистента Codex",
+    "Codex assistant model"
+  ],
+  "advisor.effort": [
+    "Глубина рассуждения ассистента",
+    "Assistant reasoning level"
+  ],
+  "advisor.analystModel": [
+    "Модель Аналитика Codex",
+    "Codex Analyst model"
+  ],
+  "advisor.analystEffort": [
+    "Глубина рассуждения Аналитика",
+    "Analyst reasoning level"
+  ],
+  "advisor.documentModel": [
+    "Анализ документов",
+    "Document analysis"
+  ],
+  "advisor.documentEffort": [
+    "Рассуждение для документов",
+    "Document reasoning"
+  ],
+  "advisor.imageModel": [
+    "Анализ изображений",
+    "Image analysis"
+  ],
+  "advisor.imageEffort": [
+    "Рассуждение для изображений",
+    "Image reasoning"
+  ],
+  "advisor.codexHelp": [
+    "Codex работает через подключённый аккаунт. Озвучку ответов можно включить в соседней вкладке.",
+    "Codex uses the connected account. Enable spoken responses in the next tab."
+  ],
+  "advisor.analystHelp": [
+    "Аналитик читает открытый проект и возвращает решение. Эти настройки не меняют голосовую модель и модели штатного внедрения.",
+    "The Analyst reads the open project and returns a decision. These settings do not change the voice model or standard implementation models."
+  ],
+  "advisor.accessSummary": [
+    "Доступ и договорённости",
+    "Access and agreements"
+  ],
+  "advisor.directActions": [
+    "Прямые действия Codex",
+    "Codex direct actions"
+  ],
+  "advisor.profile.advice_read_only": [
+    "Только чтение",
+    "Read only"
+  ],
+  "advisor.profile.attached_projects": [
+    "Разрешённые папки",
+    "Authorized folders"
+  ],
+  "advisor.profile.full_computer": [
+    "Весь компьютер · по поручению",
+    "Whole computer · by assignment"
+  ],
+  "advisor.memoryEnabled": [
+    "Использовать сохранённые договорённости",
+    "Use saved agreements"
+  ],
+  "advisor.foldersSummary": [
+    "Дополнительные папки Codex",
+    "Additional Codex folders"
+  ],
+  "advisor.attachFolder": [
+    "Подключить папку…",
+    "Connect folder…"
+  ],
+  "advisor.foldersHelp": [
+    "Изменения списка папок применяются сразу, отдельно от кнопки «Сохранить».",
+    "Folder list changes apply immediately, independently of Save."
+  ],
+  "advisor.permissions": [
+    "Разрешения",
+    "Permissions"
+  ],
+  "advisor.prohibitions": [
+    "Запреты",
+    "Prohibitions"
+  ],
+  "advisor.wakeDetector": [
+    "Детектор пробуждения",
+    "Wake detector"
+  ],
+  "advisor.wakePhrase": [
+    "Фраза пробуждения",
+    "Wake phrase"
+  ],
+  "advisor.wakePlaceholder": [
+    "Например: Привет, ассистент",
+    "For example: Hello, assistant"
+  ],
+  "advisor.wakeTrain": [
+    "Обучить своё обращение",
+    "Train custom wake phrase"
+  ],
+  "advisor.wakeTest": [
+    "Проверить распознавание",
+    "Test recognition"
+  ],
+  "advisor.segmentSilence": [
+    "Пауза до отправки, с",
+    "Pause before sending, s"
+  ],
+  "advisor.listenSilence": [
+    "Ожидание новой реплики, с",
+    "Wait for next utterance, s"
+  ],
+  "advisor.dictationHelp": [
+    "После короткой паузы реплика отправляется в чат. После длинной — остаётся только локальное ожидание обращения.",
+    "A short pause sends the utterance to chat. After a long pause, only local wake phrase detection remains."
+  ],
+  "advisor.pausePhrase": [
+    "Фраза перехода в ожидание",
+    "Phrase to enter standby"
+  ],
+  "advisor.pausePlaceholder": [
+    "Советник, пауза",
+    "Advisor, pause"
+  ],
+  "advisor.pauseHelp": [
+    "Команда сразу ставит разговор на паузу. Уже начатое поручение продолжается. Пустое поле отключает команду.",
+    "The command immediately pauses the conversation. An assignment already started continues. An empty field disables the command."
+  ],
+  "advisor.sleepAfterSilence": [
+    "Сон после тишины",
+    "Sleep after silence"
+  ],
+  "advisor.idle.15": [
+    "15 секунд",
+    "15 seconds"
+  ],
+  "advisor.idle.30": [
+    "30 секунд",
+    "30 seconds"
+  ],
+  "advisor.idle.45": [
+    "45 секунд",
+    "45 seconds"
+  ],
+  "advisor.idle.60": [
+    "1 минута",
+    "1 minute"
+  ],
+  "advisor.idle.120": [
+    "2 минуты",
+    "2 minutes"
+  ],
+  "advisor.ready.chime": [
+    "Короткий сигнал",
+    "Short tone"
+  ],
+  "advisor.ready.speech": [
+    "Голосом: «Я слушаю»",
+    "Spoken: “I’m listening”"
+  ],
+  "advisor.ready.none": [
+    "Без звука",
+    "Silent"
+  ],
+  "advisor.volume": [
+    "Громкость ассистента ",
+    "Assistant volume "
+  ],
+  "advisor.volumeHelp": [
+    "Выше 100% — усиление голоса внутри Canvas.",
+    "Above 100% amplifies speech within Canvas."
+  ],
+  "advisor.ttsEnabled": [
+    "Включить локальную озвучку",
+    "Enable local speech playback"
+  ],
+  "advisor.ttsResponses": [
+    "Озвучивать ответы",
+    "Speak responses"
+  ],
+  "advisor.ttsProvider": [
+    "Движок озвучки",
+    "Speech engine"
+  ],
+  "advisor.sileroSpeaker": [
+    "Диктор Silero",
+    "Silero speaker"
+  ],
+  "advisor.piperVoice": [
+    "Голос Piper",
+    "Piper voice"
+  ],
+  "advisor.stopTts": [
+    "Остановить озвучку",
+    "Stop speech playback"
+  ],
+  "advisor.installFromFolder": [
+    "Установить из папки",
+    "Install from folder"
+  ],
+  "advisor.cancelInstall": [
+    "Отменить установку",
+    "Cancel installation"
+  ],
+  "advisor.notificationSummary": [
+    "Уведомления и пробуждение",
+    "Notifications and waking"
+  ],
+  "advisor.notify.question": [
+    "Озвучивать вопросы внедрения",
+    "Speak implementation questions"
+  ],
+  "advisor.notify.error": [
+    "Озвучивать ошибки",
+    "Speak errors"
+  ],
+  "advisor.notify.completed": [
+    "Озвучивать завершение",
+    "Announce completion"
+  ],
+  "advisor.notify.started": [
+    "Озвучивать запуск",
+    "Announce start"
+  ],
+  "advisor.notify.stage": [
+    "Озвучивать этапы",
+    "Announce stages"
+  ],
+  "advisor.notify.progress": [
+    "Озвучивать ход шагов",
+    "Announce step progress"
+  ],
+  "advisor.notify.analysis": [
+    "Озвучивать ответ Аналитика",
+    "Speak Analyst responses"
+  ],
+  "advisor.notifyDetail": [
+    "Подробность внедрения",
+    "Implementation detail"
+  ],
+  "advisor.notifyDetail.final": [
+    "Только итог",
+    "Final result only"
+  ],
+  "advisor.notifyDetail.important": [
+    "Значимые этапы",
+    "Significant stages"
+  ],
+  "advisor.notifyDetail.detailed": [
+    "Подробный ход",
+    "Detailed progress"
+  ],
+  "advisor.wakePriority": [
+    "Будить после автоматического сна",
+    "Wake after automatic sleep"
+  ],
+  "advisor.wakePriority.off": [
+    "Не будить",
+    "Do not wake"
+  ],
+  "advisor.wakePriority.critical": [
+    "Только критичное",
+    "Critical only"
+  ],
+  "advisor.wakePriority.high": [
+    "Высокое и критичное",
+    "High and critical"
+  ],
+  "advisor.wakePriority.normal": [
+    "Обычное и выше",
+    "Normal and above"
+  ],
+  "advisor.wakePriority.background": [
+    "Все события",
+    "All events"
+  ],
+  "advisor.errorAnalysis": [
+    "Разбор ошибок",
+    "Error investigation"
+  ],
+  "advisor.errorAnalysis.never": [
+    "Не запускать",
+    "Do not start"
+  ],
+  "advisor.errorAnalysis.ask": [
+    "Сначала спросить",
+    "Ask first"
+  ],
+  "advisor.errorAnalysis.automatic": [
+    "Анализировать сразу",
+    "Analyze immediately"
+  ],
+  "advisor.notificationHelp": [
+    "Настройки меняют озвучивание, а не сохранение событий. Ручная пауза, выключение и «Не беспокоить» запрещают автоматическое пробуждение.",
+    "These settings change speech playback, not event storage. Manual pause, power-off and Do not disturb prevent automatic waking."
+  ],
+  "advisor.diagnostics": [
+    "Диагностика микрофона",
+    "Microphone diagnostics"
+  ],
+  "advisor.audioDiagnostics.disconnected": [
+    "Микрофон не подключён.",
+    "No microphone connected."
+  ],
+  "advisor.audioDiagnostics.muted": [
+    "Вход микрофона временно заглушён.",
+    "Microphone input is muted."
+  ],
+  "advisor.audioDiagnostics.settings": [
+    "Шумоподавление: {noise}. Эхоподавление: {echo}. Автоуровень: {gain}.",
+    "Noise suppression: {noise}. Echo cancellation: {echo}. Automatic gain: {gain}."
+  ],
+  "advisor.audioDiagnostics.on": [
+    "включено",
+    "on"
+  ],
+  "advisor.audioDiagnostics.off": [
+    "выключено",
+    "off"
+  ],
+  "advisor.audioDiagnostics.unreported": [
+    "не сообщено устройством",
+    "not reported by the device"
+  ],
+  "advisor.audioDiagnostics.allAudio": [
+    "все звуки компьютера",
+    "all system audio"
+  ],
+  "advisor.audioDiagnostics.remoteAudio": [
+    "голос собеседника",
+    "remote speaker"
+  ],
+  "advisor.inputLevel": [
+    "Уровень входящего звука",
+    "Input audio level"
+  ],
+  "advisor.inputLevelHelp": [
+    "Уровень звука не показывает процент удалённого шума.",
+    "Audio level does not show the percentage of noise removed."
+  ],
+  "advisor.historyReset": [
+    "История и сброс",
+    "History and reset"
+  ],
+  "advisor.retention": [
+    "Хранение",
+    "Retention"
+  ],
+  "advisor.retention.keepUntilDeleted": [
+    "До явного удаления",
+    "Until explicitly deleted"
+  ],
+  "advisor.retention.3": [
+    "Удалять через 3 месяца",
+    "Delete after 3 months"
+  ],
+  "advisor.retention.18": [
+    "Удалять через 18 месяцев",
+    "Delete after 18 months"
+  ],
+  "advisor.retention.36": [
+    "Удалять через 36 месяцев",
+    "Delete after 36 months"
+  ],
+  "advisor.exportHistory": [
+    "Экспортировать историю…",
+    "Export history…"
+  ],
+  "advisor.operations.exportError": [
+    "Ошибка экспорта: {detail}",
+    "Could not export history: {detail}"
+  ],
+  "advisor.operations.newConversationError": [
+    "Новый разговор не начат: {detail}",
+    "Could not start a new conversation: {detail}"
+  ],
+  "advisor.operations.modeError": [
+    "Режим не переключён: {detail}",
+    "Could not switch modes: {detail}"
+  ],
+  "advisor.operations.resetError": [
+    "Сброс не выполнен: {detail}",
+    "Reset failed: {detail}"
+  ],
+  "advisor.operations.resetBlocked": [
+    "Сброс не выполнен: Сначала завершите личный разговор и анализ.",
+    "Reset unavailable. End the personal conversation and analysis first."
+  ],
+  "advisor.operations.resetConfirm": [
+    "Личный разговор, заметки и память будут перенесены в архив. Ассистент начнёт с новым контекстом. Проектные дела, работающие задачи, их аналитики и вопросы, материалы, настройки и разрешения сохранятся. Продолжить?",
+    "Your personal conversation, notes and memory will be archived. The assistant will start with a fresh context. Project assignments, active tasks, their analysts and questions, materials, settings and permissions will be kept. Continue?"
+  ],
+  "advisor.fullReset": [
+    "Полный сброс ассистента…",
+    "Reset assistant completely…"
+  ],
+  "advisor.liveVoice": [
+    "Голос Live",
+    "Live voice"
+  ],
+  "advisor.voiceLabel": [
+    "Голос",
+    "Voice"
+  ],
+  "advisor.defaultMarin": [
+    "Marin · по умолчанию",
+    "Marin · default"
+  ],
+  "advisor.fileAccess": [
+    "Доступ к файлам",
+    "File access"
+  ],
+  "advisor.fileScope.attached_projects": [
+    "Только открытые проекты",
+    "Open projects only"
+  ],
+  "advisor.fileScope.full_computer": [
+    "Весь компьютер · чтение",
+    "Whole computer · read"
+  ],
+  "advisor.notifications": [
+    "Уведомления",
+    "Notifications"
+  ],
+  "advisor.proactivity.onDemand": [
+    "Выключены",
+    "Off"
+  ],
+  "advisor.proactivity.importantNotifications": [
+    "Включены",
+    "On"
+  ],
+  "advisor.state": [
+    "Состояние",
+    "State"
+  ],
+  "advisor.tabsAria": [
+    "Разделы ассистента",
+    "Assistant sections"
+  ],
+  "advisor.improvements": [
+    "Улучшения",
+    "Improvements"
+  ],
+  "advisor.notes": [
+    "Заметки",
+    "Notes"
+  ],
+  "advisor.projectAria": [
+    "Проект разговора",
+    "Conversation project"
+  ],
+  "advisor.dialogAria": [
+    "Выбранный диалог",
+    "Selected conversation"
+  ],
+  "advisor.threadAria": [
+    "Чат штатной роли",
+    "Standard role chat"
+  ],
+  "advisor.older": [
+    "Ранее",
+    "Earlier"
+  ],
+  "advisor.inputHeight": [
+    "Высота поля ввода",
+    "Input height"
+  ],
+  "advisor.inputPlaceholder": [
+    "Спросить глобального ассистента…",
+    "Ask the global assistant…"
+  ],
+  "advisor.attach": [
+    "Прикрепить материалы",
+    "Attach materials"
+  ],
+  "advisor.record": [
+    "Записать в текст",
+    "Record to text"
+  ],
+  "advisor.stopResponse": [
+    "Остановить ответ выбранного чата",
+    "Stop selected chat’s response"
+  ],
+  "advisor.retryRecognition": [
+    "Повторить распознавание",
+    "Retry recognition"
+  ],
+  "advisor.emptyChat": [
+    "Здесь будет единая история глобального ассистента.",
+    "The global assistant’s unified history will appear here."
+  ],
+  "advisor.historyCount": [
+    "История · {count}",
+    "History · {count}"
+  ],
+  "advisor.historyTitle": [
+    "История разговоров",
+    "Conversation history"
+  ],
+  "advisor.queuedHistoryTitle": [
+    "История разговоров и сохранённые сообщения",
+    "Conversation history and saved messages"
+  ],
+  "advisor.noFolders": [
+    "Внешние папки не подключены.",
+    "No external folders connected."
+  ],
+  "advisor.detach": [
+    "Отключить",
+    "Disconnect"
+  ],
+  "advisor.allProjects": [
+    "Все проекты · общий разговор",
+    "All projects · general conversation"
+  ],
+  "advisor.liveInputPlaceholder": [
+    "Остановите Live, чтобы писать в текстовый чат Codex",
+    "Stop Live to write in the Codex text chat"
+  ],
+  "advisor.newChat": [
+    "Новый чат",
+    "New chat"
+  ],
+  "advisor.journal": [
+    "Журнал",
+    "Journal"
+  ],
+  "advisor.queueLabel": [
+    "В очередь",
+    "Queue"
+  ],
+  "advisor.newAnalystPlaceholder": [
+    "Первое сообщение новому Аналитику…",
+    "First message to a new Analyst…"
+  ],
+  "advisor.analystPlaceholder": [
+    "Сообщение выбранному Аналитику…",
+    "Message the selected Analyst…"
+  ],
+  "advisor.answerPlaceholder": [
+    "Ответ на показанный вопрос внедрения…",
+    "Answer the displayed implementation question…"
+  ],
+  "advisor.executorPlaceholder": [
+    "Здесь доступны сообщения исполнения; вопросы появятся по мере работы",
+    "Execution messages appear here; questions will arrive as work progresses"
+  ],
+  "advisor.saving": [
+    "Сохраняю…",
+    "Saving…"
+  ],
+  "advisor.analyst": [
+    "Аналитик",
+    "Analyst"
+  ]
+}

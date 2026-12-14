@@ -1,0 +1,58 @@
+{
+ "help.locale.lesson.tour.advisor.conversation.title": [
+  "Разговор и сохранённые сведения",
+  "Conversation and saved information"
+ ],
+ "help.locale.lesson.tour.advisor.conversation.text": [
+  "В ассистенте разделены разговор, материалы, поручения и вопросы. Он должен опираться на выбранный проект и фактическое состояние задач. Обычный вопрос не запускает внедрение.",
+  "The assistant separates conversation, materials, assignments and questions. It should rely on the selected project and actual task state. An ordinary question does not start implementation."
+ ],
+ "help.locale.lesson.tour.advisor.voice.title": [
+  "Голос и обращение",
+  "Voice and wake phrase"
+ ],
+ "help.locale.lesson.tour.advisor.voice.text": [
+  "Пробуждение, распознавание сообщения и озвучка ответа настраиваются отдельно. OpenWakeWord использует готовую модель обращения, а не только текст фразы. При показе обучения микрофон и запись не включаются.",
+  "Wake detection, message recognition and response playback are configured separately. OpenWakeWord uses a prepared wake model, not just phrase text. Showing the tutorial does not activate the microphone or recording."
+ ],
+ "help.locale.lesson.tour.advisor.state.title": [
+  "Состояние и уведомления",
+  "State and notifications"
+ ],
+ "help.locale.lesson.tour.advisor.state.text": [
+  "Сон, пауза и выключение имеют разное назначение. Оверлей помогает видеть состояние вне основного окна. Разрешения чтения и уведомлений не разрешают произвольные изменения проекта.",
+  "Sleep, pause and power-off serve different purposes. The overlay shows state outside the main window. Read and notification permissions do not authorize arbitrary project changes."
+ ],
+ "help.locale.lesson.tour.advisor.roles.title": [
+  "Роли и модели",
+  "Roles and models"
+ ],
+ "help.locale.lesson.tour.advisor.roles.text": [
+  "Роль и модель задаются для личного разговора. Аналитик имеет собственные параметры, а доступ ограничивает прямые действия. Настройки работников проекта находятся в своих инструментах.",
+  "The role and model are set for personal conversation. The Analyst has its own parameters, while access limits direct actions. Project worker settings are in their respective tools."
+ ],
+ "help.locale.lesson.tour.advisor.listening.title": [
+  "Проверка обращения и записи",
+  "Testing wake phrase and recording"
+ ],
+ "help.locale.lesson.tour.advisor.listening.text": [
+  "Имя обращения и модель должны соответствовать произносимой фразе. Ожидание сна и пауза внутри реплики решают разные задачи. Проверка обращения включается только вашим действием.",
+  "The wake name and model should match the phrase you say. Sleep timeout and pauses within an utterance solve different problems. Wake phrase testing starts only through your action."
+ ],
+ "help.locale.lesson.tour.advisor.playback.title": [
+  "Голоса и проверка озвучки",
+  "Voices and playback testing"
+ ],
+ "help.locale.lesson.tour.advisor.playback.text": [
+  "Служба определяет доступные голоса. После подготовки модели можно прослушать образец и отрегулировать громкость. Громкость ответа не меняет чувствительность микрофона.",
+  "The service determines available voices. Once the model is prepared, play a sample and adjust volume. Response volume does not change microphone sensitivity."
+ ],
+ "help.locale.lesson.tour.advisor.preferences.title": [
+  "Уведомления и история",
+  "Notifications and history"
+ ],
+ "help.locale.lesson.tour.advisor.preferences.text": [
+  "История и поиск помогают вернуться к разговору. Уведомление об ошибке и разрешение её анализа настраиваются отдельно. Сохранение голосовых параметров и закрытие окна имеют разные последствия.",
+  "History and search help return to a conversation. Error notifications and permission to investigate them are configured separately. Saving voice settings and closing the window have different consequences."
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "checks.builtin.security.title": [
+  "Безопасность",
+  "Security"
+ ],
+ "checks.builtin.security.description": [
+  "Ищет опасные конструкции исполнения кода и ослабленные границы Electron.",
+  "Looks for dangerous code execution constructs and weakened Electron boundaries."
+ ],
+ "checks.builtin.performance.title": [
+  "Производительность",
+  "Performance"
+ ],
+ "checks.builtin.performance.description": [
+  "Ищет синхронные файловые операции и чрезмерно крупные исходники.",
+  "Looks for synchronous file operations and excessively large source files."
+ ],
+ "checks.builtin.reliability.title": [
+  "Надёжность",
+  "Reliability"
+ ],
+ "checks.builtin.reliability.description": [
+  "Проверяет подавленные ошибки и незавершённые маркеры в исполняемом коде.",
+  "Checks for suppressed errors and unfinished markers in executable code."
+ ],
+ "checks.builtin.ai-agents.title": [
+  "AI и агенты",
+  "AI and agents"
+ ],
+ "checks.builtin.ai-agents.description": [
+  "Проверяет границы инструкций, инструментов и недоверенного контекста.",
+  "Checks boundaries between instructions, tools and untrusted context."
+ ],
+ "checks.builtin.code-quality.title": [
+  "Чистота кода",
+  "Code quality"
+ ],
+ "checks.builtin.code-quality.description": [
+  "Проверяет сопровождаемость и объяснимые технические долги.",
+  "Reviews maintainability and identifiable technical debt."
+ ],
+ "checks.builtin.visual-ui.title": [
+  "Визуально · продуктовый интерфейс",
+  "Visual · product interface"
+ ],
+ "checks.builtin.visual-ui.description": [
+  "Сопоставляет наблюдаемый интерфейс с версионируемым шаблоном продуктового UI.",
+  "Compares the observed interface with a versioned product UI template."
+ ],
+ "checks.builtin.visual-landing.title": [
+  "Визуально · лендинг",
+  "Visual · landing page"
+ ],
+ "checks.builtin.visual-landing.description": [
+  "Проверяет иерархию, ритм, CTA и адаптивную композицию лендинга.",
+  "Reviews landing-page hierarchy, rhythm, calls to action and responsive composition."
+ ],
+ "checks.builtin.visual-dashboard.title": [
+  "Визуально · dashboard",
+  "Visual · dashboard"
+ ],
+ "checks.builtin.visual-dashboard.description": [
+  "Проверяет плотность, иерархию данных, таблицы, состояния и адаптивность dashboard.",
+  "Reviews dashboard density, data hierarchy, tables, states and responsiveness."
+ ]
+}

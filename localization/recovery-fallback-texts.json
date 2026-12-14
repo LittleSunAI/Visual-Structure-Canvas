@@ -1,0 +1,14 @@
+{
+  "aux.recovery.fallbackTitle": [
+    "Canvas остановился",
+    "Canvas has stopped"
+  ],
+  "aux.recovery.fallbackReason": [
+    "Причина: {reason}",
+    "Reason: {reason}"
+  ],
+  "aux.recovery.fallbackInstructions": [
+    "Диагностика сохранена. Закройте и снова откройте приложение.",
+    "Diagnostics have been saved. Close and reopen the application."
+  ]
+}

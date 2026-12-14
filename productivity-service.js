@@ -6,6 +6,7 @@ const os=require("os");
 const {createHash,randomUUID}=require("crypto");
 const {execFile}=require("child_process");
 const {promisify}=require("util");
+const {canonicalProjectJson}=require("./ui/project-save-status");
 
 const execFileAsync=promisify(execFile);
 const jsonClone=value=>JSON.parse(JSON.stringify(value));
@@ -13,17 +14,35 @@ const hash=value=>createHash("sha256").update(String(value||"")).digest("hex");
 const slash=value=>String(value||"").replace(/\\/g,"/").replace(/^\/+|\/+$/g,"");
 
 async function writeJsonAtomic(target,value){
-  await fs.mkdir(path.dirname(target),{recursive:true});
-  const temporary=`${target}.${process.pid}.${Date.now()}.tmp`;
-  await fs.writeFile(temporary,JSON.stringify(value,null,2),"utf8");
-  await fs.rename(temporary,target);
+  await writeFileAtomic(target,JSON.stringify(value,null,2));
 }
 
 async function writeTextAtomic(target,value){
+  await writeFileAtomic(target,value);
+}
+
+async function writeFileAtomic(target,value){
   await fs.mkdir(path.dirname(target),{recursive:true});
-  const temporary=`${target}.${process.pid}.${Date.now()}.tmp`;
-  await fs.writeFile(temporary,value,"utf8");
-  await fs.rename(temporary,target);
+  const temporary=`${target}.${process.pid}.${randomUUID()}.tmp`;
+  let handle=null;
+  try{
+    handle=await fs.open(temporary,"wx");
+    await handle.writeFile(value,"utf8");
+    await handle.sync();
+    await handle.close();
+    handle=null;
+    for(let attempt=0;attempt<8;attempt+=1){
+      try{await fs.rename(temporary,target);break;}
+      catch(error){
+        const retry=process.platform==="win32"&&["EPERM","EBUSY","EACCES"].includes(error?.code)&&attempt<7;
+        if(!retry)throw error;
+        await new Promise(resolve=>setTimeout(resolve,15*(2**attempt)));
+      }
+    }
+  }finally{
+    await handle?.close().catch(()=>{});
+    await fs.rm(temporary,{force:true}).catch(()=>{});
+  }
 }
 
 async function readJson(target,fallback){
@@ -35,17 +54,20 @@ async function readUtf8Tail(target,maxBytes=50000){
 }
 
 class RecoveryService{
-  constructor({userDataPath,maxHistory=40}={}){
+  constructor({userDataPath,maxHistory=3,projectRecoveryRootProvider=null}={}){
     this.root=path.join(userDataPath,"recovery");
-    this.maxHistory=Math.max(20,Math.min(50,Number(maxHistory)||40));
+    this.projectRecoveryRootProvider=typeof projectRecoveryRootProvider==="function"?projectRecoveryRootProvider:null;
+    this.maxHistory=Math.max(3,Math.min(12,Number(maxHistory)||3));
     this.sessionFile=path.join(this.root,"session.json");
     this.previousSessionAbnormal=false;
     this.currentHashes=new Map();
     this.sourceHashes=new Map();
     this.snapshotQueues=new Map();
+    this.maintenanceQueues=new Map();
+    this.preparedRecoveryRoots=new Map();
   }
   projectKey(projectRoot){return hash(path.resolve(projectRoot)).slice(0,24);}
-  paths(projectRoot){const root=path.join(this.root,this.projectKey(projectRoot));return {root,current:path.join(root,"current.json"),history:path.join(root,"history.json"),snapshots:path.join(root,"snapshots"),sources:path.join(root,"sources")};}
+  paths(projectRoot){const root=this.projectRecoveryRootProvider?path.resolve(this.projectRecoveryRootProvider(projectRoot)):path.join(this.root,this.projectKey(projectRoot));return {root,current:path.join(root,"current.json"),history:path.join(root,"history.json"),snapshots:path.join(root,"snapshots"),sources:path.join(root,"sources")};}
   snapshotPath(paths,id){const safe=/^[a-zA-Z0-9-]{1,100}$/.test(String(id||""))?String(id):hash(id).slice(0,32);return path.join(paths.snapshots,`${safe}.json`);}
   async beginSession(){
     const previous=await readJson(this.sessionFile,null);
@@ -54,10 +76,51 @@ class RecoveryService{
     return {previousSessionAbnormal:this.previousSessionAbnormal};
   }
   async endSession(){await writeJsonAtomic(this.sessionFile,{active:false,closedAt:new Date().toISOString()});}
+  snapshotRequestIsCoalescible(options={}){return ["idle","before-close"].includes(options.reason||"idle");}
   saveSnapshot(projectRoot,projectJson,options={}){
-    const key=this.projectKey(projectRoot),previous=this.snapshotQueues.get(key)||Promise.resolve();
-    const operation=previous.catch(()=>{}).then(()=>this.saveSnapshotNow(projectRoot,projectJson,options));
-    this.snapshotQueues.set(key,operation);operation.finally(()=>{if(this.snapshotQueues.get(key)===operation)this.snapshotQueues.delete(key);}).catch(()=>{});return operation;
+    const key=this.projectKey(projectRoot);
+    let lane=this.snapshotQueues.get(key);
+    if(!lane){lane={running:false,queue:[]};this.snapshotQueues.set(key,lane);}
+    const promise=new Promise((resolve,reject)=>{
+      const tail=lane.queue.at(-1),coalescible=this.snapshotRequestIsCoalescible(options);
+      if(tail&&!tail.operation&&coalescible&&this.snapshotRequestIsCoalescible(tail.options)){
+        lane.queue[lane.queue.length-1]={projectRoot,projectJson,options,waiters:[...tail.waiters,{resolve,reject}]};
+      }else lane.queue.push({projectRoot,projectJson,options,waiters:[{resolve,reject}]});
+    });
+    if(!lane.running)void this.drainSnapshotLane(key,lane);
+    return promise;
+  }
+  async drainSnapshotLane(key,lane){
+    lane.running=true;
+    try{
+      while(lane.queue.length){
+        const request=lane.queue.shift();
+        try{
+          const result=await (request.operation?request.operation():this.saveSnapshotNow(request.projectRoot,request.projectJson,request.options));
+          for(const waiter of request.waiters)waiter.resolve(result);
+        }catch(error){
+          for(const waiter of request.waiters)waiter.reject(error);
+        }
+      }
+    }finally{
+      lane.running=false;
+      if(this.snapshotQueues.get(key)===lane&&!lane.queue.length)this.snapshotQueues.delete(key);
+      else if(lane.queue.length&&!lane.running)void this.drainSnapshotLane(key,lane);
+    }
+  }
+  async prepareRecoveryRoot(paths){
+    let pending=this.preparedRecoveryRoots.get(paths.root);
+    if(!pending){
+      pending=(async()=>{
+        const temporaryPattern=/\.\d+\.[0-9a-f-]{36}\.tmp$/i;
+        for(const directory of [paths.root,paths.snapshots,paths.sources]){
+          const names=await fs.readdir(directory).catch(()=>[]);
+          for(const name of names)if(temporaryPattern.test(name))await fs.rm(path.join(directory,name),{force:true}).catch(()=>{});
+        }
+      })();
+      this.preparedRecoveryRoots.set(paths.root,pending);
+    }
+    return pending;
   }
   async migrateHistory(paths,history){
     if(Number(history?.version)>=2)return {version:2,items:Array.isArray(history.items)?history.items:[]};
@@ -73,35 +136,104 @@ class RecoveryService{
     const serialized=typeof projectJson==="string"?projectJson:JSON.stringify(projectJson);
     JSON.parse(serialized);
     const paths=this.paths(projectRoot),fingerprint=hash(serialized),now=new Date().toISOString(),cacheKey=paths.current;
-    const previousHash=this.currentHashes.has(cacheKey)?this.currentHashes.get(cacheKey):(await readJson(paths.current,null))?.hash;
-    if(previousHash===fingerprint)return {saved:false,unchanged:true,hash:fingerprint};
+    await this.prepareRecoveryRoot(paths);
+    const current=await readJson(paths.current,null);
+    const previousHash=this.currentHashes.has(cacheKey)?this.currentHashes.get(cacheKey):current?.hash;
+    if(current&&previousHash===fingerprint){
+      if(reason==="before-close"&&current.reason!==reason){
+        const confirmed={...current,reason,savedAt:now};
+        await writeJsonAtomic(paths.current,confirmed);
+        return {saved:false,unchanged:true,confirmed:true,hash:fingerprint,savedAt:now};
+      }
+      return {saved:false,unchanged:true,hash:fingerprint,savedAt:current?.savedAt||null};
+    }
     const entry={id:randomUUID(),projectRoot:path.resolve(projectRoot),savedAt:now,reason,hash:fingerprint,size:Buffer.byteLength(serialized,"utf8")};
-    await writeTextAtomic(this.snapshotPath(paths,entry.id),serialized);
+    const snapshotFile=this.snapshotPath(paths,entry.id);
+    await writeTextAtomic(snapshotFile,serialized);
+    const verified=await fs.readFile(snapshotFile,"utf8");
+    JSON.parse(verified);
+    if(hash(verified)!==fingerprint)throw new Error("Recovery snapshot verification failed.");
     await writeJsonAtomic(paths.current,entry);
     this.currentHashes.set(cacheKey,fingerprint);
+    void this.enqueueSnapshotMaintenance(paths,entry).catch(()=>{});
+    return {saved:true,hash:fingerprint,savedAt:now,maintenancePending:true};
+  }
+  enqueueSnapshotMaintenance(paths,entry){
+    let lane=this.maintenanceQueues.get(paths.root);
+    if(!lane){lane={running:false,queue:[]};this.maintenanceQueues.set(paths.root,lane);}
+    const promise=new Promise((resolve,reject)=>lane.queue.push({paths,entry,resolve,reject}));
+    if(!lane.running)void this.drainMaintenanceLane(paths.root,lane);
+    return promise;
+  }
+  async drainMaintenanceLane(key,lane){
+    lane.running=true;
+    try{
+      while(lane.queue.length){
+        const request=lane.queue.shift();
+        try{request.resolve(await this.updateSnapshotHistory(request.paths,request.entry));}
+        catch(error){request.reject(error);}
+      }
+    }finally{
+      lane.running=false;
+      if(this.maintenanceQueues.get(key)===lane&&!lane.queue.length)this.maintenanceQueues.delete(key);
+      else if(lane.queue.length&&!lane.running)void this.drainMaintenanceLane(key,lane);
+    }
+  }
+  async updateSnapshotHistory(paths,entry){
     const history=await this.migrateHistory(paths,await readJson(paths.history,{version:2,items:[]})),previousItems=history.items||[];
-    history.items=[entry,...previousItems.filter(item=>item.hash!==fingerprint)].slice(0,this.maxHistory);
+    history.items=[entry,...previousItems.filter(item=>item.hash!==entry.hash)].slice(0,this.maxHistory);
     await writeJsonAtomic(paths.history,history);
     const retained=new Set(history.items.map(item=>String(item.id)));
+    const current=await readJson(paths.current,null);if(current?.id)retained.add(String(current.id));
     for(const removed of previousItems)if(removed?.id&&!retained.has(String(removed.id)))await fs.rm(this.snapshotPath(paths,removed.id),{force:true});
-    return {saved:true,hash:fingerprint,savedAt:now,historyCount:history.items.length};
+    return {maintained:true,historyCount:history.items.length};
   }
   async inspect(projectRoot,durableProjectJson=""){
-    const paths=this.paths(projectRoot),draft=await readJson(paths.current,null),history=await readJson(paths.history,{items:[]});
+    const paths=this.paths(projectRoot);await this.prepareRecoveryRoot(paths);
+    const current=await readJson(paths.current,null),history=await readJson(paths.history,{items:[]});
+    const readValid=async entry=>{
+      if(!entry?.id||!entry?.hash)return null;
+      const projectJson=typeof entry.projectJson==="string"?entry.projectJson:await fs.readFile(this.snapshotPath(paths,entry.id),"utf8").catch(()=>null);
+      return projectJson!==null&&hash(projectJson)===entry.hash?{...entry,projectJson}:null;
+    };
+    const validCurrent=await readValid(current);let draft=validCurrent,fallbackUsed=false;
+    if(!draft&&current){
+      for(const item of history.items||[]){draft=await readValid(item);if(draft){fallbackUsed=true;break;}}
+    }
     const durableHash=durableProjectJson?hash(durableProjectJson):null;
-    const recoverable=Boolean(draft?.hash&&draft.hash!==durableHash&&(typeof draft.projectJson==="string"||await fs.stat(this.snapshotPath(paths,draft.id)).then(stat=>stat.isFile()).catch(()=>false)));
-    return {recoverable,abnormalSession:this.previousSessionAbnormal,draft:recoverable?{id:draft.id,savedAt:draft.savedAt,reason:draft.reason,hash:draft.hash}:null,history:(history.items||[]).map(({id,savedAt,reason,hash})=>({id,savedAt,reason,hash}))};
+    const durableContent=canonicalProjectJson(durableProjectJson);
+    const sameContent=Boolean(draft&&durableContent&&canonicalProjectJson(draft.projectJson)===durableContent);
+    const recoverable=Boolean(draft?.hash&&draft.hash!==durableHash&&!sameContent);
+    const historyItems=[...(history.items||[])];if(validCurrent&&!historyItems.some(item=>item.id===validCurrent.id))historyItems.unshift(validCurrent);
+    return {recoverable,abnormalSession:this.previousSessionAbnormal,corruptCurrent:Boolean(current&&!validCurrent),fallbackUsed,draft:recoverable?{id:draft.id,savedAt:draft.savedAt,reason:draft.reason,hash:draft.hash}:null,history:historyItems.map(({id,savedAt,reason,hash})=>({id,savedAt,reason,hash}))};
   }
   async readSnapshot(projectRoot,id=null){
-    const paths=this.paths(projectRoot),current=await readJson(paths.current,null);let entry=current;
-    if(id){const history=await readJson(paths.history,{items:[]});entry=(history.items||[]).find(item=>item.id===id)||null;}
+    const paths=this.paths(projectRoot);await this.prepareRecoveryRoot(paths);const current=await readJson(paths.current,null);let entry=current;
+    if(id&&current?.id!==id){const history=await readJson(paths.history,{items:[]});entry=(history.items||[]).find(item=>item.id===id)||null;}
     if(!entry)return null;if(typeof entry.projectJson==="string")return entry;
-    const projectJson=await fs.readFile(this.snapshotPath(paths,entry.id),"utf8").catch(()=>null);return projectJson===null?null:{...entry,projectJson};
+    const projectJson=await fs.readFile(this.snapshotPath(paths,entry.id),"utf8").catch(()=>null);
+    if(projectJson===null||hash(projectJson)!==entry.hash)return null;
+    return {...entry,projectJson};
   }
-  async markDurable(projectRoot,projectJson){
+  markDurable(projectRoot,projectJson,options={}){
+    const key=this.projectKey(projectRoot);
+    let lane=this.snapshotQueues.get(key);
+    if(!lane){lane={running:false,queue:[]};this.snapshotQueues.set(key,lane);}
+    const promise=new Promise((resolve,reject)=>lane.queue.push({operation:()=>this.markDurableNow(projectRoot,projectJson,options),waiters:[{resolve,reject}]}));
+    if(!lane.running)void this.drainSnapshotLane(key,lane);
+    return promise;
+  }
+  async markDurableNow(projectRoot,projectJson,{clearDraftBefore=null}={}){
     const paths=this.paths(projectRoot),draft=await readJson(paths.current,null),durableHash=hash(projectJson);
-    if(draft?.hash===durableHash){await fs.rm(paths.current,{force:true});this.currentHashes.delete(paths.current);}
-    return {durableHash,draftCleared:draft?.hash===durableHash};
+    const clearBefore=clearDraftBefore?Date.parse(clearDraftBefore):Number.NaN;
+    const draftSavedAt=Date.parse(draft?.savedAt||"");
+    const draftIsNotNewer=Number.isFinite(clearBefore)&&(!Number.isFinite(draftSavedAt)||draftSavedAt<=clearBefore);
+    const durableContent=canonicalProjectJson(projectJson);
+    const snapshot=draft&&durableContent?await this.readSnapshot(projectRoot,draft.id):null;
+    const sameContent=Boolean(snapshot&&canonicalProjectJson(snapshot.projectJson)===durableContent);
+    const draftCleared=Boolean(draft&&(draft.hash===durableHash||draftIsNotNewer||sameContent));
+    if(draftCleared){await fs.rm(paths.current,{force:true});this.currentHashes.delete(paths.current);}
+    return {durableHash,draftCleared};
   }
   async discard(projectRoot){const paths=this.paths(projectRoot);await fs.rm(paths.current,{force:true});this.currentHashes.delete(paths.current);return {discarded:true};}
   async saveSourceDraft(projectRoot,relativePath,content){
@@ -112,8 +244,7 @@ class RecoveryService{
     const fingerprint=hash(content),previousHash=this.sourceHashes.has(target)?this.sourceHashes.get(target):(await readJson(target,null))?.hash;
     if(previousHash===fingerprint)return {saved:false,unchanged:true,relativePath:safe,hash:fingerprint};
     const value={relativePath:safe,savedAt:new Date().toISOString(),hash:fingerprint,content};
-    this.sourceHashes.set(target,fingerprint);
-    await writeJsonAtomic(target,value);return {saved:true,...value,content:undefined};
+    await writeJsonAtomic(target,value);this.sourceHashes.set(target,fingerprint);return {saved:true,...value,content:undefined};
   }
   async readSourceDraft(projectRoot,relativePath,currentHash=""){
     const safe=slash(relativePath);if(!safe)return null;
@@ -145,6 +276,26 @@ class GitChangeService{
     }catch(error){return {available:false,error:error.message};}})();
     this.statusCache.set(key,{expiresAt:now+this.statusCacheTtlMs,promise});
     return promise;
+  }
+  async summaryReadonly(projectRoot){
+    const sourceRoot=await fs.realpath(projectRoot),repo=await this.status(sourceRoot);
+    if(!repo.available)return {available:false,code:"PROJECT_GIT_UNAVAILABLE"};
+    const repositoryRoot=await fs.realpath(repo.root),relative=path.relative(repositoryRoot,sourceRoot);
+    if(relative.startsWith("..")||path.isAbsolute(relative))return {available:false,code:"PROJECT_GIT_SCOPE_MISMATCH"};
+    const run=async args=>{const {stdout}=await execFileAsync("git",["--no-optional-locks",...args],{cwd:sourceRoot,windowsHide:true,timeout:15000,maxBuffer:512*1024,encoding:"buffer"});return new TextDecoder("utf-8",{fatal:true}).decode(stdout);};
+    try{
+      if(relative&&!await run(["ls-files","-z","--","."]))return {available:false,code:"PROJECT_GIT_SCOPE_UNTRACKED"};
+      const args=["status","--porcelain=v1","-z","--untracked-files=all","--","."],before=await run(args),after=await run(args);
+      if(before!==after)return {available:false,code:"PROJECT_GIT_READ_CHANGED"};
+      const prefix=slash(relative).replace(/\/$/u,"");
+      const scoped=value=>!prefix?value:value.startsWith(prefix+"/")?value.slice(prefix.length+1):null;
+      const parts=after.split("\0"),items=[];let count=0;
+      for(let index=0;index<parts.length&&parts[index];index++){
+        const record=parts[index],status=record.slice(0,2),name=record.slice(3),old=/[RC]/u.test(status)?parts[++index]:null,visible=scoped(name)||old&&scoped(old);
+        if(!visible)continue;count++;if(items.length<40)items.push({path:visible,status});
+      }
+      return {available:true,scope:"project",files:count,items,observedAt:new Date().toISOString(),coverage:{complete:true,maxBytes:512*1024,returnedFiles:items.length}};
+    }catch(error){return {available:false,code:error.code||"PROJECT_GIT_READ_UNAVAILABLE"};}
   }
   async refs(projectRoot){
     const status=await this.status(projectRoot);if(!status.available)return {...status,refs:[]};
@@ -194,9 +345,10 @@ const SECRET_PATTERNS=[
 ];
 
 class AiSafetyService{
-  constructor({userDataPath,codeMapService}){this.file=path.join(userDataPath,"ai-safety.json");this.ledgerFile=path.join(userDataPath,"ai-usage-ledger.json");this.codeMapService=codeMapService;this.approvals=new Map();this.secretScanCache=new Map();this.settingsCache=null;this.ledgerCache=null;}
+  constructor({userDataPath,codeMapService}){this.file=path.join(userDataPath,"ai-safety.json");this.ledgerFile=path.join(userDataPath,"ai-usage-ledger.json");this.codeMapService=codeMapService;this.approvals=new Map();this.secretScanCache=new Map();this.settingsCache=null;this.settingsSerial=Promise.resolve();this.ledgerCache=null;}
   async settings(){if(!this.settingsCache)this.settingsCache={...DEFAULT_AI_SETTINGS,...await readJson(this.file,{})};return {...this.settingsCache,customExclusions:[...(this.settingsCache.customExclusions||[])]};}
-  async updateSettings(patch={}){
+  updateSettings(patch={}){const operation=this.settingsSerial.catch(()=>{}).then(()=>this.commitSettings(patch));this.settingsSerial=operation;return operation;}
+  async commitSettings(patch={}){
     const current=await this.settings(),next={...current};
     for(const key of ["operationTokenLimit","dailyTokenLimit","projectTokenLimit"])if(Number.isFinite(Number(patch[key])))next[key]=Math.max(1000,Math.round(Number(patch[key])));
     if(Array.isArray(patch.customExclusions))next.customExclusions=patch.customExclusions.map(String).map(v=>v.trim()).filter(Boolean).slice(0,100);

@@ -1,0 +1,239 @@
+{
+  "schemaVersion": 1,
+  "entries": {
+    "settings.role-instructions": {
+      "sourceHash": "aff908bf1c4420514c0c2c8896541e129df1f3874077f0aee4438f8e2cc867f6",
+      "label": [
+        "Additional role instructions"
+      ],
+      "text": [
+        "Adds instructions for the specified worker. Describe requirements for their task and result. This field supplements standard role instructions and does not grant additional permissions."
+      ]
+    },
+    "settings.access": {
+      "sourceHash": "ce93dbdacd80b9df53eebcfd6c984635b0b3def43c730b3de8f3c527e8b02225",
+      "label": [
+        "Access"
+      ],
+      "text": [
+        "Defines the worker’s permitted scope of action. Check whether writing is limited to the project or broader access is allowed. Selecting a model does not grant write permission to a read-only mode."
+      ]
+    },
+    "settings.scale": {
+      "sourceHash": "0e4329f27bf5e0c9ef3270ccbe7871070b57e98ab4c1c9079bb79d19d0d51294",
+      "label": [
+        "Interface scale"
+      ],
+      "text": [
+        "Changes the overall scale of the Canvas interface. Choose a size suited to your screen and reading comfort. Canvas zoom is changed using separate buttons."
+      ]
+    },
+    "settings.text": {
+      "sourceHash": "e27bde18a8a136d1f20541289d2355cb0e9eb5b31d9d48d034b9e7c2333e9dba",
+      "label": [
+        "Text size"
+      ],
+      "text": [
+        "Changes the main interface text size. Response and card text sizes are configured separately. Increasing text size must not clip button labels."
+      ]
+    },
+    "settings.chat-text": {
+      "sourceHash": "5fc03d360e056b7a77fd21fbf75260b1c9d6450e81778624d4caa083782b3d7a",
+      "label": [
+        "Response text"
+      ],
+      "text": [
+        "Changes the text size of chat responses. Choose a size that makes long messages comfortable to read. This does not change message content."
+      ]
+    },
+    "settings.card-text": {
+      "sourceHash": "13e28c623b02644fa7a477728c39262ea790f8373e4bb3937b83e98bc5aa44ab",
+      "label": [
+        "Card text"
+      ],
+      "text": [
+        "Changes the text size on cards. Choose a size that balances compactness and readability. Document text is not rewritten by this setting."
+      ]
+    },
+    "settings.density": {
+      "sourceHash": "2c574fb602139fc8f64dee0c99ea8bd47ecd8ce9aedd3ef2b6a1ca0c7e69ffe6",
+      "label": [
+        "Interface density"
+      ],
+      "text": [
+        "Changes the density of interface elements. A more compact layout leaves more room for content. Buttons must remain usable and text readable."
+      ]
+    },
+    "settings.animations": {
+      "sourceHash": "bb6d684f2260fe39d1058e0aaeba4f95b210a6337b7807d1155b12c2255e0e4e",
+      "label": [
+        "Animations"
+      ],
+      "text": [
+        "Turns interface animations on or off. Disabling them reduces visual movement during transitions. Tasks and saving continue to work independently of animations."
+      ]
+    },
+    "settings.grid": {
+      "sourceHash": "f18aa1130e28c4c1b9bf4802954974498a91625f31cdce148799999ec255c310",
+      "label": [
+        "Canvas grid"
+      ],
+      "text": [
+        "Shows or hides the canvas grid. The grid helps with orientation when placing elements. Its visibility does not change documents or links."
+      ]
+    },
+    "settings.theme": {
+      "sourceHash": "5a1986a550994f2da5db34d29411b6c3a54564ca4a7388c18008ab999ff1a081",
+      "label": [
+        "Theme"
+      ],
+      "text": [
+        "Selects the interface appearance from available themes. Preview helps you assess colors before saving. The theme does not change AI work settings."
+      ]
+    },
+    "settings.connections": {
+      "sourceHash": "744d971d11f1d8cfe3a587e6103541466aaabdfeac1e1fb76608c7f8c6119714",
+      "label": [
+        "Connections"
+      ],
+      "text": [
+        "Opens connected-service settings. Check the required connection’s settings before use. Connection selection and permission to write to the project use different mechanisms."
+      ]
+    },
+    "settings.voice": {
+      "sourceHash": "8d1e757c6295c7b6d835899cecfebd2cffc23877b3fa1b4835d5beebdbc5d5f4",
+      "label": [
+        "Voice"
+      ],
+      "text": [
+        "Opens general voice-service settings. Speech recognition, wake detection and speech output are distinct here. Test each service with its separate test command."
+      ]
+    },
+    "settings.hover": {
+      "sourceHash": "bfc70166717078ec984777519e0be03ce588f01d355f465309ddc2e7b39cdebf",
+      "label": [
+        "Detailed tooltips"
+      ],
+      "text": [
+        "Shows detailed explanations when hovering over interface elements. Turn them off if they interfere with work. Tutorials and the encyclopedia remain available through Help."
+      ]
+    },
+    "settings.save": {
+      "sourceHash": "abda36b6dbe2edb5dcfa7b91bed4ac0182bced4a936cf6f4ec221c6bc94b2b10",
+      "label": [
+        "Save settings"
+      ],
+      "text": [
+        "Saves the settings selected in this window. Check the tabs and preview before saving. Use Cancel to discard changes."
+      ]
+    },
+    "settings.reset": {
+      "sourceHash": "533d7c8933bbfefa6e6e0abee21efb216e8ca300aba73d77443165424fd0d56a",
+      "label": [
+        "Reset settings"
+      ],
+      "text": [
+        "Restores this form’s original values using the standard command. Check the resulting values before saving. This reset does not delete projects or their documents."
+      ]
+    },
+    "settings.voice-microphone": {
+      "sourceHash": "26b280e3ebba8e880757043a706a16c5613c3defc2b8f4892b00c7ac219b698a",
+      "label": [
+        "Microphone"
+      ],
+      "text": [
+        "Selects the speech recording device. Check that the required microphone is connected and selected. Choosing a device does not itself start continuous recording."
+      ]
+    },
+    "settings.voice-refresh": {
+      "sourceHash": "010ba3a4e7fb646aa677c65a3f3eb33c3de397a3a26a1b639e98bc6c6155ce9c",
+      "label": [
+        "Refresh microphones"
+      ],
+      "text": [
+        "Refreshes the list of available recording devices. Use it after connecting or disconnecting a microphone. Refreshing the list does not send a recording for recognition."
+      ]
+    },
+    "settings.voice-local-model": {
+      "sourceHash": "4e32869401ccd47d9e78e416417512b58ccd6cb7d5562f2aaa5a17e989ae69ec",
+      "label": [
+        "Local recognition model"
+      ],
+      "text": [
+        "Selects a local speech-to-text model. Consider the model’s language and availability. This is not an OpenWakeWord wake-phrase model."
+      ]
+    },
+    "settings.voice-language": {
+      "sourceHash": "266f9e320278951aedef6238b61852da6f1cd3f015c1b32259ffa96808ff51d7",
+      "label": [
+        "Recognition language"
+      ],
+      "text": [
+        "Specifies the language of recorded speech for the selected service. Check the current model’s supported languages. Recognition language and speech-output voice are selected separately."
+      ]
+    },
+    "settings.voice-glossary": {
+      "sourceHash": "75aa877a9795b78b7189e7cbb63787039eaa80b971f4bf430d220c2790f01467",
+      "label": [
+        "Recognition glossary"
+      ],
+      "text": [
+        "Specifies important words for the supported speech recognition. Include names and terms that often occur in conversation. The glossary does not train a custom OpenWakeWord wake-phrase model."
+      ]
+    },
+    "settings.cancel": {
+      "sourceHash": "1a27c4b075f14df351b5b75d84faec22c46495e031ad830fb469cbdc588dbacd",
+      "label": [
+        "Cancel settings"
+      ],
+      "text": [
+        "Discards unsaved changes in the general settings window. The saved settings continue to apply after cancellation. Project data and tasks are not deleted."
+      ]
+    },
+    "settings.close": {
+      "sourceHash": "2bdf3c160999abcde0df3f17c4d118546efcc99804762f8561f2fce498190530",
+      "label": [
+        "Close settings"
+      ],
+      "text": [
+        "Closes general settings using the standard command. Unsaved changes are handled according to this window’s rules. Use Save to apply settings explicitly."
+      ]
+    },
+    "settings.api-key": {
+      "sourceHash": "dcc27763aad90014a24a332c38a5d91f202f855f7278c7d9728842c5603ae0f5",
+      "label": [
+        "OpenAI API key"
+      ],
+      "text": [
+        "Contains the OpenAI API connection key. Paste it only into the designated field. The key’s cleartext value is not displayed in the interface after saving."
+      ]
+    },
+    "settings.api-save": {
+      "sourceHash": "8e0a583c960812a3cdd423267347ac531b6dac2b18500ddc9c9b86a3f6e97497",
+      "label": [
+        "Save OpenAI key"
+      ],
+      "text": [
+        "Saves the entered connection key using the standard method. The key is protected by Windows. Do not send it in messages or project documents."
+      ]
+    },
+    "settings.api-delete": {
+      "sourceHash": "85a0950d42fa359e5fbe9497b195db211c916534181fd49fea1d1d1c655b2fbe",
+      "label": [
+        "Delete OpenAI key"
+      ],
+      "text": [
+        "Deletes the saved key for this connection. Features that need it may require configuration again afterward. This does not delete an account or a Canvas project."
+      ]
+    },
+    "settings.analysis-model": {
+      "sourceHash": "91c861836bfa1e55009b596d540dbfe119985c54a23fb65a3a958d3b7a6de1bb",
+      "label": [
+        "Implementation analysis model"
+      ],
+      "text": [
+        "Selects the code analysis model for the implementation map. Permission to send code fragments is tied to the project and model. Check both values before updating the map."
+      ]
+    }
+  }
+}

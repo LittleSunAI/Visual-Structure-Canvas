@@ -1,0 +1,236 @@
+{
+  "workflow.settings.notice.revisionMismatch": ["Настройки проекта уже изменились. Черновик сохранён; откройте форму заново.", "Project settings changed. Your draft is still in the form. Reopen settings to load the latest values."],
+  "workflow.settings.notice.invalidRevision": ["Версия настроек проекта некорректна.", "The project settings revision is invalid."],
+  "workflow.settings.notice.ownerChanged": ["Откройте настройки текущего проекта заново.", "Reopen settings for the current project."],
+  "workflow.settings.notice.failed": ["Настройки не сохранены.", "Settings were not saved."],
+  "workflow.settings.notice.failedDetail": ["{detail}", "Settings were not saved. {detail}"],
+  "workflow.settings.notice.savedNewEdits": ["Сохранено. В форме есть новые несохранённые изменения.", "Saved. The form contains newer unsaved edits."],
+ "workflow.settings.tab.instructions": [
+  "Дополнения",
+  "Additions"
+ ],
+ "workflow.settings.tab.prompts": [
+  "Шаблоны ролей",
+  "Role templates"
+ ],
+ "workflow.settings.tab.screenshots": [
+  "Снимки",
+  "Screenshots"
+ ],
+ "workflow.settings.tab.models": [
+  "Модели",
+  "Models"
+ ],
+ "workflow.settings.tab.access": [
+  "Доступ",
+  "Access"
+ ],
+ "workflow.settings.tab.map": [
+  "Карта",
+  "Map"
+ ],
+ "workflow.settings.heading.instructions": [
+  "Инструкции",
+  "Instructions"
+ ],
+ "workflow.settings.heading.models": [
+  "Модели и доступ",
+  "Models and access"
+ ],
+ "workflow.settings.locked": [
+  "Снимок принятого запуска. Для другого поручения создайте новую задачу.",
+  "Snapshot of the accepted run. Create a new task for a different assignment."
+ ],
+ "workflow.settings.taskScope": [
+  "Только для этой задачи; настройки проекта не изменяются.",
+  "Applies only to this task; project settings remain unchanged."
+ ],
+ "workflow.settings.futureScope": [
+  "Изменения применяются к следующей незапущенной операции.",
+  "Changes apply to the next operation that has not started."
+ ],
+ "workflow.settings.save": [
+  "Сохранить настройки",
+  "Save settings"
+ ],
+ "workflow.settings.promptPurpose": [
+  "Назначение инструкции",
+  "Instruction purpose"
+ ],
+ "workflow.settings.promptBody": [
+  "Текст инструкции",
+  "Instruction text"
+ ],
+ "workflow.settings.importDetails": [
+  "Импорт и технические сведения",
+  "Import and technical details"
+ ],
+ "workflow.settings.importPrompt": [
+  "Загрузить текст или набор инструкций",
+  "Load text or an instruction set"
+ ],
+ "workflow.settings.saveBundle": [
+  "Сохранить набор",
+  "Save set"
+ ],
+ "workflow.settings.savePrompt": [
+  "Сохранить инструкцию",
+  "Save instructions"
+ ],
+ "workflow.settings.bundlePreview": [
+  "Предпросмотр набора",
+  "Set preview"
+ ],
+ "workflow.settings.willChange": [
+  "будет изменён",
+  "will change"
+ ],
+ "workflow.settings.unchanged": [
+  "без изменений",
+  "unchanged"
+ ],
+ "workflow.settings.additional": [
+  "Дополнительные инструкции",
+  "Additional instructions"
+ ],
+ "workflow.settings.additionalHelp": [
+  "Пустое поле ничего не добавляет. Базовые строгие инструкции редактируются во вкладке «Шаблоны инструкций».",
+  "An empty field adds nothing. Edit the strict base instructions on the “Instruction templates” tab."
+ ],
+ "workflow.settings.preparation": [
+  "Подготовка · Ассистент, Мыслитель, техзадание и план",
+  "Preparation · Assistant, Thinker, technical specification and plan"
+ ],
+ "workflow.settings.execution": [
+  "Выполнение · Исполнитель",
+  "Execution · Executor"
+ ],
+ "workflow.settings.verification": [
+  "Проверка · локальные и финальные проверяющие",
+  "Review · local and final reviewers"
+ ],
+ "workflow.settings.spec.author": [
+  "Автор",
+  "Author"
+ ],
+ "workflow.settings.spec.check": [
+  "Проверка одной",
+  "Individual review"
+ ],
+ "workflow.settings.spec.analyzer": [
+  "Анализ пересечений",
+  "Overlap analysis"
+ ],
+ "workflow.settings.spec.editor": [
+  "Редактор",
+  "Editor"
+ ],
+ "workflow.settings.spec.setCheck": [
+  "Проверка набора",
+  "Set review"
+ ],
+ "workflow.settings.accessTitle": [
+  "Доступ не расширяется задним числом",
+  "Access is not expanded retroactively"
+ ],
+ "workflow.settings.accessHelp": [
+  "Начатая операция сохраняет свои настройки. Проверяющие с доступом только для чтения не получают права записи.",
+  "An operation keeps the settings it started with. Read-only reviewers are not granted write access."
+ ],
+ "workflow.settings.helperAgents": [
+  "Вспомогательные агенты",
+  "Helper agents"
+ ],
+ "workflow.settings.writeScope": [
+  "Область записи",
+  "Write scope"
+ ],
+ "workflow.settings.projectRules": [
+  "Правила проекта и работников",
+  "Project and worker rules"
+ ],
+ "workflow.settings.openRules": [
+  "Открыть правила",
+  "Open rules"
+ ],
+ "workflow.settings.screenshotMode": [
+  "Режим",
+  "Mode"
+ ],
+ "workflow.settings.screenshotPolicy": [
+  "Политика снимков",
+  "Screenshot policy"
+ ],
+ "workflow.settings.mapUpdate": [
+  "Обновление карты",
+  "Map update"
+ ],
+ "workflow.settings.mapAfter": [
+  "После завершения внедрения",
+  "After implementation is complete"
+ ],
+ "workflow.settings.currentState": [
+  "Текущее состояние",
+  "Current state"
+ ],
+ "workflow.settings.openMap": [
+  "Открыть карту идей",
+  "Open idea map"
+ ],
+ "models.catalogUnavailable": [
+  "Актуальный каталог временно недоступен: {error} Сохранённые значения оставлены без изменений.",
+  "The current catalog is temporarily unavailable: {error} Saved values have been left unchanged."
+ ],
+ "models.auto": [
+  "Авто",
+  "Auto"
+ ],
+ "models.rawEffort.low": [
+  "low",
+  "Low"
+ ],
+ "models.rawEffort.medium": [
+  "medium",
+  "Medium"
+ ],
+ "models.rawEffort.high": [
+  "high",
+  "High"
+ ],
+ "models.rawEffort.xhigh": [
+  "xhigh",
+  "Extra high"
+ ],
+ "models.rawEffort.max": [
+  "max",
+  "Maximum"
+ ],
+ "models.rawEffort.ultra": [
+  "ultra",
+  "Ultra"
+ ],
+ "models.depth": [
+  "Глубина",
+  "Reasoning level"
+ ],
+ "models.reasoningDepth": [
+  "Глубина рассуждения",
+  "Reasoning depth"
+ ],
+ "models.application": [
+  "Модель приложения",
+  "Application model"
+ ],
+  "models.catalogNoLoader": [
+    "Каталог моделей недоступен.",
+    "The model catalog is unavailable."
+  ],
+  "models.catalogEmpty": [
+    "Каталог моделей пуст.",
+    "The model catalog is empty."
+  ],
+  "models.catalogReadFailed": [
+    "Не удалось загрузить каталог моделей.",
+    "Could not load the model catalog."
+  ]
+}

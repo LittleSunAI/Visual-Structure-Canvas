@@ -10,8 +10,10 @@ body{background-image:var(--theme-decoration)!important}
 button,input,textarea,select{color:var(--text)}
 input,textarea,select{border-color:var(--line)!important;background:var(--input-bg)!important;color:var(--text)!important}
 input::placeholder,textarea::placeholder{color:var(--muted)!important;opacity:.88}
-button,.toolbar-menu>summary{border-color:var(--line)!important;background:var(--panel2)!important;color:var(--text)!important}
-button:hover:not(:disabled),button:focus-visible,.toolbar-menu>summary:hover{border-color:var(--accent)!important;background:var(--accent-hover)!important;color:var(--text)!important}
+button:not([data-shared-execution-action]),.toolbar-menu>summary{border-color:var(--line)!important;background:var(--panel2)!important;color:var(--text)!important}
+button:not([data-static-hover]):not([data-shared-execution-action]):hover:not(:disabled),button:not([data-shared-execution-action]):focus-visible,.toolbar-menu>summary:hover{border-color:var(--accent)!important;background:var(--accent-hover)!important;color:var(--text)!important}
+button[data-static-hover]{transition:border-color 140ms ease,background-color 140ms ease,box-shadow 180ms ease,filter 180ms ease}
+button[data-static-hover]:not([data-shared-execution-action]):hover:not(:disabled){border-color:var(--accent)!important;background:var(--accent-hover)!important;color:var(--text)!important;box-shadow:0 0 0 1px color-mix(in srgb,var(--accent) 36%,transparent),0 0 17px color-mix(in srgb,var(--accent) 27%,transparent)!important;filter:brightness(1.06)}
 button.primary,.primary,.workspace-view-switch button.active,.code-map-side-tab.active,.code-map-description-scope button[aria-pressed="true"],.code-map-description-mode button[aria-pressed="true"]{border-color:var(--selected-border)!important;background:var(--accent)!important;color:var(--accent-ink)!important}
 button.danger,.danger{border-color:color-mix(in srgb,var(--danger) 64%,var(--line))!important;color:var(--danger)!important}
 button:disabled{opacity:.48}
@@ -120,6 +122,7 @@ html[data-ui-grid="off"] .viewport,html[data-ui-grid="off"] #viewport,html[data-
 }
 .port,.canvas-handle{border-color:var(--accent)!important;background:var(--panel2)!important;box-shadow:0 0 0 2px color-mix(in srgb,var(--canvas-bg) 70%,transparent)!important}
 .layout-item,.code-map-code-level,.code-map-folder-area{border-color:color-mix(in srgb,var(--accent) 38%,var(--line))!important;background:color-mix(in srgb,var(--accent) 7%,transparent)!important;color:var(--muted)!important}
+.layout-item.layout-group{border-color:var(--group-color,var(--accent))!important;background:var(--group-background,color-mix(in srgb,var(--accent) 14%,transparent))!important}
 .code-map-code-level-title,.code-map-code-level-title small,.code-map-folder-area-head,.code-map-file-summary,.code-map-entity-badge,.code-map-entity-responsibilities span,.code-map-entity-types span{color:var(--muted)!important}
 .code-map-entity-description,.code-map-entity-responsibilities span,.code-map-entity-types span,.code-map-entity-badge{border-color:var(--line)!important;background:var(--accent-soft)!important}
 .badge,.pill,.code-map-node-kind,.code-map-child-count,.code-map-description-status,.level{border-color:var(--line-strong)!important;background:var(--accent-soft)!important;color:var(--text)!important}
@@ -150,7 +153,7 @@ a{color:var(--accent)}
 
 /* Appearance tab */
 .interface-settings-card{width:min(720px,100%)!important;background:var(--panel)!important}
-.interface-settings-tabs{display:grid;grid-template-columns:1fr 1fr;gap:5px;padding:10px 17px 0;background:var(--panel3)}
+.interface-settings-tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px;padding:10px 17px 0;background:var(--panel3)}
 .interface-settings-tab{min-height:34px;font-weight:800}
 .interface-settings-tab[aria-selected="true"]{border-color:var(--selected-border)!important;background:var(--accent-soft)!important;color:var(--text)!important}
 .interface-settings-panel[hidden]{display:none!important}
@@ -177,58 +180,58 @@ html[data-ui-theme-mode="light"] svg text{fill:var(--text)}
 
 /* Theme motion profiles: interaction-only, compositor-friendly, never infinite. */
 html[data-ui-motion]{--motion-fast:120ms;--motion-normal:190ms;--motion-ease:cubic-bezier(.2,.75,.25,1)}
-html[data-ui-motion] :where(button,.toolbar-menu>summary,.palette-item,.task-card,.entry,.stage-body,.code-map-tree-row,.interface-theme-card){transition:transform var(--motion-fast) var(--motion-ease),box-shadow var(--motion-normal) var(--motion-ease),border-color var(--motion-fast) ease,background-color var(--motion-fast) ease,color var(--motion-fast) ease,filter var(--motion-normal) ease}
+html[data-ui-motion] :where(button:not([data-static-hover]),.toolbar-menu>summary,.palette-item,.task-card,.entry,.stage-body,.code-map-tree-row,.interface-theme-card){transition:transform var(--motion-fast) var(--motion-ease),box-shadow var(--motion-normal) var(--motion-ease),border-color var(--motion-fast) ease,background-color var(--motion-fast) ease,color var(--motion-fast) ease,filter var(--motion-normal) ease}
 html[data-ui-motion] :where(.node,.code-map-node,.code-map-folder-node,.code-map-capsule){transition:box-shadow var(--motion-normal) var(--motion-ease),border-color var(--motion-fast) ease,background-color var(--motion-fast) ease,filter var(--motion-normal) ease}
 html[data-ui-motion] .connection-path{transition:stroke var(--motion-fast) ease,stroke-width var(--motion-fast) ease,opacity var(--motion-normal) ease,filter var(--motion-normal) ease}
 
-html[data-ui-motion="soft"] :where(button,.palette-item,.task-card,.entry,.stage-body,.interface-theme-card):hover:not(:disabled){transform:translateY(-1px)}
-html[data-ui-motion="soft"] :where(button,.palette-item,.task-card,.entry,.stage-body,.interface-theme-card):active:not(:disabled){transform:translateY(0) scale(.985)}
+html[data-ui-motion="soft"] :where(button:not([data-static-hover]),.palette-item,.task-card,.entry,.stage-body,.interface-theme-card):hover:not(:disabled){transform:translateY(-1px)}
+html[data-ui-motion="soft"] :where(button:not([data-static-hover]),.palette-item,.task-card,.entry,.stage-body,.interface-theme-card):active:not(:disabled){transform:translateY(0) scale(.985)}
 html[data-ui-motion="soft"] :where(.node.selected,.code-map-node.selected,.code-map-folder-node.selected,.task-card.selected){animation:motion-soft-select 240ms var(--motion-ease) both}
 
 html[data-ui-motion="paper"]{--motion-fast:100ms;--motion-normal:150ms;--motion-ease:cubic-bezier(.22,.65,.28,1)}
-html[data-ui-motion="paper"] :where(button,.palette-item,.task-card,.entry,.stage-body,.interface-theme-card):hover:not(:disabled){transform:translate(-1px,-1px);box-shadow:3px 3px 0 color-mix(in srgb,var(--line) 58%,transparent)!important}
-html[data-ui-motion="paper"] :where(button,.palette-item,.task-card,.entry,.stage-body,.interface-theme-card):active:not(:disabled){transform:translate(1px,1px);box-shadow:0 0 0 transparent!important}
+html[data-ui-motion="paper"] :where(button:not([data-static-hover]),.palette-item,.task-card,.entry,.stage-body,.interface-theme-card):hover:not(:disabled){transform:translate(-1px,-1px);box-shadow:3px 3px 0 color-mix(in srgb,var(--line) 58%,transparent)!important}
+html[data-ui-motion="paper"] :where(button:not([data-static-hover]),.palette-item,.task-card,.entry,.stage-body,.interface-theme-card):active:not(:disabled){transform:translate(1px,1px);box-shadow:0 0 0 transparent!important}
 html[data-ui-motion="paper"] :where(.node.selected,.code-map-node.selected,.code-map-folder-node.selected,.task-card.selected){animation:motion-paper-select 190ms ease-out both}
 
 html[data-ui-motion="neon"]{--motion-fast:110ms;--motion-normal:210ms;--motion-ease:cubic-bezier(.15,.8,.2,1)}
-html[data-ui-motion="neon"] :where(button,.palette-item,.task-card,.entry,.stage-body,.interface-theme-card):hover:not(:disabled){transform:translateY(-1px) scale(1.008);box-shadow:0 0 0 1px color-mix(in srgb,var(--accent) 55%,transparent),0 0 16px color-mix(in srgb,var(--accent) 30%,transparent)!important}
-html[data-ui-motion="neon"] :where(button,.palette-item,.task-card,.entry,.stage-body,.interface-theme-card):active:not(:disabled){transform:scale(.98);filter:brightness(1.08)}
+html[data-ui-motion="neon"] :where(button:not([data-static-hover]),.palette-item,.task-card,.entry,.stage-body,.interface-theme-card):hover:not(:disabled){transform:translateY(-1px) scale(1.008);box-shadow:0 0 0 1px color-mix(in srgb,var(--accent) 55%,transparent),0 0 16px color-mix(in srgb,var(--accent) 30%,transparent)!important}
+html[data-ui-motion="neon"] :where(button:not([data-static-hover]),.palette-item,.task-card,.entry,.stage-body,.interface-theme-card):active:not(:disabled){transform:scale(.98);filter:brightness(1.08)}
 html[data-ui-motion="neon"] :where(.node.selected,.code-map-node.selected,.code-map-folder-node.selected,.task-card.selected){animation:motion-neon-select 280ms ease-out both}
 html[data-ui-motion="neon"] .connection-path.selected{filter:drop-shadow(0 0 5px var(--accent))}
 
 html[data-ui-motion="glass"]{--motion-fast:140ms;--motion-normal:240ms;--motion-ease:cubic-bezier(.16,.82,.24,1)}
-html[data-ui-motion="glass"] :where(button,.palette-item,.task-card,.entry,.stage-body,.interface-theme-card):hover:not(:disabled){transform:translateY(-2px);filter:saturate(1.08) brightness(1.025);box-shadow:0 8px 20px color-mix(in srgb,var(--accent) 16%,transparent)!important}
-html[data-ui-motion="glass"] :where(button,.palette-item,.task-card,.entry,.stage-body,.interface-theme-card):active:not(:disabled){transform:translateY(0) scale(.99)}
+html[data-ui-motion="glass"] :where(button:not([data-static-hover]),.palette-item,.task-card,.entry,.stage-body,.interface-theme-card):hover:not(:disabled){transform:translateY(-2px);filter:saturate(1.08) brightness(1.025);box-shadow:0 8px 20px color-mix(in srgb,var(--accent) 16%,transparent)!important}
+html[data-ui-motion="glass"] :where(button:not([data-static-hover]),.palette-item,.task-card,.entry,.stage-body,.interface-theme-card):active:not(:disabled){transform:translateY(0) scale(.99)}
 html[data-ui-motion="glass"] :where(.node.selected,.code-map-node.selected,.code-map-folder-node.selected,.task-card.selected){animation:motion-glass-select 300ms var(--motion-ease) both}
 
 html[data-ui-motion="industrial"]{--motion-fast:90ms;--motion-normal:150ms;--motion-ease:cubic-bezier(.2,.7,.25,1)}
-html[data-ui-motion="industrial"] :where(button,.palette-item,.task-card,.entry,.stage-body,.interface-theme-card):hover:not(:disabled){transform:translateX(2px);box-shadow:inset 3px 0 0 var(--accent),4px 0 12px color-mix(in srgb,var(--bg) 35%,transparent)!important}
-html[data-ui-motion="industrial"] :where(button,.palette-item,.task-card,.entry,.stage-body,.interface-theme-card):active:not(:disabled){transform:translateX(0) scale(.985)}
+html[data-ui-motion="industrial"] :where(button:not([data-static-hover]),.palette-item,.task-card,.entry,.stage-body,.interface-theme-card):hover:not(:disabled){transform:translateX(2px);box-shadow:inset 3px 0 0 var(--accent),4px 0 12px color-mix(in srgb,var(--bg) 35%,transparent)!important}
+html[data-ui-motion="industrial"] :where(button:not([data-static-hover]),.palette-item,.task-card,.entry,.stage-body,.interface-theme-card):active:not(:disabled){transform:translateX(0) scale(.985)}
 html[data-ui-motion="industrial"] :where(.node.selected,.code-map-node.selected,.code-map-folder-node.selected,.task-card.selected){animation:motion-industrial-select 180ms steps(2,end) both}
 
 html[data-ui-motion="elegant"]{--motion-fast:150ms;--motion-normal:260ms;--motion-ease:cubic-bezier(.18,.84,.28,1)}
-html[data-ui-motion="elegant"] :where(button,.palette-item,.task-card,.entry,.stage-body,.interface-theme-card):hover:not(:disabled){transform:translateY(-1px);box-shadow:0 7px 18px color-mix(in srgb,var(--accent) 18%,transparent),inset 0 1px 0 color-mix(in srgb,var(--text) 12%,transparent)!important}
-html[data-ui-motion="elegant"] :where(button,.palette-item,.task-card,.entry,.stage-body,.interface-theme-card):active:not(:disabled){transform:translateY(1px)}
+html[data-ui-motion="elegant"] :where(button:not([data-static-hover]),.palette-item,.task-card,.entry,.stage-body,.interface-theme-card):hover:not(:disabled){transform:translateY(-1px);box-shadow:0 7px 18px color-mix(in srgb,var(--accent) 18%,transparent),inset 0 1px 0 color-mix(in srgb,var(--text) 12%,transparent)!important}
+html[data-ui-motion="elegant"] :where(button:not([data-static-hover]),.palette-item,.task-card,.entry,.stage-body,.interface-theme-card):active:not(:disabled){transform:translateY(1px)}
 html[data-ui-motion="elegant"] :where(.node.selected,.code-map-node.selected,.code-map-folder-node.selected,.task-card.selected){animation:motion-elegant-select 320ms var(--motion-ease) both}
 
 html[data-ui-motion="pop"]{--motion-fast:115ms;--motion-normal:220ms;--motion-ease:cubic-bezier(.2,.9,.3,1.15)}
-html[data-ui-motion="pop"] :where(button,.palette-item,.task-card,.entry,.stage-body,.interface-theme-card):hover:not(:disabled){transform:translateY(-1px) scale(1.018);box-shadow:0 6px 0 color-mix(in srgb,var(--accent) 28%,var(--line))!important}
-html[data-ui-motion="pop"] :where(button,.palette-item,.task-card,.entry,.stage-body,.interface-theme-card):active:not(:disabled){transform:translateY(2px) scale(.975);box-shadow:0 1px 0 var(--line)!important}
+html[data-ui-motion="pop"] :where(button:not([data-static-hover]),.palette-item,.task-card,.entry,.stage-body,.interface-theme-card):hover:not(:disabled){transform:translateY(-1px) scale(1.018);box-shadow:0 6px 0 color-mix(in srgb,var(--accent) 28%,var(--line))!important}
+html[data-ui-motion="pop"] :where(button:not([data-static-hover]),.palette-item,.task-card,.entry,.stage-body,.interface-theme-card):active:not(:disabled){transform:translateY(2px) scale(.975);box-shadow:0 1px 0 var(--line)!important}
 html[data-ui-motion="pop"] :where(.node.selected,.code-map-node.selected,.code-map-folder-node.selected,.task-card.selected){animation:motion-pop-select 300ms var(--motion-ease) both}
 
 html[data-ui-motion="flow"]{--motion-fast:135ms;--motion-normal:240ms;--motion-ease:cubic-bezier(.12,.78,.24,1)}
-html[data-ui-motion="flow"] :where(button,.palette-item,.task-card,.entry,.stage-body,.interface-theme-card):hover:not(:disabled){transform:translate(1px,-1px);filter:saturate(1.1);box-shadow:-5px 6px 18px color-mix(in srgb,var(--accent) 17%,transparent)!important}
-html[data-ui-motion="flow"] :where(button,.palette-item,.task-card,.entry,.stage-body,.interface-theme-card):active:not(:disabled){transform:translate(0,1px)}
+html[data-ui-motion="flow"] :where(button:not([data-static-hover]),.palette-item,.task-card,.entry,.stage-body,.interface-theme-card):hover:not(:disabled){transform:translate(1px,-1px);filter:saturate(1.1);box-shadow:-5px 6px 18px color-mix(in srgb,var(--accent) 17%,transparent)!important}
+html[data-ui-motion="flow"] :where(button:not([data-static-hover]),.palette-item,.task-card,.entry,.stage-body,.interface-theme-card):active:not(:disabled){transform:translate(0,1px)}
 html[data-ui-motion="flow"] :where(.node.selected,.code-map-node.selected,.code-map-folder-node.selected,.task-card.selected){animation:motion-flow-select 320ms var(--motion-ease) both}
 
 html[data-ui-motion="terminal"]{--motion-fast:70ms;--motion-normal:130ms;--motion-ease:steps(2,end)}
-html[data-ui-motion="terminal"] :where(button,.palette-item,.task-card,.entry,.stage-body,.interface-theme-card):hover:not(:disabled){transform:translateX(1px);box-shadow:inset 4px 0 0 var(--accent),0 0 10px color-mix(in srgb,var(--accent) 16%,transparent)!important}
-html[data-ui-motion="terminal"] :where(button,.palette-item,.task-card,.entry,.stage-body,.interface-theme-card):active:not(:disabled){transform:translateX(3px);filter:contrast(1.08)}
+html[data-ui-motion="terminal"] :where(button:not([data-static-hover]),.palette-item,.task-card,.entry,.stage-body,.interface-theme-card):hover:not(:disabled){transform:translateX(1px);box-shadow:inset 4px 0 0 var(--accent),0 0 10px color-mix(in srgb,var(--accent) 16%,transparent)!important}
+html[data-ui-motion="terminal"] :where(button:not([data-static-hover]),.palette-item,.task-card,.entry,.stage-body,.interface-theme-card):active:not(:disabled){transform:translateX(3px);filter:contrast(1.08)}
 html[data-ui-motion="terminal"] :where(.node.selected,.code-map-node.selected,.code-map-folder-node.selected,.task-card.selected){animation:motion-terminal-select 180ms steps(3,end) both}
 
 html[data-ui-motion="crisp"]{--motion-fast:80ms;--motion-normal:120ms;--motion-ease:cubic-bezier(.2,.7,.3,1)}
-html[data-ui-motion="crisp"] :where(button,.palette-item,.task-card,.entry,.stage-body,.interface-theme-card):hover:not(:disabled){box-shadow:0 0 0 2px color-mix(in srgb,var(--accent) 28%,transparent)!important;filter:contrast(1.04)}
-html[data-ui-motion="crisp"] :where(button,.palette-item,.task-card,.entry,.stage-body,.interface-theme-card):active:not(:disabled){transform:scale(.985)}
+html[data-ui-motion="crisp"] :where(button:not([data-static-hover]),.palette-item,.task-card,.entry,.stage-body,.interface-theme-card):hover:not(:disabled){box-shadow:0 0 0 2px color-mix(in srgb,var(--accent) 28%,transparent)!important;filter:contrast(1.04)}
+html[data-ui-motion="crisp"] :where(button:not([data-static-hover]),.palette-item,.task-card,.entry,.stage-body,.interface-theme-card):active:not(:disabled){transform:scale(.985)}
 html[data-ui-motion="crisp"] :where(.node.selected,.code-map-node.selected,.code-map-folder-node.selected,.task-card.selected){animation:motion-crisp-select 150ms ease-out both}
 
 html[data-ui-motion="soft"] .modal.show .modal-card{animation:motion-modal-soft 190ms var(--motion-ease) both}

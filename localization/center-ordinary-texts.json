@@ -1,0 +1,622 @@
+{
+  "cc.ordinary.savedConversation": [
+    "Сохранённый разговор",
+    "Saved conversation"
+  ],
+  "cc.ordinary.title": [
+    "Название",
+    "Title"
+  ],
+  "cc.ordinary.project": [
+    "Проект",
+    "Project"
+  ],
+  "cc.ordinary.latestSavedEvent": [
+    "Последний сохранённый факт",
+    "Latest saved event"
+  ],
+  "cc.ordinary.nativeActivity": [
+    "Native-активность",
+    "Native activity"
+  ],
+  "cc.ordinary.confirmedNow": [
+    "Подтверждена сейчас",
+    "Confirmed now"
+  ],
+  "cc.ordinary.notCurrentlyRunning": [
+    "Сейчас не выполняется",
+    "Not currently running"
+  ],
+  "cc.ordinary.notConfirmedByThisSnapshot": [
+    "Не подтверждена этим снимком",
+    "Not confirmed by this snapshot"
+  ],
+  "cc.ordinary.firstSavedQuestion": [
+    "Первый сохранённый вопрос",
+    "First saved question"
+  ],
+  "cc.ordinary.thisIsTheFirstMessageInTheAvailableLocalSourceTheBeginningOfTheFullServerHistoryIsNotConfirmed": [
+    "Это первое сообщение в доступном локальном источнике. Начало полной серверной истории не подтверждено.",
+    "This is the first message in the available local source. The beginning of the full server history is not confirmed."
+  ],
+  "cc.ordinary.theOriginalQuestionWasNotSavedInTheAvailableSource": [
+    "Исходный вопрос не сохранён в доступном источнике.",
+    "The original question was not saved in the available source."
+  ],
+  "cc.ordinary.noCompletionIsRecordedForCountTurnsThisDoesNotConfirmTheirCurrentActivity": [
+    "В журнале нет завершения для {count} ходов. Это не подтверждает их текущую активность.",
+    "No completion is recorded for {count} turns. This does not confirm their current activity."
+  ],
+  "cc.ordinary.linkageMaterialsAndSourceBoundaries": [
+    "Привязка, материалы и границы источника",
+    "Linkage, materials and source boundaries"
+  ],
+  "cc.ordinary.questionAccepted": [
+    "Принят вопрос",
+    "Question accepted"
+  ],
+  "cc.ordinary.savedTurnResult": [
+    "Сохранён итог хода",
+    "Saved turn result"
+  ],
+  "cc.ordinary.completed": [
+    "Завершён",
+    "Completed"
+  ],
+  "cc.ordinary.stopped": [
+    "Остановлен",
+    "Stopped"
+  ],
+  "cc.ordinary.error": [
+    "Ошибка",
+    "Error"
+  ],
+  "cc.ordinary.savedTurnErrors": [
+    "Сохранённые ошибки ходов",
+    "Saved turn errors"
+  ],
+  "cc.ordinary.turnBoundariesFromTheNativeLog": [
+    "Границы ходов из родного журнала",
+    "Turn boundaries from the native log"
+  ],
+  "cc.ordinary.turnEndedWithAnError": [
+    "Ход завершился ошибкой",
+    "Turn ended with an error"
+  ],
+  "cc.ordinary.turn": [
+    "Ход",
+    "Turn"
+  ],
+  "cc.ordinary.code": [
+    "Код",
+    "Code"
+  ],
+  "cc.ordinary.exactSavedRecord": [
+    "Точная сохранённая запись",
+    "Exact saved record"
+  ],
+  "cc.ordinary.noSavedErrorsAppearInTheAvailableExcerptThisDoesNotMeanThereWereNoErrorsInTheFullHistory": [
+    "В доступном фрагменте нет сохранённых ошибок. Это не означает отсутствие ошибок во всей истории.",
+    "No saved errors appear in the available excerpt. This does not mean there were no errors in the full history."
+  ],
+  "cc.ordinary.noSavedTurnBoundariesAppearInTheAvailableExcerpt": [
+    "В доступном фрагменте нет сохранённых границ ходов.",
+    "No saved turn boundaries appear in the available excerpt."
+  ],
+  "cc.ordinary.noSavedCompletionWasFoundForCountTurnsTheirCurrentStatusRequiresNativeConfirmation": [
+    "Сохранённое завершение не найдено для {count} ходов; их текущий статус требует native-подтверждения.",
+    "No saved completion was found for {count} turns; their current status requires native confirmation."
+  ],
+  "cc.ordinary.savedLogCompleteness": [
+    "Полнота сохранённого журнала",
+    "Saved log completeness"
+  ],
+  "cc.ordinary.settingsSection": [
+    "Раздел настроек",
+    "Settings section"
+  ],
+  "cc.ordinary.conditions": [
+    "Условия",
+    "Conditions"
+  ],
+  "cc.ordinary.turnHistory": [
+    "История ходов",
+    "Turn history"
+  ],
+  "cc.ordinary.futureMessages": [
+    "Будущие сообщения",
+    "Future messages"
+  ],
+  "cc.ordinary.resourcesAndPauses": [
+    "Ресурсы и паузы",
+    "Resources and pauses"
+  ],
+  "cc.ordinary.openNativeSettingsForm": [
+    "Открыть родную форму настроек",
+    "Open native settings form"
+  ],
+  "cc.ordinary.generalSettingsForTheAppSOrdinaryChatsForFutureMessagesTheyDoNotChangeHistoryOrConfirmTheSettingsOfA": [
+    "Общие настройки обычных чатов приложения для будущих сообщений. Они не меняют историю и не подтверждают параметры уже отправленного хода.",
+    "General settings for the app’s ordinary chats for future messages. They do not change history or confirm the settings of a turn that has already been sent."
+  ],
+  "cc.ordinary.generalProfileForOrdinaryChats": [
+    "Общий профиль обычных чатов",
+    "General profile for ordinary chats"
+  ],
+  "cc.ordinary.assignedModel": [
+    "Назначенная модель",
+    "Assigned model"
+  ],
+  "cc.ordinary.selectedAccess": [
+    "Выбранный доступ",
+    "Selected access"
+  ],
+  "cc.ordinary.noAccess": [
+    "Без доступа",
+    "No access"
+  ],
+  "cc.ordinary.readOnly": [
+    "Только чтение",
+    "Read-only"
+  ],
+  "cc.ordinary.projectChanges": [
+    "Изменения в проекте",
+    "Project changes"
+  ],
+  "cc.ordinary.fullAccessForThisSession": [
+    "Полный доступ этой сессии",
+    "Full access for this session"
+  ],
+  "cc.ordinary.visibleExplanations": [
+    "Публичные пояснения",
+    "Visible explanations"
+  ],
+  "cc.ordinary.noExplanations": [
+    "Без пояснений",
+    "No explanations"
+  ],
+  "cc.ordinary.brief": [
+    "Кратко",
+    "Brief"
+  ],
+  "cc.ordinary.detailed": [
+    "Подробно",
+    "Detailed"
+  ],
+  "cc.ordinary.nativeSettingsHaveNotYetBeenLoadedDefaultValuesHaveNotBeenPresentedAsASavedSelection": [
+    "Родные настройки ещё не загружены. Значения по умолчанию не выданы за сохранённый выбор.",
+    "Native settings have not yet been loaded. Default values have not been presented as a saved selection."
+  ],
+  "cc.ordinary.actualAccessIsDeterminedByANativeCheckAtLaunchSelectingFullAccessDoesNotMeanPermissionHasBeenGranted": [
+    "Фактический доступ определяется native-проверкой при запуске. Выбор полного доступа не означает выданное разрешение на любой проект.",
+    "Actual access is determined by a native check at launch. Selecting full access does not mean permission has been granted for any project."
+  ],
+  "cc.ordinary.sourceAndScope": [
+    "Источник и область действия",
+    "Source and scope"
+  ],
+  "cc.ordinary.savedSettingsForSpecificTurnsTheFullInstructionSnapshotAndTheActualModelAreNotConfirmedHere": [
+    "Сохранённые параметры конкретных ходов. Полный снимок инструкций и фактическая модель здесь не подтверждены.",
+    "Saved settings for specific turns. The full instruction snapshot and the actual model are not confirmed here."
+  ],
+  "cc.ordinary.savedState": [
+    "Сохранённое состояние",
+    "Saved state"
+  ],
+  "cc.ordinary.actualModel": [
+    "Фактическая модель",
+    "Actual model"
+  ],
+  "cc.ordinary.noDefinitiveNativeReceiptSaved": [
+    "Однозначная native-квитанция не сохранена",
+    "No definitive native receipt saved"
+  ],
+  "cc.ordinary.accessGranted": [
+    "Выданный доступ",
+    "Access granted"
+  ],
+  "cc.ordinary.fullAccess": [
+    "Полный доступ",
+    "Full access"
+  ],
+  "cc.ordinary.executionDocumentsOnly": [
+    "Только документы выполнения",
+    "Execution documents only"
+  ],
+  "cc.ordinary.permissionProfile": [
+    "Профиль разрешений",
+    "Permission profile"
+  ],
+  "cc.ordinary.actionConfirmation": [
+    "Подтверждение действий",
+    "Action confirmation"
+  ],
+  "cc.ordinary.noConfirmationPrompts": [
+    "Без запросов подтверждения",
+    "No confirmation prompts"
+  ],
+  "cc.ordinary.forUntrustedActions": [
+    "Для недоверенных действий",
+    "For untrusted actions"
+  ],
+  "cc.ordinary.atTheModelSRequest": [
+    "По запросу модели",
+    "At the model’s request"
+  ],
+  "cc.ordinary.onFailure": [
+    "При отказе",
+    "On failure"
+  ],
+  "cc.ordinary.theSnapshotForThisTurnWasNotSavedFutureSettingsAreNotSubstituted": [
+    "Снимок этого хода не сохранён; будущие условия не подставляются",
+    "The snapshot for this turn was not saved; future settings are not substituted"
+  ],
+  "cc.ordinary.fullInstructionText": [
+    "Полный текст инструкций",
+    "Full instruction text"
+  ],
+  "cc.ordinary.notSavedInThisRecordFutureInstructionsAreNotSubstituted": [
+    "Не сохранён в этой записи; будущие инструкции не подставляются",
+    "Not saved in this record; future instructions are not substituted"
+  ],
+  "cc.ordinary.turnSettingsAreNotSavedOnTheAvailablePage": [
+    "Параметры ходов не сохранены в доступной странице.",
+    "Turn settings are not saved on the available page."
+  ],
+  "cc.ordinary.addedManually": [
+    "Добавлен вручную",
+    "Added manually"
+  ],
+  "cc.ordinary.liveLink": [
+    "Живая ссылка",
+    "Live link"
+  ],
+  "cc.ordinary.savedCopy": [
+    "Сохранённая копия",
+    "Saved copy"
+  ],
+  "cc.ordinary.materialsList": [
+    "Список материалов",
+    "Materials list"
+  ],
+  "cc.ordinary.materials": [
+    "Материалы",
+    "Materials"
+  ],
+  "cc.ordinary.chatAttachmentsCount": [
+    "Вложения чата · {count}",
+    "Chat attachments · {count}"
+  ],
+  "cc.ordinary.savedLinksCount": [
+    "Сохранённые ссылки · {count}",
+    "Saved links · {count}"
+  ],
+  "cc.ordinary.savedLinksForThisChatThePresenceOfARecordDoesNotConfirmThatTheFileIsAvailableOrThatItIsTheEarlierVer": [
+    "Сохранённые привязки этого чата. Наличие записи не подтверждает доступность файла или его прежнюю версию.",
+    "Saved links for this chat. The presence of a record does not confirm that the file is available or that it is the earlier version."
+  ],
+  "cc.ordinary.untitledMaterial": [
+    "Материал без названия",
+    "Untitled material"
+  ],
+  "cc.ordinary.excludedFromFurtherTransfer": [
+    "Исключён из дальнейшей передачи",
+    "Excluded from further transfer"
+  ],
+  "cc.ordinary.type": [
+    "Тип",
+    "Type"
+  ],
+  "cc.ordinary.document": [
+    "Документ",
+    "Document"
+  ],
+  "cc.ordinary.file": [
+    "Файл",
+    "File"
+  ],
+  "cc.ordinary.image": [
+    "Изображение",
+    "Image"
+  ],
+  "cc.ordinary.link": [
+    "Ссылка",
+    "Link"
+  ],
+  "cc.ordinary.capsule": [
+    "Капсула",
+    "Capsule"
+  ],
+  "cc.ordinary.origin": [
+    "Происхождение",
+    "Origin"
+  ],
+  "cc.ordinary.transfer": [
+    "Передача",
+    "Transfer"
+  ],
+  "cc.ordinary.sizeInSavedRecord": [
+    "Размер в сохранённой записи",
+    "Size in saved record"
+  ],
+  "cc.ordinary.countBytes": [
+    "{count} байт",
+    "{count} bytes"
+  ],
+  "cc.ordinary.added": [
+    "Добавлен",
+    "Added"
+  ],
+  "cc.ordinary.message": [
+    "Сообщение",
+    "Message"
+  ],
+  "cc.ordinary.savedPath": [
+    "Сохранённый путь",
+    "Saved path"
+  ],
+  "cc.ordinary.fileVersion": [
+    "Версия файла",
+    "File version"
+  ],
+  "cc.ordinary.currentAndHistoricalVersionsHaveNotBeenCompared": [
+    "Текущая и историческая версии не сверены",
+    "Current and historical versions have not been compared"
+  ],
+  "cc.ordinary.readCurrentText": [
+    "Прочитать текущий текст",
+    "Read current text"
+  ],
+  "cc.ordinary.textPreviewIsUnavailableForThisReferenceTheOriginalMaterialOpensInItsNativeTool": [
+    "Текстовый просмотр для этой привязки недоступен. Исходный материал открывается родным инструментом.",
+    "Text preview is unavailable for this reference. The original material opens in its native tool."
+  ],
+  "cc.ordinary.exactSavedReference": [
+    "Точная сохранённая привязка",
+    "Exact saved reference"
+  ],
+  "cc.ordinary.thereAreNoMaterialsInThisSavedList": [
+    "В этом сохранённом списке материалов нет.",
+    "There are no materials in this saved list."
+  ],
+  "cc.ordinary.filesCount": [
+    "файлов: {count}",
+    "files: {count}"
+  ],
+  "cc.ordinary.addedCount": [
+    "добавлено: {count}",
+    "added: {count}"
+  ],
+  "cc.ordinary.removedCount": [
+    "удалено: {count}",
+    "removed: {count}"
+  ],
+  "cc.ordinary.codeCountersNotSaved": [
+    "Счётчики кода не сохранены",
+    "Code counters not saved"
+  ],
+  "cc.ordinary.thisTurnSOutcomeWasNotRecorded": [
+    "Итог этого хода не записан.",
+    "This turn’s outcome was not recorded."
+  ],
+  "cc.ordinary.received": [
+    "Получено",
+    "Received"
+  ],
+  "cc.ordinary.turnCounters": [
+    "Счётчики этого хода",
+    "Turn counters"
+  ],
+  "cc.ordinary.countersDoNotIncludeAListOfPathsADiffOrConfirmationOfTheProjectSCurrentFiles": [
+    "Счётчики не содержат список путей, diff или подтверждение текущих файлов проекта.",
+    "Counters do not include a list of paths, a diff, or confirmation of the project’s current files."
+  ],
+  "cc.ordinary.actionsCountersAndExactAttribution": [
+    "Действия, счётчики и точная привязка",
+    "Actions, counters, and exact attribution"
+  ],
+  "cc.ordinary.actionCategories": [
+    "Категории действий",
+    "Action categories"
+  ],
+  "cc.ordinary.noCategoriesInThisRecord": [
+    "В этой записи категорий нет",
+    "No categories in this record"
+  ],
+  "cc.ordinary.exactRecordAndSource": [
+    "Точная запись и источник",
+    "Exact record and source"
+  ],
+  "cc.ordinary.turnDetailsWereNotSavedOnTheAvailablePageThisDoesNotMeanTheChatWasNeverRun": [
+    "Сведения о ходах не сохранены в доступной странице. Это не означает, что чат никогда не выполнялся.",
+    "Turn details were not saved on the available page. This does not mean the chat was never run."
+  ],
+  "cc.ordinary.theTextOfThisUserVisibleEntryIsUnavailable": [
+    "Текст этой публичной записи недоступен.",
+    "The text of this user-visible entry is unavailable."
+  ],
+  "cc.ordinary.theTextOfThisRecordHasNotBeenRetrievedYet": [
+    "Текст этой записи ещё не получен.",
+    "The text of this record has not been retrieved yet."
+  ],
+  "cc.ordinary.readingProjectFiles": [
+    "Чтение файлов проекта",
+    "Reading project files"
+  ],
+  "cc.ordinary.searchingTheProject": [
+    "Поиск по проекту",
+    "Searching the project"
+  ],
+  "cc.ordinary.checkingGitChanges": [
+    "Проверка изменений Git",
+    "Checking Git changes"
+  ],
+  "cc.ordinary.runningTests": [
+    "Запуск тестов",
+    "Running tests"
+  ],
+  "cc.ordinary.buildingTheProject": [
+    "Сборка проекта",
+    "Building the project"
+  ],
+  "cc.ordinary.buildingAndCheckingTheProject": [
+    "Сборка и проверка проекта",
+    "Building and checking the project"
+  ],
+  "cc.ordinary.toolAction": [
+    "Действие инструмента",
+    "Tool action"
+  ],
+  "cc.ordinary.fileChanges": [
+    "Изменения в файлах",
+    "File changes"
+  ],
+  "cc.ordinary.webSearch": [
+    "Поиск в интернете",
+    "Web search"
+  ],
+  "cc.ordinary.actionSummaryReceivedInPart": [
+    "Сводка действия получена частично.",
+    "Action summary received in part."
+  ],
+  "cc.ordinary.actionDetails": [
+    "Подробности действия",
+    "Action details"
+  ],
+  "cc.ordinary.theCurrentTurnIsNotConfirmedHistoryAndQueueAreAvailableInTheRecordsList": [
+    "Текущий ход не подтверждён. История и очередь доступны в списке записей.",
+    "The current turn is not confirmed. History and queue are available in the records list."
+  ],
+  "cc.ordinary.sourceOfTheCurrentObservation": [
+    "Источник текущего наблюдения",
+    "Source of the current observation"
+  ],
+  "cc.ordinary.requestModelModelCurrentUserVisibleMessages": [
+    "Модель запроса: {model} · текущие публичные сообщения",
+    "Request model: {model} · current user-visible messages"
+  ],
+  "cc.ordinary.task": [
+    "Поручение",
+    "Task"
+  ],
+  "cc.ordinary.action": [
+    "Действие",
+    "Action"
+  ],
+  "cc.ordinary.assistantMessage": [
+    "Сообщение ассистента",
+    "Assistant message"
+  ],
+  "cc.ordinary.assistantResponse": [
+    "Ответ ассистента",
+    "Assistant response"
+  ],
+  "cc.ordinary.beingUpdated": [
+    "Дополняется",
+    "Being updated"
+  ],
+  "cc.ordinary.textShownInPartTheFullTextIsAvailableInTheOriginalChat": [
+    "Текст показан частично. Полный текст доступен в родном чате.",
+    "Text shown in part. The full text is available in the original chat."
+  ],
+  "cc.ordinary.attachmentsCount": [
+    "Вложений: {count}",
+    "Attachments: {count}"
+  ],
+  "cc.ordinary.exactBindingOfTheUserVisibleEntry": [
+    "Точная привязка публичной записи",
+    "Exact binding of the user-visible entry"
+  ],
+  "cc.ordinary.userVisibleMessagesForThisTurnHaveNotBeenReceivedYet": [
+    "Публичные сообщения этого хода пока не получены.",
+    "User-visible messages for this turn have not been received yet."
+  ],
+  "cc.ordinary.currentTurnModelAndAttribution": [
+    "Модель и привязка текущего хода",
+    "Current turn model and attribution"
+  ],
+  "cc.ordinary.currentNativeQueueState": [
+    "Текущее наблюдение родной очереди",
+    "Current native queue state"
+  ],
+  "cc.ordinary.savedQueueDeliveryNotCurrentlyConfirmed": [
+    "Сохранённая очередь; доставка сейчас не подтверждена",
+    "Saved queue; delivery not currently confirmed"
+  ],
+  "cc.ordinary.queueObservationUnavailable": [
+    "Наблюдение очереди недоступно",
+    "Queue observation unavailable"
+  ],
+  "cc.ordinary.chatWorkDetails": [
+    "Сведения о работе чата",
+    "Chat work details"
+  ],
+  "cc.ordinary.records": [
+    "Записи",
+    "Records"
+  ],
+  "cc.ordinary.currentTurn": [
+    "Текущий ход",
+    "Current turn"
+  ],
+  "cc.ordinary.savedTurns": [
+    "Сохранённые ходы",
+    "Saved turns"
+  ],
+  "cc.ordinary.messageQueue": [
+    "Очередь сообщений",
+    "Message queue"
+  ],
+  "cc.ordinary.savedTurnDetailsNoSeparateAcceptedExecutionPlanIsLinkedInTheAvailableSource": [
+    "Сохранённые сведения по ходам. Отдельный принятый план выполнения в доступном источнике не связан.",
+    "Saved turn details. No separate accepted execution plan is linked in the available source."
+  ],
+  "cc.ordinary.stateNoSeparateAcceptedExecutionPlanIsLinkedInTheAvailableSource": [
+    "{state}. Отдельный принятый план выполнения в доступном источнике не связан.",
+    "{state}. No separate accepted execution plan is linked in the available source."
+  ],
+  "cc.ordinary.messagesInQueue": [
+    "Сообщения в очереди",
+    "Messages in queue"
+  ],
+  "cc.ordinary.thereAreNoMessagesInTheQueueOnThisPageThisDoesNotConfirmThatNoTurnIsActiveOrThatResourcesHaveBeenRel": [
+    "В этой странице очереди нет сообщений. Это не подтверждает отсутствие активного хода или освобождение ресурсов.",
+    "There are no messages in the queue on this page. This does not confirm that no turn is active or that resources have been released."
+  ],
+  "cc.ordinary.queueAndSavedInformationBoundaries": [
+    "Очередь и границы сохранённых сведений",
+    "Queue and saved information boundaries"
+  ],
+  "cc.ordinary.savedTurnErrorsCountRecordsOnThisPageThisSourceDoesNotConfirmTheCompleteIncidentHistory": [
+    "Сохранённые ошибки ходов · {count} записей на странице. Полная история инцидентов этим источником не подтверждена.",
+    "Saved turn errors · {count} records on this page. This source does not confirm the complete incident history."
+  ],
+  "cc.ordinary.turnBoundariesFromTheNativeLogCountRecordsOnThisPageThisSourceDoesNotConfirmTheCompleteActionHistory": [
+    "Границы ходов из родного журнала · {count} записей на странице. Полная история действий этим источником не подтверждена.",
+    "Turn boundaries from the native log · {count} records on this page. This source does not confirm the complete action history."
+  ],
+  "cc.ordinary.modelNotRecorded": [
+    "Модель не записана",
+    "Model not recorded"
+  ],
+  "cc.ordinary.effortNotRecorded": [
+    "Усилие не записано",
+    "Effort not recorded"
+  ],
+  "cc.modelSummary": [
+    "{model} / {effort}",
+    "{model} / {effort}"
+  ],
+  "cc.ordinary.codeCountersCoverage": [
+    "Сохранённые счётчики отдельных ходов. Полный список изменённых файлов и текущий diff этим источником не подтверждены.",
+    "Saved counters for individual turns. This source does not confirm the full list of modified files or the current diff."
+  ],
+  "cc.ordinary.verificationCoverage": [
+    "Отдельная программа и результаты проверок с точной привязкой к версии исходников для этого обычного чата не сохранены в доступном native-источнике. Завершённый ответ, категории действий и счётчики кода не означают успешную проверку проекта.",
+    "A separate verification plan and results bound to the exact source version are not saved in the available native source for this ordinary chat. A completed reply, action categories and code counters do not mean the project passed verification."
+  ],
+  "cc.ordinary.replyResultCoverage": [
+    "Сохранённые ответы. Ответ сам по себе не подтверждает выполнение проекта или актуальность его файлов.",
+    "Saved replies. A reply alone does not confirm that project work was performed or that its files are up to date."
+  ]
+}

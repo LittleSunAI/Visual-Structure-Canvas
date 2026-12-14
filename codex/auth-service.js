@@ -5,8 +5,8 @@ class CodexAuthService {
     this.rpc = rpc;
   }
 
-  async readAccount() {
-    const result = await this.rpc.request("account/read", {refreshToken: false});
+  async readAccount({refreshToken = false} = {}) {
+    const result = await this.rpc.request("account/read", {refreshToken: Boolean(refreshToken)});
     return {account: result.account || null, authenticationRequired: Boolean(result.requiresOpenaiAuth)};
   }
 

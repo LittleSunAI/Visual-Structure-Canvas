@@ -1,0 +1,886 @@
+{
+ "rules.label": [
+  "Правила Canvas и проектов",
+  "Canvas and project rules"
+ ],
+ "rules.heading": [
+  "Правила",
+  "Rules"
+ ],
+ "rules.subtitle": [
+  "Программа · проекты · инструменты",
+  "Application · projects · tools"
+ ],
+ "rules.storage": [
+  "Открыть папку хранения",
+  "Open storage folder"
+ ],
+ "rules.closeRules": [
+  "Закрыть правила",
+  "Close rules"
+ ],
+ "rules.findProject": [
+  "Найти проект…",
+  "Find a project…"
+ ],
+ "rules.findTreeProject": [
+  "Найти проект в дереве",
+  "Find a project in the tree"
+ ],
+ "rules.favoritesOnly": [
+  "Только избранные проекты",
+  "Favorite projects only"
+ ],
+ "rules.favoritesHint": [
+  "Показывать в дереве только избранные проекты",
+  "Show only favorite projects in the tree"
+ ],
+ "rules.sections": [
+  "Разделы правил",
+  "Rule sections"
+ ],
+ "rules.sidebarWidth": [
+  "Ширина списка проектов",
+  "Project list width"
+ ],
+ "rules.resizeHint": [
+  "Потяните, чтобы изменить ширину списка проектов",
+  "Drag to resize the project list"
+ ],
+ "rules.list": [
+  "Список правил",
+  "Rule list"
+ ],
+ "rules.viewUnavailable": [
+  "Настройки списка недоступны: ",
+  "List settings are unavailable: "
+ ],
+ "rules.rulesUnavailable": [
+  "Не все правила доступны: ",
+  "Some rules are unavailable: "
+ ],
+ "rules.legacyChanged": [
+  "Старый rules.md изменён вне Canvas",
+  "The old rules.md was changed outside Canvas"
+ ],
+ "rules.legacyImport": [
+  "Импортировать rules.md…",
+  "Import rules.md…"
+ ],
+ "rules.retryTransfer": [
+  "Повторить отправку",
+  "Retry transfer"
+ ],
+ "rules.dismissTransfer": [
+  "Не повторять отправку",
+  "Cancel transfer retry"
+ ],
+ "rules.dismissTransferHint": [
+  "Не повторять: уже созданные копии сохранятся",
+  "Do not retry; existing copies will remain"
+ ],
+ "rules.undo": [
+  "Отменить удаление",
+  "Undo deletion"
+ ],
+ "rules.paste": [
+  "Вставить правило",
+  "Paste rule"
+ ],
+ "rules.collapse": [
+  "Свернуть",
+  "Collapse"
+ ],
+ "rules.expand": [
+  "Раскрыть",
+  "Expand"
+ ],
+ "rules.removeFavoriteProject": [
+  "Убрать проект из избранного",
+  "Remove project from favorites"
+ ],
+ "rules.addFavoriteProject": [
+  "Добавить проект в избранное",
+  "Add project to favorites"
+ ],
+ "rules.removeFavorite": [
+  "Убрать из избранного",
+  "Remove from favorites"
+ ],
+ "rules.addFavorite": [
+  "В избранное",
+  "Add to favorites"
+ ],
+ "rules.projectGeneral": [
+  "Общие правила проекта",
+  "General project rules"
+ ],
+ "rules.canvasGeneral": [
+  "Общие правила Canvas",
+  "General Canvas rules"
+ ],
+ "rules.assistantGeneral": [
+  "Общие правила Ассистента",
+  "General Assistant rules"
+ ],
+ "rules.toolGeneral": [
+  "Общие правила инструмента",
+  "General tool rules"
+ ],
+ "rules.allRules": [
+  "Все правила",
+  "All rules"
+ ],
+ "rules.application": [
+  "Вся программа",
+  "Entire application"
+ ],
+ "rules.projects": [
+  "Проекты",
+  "Projects"
+ ],
+ "rules.search": [
+  "Поиск правил…",
+  "Search rules…"
+ ],
+ "rules.searchText": [
+  "Поиск текста правил",
+  "Search rule text"
+ ],
+ "rules.allProjects": [
+  "Проекты: все",
+  "Projects: all"
+ ],
+ "rules.canvasOnly": [
+  "Только Canvas",
+  "Canvas only"
+ ],
+ "rules.projectCount": [
+  "Проекты: {count}",
+  "Projects: {count}"
+ ],
+ "rules.chooseMultiple": [
+  "Выбрать несколько…",
+  "Select multiple…"
+ ],
+ "rules.filters": [
+  "Фильтры",
+  "Filters"
+ ],
+ "rules.reset": [
+  "Сбросить фильтры",
+  "Reset filters"
+ ],
+ "rules.new": [
+  "Новое правило",
+  "New rule"
+ ],
+ "rules.tool": [
+  "Инструмент",
+  "Tool"
+ ],
+ "rules.all": [
+  "Все",
+  "All"
+ ],
+ "rules.chatRole": [
+  "Чат или роль",
+  "Chat or role"
+ ],
+ "rules.state": [
+  "Состояние",
+  "State"
+ ],
+ "rules.enabled": [
+  "Включённые",
+  "Enabled"
+ ],
+ "rules.disabled": [
+  "Выключенные",
+  "Disabled"
+ ],
+ "rules.withExceptions": [
+  "С исключениями",
+  "With exceptions"
+ ],
+ "rules.scope": [
+  "Назначение",
+  "Scope"
+ ],
+ "rules.allLevels": [
+  "Все уровни",
+  "All levels"
+ ],
+ "rules.general": [
+  "Общие",
+  "General"
+ ],
+ "rules.role": [
+  "Роль",
+  "Role"
+ ],
+ "rules.inheritedHint": [
+  "Показывать здесь правила всей программы, проекта и инструмента, которые наследует выбранный раздел",
+  "Show the application, project and tool rules inherited by this section"
+ ],
+ "rules.inherited": [
+  "Правила из родительских разделов",
+  "Rules from parent sections"
+ ],
+ "rules.legacyNote": [
+  "Прежнее правило · по настройке запуска",
+  "Legacy rule · controlled by launch settings"
+ ],
+ "rules.exceptionNote": [
+  "Есть исключения",
+  "Has exceptions"
+ ],
+ "rules.workItemNote": [
+  "Для конкретного дела",
+  "For a specific work item"
+ ],
+ "rules.immutableNote": [
+  "Встроенное ограничение",
+  "Built-in restriction"
+ ],
+ "rules.applyHere": [
+  "Применять здесь",
+  "Apply here"
+ ],
+ "rules.doNotApplyHere": [
+  "Не применять здесь",
+  "Do not apply here"
+ ],
+ "rules.enable": [
+  "Включить правило",
+  "Enable rule"
+ ],
+ "rules.disable": [
+  "Выключить правило",
+  "Disable rule"
+ ],
+ "rules.sourceDisabled": [
+  "Источник выключен; откройте его раздел",
+  "The source is disabled; open its section"
+ ],
+ "rules.openRuleSource": [
+  "Открыть источник правила",
+  "Open rule source"
+ ],
+ "rules.edit": [
+  "Изменить правило",
+  "Edit rule"
+ ],
+ "rules.expandText": [
+  "Развернуть / свернуть",
+  "Expand / collapse"
+ ],
+ "rules.copy": [
+  "Копировать правило",
+  "Copy rule"
+ ],
+ "rules.deleteAtSource": [
+  "Удаление доступно в разделе-источнике",
+  "Delete from the source section"
+ ],
+ "rules.delete": [
+  "Удалить правило",
+  "Delete rule"
+ ],
+ "rules.more": [
+  "Дополнительные действия",
+  "More actions"
+ ],
+ "rules.addTo": [
+  "Добавить в…",
+  "Add to…"
+ ],
+ "rules.moveTo": [
+  "Переместить в…",
+  "Move to…"
+ ],
+ "rules.openSource": [
+  "Открыть источник",
+  "Open source"
+ ],
+ "rules.closeEditor": [
+  "Закрыть редактор",
+  "Close editor"
+ ],
+ "rules.owner": [
+  "Программа или проект",
+  "Application or project"
+ ],
+ "rules.allTools": [
+  "Все инструменты",
+  "All tools"
+ ],
+ "rules.text": [
+  "Текст правила",
+  "Rule text"
+ ],
+ "rules.placeholder": [
+  "Напишите правило или вставьте текст…",
+  "Write a rule or paste text…"
+ ],
+ "rules.cancel": [
+  "Отмена",
+  "Cancel"
+ ],
+ "rules.save": [
+  "Сохранить",
+  "Save"
+ ],
+ "rules.add": [
+  "Добавить",
+  "Add"
+ ],
+ "rules.allRoles": [
+  "Все чаты и роли",
+  "All chats and roles"
+ ],
+ "rules.generalRules": [
+  "Общие правила",
+  "General rules"
+ ],
+ "rules.thisSection": [
+  "В этом разделе",
+  "In this section"
+ ],
+ "rules.empty": [
+  "Правил не найдено. Добавьте правило кнопкой «+ Новое правило» или измените фильтры.",
+  "No rules found. Use “+ New rule” to add one, or change the filters."
+ ],
+ "rules.saving": [
+  "Сохранение…",
+  "Saving…"
+ ],
+ "rules.saved": [
+  "Сохранено. Правило применяется к следующим обращениям.",
+  "Saved. The rule applies to subsequent requests."
+ ],
+ "rules.transferCancelled": [
+  "Повтор отправки отменён. Уже сохранённые копии остаются у получателей.",
+  "Transfer retry cancelled. Saved copies remain with their recipients."
+ ],
+ "rules.clipboardEmpty": [
+  "В буфере нет текста правила.",
+  "The clipboard contains no rule text."
+ ],
+ "rules.deleteUndone": [
+  "Удаление отменено",
+  "Deletion undone"
+ ],
+ "rules.copiedHint": [
+  "Правило скопировано. Выберите раздел и нажмите Ctrl+V.",
+  "Rule copied. Select a section and press Ctrl+V."
+ ],
+ "rules.draftPending": [
+  "Сначала сохраните или отмените открытый черновик.",
+  "Save or discard the open draft first."
+ ],
+ "rules.settingSaved": [
+  "Настройка сохранена",
+  "Setting saved"
+ ],
+ "rules.deleted": [
+  "Правило удалено",
+  "Rule deleted"
+ ],
+ "rules.copied": [
+  "Скопировано",
+  "Copied"
+ ],
+ "rules.copyTo": [
+  "Скопировать в: ",
+  "Copy to: "
+ ],
+ "rules.moveInto": [
+  "Перенести в: ",
+  "Move to: "
+ ],
+ "rules.previousTransfer": [
+  "Сначала завершите прежнюю отправку кнопкой «Повторить отправку». Уже сохранённые копии не будут продублированы.",
+  "Finish the previous transfer with “Retry transfer” first. Saved copies will not be duplicated."
+ ],
+ "rules.moved": [
+  "Правило перенесено",
+  "Rule moved"
+ ],
+ "rules.copiesAdded": [
+  "Независимые копии добавлены",
+  "Independent copies added"
+ ],
+ "rules.transferProgress": [
+  "Сохранено {saved} из {total}. ",
+  "Saved {saved} of {total}. "
+ ],
+ "rules.moveExceptionsLabel": [
+  "Перенос правила с исключениями",
+  "Move rule with exceptions"
+ ],
+ "rules.moveExceptions": [
+  "Перенос с исключениями",
+  "Move with exceptions"
+ ],
+ "rules.moveExplanation": [
+  "При переносе исходное правило и его местные исключения будут удалены. Новое назначение получит самостоятельное правило.",
+  "Moving removes the original rule and its local exceptions. The new destination receives an independent rule."
+ ],
+ "rules.moveConfirm": [
+  "Перенести и убрать исключения",
+  "Move and remove exceptions"
+ ],
+ "rules.chooseProjects": [
+  "Выбор проектов для фильтра",
+  "Select projects for the filter"
+ ],
+ "rules.searchFilterProjects": [
+  "Поиск проектов фильтра",
+  "Search filter projects"
+ ],
+ "rules.show": [
+  "Показать",
+  "Show"
+ ],
+ "rules.close": [
+  "Закрыть",
+  "Close"
+ ],
+ "rules.findProjectLabel": [
+  "Найти проект",
+  "Find project"
+ ],
+ "rules.projectPlaceholder": [
+  "Название проекта…",
+  "Project name…"
+ ],
+ "rules.anotherRecipient": [
+  "Ещё получатель",
+  "Another recipient"
+ ],
+ "rules.copiesHint": [
+  "Исходное правило останется. Каждая копия независима.",
+  "The original rule remains. Each copy is independent."
+ ],
+ "rules.moveHint": [
+  "Проверьте назначение перед сохранением.",
+  "Check the destination before saving."
+ ],
+ "rules.addCopy": [
+  "Добавить копию",
+  "Add copy"
+ ],
+ "rules.choose": [
+  "Выбрать",
+  "Select"
+ ],
+ "rules.chooseProject": [
+  "Выберите проект…",
+  "Select a project…"
+ ],
+ "rules.removeRecipient": [
+  "Убрать получателя",
+  "Remove recipient"
+ ],
+ "rules.addCopies": [
+  "Добавить копии ({count})",
+  "Add copies ({count})"
+ ],
+ "rules.deliveryNote": [
+  "Изменения — для следующих обращений. Live — после поддержанного обновления или возобновления.",
+  "Changes apply to subsequent requests. For Live, after a supported update or resume."
+ ],
+ "rules.tool.ordinary-chat": [
+  "Обычный чат",
+  "Ordinary chat"
+ ],
+ "rules.tool.assistant": [
+  "Ассистент",
+  "Assistant"
+ ],
+ "rules.role.assistant.analyst": [
+  "Аналитик",
+  "Analyst"
+ ],
+ "rules.role.assistant.executor": [
+  "Исполнитель",
+  "Executor"
+ ],
+ "rules.tool.idea-map": [
+  "Карта идей",
+  "Idea map"
+ ],
+ "rules.role.idea-map.documentAuthor": [
+  "Автор документа",
+  "Document author"
+ ],
+ "rules.tool.code-map": [
+  "Карта кода",
+  "Code map"
+ ],
+ "rules.role.code-map.description": [
+  "Описание",
+  "Description"
+ ],
+ "rules.tool.idea-architect": [
+  "Проработка идей",
+  "Idea development"
+ ],
+ "rules.role.idea-architect.advisor": [
+  "Советчик",
+  "Advisor"
+ ],
+ "rules.role.idea-architect.thinker": [
+  "Мыслитель",
+  "Thinker"
+ ],
+ "rules.role.idea-architect.author": [
+  "Автор",
+  "Author"
+ ],
+ "rules.role.idea-architect.reviewer": [
+  "Проверяющий",
+  "Reviewer"
+ ],
+ "rules.role.idea-architect.plan-author": [
+  "Автор плана",
+  "Plan author"
+ ],
+ "rules.role.idea-architect.plan-reviewer": [
+  "Проверяющий плана",
+  "Plan reviewer"
+ ],
+ "rules.tool.project-workflow": [
+  "Внедрение",
+  "Implementation"
+ ],
+ "rules.role.project-workflow.thinker": [
+  "Мыслитель",
+  "Thinker"
+ ],
+ "rules.role.project-workflow.specAuthor": [
+  "Автор спецификации",
+  "Specification author"
+ ],
+ "rules.role.project-workflow.specAnalyzer": [
+  "Анализ пересечений",
+  "Overlap analysis"
+ ],
+ "rules.role.project-workflow.specEditor": [
+  "Редактор спецификаций",
+  "Specification editor"
+ ],
+ "rules.role.project-workflow.documentChecker": [
+  "Проверка документов",
+  "Document review"
+ ],
+ "rules.role.project-workflow.executor": [
+  "Исполнитель",
+  "Executor"
+ ],
+ "rules.role.project-workflow.stepVerifier": [
+  "Проверка шага",
+  "Step verification"
+ ],
+ "rules.role.project-workflow.finalSpec": [
+  "Соответствие заданию",
+  "Assignment conformity"
+ ],
+ "rules.role.project-workflow.finalFunctional": [
+  "Работоспособность",
+  "Functionality"
+ ],
+ "rules.role.project-workflow.finalUiQuality": [
+  "Качество интерфейса",
+  "Interface quality"
+ ],
+ "rules.role.project-workflow.finalSafety": [
+  "Безопасность",
+  "Security"
+ ],
+ "rules.role.project-workflow.finalPerformance": [
+  "Производительность",
+  "Performance"
+ ],
+ "rules.role.project-workflow.supervisor": [
+  "Надзиратель",
+  "Supervisor"
+ ],
+ "rules.role.project-workflow.mapBuilder": [
+  "Обновление карты",
+  "Map update"
+ ],
+ "rules.tool.project-check": [
+  "Проверка проекта",
+  "Project review"
+ ],
+ "rules.role.project-check.check-advisor-preparation": [
+  "Подготовка задания",
+  "Assignment preparation"
+ ],
+ "rules.role.project-check.checker": [
+  "Проверяющий",
+  "Reviewer"
+ ],
+ "rules.role.project-check.fix-analysis": [
+  "Анализ исправлений",
+  "Correction analysis"
+ ],
+ "rules.role.project-check.finding-grouping": [
+  "Группировка находок",
+  "Grouping findings"
+ ],
+ "rules.role.project-check.fix-planning": [
+  "План исправлений",
+  "Correction plan"
+ ],
+ "rules.role.project-check.scope-analysis": [
+  "Анализ охвата",
+  "Scope analysis"
+ ],
+ "rules.role.project-check.fix-execution": [
+  "Исполнитель исправлений",
+  "Correction executor"
+ ],
+ "rules.role.project-check.fix-specification-author": [
+  "Автор спецификации",
+  "Specification author"
+ ],
+ "rules.role.project-check.fix-specification-check": [
+  "Проверка спецификации",
+  "Specification review"
+ ],
+ "rules.role.project-check.step-check": [
+  "Проверка шага",
+  "Step verification"
+ ],
+ "rules.role.project-check.visual-check": [
+  "Визуальная проверка",
+  "Visual review"
+ ],
+ "rules.tool.experimental-testing": [
+  "Тестирование",
+  "Testing"
+ ],
+ "rules.role.experimental-testing.advisor": [
+  "Советчик",
+  "Advisor"
+ ],
+ "rules.role.experimental-testing.collector": [
+  "Сбор проб",
+  "Trial collection"
+ ],
+ "rules.role.experimental-testing.analyst": [
+  "Аналитик",
+  "Analyst"
+ ],
+ "rules.role.experimental-testing.executor": [
+  "Исполнитель",
+  "Executor"
+ ],
+ "rules.role.experimental-testing.candidate": [
+  "Кандидат",
+  "Candidate"
+ ],
+ "rules.role.experimental-testing.application": [
+  "Применение",
+  "Applying"
+ ],
+ "rules.tool.project-cleanup": [
+  "Очистка",
+  "Cleanup"
+ ],
+ "rules.role.project-cleanup.cleanupAdvisor": [
+  "Советчик",
+  "Advisor"
+ ],
+ "rules.role.project-cleanup.cleanupAnalyzer": [
+  "Аналитик",
+  "Analyst"
+ ],
+ "rules.role.project-cleanup.cleanupSafetyReviewer": [
+  "Ревьюер безопасности",
+  "Safety reviewer"
+ ],
+ "rules.role.project-cleanup.cleanupExecutionSpecifier": [
+  "Автор задания",
+  "Task author"
+ ],
+ "rules.role.project-cleanup.cleanupVerificationPlanner": [
+  "Планировщик проверок",
+  "Verification planner"
+ ],
+ "rules.role.project-cleanup.cleanupExecutor": [
+  "Исполнитель",
+  "Executor"
+ ],
+ "rules.role.project-cleanup.cleanupBatchVerifier": [
+  "Проверяющий порции",
+  "Batch verifier"
+ ],
+ "rules.role.project-cleanup.cleanupFinalVerifier": [
+  "Финальный проверяющий",
+  "Final verifier"
+ ],
+ "rules.role.project-cleanup.cleanupReconciler": [
+  "Согласователь",
+  "Reconciler"
+ ],
+ "rules.tool.project-logging": [
+  "Логирование",
+  "Logging"
+ ],
+ "rules.role.project-logging.loggingAdvisor": [
+  "Советчик",
+  "Advisor"
+ ],
+ "rules.role.project-logging.loggingAnalyzer": [
+  "Аналитик",
+  "Analyst"
+ ],
+ "rules.role.project-logging.loggingPlanReviewer": [
+  "Ревьюер плана",
+  "Plan reviewer"
+ ],
+ "rules.role.project-logging.loggingVerifier": [
+  "Проверяющий",
+  "Reviewer"
+ ],
+ "rules.tool.project-content": [
+  "Наполнение",
+  "Content"
+ ],
+ "rules.role.project-content.advisor": [
+  "Советчик",
+  "Advisor"
+ ],
+ "rules.role.project-content.analyst": [
+  "Аналитик",
+  "Analyst"
+ ],
+ "rules.role.project-content.editor": [
+  "Редактор материалов",
+  "Material editor"
+ ],
+ "rules.role.project-content.executor": [
+  "Исполнитель",
+  "Executor"
+ ],
+ "rules.tool.ui-design": [
+  "UI-дизайн",
+  "UI design"
+ ],
+ "rules.role.ui-design.advisor": [
+  "Советчик",
+  "Advisor"
+ ],
+ "rules.role.ui-design.analyst": [
+  "Аналитик",
+  "Analyst"
+ ],
+ "rules.role.ui-design.layout": [
+  "Компоновщик",
+  "Layout designer"
+ ],
+ "rules.role.ui-design.designer": [
+  "Дизайнер",
+  "Designer"
+ ],
+ "rules.role.ui-design.reviewer": [
+  "Проверяющий",
+  "Reviewer"
+ ],
+ "rules.tool.project-autotests": [
+  "Автотесты",
+  "Automated tests"
+ ],
+ "rules.role.project-autotests.author": [
+  "Советчик",
+  "Advisor"
+ ],
+ "rules.role.project-autotests.diagnostician": [
+  "Диагност",
+  "Diagnostician"
+ ],
+ "rules.role.project-autotests.reviewer": [
+  "Проверяющий",
+  "Reviewer"
+ ],
+ "rules.role.assistant.advisor": [
+  "Основной разговор",
+  "Main conversation"
+ ],
+ "rules.role.idea-map.outlineAuthor": [
+  "Автор структуры",
+  "Structure author"
+ ],
+ "rules.role.idea-map.outlineReviewer": [
+  "Проверяющий структуры",
+  "Structure reviewer"
+ ],
+ "rules.role.idea-map.matcher": [
+  "Сопоставление",
+  "Matching"
+ ],
+ "rules.role.idea-map.chapterAuthor": [
+  "Автор раздела",
+  "Section author"
+ ],
+ "rules.role.idea-map.chapterReviewer": [
+  "Проверяющий раздела",
+  "Section reviewer"
+ ],
+ "rules.role.idea-map.technicalAuditor": [
+  "Технический аудит",
+  "Technical audit"
+ ],
+ "rules.role.idea-map.editorialAuditor": [
+  "Редакторский аудит",
+  "Editorial audit"
+ ],
+ "rules.role.code-map.reviewer": [
+  "Проверка описания",
+  "Description review"
+ ],
+ "rules.role.project-workflow.advisor": [
+  "Советчик проекта",
+  "Project advisor"
+ ],
+ "rules.role.project-check.check-advisor-findings-review": [
+  "Обсуждение находок",
+  "Findings discussion"
+ ],
+ "rules.role.project-check.semantic-analysis": [
+  "Смысловой анализ",
+  "Semantic analysis"
+ ],
+ "rules.role.project-check.fix-specification-analyze": [
+  "Анализ спецификации",
+  "Specification analysis"
+ ],
+ "rules.role.project-check.fix-specification-edit": [
+  "Редактор спецификации",
+  "Specification editor"
+ ],
+ "rules.role.project-check.fix-specification-set-check": [
+  "Проверка набора спецификаций",
+  "Specification set review"
+ ],
+ "rules.role.project-check.quick-check": [
+  "Быстрая проверка",
+  "Quick check"
+ ],
+ "rules.role.project-content.material-reviewer": [
+  "Проверяющий материалов",
+  "Material reviewer"
+ ],
+ "rules.role.project-content.implementation-reviewer": [
+  "Проверяющий внедрения",
+  "Implementation reviewer"
+ ],
+ "rules.role.ui-design.executor": [
+  "Исполнитель (Внедрение)",
+  "Executor (Implementation)"
+ ]
+}

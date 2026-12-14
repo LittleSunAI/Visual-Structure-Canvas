@@ -1,0 +1,222 @@
+{
+ "checks.group.scope": [
+  "Что проверять",
+  "What to review"
+ ],
+ "checks.group.process": [
+  "Как проверять",
+  "How to review"
+ ],
+ "checks.group.participation": [
+  "Участие",
+  "Participation"
+ ],
+ "checks.group.materials": [
+  "Задание и материалы",
+  "Task and materials"
+ ],
+ "checks.field.scopeKind": [
+  "Область",
+  "Scope"
+ ],
+ "checks.field.mode": [
+  "Режим",
+  "Mode"
+ ],
+ "checks.field.scopeStrategy": [
+  "Охват",
+  "Coverage"
+ ],
+ "checks.field.permissionMode": [
+  "Разрешения",
+  "Permissions"
+ ],
+ "checks.field.participationMode": [
+  "Решения",
+  "Decisions"
+ ],
+ "checks.field.title": [
+  "Название",
+  "Title"
+ ],
+ "checks.field.instruction": [
+  "Задание",
+  "Task"
+ ],
+ "checks.field.comments": [
+  "Дополнительные условия",
+  "Additional conditions"
+ ],
+ "checks.field.exclusions": [
+  "Исключения · путь на строку",
+  "Exclusions · one path per line"
+ ],
+ "checks.field.protectedPaths": [
+  "Не изменять · путь на строку",
+  "Do not modify · one path per line"
+ ],
+ "checks.field.attachments": [
+  "Материалы · путь на строку",
+  "Materials · one path per line"
+ ],
+ "checks.option.scopeKind.whole-project": [
+  "Весь проект",
+  "Entire project"
+ ],
+ "checks.option.scopeKind.selection": [
+  "Выбранные капсулы и группы",
+  "Selected capsules and groups"
+ ],
+ "checks.option.mode.quick": [
+  "Быстро",
+  "Quick"
+ ],
+ "checks.option.mode.structured": [
+  "Пошагово",
+  "Step by step"
+ ],
+ "checks.option.scopeStrategy.whole": [
+  "Целиком",
+  "As a whole"
+ ],
+ "checks.option.scopeStrategy.semantic-parts": [
+  "По смысловым частям",
+  "By semantic parts"
+ ],
+ "checks.option.permissionMode.review-required": [
+  "С подтверждениями",
+  "With confirmations"
+ ],
+ "checks.option.permissionMode.automatic-safe": [
+  "Автоматически, безопасно",
+  "Automatic and safe"
+ ],
+ "checks.option.permissionMode.project-full": [
+  "Без остановок в проекте",
+  "Without pauses within the project"
+ ],
+ "checks.option.participationMode.collaborative": [
+  "Совместно",
+  "Together"
+ ],
+ "checks.option.participationMode.automatic": [
+  "Автоматически",
+  "Automatically"
+ ],
+ "checks.option.participationMode.user-led": [
+  "Пользователь решает",
+  "User decides"
+ ],
+ "checks.toggle.specConsistencyEnabled": [
+  "Согласовать SPEC шагов",
+  "Align step specifications"
+ ],
+ "checks.toggle.finalChecksEnabled": [
+  "Финальная перепроверка",
+  "Final recheck"
+ ],
+ "checks.toggle.reviewPolicyDefault": [
+  "Согласовывать находки перед исправлением",
+  "Review findings before correction"
+ ],
+ "checks.toggle.passReviewPolicy": [
+  "Согласовать текущий проход {pass}",
+  "Review current pass {pass}"
+ ],
+ "checks.permissionHelp": [
+  "«Без остановок» разрешает изменения и удаление файлов только внутри выбранного проекта. Сеть, внешние адреса и действия вне проекта остаются отдельными разрешениями. Архитектурные, продуктовые и визуальные решения по-прежнему определяет режим «Решения».",
+  "“Without pauses” allows file changes and deletion only within the selected project. Network access, external addresses and actions outside the project still require separate permissions. Architectural, product and visual decisions remain governed by the “Decisions” mode."
+ ],
+ "checks.scopeSelection": [
+  "{capsules} капсул · {groups} групп. Выбор можно передать с карты.",
+  "{capsules} capsules · {groups} groups. You can transfer the selection from the map."
+ ],
+ "checks.policyScopes": [
+  "Верхняя настройка — для будущих проходов; нижняя — только для текущего.",
+  "The upper setting applies to future passes; the lower one applies only to the current pass."
+ ],
+ "checks.quickReviewHelp": [
+  "Для согласования до исправлений выберите пошаговый режим.",
+  "Select step-by-step mode to review findings before correction."
+ ],
+ "checks.discuss": [
+  "Обсудить с Ассистентом",
+  "Discuss with Assistant"
+ ],
+ "checks.refineTask": [
+  "Уточнить задание с Ассистентом",
+  "Refine task with Assistant"
+ ],
+ "checks.directionsCount": [
+  "{count} направл.",
+  "{count} categories"
+ ],
+ "checks.materialsCount": [
+  "{count} файлов",
+  "{count} files"
+ ],
+ "checks.passCount": [
+  "Количество проходов",
+  "Number of passes"
+ ],
+ "checks.pass.one": [
+  "проход",
+  "pass"
+ ],
+ "checks.pass.few": [
+  "прохода",
+  "passes"
+ ],
+ "checks.pass.many": [
+  "проходов",
+  "passes"
+ ],
+ "checks.pass.perPart": [
+  "на часть",
+  "per part"
+ ],
+ "checks.mode.quick": [
+  "Быстрая",
+  "Quick"
+ ],
+ "checks.mode.semantic": [
+  "По смысловым частям",
+  "By semantic parts"
+ ],
+ "checks.mode.structured": [
+  "Пошаговая",
+  "Step by step"
+ ],
+ "checks.controls.pending": [
+  "Выполняем команду…",
+  "Executing command…"
+ ],
+ "checks.controls.replying": [
+  "Ассистент отвечает…",
+  "Assistant is replying…"
+ ],
+ "checks.controls.readonly": [
+  "Сохранённый результат · только чтение",
+  "Saved result · read-only"
+ ],
+ "checks.controls.start": [
+  "Начать проверку",
+  "Start review"
+ ],
+ "checks.controls.finishing": [
+  "Завершается текущая операция…",
+  "Finishing current operation…"
+ ],
+ "checks.controls.stop": [
+  "Остановить",
+  "Stop"
+ ],
+ "checks.controls.resumeAfterAccess": [
+  "Продолжить после восстановления доступа",
+  "Resume after access is restored"
+ ],
+ "checks.controls.startFix": [
+  "Начать исправление",
+  "Start corrections"
+ ]
+}

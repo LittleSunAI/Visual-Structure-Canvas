@@ -1,0 +1,2218 @@
+{
+  "schemaVersion": 1,
+  "source": "Fixed synthetic speech; no recorded user samples",
+  "languages": {
+    "ru": [
+      {
+        "file": "ru/negative-0.wav",
+        "word": "окно",
+        "role": "negative",
+        "sha256": "003e3ca7ac5b973465aaef21162d1945fd8e43a77e6817ecc84063a6aa826868"
+      },
+      {
+        "file": "ru/negative-1.wav",
+        "word": "окно",
+        "role": "negative",
+        "sha256": "36934cf290d0367fef69fe9706099f4144c2eafa196b379432a1134796f1061c"
+      },
+      {
+        "file": "ru/negative-2.wav",
+        "word": "окно",
+        "role": "negative",
+        "sha256": "6a6d9e58b208a5e4c237108dc6e60966c505b647a75a6714a9852cca89c35492"
+      },
+      {
+        "file": "ru/validation-0.wav",
+        "word": "окно",
+        "role": "validation",
+        "sha256": "431561ee559d7b58c18cc5915641d823ac8035623c5aa69414c2c518bc8ee71e"
+      },
+      {
+        "file": "ru/negative-3.wav",
+        "word": "привет",
+        "role": "negative",
+        "sha256": "91eda8e36efba0ce4ed63bc9c0cdaa62189c3f679e824d900a25b6b7823ff84e"
+      },
+      {
+        "file": "ru/negative-4.wav",
+        "word": "привет",
+        "role": "negative",
+        "sha256": "c0398c717726e633b53f85bad98f834f7cf4fcf3a4ac61b161b372aad48c63af"
+      },
+      {
+        "file": "ru/negative-5.wav",
+        "word": "привет",
+        "role": "negative",
+        "sha256": "dff55b1a914514567b55c303c4ecdc81bac71c55d51f09dfad01d5e7d69bf0a9"
+      },
+      {
+        "file": "ru/validation-1.wav",
+        "word": "привет",
+        "role": "validation",
+        "sha256": "6094f4737814c543d3f352241292e0035683c86036297bb434d106972dfd9b80"
+      },
+      {
+        "file": "ru/negative-6.wav",
+        "word": "сегодня",
+        "role": "negative",
+        "sha256": "c9fc53e2c2e64a89558f23a020565128bf1def1f3c488181cbc6a712d422b048"
+      },
+      {
+        "file": "ru/negative-7.wav",
+        "word": "сегодня",
+        "role": "negative",
+        "sha256": "6d2f5fc856e76120a3f01d05e4f59fa1d486be0a262838c9deda9e8917ae0e89"
+      },
+      {
+        "file": "ru/negative-8.wav",
+        "word": "сегодня",
+        "role": "negative",
+        "sha256": "b11d950fbb8949fca774defc884a286466f9f078db31ab481fa6dce3ca239e65"
+      },
+      {
+        "file": "ru/validation-2.wav",
+        "word": "сегодня",
+        "role": "validation",
+        "sha256": "32ac62e7dd4e9ba810625a4c6f817b9e7ca95678aa66ee193625a1b089f248e5"
+      },
+      {
+        "file": "ru/negative-9.wav",
+        "word": "вчера",
+        "role": "negative",
+        "sha256": "ba9e7b57e28af6b7fd50307965f5f7eab7a21649ba5c7c19a385f262c71b5924"
+      },
+      {
+        "file": "ru/negative-10.wav",
+        "word": "вчера",
+        "role": "negative",
+        "sha256": "942ef293ddf14239e03836cc5f4f7bc433c2042f082b6c0547601dfbda1887a4"
+      },
+      {
+        "file": "ru/negative-11.wav",
+        "word": "вчера",
+        "role": "negative",
+        "sha256": "c150bae68e33d23ed198c6197a582624055ac6ce2802608235d45522830cf7be"
+      },
+      {
+        "file": "ru/validation-3.wav",
+        "word": "вчера",
+        "role": "validation",
+        "sha256": "cf3c896f1dc6c07685111fb14c1b839fca2de1ab3fc19e0e355050ed64af5866"
+      },
+      {
+        "file": "ru/negative-12.wav",
+        "word": "погода",
+        "role": "negative",
+        "sha256": "9423b2ed49ea433c0ccd86278a65bc265eb211da6ed9c569872da957725a9a5c"
+      },
+      {
+        "file": "ru/negative-13.wav",
+        "word": "погода",
+        "role": "negative",
+        "sha256": "f874a8cc9859dc6af029390b34bd48375eed8c6c532f4ae2adb052aeceb283e4"
+      },
+      {
+        "file": "ru/negative-14.wav",
+        "word": "погода",
+        "role": "negative",
+        "sha256": "9c51c9eddd451d1fe27c4a75d261db5150ffcd6caa19178d91e25d537ae1051b"
+      },
+      {
+        "file": "ru/validation-4.wav",
+        "word": "погода",
+        "role": "validation",
+        "sha256": "2ae40feddfa8820ede091f97b469ee223ae167ecafc4fce37989e62d10d325ed"
+      },
+      {
+        "file": "ru/negative-15.wav",
+        "word": "дом",
+        "role": "negative",
+        "sha256": "087ce62a2c1bfb3f18a9aaa6cc7a7f308eb507e284747a130078077fc2f1ba3a"
+      },
+      {
+        "file": "ru/negative-16.wav",
+        "word": "дом",
+        "role": "negative",
+        "sha256": "8e3bc5be93eccbcb62556ea7b9005caded6c3b921dec723d10c523b297779c64"
+      },
+      {
+        "file": "ru/negative-17.wav",
+        "word": "дом",
+        "role": "negative",
+        "sha256": "84a3de5d82fa44c09e5d9e5589d5ca723c7b8eba12ebcbe6224a2ffe196f5b27"
+      },
+      {
+        "file": "ru/validation-5.wav",
+        "word": "дом",
+        "role": "validation",
+        "sha256": "4418325fc154467270c4e1e7cd0b746ff7f279c99347cf60d5e56402549c77d5"
+      },
+      {
+        "file": "ru/negative-18.wav",
+        "word": "завтра",
+        "role": "negative",
+        "sha256": "cfed6c6610d152b9f71f5dfab0fc1add7c0f560aa21f5321d4412b55a1f5eb36"
+      },
+      {
+        "file": "ru/negative-19.wav",
+        "word": "завтра",
+        "role": "negative",
+        "sha256": "8ac85ec2a650893ebacc28d6c50e1faa1cd2061a0b685cb13aa330999ce00581"
+      },
+      {
+        "file": "ru/negative-20.wav",
+        "word": "завтра",
+        "role": "negative",
+        "sha256": "dc95f14109cef1685a4157651effd1f85112b9f884a86cf7aad6abd01fb8e112"
+      },
+      {
+        "file": "ru/validation-6.wav",
+        "word": "завтра",
+        "role": "validation",
+        "sha256": "c9440d45c937f47731d305b5a6ffb4e18b474be1243f2c61d812629f690845c4"
+      },
+      {
+        "file": "ru/negative-21.wav",
+        "word": "спасибо",
+        "role": "negative",
+        "sha256": "21225d788978bf5cca9fc6a795dde36d882a834b11886dd46b96c876292955ca"
+      },
+      {
+        "file": "ru/negative-22.wav",
+        "word": "спасибо",
+        "role": "negative",
+        "sha256": "4fd91b800e998ddbacd43a01ffda9c585b0600b35febe8e4125e521d1a218649"
+      },
+      {
+        "file": "ru/negative-23.wav",
+        "word": "спасибо",
+        "role": "negative",
+        "sha256": "c4bb03892b2d37a7c72332ca3a074328c8f78df9cc160fc31bc112d07470e98d"
+      },
+      {
+        "file": "ru/validation-7.wav",
+        "word": "спасибо",
+        "role": "validation",
+        "sha256": "013bb5c831906a085aa9df86e34671717d8b37327d3f52b3b5810eac2005db04"
+      },
+      {
+        "file": "ru/negative-24.wav",
+        "word": "карта",
+        "role": "negative",
+        "sha256": "578c155bd9dbe1c61c4ee9603f7a82c367061c058ff3e29d5861b422b7766c29"
+      },
+      {
+        "file": "ru/negative-25.wav",
+        "word": "карта",
+        "role": "negative",
+        "sha256": "4208724b03af71999edf4f78511fd6762835e75c101374d8bab1cb8a58fde1a9"
+      },
+      {
+        "file": "ru/negative-26.wav",
+        "word": "карта",
+        "role": "negative",
+        "sha256": "8733dfd055369139de285c1203ad49cd6f8907709e7b8f31d087be42ccc8e7ef"
+      },
+      {
+        "file": "ru/validation-8.wav",
+        "word": "карта",
+        "role": "validation",
+        "sha256": "a7ffe28a0a0487b74fac033c69814fd5a76d67e42f413c4fca669cd4f622d618"
+      },
+      {
+        "file": "ru/negative-27.wav",
+        "word": "текст",
+        "role": "negative",
+        "sha256": "1e45ffdfb200a42df4b3e7da6b1d1954002188ca67e7898c0c42099ce7348b70"
+      },
+      {
+        "file": "ru/negative-28.wav",
+        "word": "текст",
+        "role": "negative",
+        "sha256": "1e1e82299f350102195141ee60a9f9063979810d3e46c91e4d0eb9d47c666166"
+      },
+      {
+        "file": "ru/negative-29.wav",
+        "word": "текст",
+        "role": "negative",
+        "sha256": "da83981117275368ecb566e520d54a7cb385a136d0bd124a396c59d12a1a8f79"
+      },
+      {
+        "file": "ru/validation-9.wav",
+        "word": "текст",
+        "role": "validation",
+        "sha256": "933f8a5750159ba4506529a60a685678704139667c22d7c81409e8753590e8fc"
+      },
+      {
+        "file": "ru/negative-30.wav",
+        "word": "проект",
+        "role": "negative",
+        "sha256": "60c4f3683adda68db43e1544f692bc52ba5086ebdc2ea88e4d03804c0eebd0fc"
+      },
+      {
+        "file": "ru/negative-31.wav",
+        "word": "проект",
+        "role": "negative",
+        "sha256": "4eaba4a30b068c9a2cf81df460ca7687c97079cc4356a9d35a626622c4fd76f0"
+      },
+      {
+        "file": "ru/negative-32.wav",
+        "word": "проект",
+        "role": "negative",
+        "sha256": "b15dd979304a75daea8838db73c6668b7b416fbacce70dcc67bf96e2d8892cbe"
+      },
+      {
+        "file": "ru/validation-10.wav",
+        "word": "проект",
+        "role": "validation",
+        "sha256": "7a736cce416d9cbcd79f0bf6a9cec02a36788353f8f6c7b3209d0cb6e622cc4e"
+      },
+      {
+        "file": "ru/negative-33.wav",
+        "word": "кнопка",
+        "role": "negative",
+        "sha256": "8f3a186ca567167049e19358636185a3e02456f5e9875e011e3a0c62612295e2"
+      },
+      {
+        "file": "ru/negative-34.wav",
+        "word": "кнопка",
+        "role": "negative",
+        "sha256": "c61105e48ea60a110ff99756e233d70687b94cd76765b43f9c7acf4c02189ad8"
+      },
+      {
+        "file": "ru/negative-35.wav",
+        "word": "кнопка",
+        "role": "negative",
+        "sha256": "5d9639e974093f8b9a62a05d30cf52471449f33dd137fa2a3d4b2e7422cbc1ac"
+      },
+      {
+        "file": "ru/validation-11.wav",
+        "word": "кнопка",
+        "role": "validation",
+        "sha256": "7e019ab797e5445e0102212baf9531d88ae93820df7cb56823af6f85aa8fd1ef"
+      },
+      {
+        "file": "ru/negative-36.wav",
+        "word": "ошибка",
+        "role": "negative",
+        "sha256": "2bedad80494c67b51c4ea1bfa2702744a32246551642e985038b3063cf92c225"
+      },
+      {
+        "file": "ru/negative-37.wav",
+        "word": "ошибка",
+        "role": "negative",
+        "sha256": "bad13f0bf9a80443a1764c7e81e0ebbe05b069e74d2bd5c8c64cd39971e72b3e"
+      },
+      {
+        "file": "ru/negative-38.wav",
+        "word": "ошибка",
+        "role": "negative",
+        "sha256": "ea28058c570c3a99a92ca189bc32bc3e538d9ce79eecfb87362c08541466511d"
+      },
+      {
+        "file": "ru/validation-12.wav",
+        "word": "ошибка",
+        "role": "validation",
+        "sha256": "f818c0c79daf14c14e89af1cb8e3f12308bfd4c7c19f85c6ee1c14ae58f7cd6f"
+      },
+      {
+        "file": "ru/negative-39.wav",
+        "word": "готово",
+        "role": "negative",
+        "sha256": "7b3eef01a1a1e1821ac973881be9902799f5ed4b9236df4f0367c699dd25c85e"
+      },
+      {
+        "file": "ru/negative-40.wav",
+        "word": "готово",
+        "role": "negative",
+        "sha256": "79ebde1aa4c823146108d10f3f2bc06e3fd3bda63a940664d17d5b8760e3cd00"
+      },
+      {
+        "file": "ru/negative-41.wav",
+        "word": "готово",
+        "role": "negative",
+        "sha256": "c87f8a50969a6ae9aa644541abbefad795bdd3433e086378ef5aad8a1bf23c84"
+      },
+      {
+        "file": "ru/validation-13.wav",
+        "word": "готово",
+        "role": "validation",
+        "sha256": "77ac9791d16f1f377223b69368377ddc0849ec6b59e77b8da713f3b843ecce4a"
+      },
+      {
+        "file": "ru/negative-42.wav",
+        "word": "файл",
+        "role": "negative",
+        "sha256": "67c57b8a4761fc6b4b34b1657edb8a40371fe9ab06926febda956fb487a327b0"
+      },
+      {
+        "file": "ru/negative-43.wav",
+        "word": "файл",
+        "role": "negative",
+        "sha256": "dbfc17790ca2f1469c21cdb89f603b16c3198b5262e2516d55ce893859f32a34"
+      },
+      {
+        "file": "ru/negative-44.wav",
+        "word": "файл",
+        "role": "negative",
+        "sha256": "b88bf25cac858018b9e198ffa539aea86dc1038579db2498e586ebaf7c30446d"
+      },
+      {
+        "file": "ru/validation-14.wav",
+        "word": "файл",
+        "role": "validation",
+        "sha256": "e3e88ce9da31b46021e9bccdb6f8b7bd48fdc5ee148dee6c217e18708bf9b4c7"
+      },
+      {
+        "file": "ru/negative-45.wav",
+        "word": "новый",
+        "role": "negative",
+        "sha256": "df83c61fe07248fa214adb4705a7e4d6a17022dc5174c4823167d0b9465d8b72"
+      },
+      {
+        "file": "ru/negative-46.wav",
+        "word": "новый",
+        "role": "negative",
+        "sha256": "54fa6d3d5bd1ac407e008676ff15bbb62f13d4379fa6948f94822fd573ec8256"
+      },
+      {
+        "file": "ru/negative-47.wav",
+        "word": "новый",
+        "role": "negative",
+        "sha256": "db13ba40c4378071e18c0344bb7d7b883f1ab0d050aa94bfbdbab043dce65ba7"
+      },
+      {
+        "file": "ru/validation-15.wav",
+        "word": "новый",
+        "role": "validation",
+        "sha256": "7ee590ff097b5d4db4d0fe36922294007e26f0b0c95b21d24299ee06ef8216c4"
+      },
+      {
+        "file": "ru/negative-48.wav",
+        "word": "сохранить",
+        "role": "negative",
+        "sha256": "9d129b0fb8efad695cb74d4ab70dd0c09b84a55be480420df0c7db8abd0ab06b"
+      },
+      {
+        "file": "ru/negative-49.wav",
+        "word": "сохранить",
+        "role": "negative",
+        "sha256": "4cd39c601a31edafd84a75aaadba9de91459890f458376435d40a449335b3264"
+      },
+      {
+        "file": "ru/negative-50.wav",
+        "word": "сохранить",
+        "role": "negative",
+        "sha256": "8ac80ea5f2e269c8a74d5ec94a1e06a153710e1daeeb9929a3a0f40e682fbf80"
+      },
+      {
+        "file": "ru/validation-16.wav",
+        "word": "сохранить",
+        "role": "validation",
+        "sha256": "f305bc363b26852d86cc08919e3b49d57bac452e23a51988da611ffdc7ad65ce"
+      },
+      {
+        "file": "ru/negative-51.wav",
+        "word": "открыть",
+        "role": "negative",
+        "sha256": "b89e713ad1fed22fc3640357ade974ecd73ede42b1daea430280f83c9a3ccc74"
+      },
+      {
+        "file": "ru/negative-52.wav",
+        "word": "открыть",
+        "role": "negative",
+        "sha256": "7bc9c55660ff81d74097e68b595de238ad0610a2c50c7492cc5bac1e09214e95"
+      },
+      {
+        "file": "ru/negative-53.wav",
+        "word": "открыть",
+        "role": "negative",
+        "sha256": "1843ba96752bb1949ee620793d6e3557a625eb449af700fc1d4954cb3e2d8615"
+      },
+      {
+        "file": "ru/validation-17.wav",
+        "word": "открыть",
+        "role": "validation",
+        "sha256": "c56d5f04b9fa1562ba9132d3216ebf22fb94a21266e4b7deb2341e2eb4618997"
+      },
+      {
+        "file": "ru/negative-54.wav",
+        "word": "пауза",
+        "role": "negative",
+        "sha256": "7444b7ae7c59e308de57844a115684a646254b2c4db163d32699d3fbf4c6bbf8"
+      },
+      {
+        "file": "ru/negative-55.wav",
+        "word": "пауза",
+        "role": "negative",
+        "sha256": "07620df028c5c9eea25b290febdc5e07c1af39547e30b3b3a29251b292e54bd6"
+      },
+      {
+        "file": "ru/negative-56.wav",
+        "word": "пауза",
+        "role": "negative",
+        "sha256": "f03dd03c5bde69ee17af6eb73da3feff3c7f150a6422970bf57c51fdf901e133"
+      },
+      {
+        "file": "ru/validation-18.wav",
+        "word": "пауза",
+        "role": "validation",
+        "sha256": "090e7e1d3b71cc5363c9c984b6f22130f2273e8cf5e21484d0a4cee4615621cc"
+      },
+      {
+        "file": "ru/negative-57.wav",
+        "word": "работа",
+        "role": "negative",
+        "sha256": "fdbc3e196827fb30033362c496c9d73db97e5b2ddfafff6ca979405d28d6cb0c"
+      },
+      {
+        "file": "ru/negative-58.wav",
+        "word": "работа",
+        "role": "negative",
+        "sha256": "81c2fba9b88edb080facb6aacdd6db1a2595117e3512b17253c505be1983d5f7"
+      },
+      {
+        "file": "ru/negative-59.wav",
+        "word": "работа",
+        "role": "negative",
+        "sha256": "f66b1e2e451f28d1f6cea63659e83a8a1328f1518bf4b7e3c1140010a68d1ac2"
+      },
+      {
+        "file": "ru/validation-19.wav",
+        "word": "работа",
+        "role": "validation",
+        "sha256": "841423b475e58ae6c6459ae437e1fa515d14f243ed783d7aa60668b7365fc681"
+      },
+      {
+        "file": "ru/negative-60.wav",
+        "word": "вопрос",
+        "role": "negative",
+        "sha256": "ffc431d1ed3098f2229dcec47745b0953c717c52b303d374658fdc28fea14a83"
+      },
+      {
+        "file": "ru/negative-61.wav",
+        "word": "вопрос",
+        "role": "negative",
+        "sha256": "ceb07f489f59a88781bfe56077d3ee0565853d4ef1bd125a34822dc445bc0888"
+      },
+      {
+        "file": "ru/negative-62.wav",
+        "word": "вопрос",
+        "role": "negative",
+        "sha256": "610ba0c3cfd0f160fa48d90fede2bcfca8a2288c29fb9c8e7f217b65c7e9938d"
+      },
+      {
+        "file": "ru/validation-20.wav",
+        "word": "вопрос",
+        "role": "validation",
+        "sha256": "d243c0452233e37057fbc0544fb7a6fc8965d40d08896e32bb8a52f6507cad45"
+      },
+      {
+        "file": "ru/negative-63.wav",
+        "word": "проверка",
+        "role": "negative",
+        "sha256": "06fd562c080d3346e29ac6c885b791c978904385c4a1e89e90227d84ef2df843"
+      },
+      {
+        "file": "ru/negative-64.wav",
+        "word": "проверка",
+        "role": "negative",
+        "sha256": "2be544968781d7f92eb4f4b0a8713d2f66c0d0ee34c24b63b760458c0f0d4092"
+      },
+      {
+        "file": "ru/negative-65.wav",
+        "word": "проверка",
+        "role": "negative",
+        "sha256": "505e815b376fdf1ed023057c6ffa42d7924a3a8f5e80a300b61d95dbd71f891d"
+      },
+      {
+        "file": "ru/validation-21.wav",
+        "word": "проверка",
+        "role": "validation",
+        "sha256": "5541a17545e857c3bbb57df01f1cbe75bc2d1d966eab75bd39d2d4131cf71943"
+      },
+      {
+        "file": "ru/negative-66.wav",
+        "word": "план",
+        "role": "negative",
+        "sha256": "090e3e950ce6786dac19e5214f20429274155db5cf11991e3fdbba315191b8e2"
+      },
+      {
+        "file": "ru/negative-67.wav",
+        "word": "план",
+        "role": "negative",
+        "sha256": "9c489cbad643d35ae02235271bea5805a6fa5671451fcdd9daa44aed61f012df"
+      },
+      {
+        "file": "ru/negative-68.wav",
+        "word": "план",
+        "role": "negative",
+        "sha256": "b9de6e5a9c561800cc834a36c3a8583819a6afc84baaacfe732bc835204492f3"
+      },
+      {
+        "file": "ru/validation-22.wav",
+        "word": "план",
+        "role": "validation",
+        "sha256": "ec3d575076bb8c596d707b3addba1f35f1ed1f5a73fa7e8be280af2fbdeed84c"
+      },
+      {
+        "file": "ru/negative-69.wav",
+        "word": "дальше",
+        "role": "negative",
+        "sha256": "e8a1e9e6ff42dc9d2875a1497f0f54afa53faac27eac447c15a5b1730731f82d"
+      },
+      {
+        "file": "ru/negative-70.wav",
+        "word": "дальше",
+        "role": "negative",
+        "sha256": "3d71955b1cb6d0d2fb451a3c3d64f56d08aff1253017bbd8451b41debf0ca235"
+      },
+      {
+        "file": "ru/negative-71.wav",
+        "word": "дальше",
+        "role": "negative",
+        "sha256": "0ed33d21ec3f6d859e31ac729876726760dc6f39e0cfcbf53fefc0672bcb1114"
+      },
+      {
+        "file": "ru/validation-23.wav",
+        "word": "дальше",
+        "role": "validation",
+        "sha256": "b13fd30d08815dd2ff54718b3db428a830d48a407849c6ee160ee6517db871b5"
+      },
+      {
+        "file": "ru/negative-72.wav",
+        "word": "начать",
+        "role": "negative",
+        "sha256": "6fff4acb83b25c2dae63d1fb8df3ebab8ee28ddcf1223d3f4b4727ab0b3a54e8"
+      },
+      {
+        "file": "ru/negative-73.wav",
+        "word": "начать",
+        "role": "negative",
+        "sha256": "8237ea279a557f2659165a40ef0513d94917e8a00278822f2980a9e6d10e39d0"
+      },
+      {
+        "file": "ru/negative-74.wav",
+        "word": "начать",
+        "role": "negative",
+        "sha256": "9143d4a0a8aa9c4cf016a4bf341160ea3f94adbfae5386fcea12136f3221a673"
+      },
+      {
+        "file": "ru/validation-24.wav",
+        "word": "начать",
+        "role": "validation",
+        "sha256": "d6972bdec88f2c0473157f00cd6416a4ccbe7e747a9827a95ee44f32a86e9f8b"
+      },
+      {
+        "file": "ru/negative-75.wav",
+        "word": "вместе",
+        "role": "negative",
+        "sha256": "73b106bd2c55163f19ed1de51a838fe514dd0d6dbfffc6d933a579cff0263c87"
+      },
+      {
+        "file": "ru/negative-76.wav",
+        "word": "вместе",
+        "role": "negative",
+        "sha256": "6b3921e5c4741ae9b5ee04be60bbcb6e80808082df656ddf762728622c815c81"
+      },
+      {
+        "file": "ru/negative-77.wav",
+        "word": "вместе",
+        "role": "negative",
+        "sha256": "859f85339b8d289b3e1255f84965e11746905b665d497fecb59ac49a4c266004"
+      },
+      {
+        "file": "ru/validation-25.wav",
+        "word": "вместе",
+        "role": "validation",
+        "sha256": "71e629a7f55cc35276f74581d95e394b0df58385f15a349f8960bf6db708d989"
+      },
+      {
+        "file": "ru/negative-78.wav",
+        "word": "один",
+        "role": "negative",
+        "sha256": "7a25eff4ab38696b7a7c93b82e9c6d82ac6d8062d705aaf408eeac26b687a5ab"
+      },
+      {
+        "file": "ru/negative-79.wav",
+        "word": "один",
+        "role": "negative",
+        "sha256": "b4b91794afc516c64919888647b8eadd1370e6cd4abcb1482304810d8b20314c"
+      },
+      {
+        "file": "ru/negative-80.wav",
+        "word": "один",
+        "role": "negative",
+        "sha256": "7a9dd54add3b58afc922088fc733d00a5dd1250412f62f73a070c48bc11e6f62"
+      },
+      {
+        "file": "ru/validation-26.wav",
+        "word": "один",
+        "role": "validation",
+        "sha256": "bd4f98dc3b25486b94851805e8f66dd8496a5927e67adf48197930b428cc54f2"
+      },
+      {
+        "file": "ru/negative-81.wav",
+        "word": "два",
+        "role": "negative",
+        "sha256": "67b64795536a7daf7ecf9993938046b692c07e4cca276e424c8eb6628b099cde"
+      },
+      {
+        "file": "ru/negative-82.wav",
+        "word": "два",
+        "role": "negative",
+        "sha256": "65d01b9c23931b1392cb918add2116963087cc93c0ea4c01f113a727c5c23760"
+      },
+      {
+        "file": "ru/negative-83.wav",
+        "word": "два",
+        "role": "negative",
+        "sha256": "bfa14f6c8486bb42a8c2ff2d8a5b2b2efc04135c0a05a838583e9b3eb7cf7ae4"
+      },
+      {
+        "file": "ru/validation-27.wav",
+        "word": "два",
+        "role": "validation",
+        "sha256": "07d63a4559457af03fca0b4dec8800521ff67a742e0cc44dd90fc1ecb67428bc"
+      },
+      {
+        "file": "ru/negative-84.wav",
+        "word": "три",
+        "role": "negative",
+        "sha256": "927fe49d6f291dfe3d1630bef62f6b745a0bcb08d79fd86d81aadcc24b33db57"
+      },
+      {
+        "file": "ru/negative-85.wav",
+        "word": "три",
+        "role": "negative",
+        "sha256": "c9d904ade81d583e7ad54ec2034099b87c7033196c9ab794e71eece3ba25ff46"
+      },
+      {
+        "file": "ru/negative-86.wav",
+        "word": "три",
+        "role": "negative",
+        "sha256": "86e99bf5e54599ed991a49c26b236baaa015b29588dc9ca7733832a99836eaac"
+      },
+      {
+        "file": "ru/validation-28.wav",
+        "word": "три",
+        "role": "validation",
+        "sha256": "9cb2f10cc3058786cf52a4624b74babaa0576be45d910c02e1b1df73243f6cc6"
+      },
+      {
+        "file": "ru/negative-87.wav",
+        "word": "добрый",
+        "role": "negative",
+        "sha256": "632ae758729b48ef484e9fb18753b0c04a8c5ecf62053f6ad6ee68c5b9b3cf7c"
+      },
+      {
+        "file": "ru/negative-88.wav",
+        "word": "добрый",
+        "role": "negative",
+        "sha256": "3559057877f46d2f505636232346cf2716bb29afb01c996f15aa7a5aa9a0b03b"
+      },
+      {
+        "file": "ru/negative-89.wav",
+        "word": "добрый",
+        "role": "negative",
+        "sha256": "28a454eab1326f88d775c69046d9f6a1cd4d6fdaffd60c5d754dbbc24756ff2e"
+      },
+      {
+        "file": "ru/validation-29.wav",
+        "word": "добрый",
+        "role": "validation",
+        "sha256": "d08b571071d7e8b50d4baabfa5b328be19cc73cf14b53a0a92379ead822aee25"
+      },
+      {
+        "file": "ru/negative-90.wav",
+        "word": "вечер",
+        "role": "negative",
+        "sha256": "8cf994e06ea8b29c54f84e743cfb5ddb0757db9a871e4e8018480ddcfabf464f"
+      },
+      {
+        "file": "ru/negative-91.wav",
+        "word": "вечер",
+        "role": "negative",
+        "sha256": "dc83ae7f6be0e47df3a5033d585169bcda24d39343c584751c947af606d3a94e"
+      },
+      {
+        "file": "ru/negative-92.wav",
+        "word": "вечер",
+        "role": "negative",
+        "sha256": "868e6a9b30ef07720f1f21bb7aaa688295ba3b75968f53979f07b1a96c34a768"
+      },
+      {
+        "file": "ru/validation-30.wav",
+        "word": "вечер",
+        "role": "validation",
+        "sha256": "7042acda9d1a65bbd1e5de9877a1d41ad849dc350bd3d7b7245b5d53a107705e"
+      },
+      {
+        "file": "ru/negative-93.wav",
+        "word": "утро",
+        "role": "negative",
+        "sha256": "2f0ea2d786f1a7ccbfc7721f95f3826e575f10cdbbe6a8952aebe7d8d74dc64f"
+      },
+      {
+        "file": "ru/negative-94.wav",
+        "word": "утро",
+        "role": "negative",
+        "sha256": "960e747ddc237087d6d8aeea30531e087ac404e65eb807d54bc20be8227ce36b"
+      },
+      {
+        "file": "ru/negative-95.wav",
+        "word": "утро",
+        "role": "negative",
+        "sha256": "51cabff034ff75e83b31a917a77d4fbda4bb8cbdf67f3da2850fe744d4125318"
+      },
+      {
+        "file": "ru/validation-31.wav",
+        "word": "утро",
+        "role": "validation",
+        "sha256": "b12047939699597719450f80ea3623f303ea045a17c8e51187370b1d093a692d"
+      },
+      {
+        "file": "ru/negative-96.wav",
+        "word": "город",
+        "role": "negative",
+        "sha256": "2925a31787ff2e808d86d8569f20b780479439e5635ad2b897ca0ae1d49761d7"
+      },
+      {
+        "file": "ru/negative-97.wav",
+        "word": "город",
+        "role": "negative",
+        "sha256": "336aaf6a5e02edf1246528b4b54f0bdaed7e3270fa63800d6cca64b9e30b77b9"
+      },
+      {
+        "file": "ru/negative-98.wav",
+        "word": "город",
+        "role": "negative",
+        "sha256": "e39d242f4cdeda7e55b46837290dd74eb3fc770509d52b443f308a8d3101547f"
+      },
+      {
+        "file": "ru/validation-32.wav",
+        "word": "город",
+        "role": "validation",
+        "sha256": "55a9b4330a641e6372b16fbebeed37164c00ebc5949023bc7e896b35f91d9879"
+      },
+      {
+        "file": "ru/negative-99.wav",
+        "word": "страна",
+        "role": "negative",
+        "sha256": "43ee8032d615ccadf602a6d86ff60ae9eaed7071824a751f81b87b92c339e94f"
+      },
+      {
+        "file": "ru/negative-100.wav",
+        "word": "страна",
+        "role": "negative",
+        "sha256": "c920dad1bda4774bccc7ef2db1467c274059a6187ee56bf7ccd710ee4442e17a"
+      },
+      {
+        "file": "ru/negative-101.wav",
+        "word": "страна",
+        "role": "negative",
+        "sha256": "7dc266671d393935436506f872038dca3118873cdf59bb2e7a5ed12072925ee8"
+      },
+      {
+        "file": "ru/validation-33.wav",
+        "word": "страна",
+        "role": "validation",
+        "sha256": "ccd854380f33e5781b48ccafc25edd3b3c96dc5da36d177b6b721a0fd50ea1d1"
+      },
+      {
+        "file": "ru/negative-102.wav",
+        "word": "экран",
+        "role": "negative",
+        "sha256": "21f2148a565040acf551c3bfd5de50f75e298016afc1aa04135a209308a32702"
+      },
+      {
+        "file": "ru/negative-103.wav",
+        "word": "экран",
+        "role": "negative",
+        "sha256": "d234a03bbd1ba0fe00668ca936fa8b3987a49716cc480b9008143678428371c4"
+      },
+      {
+        "file": "ru/negative-104.wav",
+        "word": "экран",
+        "role": "negative",
+        "sha256": "544c76458c66f5def37621248a4af252f337f64f89a54bdb3e854c077d4bfc83"
+      },
+      {
+        "file": "ru/validation-34.wav",
+        "word": "экран",
+        "role": "validation",
+        "sha256": "8480751caf0f5441100ab1c93e73d6070583b63ae3ee5f8cec05ad118a3b49b5"
+      },
+      {
+        "file": "ru/negative-105.wav",
+        "word": "сейчас",
+        "role": "negative",
+        "sha256": "e6df944eab50a508161490dd47da4043f9542af49b6352cfa8499954119fdda8"
+      },
+      {
+        "file": "ru/negative-106.wav",
+        "word": "сейчас",
+        "role": "negative",
+        "sha256": "e64fc7c745fc4c99f8e4cec4dd27c958487430030fbf7258d862739dea1af3af"
+      },
+      {
+        "file": "ru/negative-107.wav",
+        "word": "сейчас",
+        "role": "negative",
+        "sha256": "088ebd3e26523dd70f02c2ddc4b047373858546af83c97bcd7037aca4eee08ac"
+      },
+      {
+        "file": "ru/validation-35.wav",
+        "word": "сейчас",
+        "role": "validation",
+        "sha256": "73439ff838fe036b3f504c5f4655bd831ef26da28036e6f2f6bfe972d4552ef7"
+      },
+      {
+        "file": "ru/negative-108.wav",
+        "word": "модель",
+        "role": "negative",
+        "sha256": "68f7c7382beee53bb584b0f277aa8faa2b1969b4c68007dd4ccdc931d5cc3079"
+      },
+      {
+        "file": "ru/negative-109.wav",
+        "word": "модель",
+        "role": "negative",
+        "sha256": "ddf6d49985e133421f31bf99d5ed63581cafabb0be62074457ca9661575e2001"
+      },
+      {
+        "file": "ru/negative-110.wav",
+        "word": "модель",
+        "role": "negative",
+        "sha256": "3b489fb6aba86c93528758f2e5305a72ec37d9ed2608d9980a8761825413f324"
+      },
+      {
+        "file": "ru/validation-36.wav",
+        "word": "модель",
+        "role": "validation",
+        "sha256": "3e070f37b6ffa6464e34e7e966c712d006d7048dfebcfc938ac9814625e36c92"
+      },
+      {
+        "file": "ru/negative-111.wav",
+        "word": "часть",
+        "role": "negative",
+        "sha256": "14e0510ce8117dc55b8bcfbd51764f5dd24076fbc07ec5e921c5ea7cf2725515"
+      },
+      {
+        "file": "ru/negative-112.wav",
+        "word": "часть",
+        "role": "negative",
+        "sha256": "fdeec04191f6a24b0d08bd88611bfb165dc10244bd154a7aed1e803ba2c87d4e"
+      },
+      {
+        "file": "ru/negative-113.wav",
+        "word": "часть",
+        "role": "negative",
+        "sha256": "f7ea3d927989b80c903e3faa954c1034d39f056cfea1cccb4a530c4e30f70c45"
+      },
+      {
+        "file": "ru/validation-37.wav",
+        "word": "часть",
+        "role": "validation",
+        "sha256": "07782e7ef1e7869186915759bd975b321173192259aee55345ff0b73098ca11f"
+      },
+      {
+        "file": "ru/negative-114.wav",
+        "word": "рассказ",
+        "role": "negative",
+        "sha256": "af85855f6a0624a5865276125e3fbe802b9836605f8339afa1b24d0422766ffe"
+      },
+      {
+        "file": "ru/negative-115.wav",
+        "word": "рассказ",
+        "role": "negative",
+        "sha256": "9da4a3939e02fe023d07ae13237fd251ee7a63db646093a941bcf1eb93cbfc1d"
+      },
+      {
+        "file": "ru/negative-116.wav",
+        "word": "рассказ",
+        "role": "negative",
+        "sha256": "2c430886d136394f028ba8cbb8997dffce74179f41837fac0dcd22909e1ff22e"
+      },
+      {
+        "file": "ru/validation-38.wav",
+        "word": "рассказ",
+        "role": "validation",
+        "sha256": "858702daf513081682dc67f7a551d501f61e18b28a25f8623429cf8361342f02"
+      },
+      {
+        "file": "ru/negative-117.wav",
+        "word": "друзья",
+        "role": "negative",
+        "sha256": "a27d530fe6e571ce1ad989c240366ca58be48bfb1510f40d766327ffd0db3946"
+      },
+      {
+        "file": "ru/negative-118.wav",
+        "word": "друзья",
+        "role": "negative",
+        "sha256": "2feacc23ff19a1dd9c0e61be5c848fa6e05c728033838dad001f1b0f990d33c5"
+      },
+      {
+        "file": "ru/negative-119.wav",
+        "word": "друзья",
+        "role": "negative",
+        "sha256": "90291b3098df26724025d06054db5f2188bff7aa5194f50ede4755287e95574e"
+      },
+      {
+        "file": "ru/validation-39.wav",
+        "word": "друзья",
+        "role": "validation",
+        "sha256": "ba89d5d0e53e96fffcb9316eae830bd586f0658d67b8b2ceceaa12b1a91456ad"
+      },
+      {
+        "file": "ru/negative-120.wav",
+        "word": "круг",
+        "role": "negative",
+        "sha256": "33cb53cb334c0b23f393ccbde61952ef2bc4ec5d40770e68cc1c16fa0b3d21e6"
+      },
+      {
+        "file": "ru/negative-121.wav",
+        "word": "круг",
+        "role": "negative",
+        "sha256": "783b69368b4a9351d55d3a22ae0c7c8edcdbbd0fc5beb29efa80ae0825fca42f"
+      },
+      {
+        "file": "ru/negative-122.wav",
+        "word": "круг",
+        "role": "negative",
+        "sha256": "28b339709746f8e01bc5f7f9686c26278e7eaa2f32fd0a6e46ce2e7ebe0501a8"
+      },
+      {
+        "file": "ru/validation-40.wav",
+        "word": "круг",
+        "role": "validation",
+        "sha256": "51f7feeefb466ea6687372aeffc623b087344f76b15c569f73bdd8009fcbd9d3"
+      },
+      {
+        "file": "ru/negative-123.wav",
+        "word": "другое",
+        "role": "negative",
+        "sha256": "20d43870e50600a59eee0fcb6a28979fc17a0a5243d454d7d0e3e80071608d92"
+      },
+      {
+        "file": "ru/negative-124.wav",
+        "word": "другое",
+        "role": "negative",
+        "sha256": "120e164836477174541528aeafb6a35e165ed100308990bbeb911ee7141064ac"
+      },
+      {
+        "file": "ru/negative-125.wav",
+        "word": "другое",
+        "role": "negative",
+        "sha256": "555be97283be554b4015958075bcfd8ca5f9209a3d61f652d85281227d9383b6"
+      },
+      {
+        "file": "ru/validation-41.wav",
+        "word": "другое",
+        "role": "validation",
+        "sha256": "b5cbd307839fce91ddb87d61fb98915d03642d4365216ddf9c8df949c0efe248"
+      },
+      {
+        "file": "ru/negative-126.wav",
+        "word": "вдруг",
+        "role": "negative",
+        "sha256": "8a5fa180869b5419217b4d32977ef7c9a9813d5ad876fd8d0986375bee0612f3"
+      },
+      {
+        "file": "ru/negative-127.wav",
+        "word": "вдруг",
+        "role": "negative",
+        "sha256": "cdb19afc3805f25d44177ba8a2d2e75bd8284a4b174713cd25691255da5c4de8"
+      },
+      {
+        "file": "ru/negative-128.wav",
+        "word": "вдруг",
+        "role": "negative",
+        "sha256": "056eb9fca7d3f7ee928a0c4e4e4a0bfdcdd7d7e9912ca55c00e9ec916edff872"
+      },
+      {
+        "file": "ru/validation-42.wav",
+        "word": "вдруг",
+        "role": "validation",
+        "sha256": "e555dec5d3988b1ef37f40e83545398ca13295e12a4f1a7fcaf61c186f5ff327"
+      },
+      {
+        "file": "ru/negative-129.wav",
+        "word": "братство",
+        "role": "negative",
+        "sha256": "ac14ee30102b592be94ac5f23422809e497d2bdb4a80f017b98163bfc4d2dc4f"
+      },
+      {
+        "file": "ru/negative-130.wav",
+        "word": "братство",
+        "role": "negative",
+        "sha256": "c0f56a73c2844ed2dbcc658819e683e510e41eb2838da0872df83dcc023e5f33"
+      },
+      {
+        "file": "ru/negative-131.wav",
+        "word": "братство",
+        "role": "negative",
+        "sha256": "7693a6c699756dd8175ee30cc6c80632cb4d5a531ab8ca6ede3f270def0ea1e4"
+      },
+      {
+        "file": "ru/validation-43.wav",
+        "word": "братство",
+        "role": "validation",
+        "sha256": "2f9fadd05001f902c3ebee2752928a990b76266520c29e2518d37b564a7d422d"
+      },
+      {
+        "file": "ru/negative-132.wav",
+        "word": "брать",
+        "role": "negative",
+        "sha256": "88db44b579946f279703b4b90a913d843cc0c0ca95863f5098ed5330c36b1308"
+      },
+      {
+        "file": "ru/negative-133.wav",
+        "word": "брать",
+        "role": "negative",
+        "sha256": "2c595ff942a391df70987bc29f609f259928efd3e6c5b1d5a3322c1c376bca6f"
+      },
+      {
+        "file": "ru/negative-134.wav",
+        "word": "брать",
+        "role": "negative",
+        "sha256": "16b78a1b4ac48a5f257bb5ec408f64713932090694aeb4c997127e41debca27e"
+      },
+      {
+        "file": "ru/validation-44.wav",
+        "word": "брать",
+        "role": "validation",
+        "sha256": "d262438ab8ba769a97ea8526b66e5dd98cf02ef865502caa95a7b78f753c2788"
+      },
+      {
+        "file": "ru/negative-135.wav",
+        "word": "другой",
+        "role": "negative",
+        "sha256": "2946636018c37a745fdce83091cddb8a010677605338b863861cfb04961ed587"
+      },
+      {
+        "file": "ru/negative-136.wav",
+        "word": "другой",
+        "role": "negative",
+        "sha256": "1cae531590ad26c6a52f481c33a2f18a28a7ea82d9723a062a525dbcf38f69a1"
+      },
+      {
+        "file": "ru/negative-137.wav",
+        "word": "другой",
+        "role": "negative",
+        "sha256": "af7a4997d238891f08d9814e6efaa21a94910e7d065d23dd804b7d88bb905997"
+      },
+      {
+        "file": "ru/validation-45.wav",
+        "word": "другой",
+        "role": "validation",
+        "sha256": "576c236660d6b4411ccb7748aa148ffd2731627b32de54db8b803a6a4f268262"
+      }
+    ],
+    "en": [
+      {
+        "file": "en/negative-0.wav",
+        "word": "hello",
+        "role": "negative",
+        "sha256": "84495a5a7cde8afb6ba6f87769a991bde3842ce2cdb97217d394ea3ed838e304"
+      },
+      {
+        "file": "en/negative-1.wav",
+        "word": "hello",
+        "role": "negative",
+        "sha256": "3009a576cdddaa9068282a9f41e73ed6331e13930ae432b9c98f72d0cee5e5d4"
+      },
+      {
+        "file": "en/negative-2.wav",
+        "word": "hello",
+        "role": "negative",
+        "sha256": "54c1ec6333241cf28db29f2c0decfb9650263c063f7e10bc7131d17032629f0e"
+      },
+      {
+        "file": "en/negative-3.wav",
+        "word": "today",
+        "role": "negative",
+        "sha256": "6e25e39484c85cc09d45795ec1b99eb3098f26e1c25b834c5c340c0dd3a7406d"
+      },
+      {
+        "file": "en/negative-4.wav",
+        "word": "today",
+        "role": "negative",
+        "sha256": "e758a731d9325d7773d2b93e292674c1008e60aa0dd7c379bbba1df168279cbf"
+      },
+      {
+        "file": "en/negative-5.wav",
+        "word": "today",
+        "role": "negative",
+        "sha256": "b61b1a81a6c7436e28898b9a045fa7536425d95fba339c1720b12d6d59e43ae9"
+      },
+      {
+        "file": "en/negative-6.wav",
+        "word": "tomorrow",
+        "role": "negative",
+        "sha256": "a3bbf3e92c7007f78e71742bff542088d83117b5c30b0cbf81fe9d3c5025db3e"
+      },
+      {
+        "file": "en/negative-7.wav",
+        "word": "tomorrow",
+        "role": "negative",
+        "sha256": "3b3666052cfd6dad92b7601d6575098cffaf5d7d215730672f7aa17f3d6b1ed3"
+      },
+      {
+        "file": "en/negative-8.wav",
+        "word": "tomorrow",
+        "role": "negative",
+        "sha256": "33ededda2f3822416ce2d6b6c9ef6d63c5c410b23acd6650026582eab880d77c"
+      },
+      {
+        "file": "en/negative-9.wav",
+        "word": "weather",
+        "role": "negative",
+        "sha256": "971599b8a4069cd1a01162d082b50ad578806a0d52eb1711bfef3a6b813e905d"
+      },
+      {
+        "file": "en/negative-10.wav",
+        "word": "weather",
+        "role": "negative",
+        "sha256": "dc1aeb9bec03da64e2f415a0a0e760038cce0ef443ba9c0e5fe44d6504af583e"
+      },
+      {
+        "file": "en/negative-11.wav",
+        "word": "weather",
+        "role": "negative",
+        "sha256": "55ae2d290e56f82c051e2d3b186cf751ed874c02df207f1b30c4c61aca28e2db"
+      },
+      {
+        "file": "en/negative-12.wav",
+        "word": "window",
+        "role": "negative",
+        "sha256": "ee55e90d8b41d3c31af843dd818f4c91597296e99c1a3eb0c0132853b13545e6"
+      },
+      {
+        "file": "en/negative-13.wav",
+        "word": "window",
+        "role": "negative",
+        "sha256": "78711d0e71f820fd886dd0cec3e0b4854ff93fb176637dce31571b2f830175fe"
+      },
+      {
+        "file": "en/negative-14.wav",
+        "word": "window",
+        "role": "negative",
+        "sha256": "52b5eac00a3b4cd4bb054da720292a335e64659d3027a0a497af2d885d7bb3ea"
+      },
+      {
+        "file": "en/negative-15.wav",
+        "word": "project",
+        "role": "negative",
+        "sha256": "1527e663147257b4c444481adae5a619f890dbd9010db821cec546c32187111d"
+      },
+      {
+        "file": "en/negative-16.wav",
+        "word": "project",
+        "role": "negative",
+        "sha256": "f80c1f71cc2c3d3068fb0dda99408408cf5852d257e3edefbaa4608804462d0e"
+      },
+      {
+        "file": "en/negative-17.wav",
+        "word": "project",
+        "role": "negative",
+        "sha256": "e7ad47ac47ca9a98eee96216c9fad60c54a5cf62ab66309004205bc673edb1e3"
+      },
+      {
+        "file": "en/negative-18.wav",
+        "word": "computer",
+        "role": "negative",
+        "sha256": "7c77e3f544c070cc3f44d9ecf879e318fe5ecdb1b4b318be43d6b33c73676dfd"
+      },
+      {
+        "file": "en/negative-19.wav",
+        "word": "computer",
+        "role": "negative",
+        "sha256": "99f7586f1f2fe9e12c1ddca737ac16b558f9f7078ba5a9cb04343967f806aa47"
+      },
+      {
+        "file": "en/negative-20.wav",
+        "word": "computer",
+        "role": "negative",
+        "sha256": "b57887ad76d01d4a2145680b12f98672d6f17f2e182514f5a95b3e9d8c708d47"
+      },
+      {
+        "file": "en/negative-21.wav",
+        "word": "thank you",
+        "role": "negative",
+        "sha256": "17b0259de8ab790d44094de2a5c20d5547f97aef53eeed37a2cca30a04fa669c"
+      },
+      {
+        "file": "en/negative-22.wav",
+        "word": "thank you",
+        "role": "negative",
+        "sha256": "fd7b6871fa7bae824525a099b31114134597b18e2bf7413137395e3fc220d6c2"
+      },
+      {
+        "file": "en/negative-23.wav",
+        "word": "thank you",
+        "role": "negative",
+        "sha256": "308de559ce3f319ec0e3d1256d24b871b54536a0db007cea3652680c4a509174"
+      },
+      {
+        "file": "en/negative-24.wav",
+        "word": "good morning",
+        "role": "negative",
+        "sha256": "2943bc9995a6635f2f509aaa15493da582e3eba060c6ebcdde44edb04602aa3f"
+      },
+      {
+        "file": "en/negative-25.wav",
+        "word": "good morning",
+        "role": "negative",
+        "sha256": "73a5506a5b61b95412c0c9a2ce765b763ddd7b5ae7c384ae2975b62e3feb9e50"
+      },
+      {
+        "file": "en/negative-26.wav",
+        "word": "good morning",
+        "role": "negative",
+        "sha256": "f30d30efe7e60c32574ef09310d01d705a8d2a56b44e4d0a7ad289f54e6ee2e2"
+      },
+      {
+        "file": "en/negative-27.wav",
+        "word": "open",
+        "role": "negative",
+        "sha256": "ccc4a8fd98e012c4259a421f8fc4d456bce04dfa05c7668ad00f3481ccffddb5"
+      },
+      {
+        "file": "en/negative-28.wav",
+        "word": "open",
+        "role": "negative",
+        "sha256": "0fda961445ff6a9f60bec772d6e162b92d93faa015b8e8b022073681f6bdbbfb"
+      },
+      {
+        "file": "en/negative-29.wav",
+        "word": "open",
+        "role": "negative",
+        "sha256": "45dc1fc908c21d44599988581bb60ff626e34100f065a17b64dde58c51ba6809"
+      },
+      {
+        "file": "en/negative-30.wav",
+        "word": "close",
+        "role": "negative",
+        "sha256": "cc2eef5faa038493a6e47d325dc99a9ca5d89b5930dc86c03f134b9d7e43b15b"
+      },
+      {
+        "file": "en/negative-31.wav",
+        "word": "close",
+        "role": "negative",
+        "sha256": "364999d6f0184e4823a486b4d40bbede181abaded0c97f4a2ca15b5e0ae6fd06"
+      },
+      {
+        "file": "en/negative-32.wav",
+        "word": "close",
+        "role": "negative",
+        "sha256": "b6deb3b0e9faed3b68f9ead0722ed62a76b66d87913ddbfe773db0add5dd544b"
+      },
+      {
+        "file": "en/negative-33.wav",
+        "word": "question",
+        "role": "negative",
+        "sha256": "258e6a96fba0efe3d91870ba14ea37f4746341c5df0ee24ff042b81fd917c379"
+      },
+      {
+        "file": "en/negative-34.wav",
+        "word": "question",
+        "role": "negative",
+        "sha256": "8c6cf027f159ab518978d4c444e475e53b914e2c8702e36b147de6087696375b"
+      },
+      {
+        "file": "en/negative-35.wav",
+        "word": "question",
+        "role": "negative",
+        "sha256": "26a246592a6fa960c523d88047a629b21cdac1c7cc24efef272432dfe84466e9"
+      },
+      {
+        "file": "en/negative-36.wav",
+        "word": "answer",
+        "role": "negative",
+        "sha256": "264559352dfa66150edf67408762ee843e7129c8345e7ad3cd4e11c35c5d5233"
+      },
+      {
+        "file": "en/negative-37.wav",
+        "word": "answer",
+        "role": "negative",
+        "sha256": "a308ce527276e4eeebe94b0b617b236ac8d4339cbee7b38a132ea213dc90f3cc"
+      },
+      {
+        "file": "en/negative-38.wav",
+        "word": "answer",
+        "role": "negative",
+        "sha256": "4fe00470210d999212697059875022e08469de45184b934c89783f1d80261d79"
+      },
+      {
+        "file": "en/negative-39.wav",
+        "word": "story",
+        "role": "negative",
+        "sha256": "e5c88cc607174ae8532c56e996ff641d908884e45393fd90b3b949e7b0e0c3fd"
+      },
+      {
+        "file": "en/negative-40.wav",
+        "word": "story",
+        "role": "negative",
+        "sha256": "064fdc75fdd5494f5cc9d0d719084b0887e8536431ffb419d70e29e09f737a8a"
+      },
+      {
+        "file": "en/negative-41.wav",
+        "word": "story",
+        "role": "negative",
+        "sha256": "da9d7421a0a0e852eb64a15c2648e597d32506c6a20fb717c87e11a01e17e207"
+      },
+      {
+        "file": "en/negative-42.wav",
+        "word": "please",
+        "role": "negative",
+        "sha256": "41a37eda01ff06f5f29235988f7f0267a4a9729451537a507f4e6209897b4c38"
+      },
+      {
+        "file": "en/negative-43.wav",
+        "word": "please",
+        "role": "negative",
+        "sha256": "a2d9f6f0f9cd4c7ceb89c2cbc0a522be106ca6bd19393dc47a41e5350c2cce2d"
+      },
+      {
+        "file": "en/negative-44.wav",
+        "word": "please",
+        "role": "negative",
+        "sha256": "154b8f5762a4b0620d217c7f332b78e98c196715d7400d84cd37aacd2e45cc96"
+      },
+      {
+        "file": "en/negative-45.wav",
+        "word": "music",
+        "role": "negative",
+        "sha256": "2b795f9b93f22ec82b022d7699756ebfecc8090230375795d498030038f6c58e"
+      },
+      {
+        "file": "en/negative-46.wav",
+        "word": "music",
+        "role": "negative",
+        "sha256": "29460e3c11d269199393ccaeff278ee3582febdf89cee95efea059b8ef2e8080"
+      },
+      {
+        "file": "en/negative-47.wav",
+        "word": "music",
+        "role": "negative",
+        "sha256": "606840d646530271ada7c566e79f11203185142cf0b3248cf083e9c7f0aca68f"
+      },
+      {
+        "file": "en/negative-48.wav",
+        "word": "screen",
+        "role": "negative",
+        "sha256": "1d64733a80712028d5b25c64d04d8f95750fb1746f9a5cdc3b1c656b432f3e48"
+      },
+      {
+        "file": "en/negative-49.wav",
+        "word": "screen",
+        "role": "negative",
+        "sha256": "30f4a6dc28406ffeab9195372ec14ce523e07796d09873c1357d046dbe9c7a63"
+      },
+      {
+        "file": "en/negative-50.wav",
+        "word": "screen",
+        "role": "negative",
+        "sha256": "e07d864253afd00e69ab7f2bda9d54458343cc7c24a848f04c79226724b06f59"
+      },
+      {
+        "file": "en/negative-51.wav",
+        "word": "time",
+        "role": "negative",
+        "sha256": "783e14a477e4dbafec4734c4a92de73823eeb0cc466baa10f991a49e390799e3"
+      },
+      {
+        "file": "en/negative-52.wav",
+        "word": "time",
+        "role": "negative",
+        "sha256": "58910049d2f3ae4c25898641fbc6e38f2054afca2932492cf3702fabcb61926b"
+      },
+      {
+        "file": "en/negative-53.wav",
+        "word": "time",
+        "role": "negative",
+        "sha256": "4f0e9ba6228208d58d9a20f3df68a902704bc28645778e2a9a8a3745e836bd50"
+      },
+      {
+        "file": "en/negative-54.wav",
+        "word": "next",
+        "role": "negative",
+        "sha256": "c519eb970bd5b6d550447521355bebc8560256997b4cae63a1a701467a5312ec"
+      },
+      {
+        "file": "en/negative-55.wav",
+        "word": "next",
+        "role": "negative",
+        "sha256": "91b4c52c67e814d3b99f0a51ba7dbdd3b7925fbdc309701e80a3662a51fe7027"
+      },
+      {
+        "file": "en/negative-56.wav",
+        "word": "next",
+        "role": "negative",
+        "sha256": "053ee8da0cb676b370ae91d0a001865c192abbcdaf3a66843b7498d5fd7b07a5"
+      },
+      {
+        "file": "en/negative-57.wav",
+        "word": "ready",
+        "role": "negative",
+        "sha256": "bf7de332b3d4c34487b4c9f4a3a5dcc58a6c419da6039ef05f88e339217b6718"
+      },
+      {
+        "file": "en/negative-58.wav",
+        "word": "ready",
+        "role": "negative",
+        "sha256": "ac9e0543549a431a7354f569fbfc4b1be0c96b8429460a57ee507ee955e565ea"
+      },
+      {
+        "file": "en/negative-59.wav",
+        "word": "ready",
+        "role": "negative",
+        "sha256": "2581760a488a22de5c2df8fa29c7e14cfa94ce1eaef8560634d730c0521a7378"
+      },
+      {
+        "file": "en/negative-60.wav",
+        "word": "start",
+        "role": "negative",
+        "sha256": "4ce6c358ad449be7d04e997a7cd91e7a001962d4dad9a7231eb74d7e03f8bfe1"
+      },
+      {
+        "file": "en/negative-61.wav",
+        "word": "start",
+        "role": "negative",
+        "sha256": "bfcc33641dbacdfc3a9e569c0bddf4a9d33d4ea84fba366e831222eaa41ba978"
+      },
+      {
+        "file": "en/negative-62.wav",
+        "word": "start",
+        "role": "negative",
+        "sha256": "f434f4d72f68abd9dfe03d25d890784f9e33ae95ac9709e31cc90535d607e7af"
+      },
+      {
+        "file": "en/negative-63.wav",
+        "word": "stop",
+        "role": "negative",
+        "sha256": "af661f7687da400ce20df1e624573bf799c444786673d51277cef4b1111b5b2b"
+      },
+      {
+        "file": "en/negative-64.wav",
+        "word": "stop",
+        "role": "negative",
+        "sha256": "27742f885a4617dbdd52ab509a5049194bf6e88ef607b50c61495b8c6a6b80d1"
+      },
+      {
+        "file": "en/negative-65.wav",
+        "word": "stop",
+        "role": "negative",
+        "sha256": "686d74cf7f778d8a0620459fc6c217e0db81a73dc48b6fffae92714b7c464131"
+      },
+      {
+        "file": "en/negative-66.wav",
+        "word": "camera",
+        "role": "negative",
+        "sha256": "39bfab2f247fe950e97bcf1e6b68cb717e36cf48afd8adbf7e54c17f8aadf94e"
+      },
+      {
+        "file": "en/negative-67.wav",
+        "word": "camera",
+        "role": "negative",
+        "sha256": "43ca01fc8d63eb9eeaa2d002d434d8369db3b4fc3b761b3bdee08256f179fccf"
+      },
+      {
+        "file": "en/negative-68.wav",
+        "word": "camera",
+        "role": "negative",
+        "sha256": "df355c09ef0933355839a34cad1f2b6541ce02ec935a3de2e3d88568d9fe7e42"
+      },
+      {
+        "file": "en/negative-69.wav",
+        "word": "picture",
+        "role": "negative",
+        "sha256": "9ee339b10285b984911a54392a56a7eff5dbf362158013c2dbf5ce74e6417034"
+      },
+      {
+        "file": "en/negative-70.wav",
+        "word": "picture",
+        "role": "negative",
+        "sha256": "7b1850c5268bd3fd15c3b18332b5067c62bf05f170b1fa73364fbb784f0f6adb"
+      },
+      {
+        "file": "en/negative-71.wav",
+        "word": "picture",
+        "role": "negative",
+        "sha256": "fffd8fcf6d6b21b17f2ce546aae9064479e731e20ddd70ac82792c1951200f09"
+      },
+      {
+        "file": "en/negative-72.wav",
+        "word": "video",
+        "role": "negative",
+        "sha256": "60750a3f3e256b0a97851cbd801b61dcbad65e2eb0d088e28751d9cc2c4870ad"
+      },
+      {
+        "file": "en/negative-73.wav",
+        "word": "video",
+        "role": "negative",
+        "sha256": "7ae5892bf9798b398608ed9902d7b32ef2d20c511b1868d0a5cd9f6d1df7d07a"
+      },
+      {
+        "file": "en/negative-74.wav",
+        "word": "video",
+        "role": "negative",
+        "sha256": "018705276290db58c1aab6fecbd88d3ab4de3ecde61ce147d70fe8291fcb915b"
+      },
+      {
+        "file": "en/negative-75.wav",
+        "word": "name",
+        "role": "negative",
+        "sha256": "48b67a84e0d18a07223c4251a6c3224d6b743b6c91bee879e96f2d5be7078540"
+      },
+      {
+        "file": "en/negative-76.wav",
+        "word": "name",
+        "role": "negative",
+        "sha256": "b0704eb0c3a0076aa40c6180026cfa43fb986bf60785eff7a197c369848cc54c"
+      },
+      {
+        "file": "en/negative-77.wav",
+        "word": "name",
+        "role": "negative",
+        "sha256": "af6e64de223cffe10d892b266047bd46a29e49f9a3c9d65507dc66b54223d338"
+      },
+      {
+        "file": "en/negative-78.wav",
+        "word": "work",
+        "role": "negative",
+        "sha256": "4ee650516c1da8067adaa8b1d5d64909b162a70197f57203f6f7785d465e4131"
+      },
+      {
+        "file": "en/negative-79.wav",
+        "word": "work",
+        "role": "negative",
+        "sha256": "fdb5c5168462226476fdba7717775b735f21daf9fd46063f8b2e071b0cdd86f3"
+      },
+      {
+        "file": "en/negative-80.wav",
+        "word": "work",
+        "role": "negative",
+        "sha256": "67bfe2709723b9e76db6295dd452608f2ba4f874af057bae84062c123d29c7ca"
+      },
+      {
+        "file": "en/negative-81.wav",
+        "word": "file",
+        "role": "negative",
+        "sha256": "a2ff01f0bcb6b41ca85d63cc961ee096088f2186cd35899f46e9c6f7d4843980"
+      },
+      {
+        "file": "en/negative-82.wav",
+        "word": "file",
+        "role": "negative",
+        "sha256": "14aa16d8ae3daa53971fea05f2b4d485cb640e0fe13115d93843f99cda6afc4e"
+      },
+      {
+        "file": "en/negative-83.wav",
+        "word": "file",
+        "role": "negative",
+        "sha256": "a58bf81062cc6bd7f163bb98890c829f82e83ad3338eecdaf1ed197c24b05284"
+      },
+      {
+        "file": "en/negative-84.wav",
+        "word": "save",
+        "role": "negative",
+        "sha256": "018bc93736fcd70077df547ef28da8de3c55094304d20ea5caa17762efd64261"
+      },
+      {
+        "file": "en/negative-85.wav",
+        "word": "save",
+        "role": "negative",
+        "sha256": "65048cc31aade776ad1b81b682a1aa50317a1fb5e9fb5c75c6dabb14230469bc"
+      },
+      {
+        "file": "en/negative-86.wav",
+        "word": "save",
+        "role": "negative",
+        "sha256": "bcd77039872e11cb7635e6373e58b63f1a011f6140108e65a85f69f5ad7d73ff"
+      },
+      {
+        "file": "en/negative-87.wav",
+        "word": "friend",
+        "role": "negative",
+        "sha256": "4d5c9a52621736c5a16fe6b8a3aa63f02fe515896b09d63a08a009c0bb23e9b1"
+      },
+      {
+        "file": "en/negative-88.wav",
+        "word": "friend",
+        "role": "negative",
+        "sha256": "4db8d80a0753eedbded83693605650c48c79fa265081c521c30c7455b1a96f28"
+      },
+      {
+        "file": "en/negative-89.wav",
+        "word": "friend",
+        "role": "negative",
+        "sha256": "21a974bd93cdbc06dac3c246895f41bf42854c3ca3eb1ebebb27892eb75b98d6"
+      },
+      {
+        "file": "en/negative-90.wav",
+        "word": "brother",
+        "role": "negative",
+        "sha256": "5b128d28f87795ce273e51dfbb5f106601caf4dd3e49037550d7dce5a8acc59f"
+      },
+      {
+        "file": "en/negative-91.wav",
+        "word": "brother",
+        "role": "negative",
+        "sha256": "215f20b677cadf0d90a27f4d7e7d3c6a9693914cc250392ac9c531b679783a6a"
+      },
+      {
+        "file": "en/negative-92.wav",
+        "word": "brother",
+        "role": "negative",
+        "sha256": "2dbf355b309d0b391147bd8019698ca2a7d60d124f8ac127ea03a07397f1e5ec"
+      },
+      {
+        "file": "en/negative-93.wav",
+        "word": "another",
+        "role": "negative",
+        "sha256": "49dacb530eb8d558792859da0d63824148a925f02fbef18554440742657285b5"
+      },
+      {
+        "file": "en/negative-94.wav",
+        "word": "another",
+        "role": "negative",
+        "sha256": "6c01ade33791224cb460ae5dfe0e0d11fe20598db204215cd9ed377d6163e146"
+      },
+      {
+        "file": "en/negative-95.wav",
+        "word": "another",
+        "role": "negative",
+        "sha256": "392c491ac6c5ad84476f9df558b1f06610e9ab61f694e99e5003cc2226e42f70"
+      },
+      {
+        "file": "en/negative-96.wav",
+        "word": "around",
+        "role": "negative",
+        "sha256": "3b9077cf6fd275936a9467e2a423136422895767b044f5d0fffab03f53df7224"
+      },
+      {
+        "file": "en/negative-97.wav",
+        "word": "around",
+        "role": "negative",
+        "sha256": "85edcb37437075352ce976718c888293bbb77d722d0aa9822a306aacf4a4fed2"
+      },
+      {
+        "file": "en/negative-98.wav",
+        "word": "around",
+        "role": "negative",
+        "sha256": "120b1ff1b8d26ac37b21a7f844ab1d0f6aa92d2106b3cd4a08d4f938c424c4a2"
+      },
+      {
+        "file": "en/negative-99.wav",
+        "word": "garden",
+        "role": "negative",
+        "sha256": "86190431bf56a1a2ec7402f84eaad5880799e22ffa94791062bdd60376e9ee82"
+      },
+      {
+        "file": "en/negative-100.wav",
+        "word": "garden",
+        "role": "negative",
+        "sha256": "768fd018b7fada1fc5fb5daaf835ea9c70db3407f1ec9c6bd4c632cb44100bbd"
+      },
+      {
+        "file": "en/negative-101.wav",
+        "word": "garden",
+        "role": "negative",
+        "sha256": "a333fa81256e3ccafef1de9f3ed7455c31ba3a134dbec2831f800b1cf683755e"
+      },
+      {
+        "file": "en/negative-102.wav",
+        "word": "house",
+        "role": "negative",
+        "sha256": "21cafe5193982c5999503691f5f47eb377b0b7fe493564793dfe9762e5d38c6b"
+      },
+      {
+        "file": "en/negative-103.wav",
+        "word": "house",
+        "role": "negative",
+        "sha256": "df87367ca0f6b4f0564284ffb8b8188f25ff54a09d3143e8c774f3826e76266a"
+      },
+      {
+        "file": "en/negative-104.wav",
+        "word": "house",
+        "role": "negative",
+        "sha256": "008cf38b0c5ac6eaad028a0248a1761b5cdb06e0c43412efb136338ee99713a7"
+      },
+      {
+        "file": "en/negative-105.wav",
+        "word": "phone",
+        "role": "negative",
+        "sha256": "b0b5e3526f3ec106ce2ed3e20a4cf47aaf7fda08a458cb2672ac501299fcf270"
+      },
+      {
+        "file": "en/negative-106.wav",
+        "word": "phone",
+        "role": "negative",
+        "sha256": "53c68e1f1b3a217abcd1945f762d95a5a921e5331a54d7d7e6235fa7c9e809b9"
+      },
+      {
+        "file": "en/negative-107.wav",
+        "word": "phone",
+        "role": "negative",
+        "sha256": "feee1925f404c054c5b0537e21c34324783026ad79b284c4ac52ce00fa686bb9"
+      },
+      {
+        "file": "en/negative-108.wav",
+        "word": "message",
+        "role": "negative",
+        "sha256": "8790a4b7c8d6c8e1c9e9f6939fcb5d230def1218a3e46f2e8044af0af905362c"
+      },
+      {
+        "file": "en/negative-109.wav",
+        "word": "message",
+        "role": "negative",
+        "sha256": "80b1ea7db0031b4148b85d7f727a9a119a7ec4238aac9483163fde44ab50e1a2"
+      },
+      {
+        "file": "en/negative-110.wav",
+        "word": "message",
+        "role": "negative",
+        "sha256": "cef9a224df97a03b3e3ff3b9cfc97af82e32234a236fad4d55549091b8cffc01"
+      },
+      {
+        "file": "en/negative-111.wav",
+        "word": "morning",
+        "role": "negative",
+        "sha256": "caca587c97ef32969652dd4d50adeeb6ecc4de87a52e931b9424d6a4f2399ec9"
+      },
+      {
+        "file": "en/negative-112.wav",
+        "word": "morning",
+        "role": "negative",
+        "sha256": "4abea7c5e6b942d68f620c394583d9c11f219b5486ca1e5f01fa887653244a90"
+      },
+      {
+        "file": "en/negative-113.wav",
+        "word": "morning",
+        "role": "negative",
+        "sha256": "73abe0ef9ed5d92dc1892d7f7c455ae0a86be0fceffe8c245a683ce2004a0789"
+      },
+      {
+        "file": "en/negative-114.wav",
+        "word": "evening",
+        "role": "negative",
+        "sha256": "a783af17525cf2e01f62379237486d26a0a3dbddaa407fafc65b5c00ee3b4478"
+      },
+      {
+        "file": "en/negative-115.wav",
+        "word": "evening",
+        "role": "negative",
+        "sha256": "b5bee24a64c1e3dc6715df029ee7c7f373d87d9983ea63908bfa70b3230770b4"
+      },
+      {
+        "file": "en/negative-116.wav",
+        "word": "evening",
+        "role": "negative",
+        "sha256": "e3243355b3911005e2b980a99a32480667829e02b13a9094a46fc253823b9626"
+      },
+      {
+        "file": "en/negative-117.wav",
+        "word": "coffee",
+        "role": "negative",
+        "sha256": "2ed19212c14eaedb1cf1fdd74aa813679af878a302b0e1fafab22456e584d2c3"
+      },
+      {
+        "file": "en/negative-118.wav",
+        "word": "coffee",
+        "role": "negative",
+        "sha256": "e3a48a39a11721b4077eb6cc34e79a14bdbbe3412818f22f3183b2ac80de036e"
+      },
+      {
+        "file": "en/negative-119.wav",
+        "word": "coffee",
+        "role": "negative",
+        "sha256": "a4294fac3acdb2aa4dfde8fc98ea7e9a48d214aa5c2cbb4f15a0d5115e87434a"
+      },
+      {
+        "file": "en/negative-120.wav",
+        "word": "water",
+        "role": "negative",
+        "sha256": "1f70f00ddd7343d1efd36c1fd7f3d8ab858894a60faa039830787c5a7cf221f6"
+      },
+      {
+        "file": "en/negative-121.wav",
+        "word": "water",
+        "role": "negative",
+        "sha256": "fb6bcac2ca04d74c73c39205507c47f7cea504556a69407ba7877aa17a30c981"
+      },
+      {
+        "file": "en/negative-122.wav",
+        "word": "water",
+        "role": "negative",
+        "sha256": "51020ba58c4e1474698428ad1453fc5a96f4efc8952f4f9f56290d5a79cdd70f"
+      },
+      {
+        "file": "en/negative-123.wav",
+        "word": "city",
+        "role": "negative",
+        "sha256": "f8c742bcef2fe7f831f9a6c186533e79638fa6c0504ec6350505997aae799359"
+      },
+      {
+        "file": "en/negative-124.wav",
+        "word": "city",
+        "role": "negative",
+        "sha256": "f087470d182ee43046e16d0010979f79eb9eb3bd660e6686e8ac0e152e848a76"
+      },
+      {
+        "file": "en/negative-125.wav",
+        "word": "city",
+        "role": "negative",
+        "sha256": "c21d3494650546170ff2a892c0a3eb5ed9b12d8701809c2453308084b3330872"
+      },
+      {
+        "file": "en/negative-126.wav",
+        "word": "country",
+        "role": "negative",
+        "sha256": "df4ad6b8995d6fc7b574b8f33a505f44ecec84fc6cdf82b4309e0a8f0faed815"
+      },
+      {
+        "file": "en/negative-127.wav",
+        "word": "country",
+        "role": "negative",
+        "sha256": "71858b13f2ee460ae05cea57522fde7651ede60b11a5451e6beb453d98bbba36"
+      },
+      {
+        "file": "en/negative-128.wav",
+        "word": "country",
+        "role": "negative",
+        "sha256": "9c8508443d435b96c3d9984df0a1e17b99de5aaa9f5c3e8c10ca5030dec5502a"
+      },
+      {
+        "file": "en/negative-129.wav",
+        "word": "result",
+        "role": "negative",
+        "sha256": "980146331ba1270973919297d87a4008218a4cda35d5ad4efd3e3c09b0519c3d"
+      },
+      {
+        "file": "en/negative-130.wav",
+        "word": "result",
+        "role": "negative",
+        "sha256": "b2e976df4347d90b3a7d049c2128725d1269a40b0853b4fe6a940179d3d6bbdc"
+      },
+      {
+        "file": "en/negative-131.wav",
+        "word": "result",
+        "role": "negative",
+        "sha256": "f83aa65d4a557f32acfcea287b46368d3d2f7942ff089a2b02569b8d8e14e4d9"
+      },
+      {
+        "file": "en/negative-132.wav",
+        "word": "testing",
+        "role": "negative",
+        "sha256": "7014a879f49b73eda6fceef67b96de0ce3b38ae8ff4a3ff19b79c80e45a47b13"
+      },
+      {
+        "file": "en/negative-133.wav",
+        "word": "testing",
+        "role": "negative",
+        "sha256": "2b9a01f050138025f9f14ae60a6c5ade71b7c19c9fc602a79c7c0d4db957499a"
+      },
+      {
+        "file": "en/negative-134.wav",
+        "word": "testing",
+        "role": "negative",
+        "sha256": "a229c2226daa56035985b48a6d2222c6ef965514b8c523f612aad144e93e9b80"
+      },
+      {
+        "file": "en/negative-135.wav",
+        "word": "settings",
+        "role": "negative",
+        "sha256": "b090ff9c0a907ebdbf9d01862f50c9da6af126ddfc8e73baeb7a5a7f8318dbe7"
+      },
+      {
+        "file": "en/negative-136.wav",
+        "word": "settings",
+        "role": "negative",
+        "sha256": "b53de21c577bb78145ace2d08c0322f51f24c99245a214b325450777583ef7b2"
+      },
+      {
+        "file": "en/negative-137.wav",
+        "word": "settings",
+        "role": "negative",
+        "sha256": "a0d6a928f889fb786f1a6a3e21af56142722e410f3e9d7caadf975486518b5b8"
+      },
+      {
+        "file": "en/validation-0.wav",
+        "word": "hello",
+        "role": "validation",
+        "sha256": "2aaca8b05037a43044bf1d24a8bd4f0a47bdcc5346c10f0488657d6e37a4a204"
+      },
+      {
+        "file": "en/validation-1.wav",
+        "word": "today",
+        "role": "validation",
+        "sha256": "db24dc0fc366ed8903e114b7afdc44f7b73a1a204230ebf00c79a8945ecfaeec"
+      },
+      {
+        "file": "en/validation-2.wav",
+        "word": "tomorrow",
+        "role": "validation",
+        "sha256": "a9a3ee7d82f1611d69ce2af197428800895cf70055edcaa1ffc3532d879c5ce3"
+      },
+      {
+        "file": "en/validation-3.wav",
+        "word": "weather",
+        "role": "validation",
+        "sha256": "dd3674bc2089ab9d1919df831b8a848f0f3bdba9277d56c53e978e6aee6d1b8a"
+      },
+      {
+        "file": "en/validation-4.wav",
+        "word": "window",
+        "role": "validation",
+        "sha256": "79848b0b2a9d89895360611df10b942693f40fc762ad20f91e673a72c6194678"
+      },
+      {
+        "file": "en/validation-5.wav",
+        "word": "project",
+        "role": "validation",
+        "sha256": "4b4c241daa41560a8207a4432d4dc445a868e52e2e441f027d9fd8a8dd5331bf"
+      },
+      {
+        "file": "en/validation-6.wav",
+        "word": "computer",
+        "role": "validation",
+        "sha256": "5f42a7c748e3c1e5a89326e62ba18a57f6de4dd54954dc90e0a8adaf5a8fbf3b"
+      },
+      {
+        "file": "en/validation-7.wav",
+        "word": "thank you",
+        "role": "validation",
+        "sha256": "2ab7de2be343277361c4d723465ae353ac50795118a9a0034f89a4b86a31d393"
+      },
+      {
+        "file": "en/validation-8.wav",
+        "word": "good morning",
+        "role": "validation",
+        "sha256": "d263121008a6d97b9dcbd3588a5a3d6debb2f2fcb1cd724cb382ab8a01eacfb7"
+      },
+      {
+        "file": "en/validation-9.wav",
+        "word": "open",
+        "role": "validation",
+        "sha256": "1ef77cbe0c7784e4802f4599b7cb7ae283fea5c772f788c2ec079a9262cac037"
+      },
+      {
+        "file": "en/validation-10.wav",
+        "word": "close",
+        "role": "validation",
+        "sha256": "a453fb1edd9ee2096996df1e9f27d74c921db56e7d682188334e49b1c2c84bf8"
+      },
+      {
+        "file": "en/validation-11.wav",
+        "word": "question",
+        "role": "validation",
+        "sha256": "8b8fdf4a6a826a41d738fa20447c5688d421d245568b3bac98581675b1ed6997"
+      },
+      {
+        "file": "en/validation-12.wav",
+        "word": "answer",
+        "role": "validation",
+        "sha256": "8a610c8b68d712e850a261348b44588e60db3fae41dcab04d3b6c335d3be2047"
+      },
+      {
+        "file": "en/validation-13.wav",
+        "word": "story",
+        "role": "validation",
+        "sha256": "fb23e5032db5702fa700864ca6be53747e8fc8f314758fdaa3a1028883390f0f"
+      },
+      {
+        "file": "en/validation-14.wav",
+        "word": "please",
+        "role": "validation",
+        "sha256": "779161afb633e8f92126a9d962408db2e23763eb378d415a874830ed84ef2d5f"
+      },
+      {
+        "file": "en/validation-15.wav",
+        "word": "music",
+        "role": "validation",
+        "sha256": "f89dfd104e126a6a05024b23a7f29c4f62237e0d2f35524d938d8a3b425e69f7"
+      },
+      {
+        "file": "en/validation-16.wav",
+        "word": "screen",
+        "role": "validation",
+        "sha256": "8bc8fa171d873c1a653d5c9b7d1f017408ee2e6562c0f655db01f1b1ac20273b"
+      },
+      {
+        "file": "en/validation-17.wav",
+        "word": "time",
+        "role": "validation",
+        "sha256": "50aacae9de2005a61e1b983f249466a0f4014271080f725bf9660e4ab5ccd893"
+      },
+      {
+        "file": "en/validation-18.wav",
+        "word": "next",
+        "role": "validation",
+        "sha256": "96fd5588da49f894d0e50368fd51153a956cc1829b3f3b2303cb0df7a9c11cac"
+      },
+      {
+        "file": "en/validation-19.wav",
+        "word": "ready",
+        "role": "validation",
+        "sha256": "91b837393abc2add19da3902b751cd54a3d44dfe5321af635f468672b11254f8"
+      },
+      {
+        "file": "en/validation-20.wav",
+        "word": "start",
+        "role": "validation",
+        "sha256": "c72294b544ad7a8c0edc8f7cba8836527a7e721f0cc2ce3a424f2d4f79118108"
+      },
+      {
+        "file": "en/validation-21.wav",
+        "word": "stop",
+        "role": "validation",
+        "sha256": "ead59bccbba0053904c37dc805ab0016e8b3d39c7a56948328e6e3c678a47104"
+      },
+      {
+        "file": "en/validation-22.wav",
+        "word": "camera",
+        "role": "validation",
+        "sha256": "f18f804734cdd3931f2f2bf07979d5128171822ae1a43bf2a7a673e37c578547"
+      },
+      {
+        "file": "en/validation-23.wav",
+        "word": "picture",
+        "role": "validation",
+        "sha256": "09ddac9ac4e2c189b014797976d084db0523acdff2f23a960ad53746b75ced83"
+      },
+      {
+        "file": "en/validation-24.wav",
+        "word": "video",
+        "role": "validation",
+        "sha256": "48afc0e679e04bf20060895f90a4ac3971bdb9d2bc3d61c3abf84421dcdaeea1"
+      },
+      {
+        "file": "en/validation-25.wav",
+        "word": "name",
+        "role": "validation",
+        "sha256": "8a2debf091795267ab26d068bf810ce0c8d46fccefe9639d62d436ee1095d04f"
+      },
+      {
+        "file": "en/validation-26.wav",
+        "word": "work",
+        "role": "validation",
+        "sha256": "0eacff05e868fb381c766bcc5270842643e61fdad6036a203f8491d6228b7653"
+      },
+      {
+        "file": "en/validation-27.wav",
+        "word": "file",
+        "role": "validation",
+        "sha256": "dedbf357e424f106c557bcc0bad9fb7cf4b24ed9f4f11b0ca9eb475320dcb7ed"
+      },
+      {
+        "file": "en/validation-28.wav",
+        "word": "save",
+        "role": "validation",
+        "sha256": "ae173287b93744b0abb0e97e81a000321cde4be7a339045ef8a67eb7848b2cac"
+      },
+      {
+        "file": "en/validation-29.wav",
+        "word": "friend",
+        "role": "validation",
+        "sha256": "cbc1491c48e11a30e79a6fa7b176ece79b0072b66790009437417a802f4407c2"
+      },
+      {
+        "file": "en/validation-30.wav",
+        "word": "brother",
+        "role": "validation",
+        "sha256": "bf3b596e17d4178ac0971a935ff7af020d89e86ec8fd944c6d7a69091baf335a"
+      },
+      {
+        "file": "en/validation-31.wav",
+        "word": "another",
+        "role": "validation",
+        "sha256": "cdc1b68934a331aaf770b41fc74792bd1554ed1c4334d0a7e4cf23194b3bf8c9"
+      },
+      {
+        "file": "en/validation-32.wav",
+        "word": "around",
+        "role": "validation",
+        "sha256": "dd20dfe063221096571a72807670f1a42a96edcc6c93bb3dc6b8931790b4898c"
+      },
+      {
+        "file": "en/validation-33.wav",
+        "word": "garden",
+        "role": "validation",
+        "sha256": "9991d31368a9c379e44c1c02ce9c07a033b07ebbaad11685d4f1726414fe787e"
+      },
+      {
+        "file": "en/validation-34.wav",
+        "word": "house",
+        "role": "validation",
+        "sha256": "e4a9a84f51bc9abb28c53f7a24a3ef76f1c255e89a5dbccb788004682cdc0e54"
+      },
+      {
+        "file": "en/validation-35.wav",
+        "word": "phone",
+        "role": "validation",
+        "sha256": "b97c423f1544dd6b3f1279833c2f572f8069a002c18d15210e150640ba42b364"
+      },
+      {
+        "file": "en/validation-36.wav",
+        "word": "message",
+        "role": "validation",
+        "sha256": "fd4289f1f61306c156c3027744119ad1136444ae64e27a4076c4428ff3d7782a"
+      },
+      {
+        "file": "en/validation-37.wav",
+        "word": "morning",
+        "role": "validation",
+        "sha256": "82f4387cefb28d2e3171613b6466532830ab05f949676ea2d974eb5c48ec6cea"
+      },
+      {
+        "file": "en/validation-38.wav",
+        "word": "evening",
+        "role": "validation",
+        "sha256": "8279354009892574cdd45e022ea345e31018e65e0f5c6825fe1519ce520e6a4f"
+      },
+      {
+        "file": "en/validation-39.wav",
+        "word": "coffee",
+        "role": "validation",
+        "sha256": "c9168144e16656f28f3c0a8ecfe0d594cdfb73e97b9c1ca1c1e713f251dada0c"
+      },
+      {
+        "file": "en/validation-40.wav",
+        "word": "water",
+        "role": "validation",
+        "sha256": "d45189676cabcd74db59622083b28705cf65ffbef8547cffc4ce5c858ace425d"
+      },
+      {
+        "file": "en/validation-41.wav",
+        "word": "city",
+        "role": "validation",
+        "sha256": "f7275c87d5c4377b7e08c56b38fd77f4fea1f9f4c936e5a12dc933ed8a0e581d"
+      },
+      {
+        "file": "en/validation-42.wav",
+        "word": "country",
+        "role": "validation",
+        "sha256": "c408dc9334bc26220ec6ea71a2ddb66e895c7141f1263c156afaaf2c4b8a6130"
+      },
+      {
+        "file": "en/validation-43.wav",
+        "word": "result",
+        "role": "validation",
+        "sha256": "3182e9ad2b69406b136e9ed921c0c1c950eed576256bac58e1e87dac453ff6c0"
+      },
+      {
+        "file": "en/validation-44.wav",
+        "word": "testing",
+        "role": "validation",
+        "sha256": "8e479e18b8f1dd03f387a011231eec2edf3fc3567289337cbc690fffbaba9f45"
+      },
+      {
+        "file": "en/validation-45.wav",
+        "word": "settings",
+        "role": "validation",
+        "sha256": "f6ef006f044b295265b3086faf3c99f9a043158f977d5450a7bc7b7d70b84369"
+      }
+    ]
+  }
+}

@@ -1,0 +1,239 @@
+{
+  "schemaVersion": 1,
+  "entries": {
+    "chat.send": {
+      "sourceHash": "13fdeb5ff1b8fa649428eca234641f15fca82f7a26eba1bf4186f880f5db2b95",
+      "label": [
+        "Send"
+      ],
+      "text": [
+        "Sends the entered message to the selected conversation. Check the active role and attached materials. Conversation text does not start a task without the action provided for that task."
+      ]
+    },
+    "chat.attach": {
+      "sourceHash": "8add40bc9e70d645cc36c29698e6232e2d78c35d62305c9868290b9b020edca1",
+      "label": [
+        "Attach"
+      ],
+      "text": [
+        "Adds material to the message using the standard chooser. Check the attachments before sending. Selecting a file does not send the message automatically."
+      ]
+    },
+    "chat.voice": {
+      "sourceHash": "48ea25b6cfea81189fa0d21e87b2a4a44370b9499ad9e3076718aa4dc64da622",
+      "label": [
+        "Record voice"
+      ],
+      "text": [
+        "Starts voice input for a message in this conversation. After recognition, check the resulting text and send status. Voice input and spoken responses are separate features."
+      ]
+    },
+    "chat.role": {
+      "sourceHash": "df824a5185cb075013c45daf12cd42fb6ca7aa507d2b1fe86a8670a9fbcc2590",
+      "label": [
+        "Conversation participant"
+      ],
+      "text": [
+        "Switches the participant or purpose of the current conversation. Check the highlighted role before sending a message. Switching does not delete previously saved history."
+      ]
+    },
+    "chat.start": {
+      "sourceHash": "f137018eead19e4fa0fb7efb8a735f69d8090ac32e3620e8226f4f3cee98de66",
+      "label": [
+        "Resume execution"
+      ],
+      "text": [
+        "Resumes the work associated with this control panel. The command’s purpose depends on the current tool and state. It does not enable all Canvas tasks at once."
+      ]
+    },
+    "chat.stop": {
+      "sourceHash": "b968b241ec96979eb42ef26ca87f0a176dfcf6eac555ac458167031a7b3f480f",
+      "label": [
+        "Stop"
+      ],
+      "text": [
+        "Stops the work specified by this control panel. Check whether the command applies to a chat response or task execution. Stopping one process does not cancel every task in the project."
+      ]
+    },
+    "chat.list": {
+      "sourceHash": "8c905c026395901ffacf5828e55cb926ebb38dad8a2896e28f9e2c8f83f38913",
+      "label": [
+        "Conversation list"
+      ],
+      "text": [
+        "Shows saved conversations in the current context. Select a conversation to continue it. Viewing the list does not send a new message."
+      ]
+    },
+    "chat.new": {
+      "sourceHash": "180b31d202ab900763faec8b77c858db6c14bfbd8b8e12789642b80369a64672",
+      "label": [
+        "New independent chat"
+      ],
+      "text": [
+        "Starts a separate conversation in the current context. Previous history remains in the conversation list. This is not a new implementation task."
+      ]
+    },
+    "chat.model": {
+      "sourceHash": "b7f6a2ff12313f68e41d543bddc0a8d1fd2d373ec9d8ed4238d3c6eff23e48e2",
+      "label": [
+        "Conversation model"
+      ],
+      "text": [
+        "Selects the model for the current conversation mode. Tool worker settings may differ. Check model availability for the connected account."
+      ]
+    },
+    "chat.close": {
+      "sourceHash": "dabeb29b43dc2f9a86774770aadbdf75421de96b5a22d1a1577e2dae8aba0240",
+      "label": [
+        "Close chat panel"
+      ],
+      "text": [
+        "Hides this conversation panel. History remains saved in its context. Closing the panel is not the same as stopping project tasks."
+      ]
+    },
+    "reading.find": {
+      "sourceHash": "a003476cef6e2ea2bdcafa7cdaace0294015fea9bd39e1fb021adb57da46419b",
+      "label": [
+        "Search document"
+      ],
+      "text": [
+        "Searches text in the available document or selected search area. Move between matches using the provided buttons. Search does not edit the document."
+      ]
+    },
+    "reading.previous": {
+      "sourceHash": "27fc217a2303d4a2f7691b8e47c7e121fd9021a17a12fbd58f8d1ce2e625f5ab",
+      "label": [
+        "Previous match"
+      ],
+      "text": [
+        "Moves to the previous match. The action applies to the current search query. If there are no matches, the document is not replaced by another material."
+      ]
+    },
+    "reading.next": {
+      "sourceHash": "27c145e8f3c29179f667000b7d9bc64340392efb3f5778a37e6c4ddcb41172b2",
+      "label": [
+        "Next match"
+      ],
+      "text": [
+        "Moves to the next match. Check the search area and current query. Moving between matches does not change document text."
+      ]
+    },
+    "reading.layout": {
+      "sourceHash": "56155a7e131fa85553dc83ce319fb91d81dbda6b411de6bd08c44e8b509a2c32",
+      "label": [
+        "Document layout"
+      ],
+      "text": [
+        "Switches between available document layouts. Choose a convenient way to compare and read. Changing the layout does not accept a new document version."
+      ]
+    },
+    "reading.collapse": {
+      "sourceHash": "39773b54264972cf427818781574f6eef694f3a4d6f96683536050989cf037dc",
+      "label": [
+        "Collapse document"
+      ],
+      "text": [
+        "Collapses or expands the selected document area. This frees space in the current view. The document remains saved with its owner."
+      ]
+    },
+    "reading.external": {
+      "sourceHash": "b4dcca30376f236f74a089ab3998daaae258ed5c681584f0c2723f246aefcb96",
+      "label": [
+        "Open file separately"
+      ],
+      "text": [
+        "Opens the file using the standard external command. Availability depends on the file type and its associated application. Before editing, check whether the material is an original file or a copy."
+      ]
+    },
+    "reading.close": {
+      "sourceHash": "8048107f533cd26e0d93581c22d39b3d79f564136c96acf8f0f8ca025fabc0a2",
+      "label": [
+        "Close viewer"
+      ],
+      "text": [
+        "Closes the file viewer. This returns you to the previous work area. Closing the viewer does not delete the file or its capsule."
+      ]
+    },
+    "reading.zoom-out": {
+      "sourceHash": "e7cfb5562364858d5520d411979dfc1ce06142660ca282b011a380712af0eef9",
+      "label": [
+        "Zoom material out"
+      ],
+      "text": [
+        "Reduces the zoom of an image or other supported material in the viewer. A larger part fits on screen. The original file is unchanged."
+      ]
+    },
+    "reading.zoom-in": {
+      "sourceHash": "5adc51e8a36013b206ad6cb3bd9f96f32d6a0aba41b33d7d37d0f66c2f59fbe5",
+      "label": [
+        "Zoom material in"
+      ],
+      "text": [
+        "Increases the material’s zoom in the viewer. This helps inspect details. The original file size is unchanged."
+      ]
+    },
+    "reading.fit": {
+      "sourceHash": "d4dec09859fee4232f5ee6fcd247bbc609e0699c10d7fe4cce8ebba0afe37db9",
+      "label": [
+        "Fit material"
+      ],
+      "text": [
+        "Fits the material’s zoom to the viewing area. Use it to see the whole material again. This is not the command for arranging capsules on the canvas."
+      ]
+    },
+    "reading.rotate-left": {
+      "sourceHash": "b138e2bd1a7790c627772b785a8fa6fcf9d850a7a2f1d6b15d9b33ca404f11a7",
+      "label": [
+        "Rotate left"
+      ],
+      "text": [
+        "Rotates the view of supported material to the left. The command applies to the open viewer. It does not save rotation to the original file."
+      ]
+    },
+    "reading.rotate-right": {
+      "sourceHash": "0fd8e16c62d85397984be4cd6620bc0a8e4d724758d28fbbda015f930236fa66",
+      "label": [
+        "Rotate right"
+      ],
+      "text": [
+        "Rotates the view of supported material to the right. The command applies to the current view. It does not edit the original file’s content."
+      ]
+    },
+    "reading.surface": {
+      "sourceHash": "6e762794ac5948356f1faf0d4a0af7eaff4b70eecb081e9fc22a6574dc5a83ca",
+      "label": [
+        "Document viewer"
+      ],
+      "text": [
+        "Shows the selected document or file in the standard viewer. The outline, search and available commands apply to that material. Closing the viewer does not delete the original file."
+      ]
+    },
+    "reading.capsule-previous": {
+      "sourceHash": "52241eb0ca9c09e3d5d76b63cea4b0ba1b13b033a7167e4888c1eea40859fa89",
+      "label": [
+        "Previous capsule document"
+      ],
+      "text": [
+        "Opens the previous document in this capsule. The button is unavailable when you are reading the first document or editing the material. Switching does not change the original file."
+      ]
+    },
+    "reading.capsule-next": {
+      "sourceHash": "69eb2728c76384c1b309db1442191142099727fc7f8091b30835a5b6491995f5",
+      "label": [
+        "Next capsule document"
+      ],
+      "text": [
+        "Opens the next document in this capsule. The button is unavailable when the last document is open or editing is in progress. It does not switch projects or create new material."
+      ]
+    },
+    "reading.capsule-settings": {
+      "sourceHash": "2c24dbb0e6dbe59670eee630fb8f1460e700b103052cb9e0228d639aaf00c810",
+      "label": [
+        "Capsule document display"
+      ],
+      "text": [
+        "Contains the available document reading settings. They help choose a comfortable display for the material. Changing the view does not rewrite file content."
+      ]
+    }
+  }
+}

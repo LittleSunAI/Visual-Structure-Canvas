@@ -1,0 +1,167 @@
+{
+  "schemaVersion": 1,
+  "entries": {
+    "cleanup.preset": {
+      "sourceHash": "78e663937928a4f01a6d7dc72ff522520fa9cb6c7593895c69b6d41e5172a83c",
+      "label": [
+        "Cleanup preset"
+      ],
+      "text": [
+        "Selects an existing cleanup settings preset. Presets help focus on code, interface, dependencies or another supported area. Check categories and protected paths before starting."
+      ]
+    },
+    "cleanup.categories": {
+      "sourceHash": "ba257bac80b0d2153f70d4e4fd2aaed6e81740cb79d9443bd9a9d640645fb0bb",
+      "label": [
+        "Cleanup categories"
+      ],
+      "text": [
+        "Defines which kinds of unnecessary material to look for. Enabled categories take part in the selected cleanup workflow. Selecting a category alone does not delete anything."
+      ]
+    },
+    "cleanup.includes": {
+      "sourceHash": "9a5dcd0314777c48b98d8d12cbf9211893c91078aa154cdb7b9b6c1cf1675bbb",
+      "label": [
+        "Included paths"
+      ],
+      "text": [
+        "Limits the paths included in cleanup. Specify the required project area in the supported format. Check it together with protected paths before starting."
+      ]
+    },
+    "cleanup.protected": {
+      "sourceHash": "a31603a5b1ddd84a0937fcc0f2c94530c1097ac0cddf40986682ec1a851bcff0",
+      "label": [
+        "Protected paths"
+      ],
+      "text": [
+        "Sets paths to exclude from cleanup changes. Check important data and internal materials before starting. This list supplements the restrictions of the selected access mode."
+      ]
+    },
+    "cleanup.settings": {
+      "sourceHash": "accf40ff43c2b4540598eea829c9ab8db87cb01bab69249f75ba98db6166b578",
+      "label": [
+        "Cleanup settings"
+      ],
+      "text": [
+        "Opens cleanup scope, depth and order settings. Separate tabs contain existing worker settings and instructions. Viewing settings does not start cleanup."
+      ]
+    },
+    "cleanup.start": {
+      "sourceHash": "1da606c0b4e6d417db024ccbf8da8fa4f029bc06b9bbea7244647addb35f17e3",
+      "label": [
+        "Start cleanup"
+      ],
+      "text": [
+        "Starts the selected project cleanup workflow. Check the scope, categories and confirmation conditions before starting. Analysis results and changes actually made are shown separately."
+      ]
+    },
+    "cleanup.candidate": {
+      "sourceHash": "15751bfc60d5e58c75b29ab04d07809084392647d7866bb204225619a557ac2b",
+      "label": [
+        "Cleanup candidate"
+      ],
+      "text": [
+        "Opens details of the selected cleanup candidate. Examine the grounds for the suggestion and related paths. The presence of a candidate does not mean it has already been deleted."
+      ]
+    },
+    "cleanup.filter": {
+      "sourceHash": "a590f553563dfa7f15b97bf24dd4fb51668a2685cf36c0291f62d1058d650dfd",
+      "label": [
+        "Candidate filter"
+      ],
+      "text": [
+        "Filters candidates by state. The filter helps review the required part of the analysis results. Hidden entries remain in the selected session."
+      ]
+    },
+    "cleanup.decision": {
+      "sourceHash": "4529bf375e22cf2c72f13ac01a3f6a520363b8df85406e3981f6256571af4366",
+      "label": [
+        "Candidate decision"
+      ],
+      "text": [
+        "Sets the decision for a specific cleanup candidate. Check its purpose and consequences before confirming. The decision applies to the selected entry, not every file in the project."
+      ]
+    },
+    "cleanup.continue": {
+      "sourceHash": "e6c94ffe0046dc9f0ade0e428580d2893892c435e884f9af9ea6a8c5a5385923",
+      "label": [
+        "Resume cleanup"
+      ],
+      "text": [
+        "Resumes the selected session at its current stage. Check pending decisions and work status. Resuming does not create an independent new session."
+      ]
+    },
+    "cleanup.right": {
+      "sourceHash": "3d58881aa32be732d9bb16d738ea42ec99105916884aa5e5b8d7e788e1b465aa",
+      "label": [
+        "Work, chats and history"
+      ],
+      "text": [
+        "Switches information about the selected cleanup session. Work shows its stages and results, while Chats shows participant messages. History helps verify which actions actually occurred."
+      ]
+    },
+    "cleanup.depth": {
+      "sourceHash": "0ec62315f49d5d7d832690e45cb1faf2760ccc09442b106b123bc68f144856e0",
+      "label": [
+        "Cleanup depth"
+      ],
+      "text": [
+        "Defines the depth of cleanup candidate analysis. Deeper analysis may require more work. Depth does not expand the permitted file scope."
+      ]
+    },
+    "cleanup.policy": {
+      "sourceHash": "a1351900562657fd9a2b66b56dd8472e3d6dd56d7f40811acb76e92d4dd950d0",
+      "label": [
+        "Cleanup policy"
+      ],
+      "text": [
+        "Selects the supported policy for handling candidates. Check it together with confirmation conditions. The policy does not override protected paths."
+      ]
+    },
+    "cleanup.confirmation": {
+      "sourceHash": "46ca4502931a29068b87a349822ae1231bca510da474d5febe885797d0625a2c",
+      "label": [
+        "Cleanup confirmation"
+      ],
+      "text": [
+        "Defines the supported confirmation process for cleanup changes. Check which decisions should remain yours. Selecting this setting does not confirm a specific deletion."
+      ]
+    },
+    "cleanup.strategy": {
+      "sourceHash": "bec6de6f5772575c2ca84726521c4f7b01c5b199794237162fe759f4cc9ce5f4",
+      "label": [
+        "Execution order"
+      ],
+      "text": [
+        "Selects the supported cleanup execution strategy. It affects how work on prepared changes is organized. Check the scope and restrictions before starting."
+      ]
+    },
+    "cleanup.auto": {
+      "sourceHash": "c709492b2b0af3f3632f843ac97ad3b8cdf11034b6389222de40b50968d6b184",
+      "label": [
+        "Continue automatically"
+      ],
+      "text": [
+        "Allows the supported automatic continuation of cleanup. Work stays within the selected conditions and permissions. Mandatory pending decisions are not considered accepted automatically."
+      ]
+    },
+    "cleanup.save": {
+      "sourceHash": "fc142ed9b547a98d45fe4b47c4281ff5808ff82b7b5ca35a251855ce9def373c",
+      "label": [
+        "Save cleanup settings"
+      ],
+      "text": [
+        "Saves the settings of the selected cleanup form. Check categories, paths and worker settings. Saving does not start file deletion."
+      ]
+    },
+    "cleanup.surface": {
+      "sourceHash": "8cc41bbb1d9d1fb571db9e220c29e8f9f3c6fc1436dbce15938b0ba57e25f444",
+      "label": [
+        "Cleanup canvas"
+      ],
+      "text": [
+        "Shows discovered candidates and available cleanup information. Examine the grounds for the suggestion before deciding on an entry. Displaying a candidate does not mean the file has already been deleted."
+      ]
+    }
+  }
+}

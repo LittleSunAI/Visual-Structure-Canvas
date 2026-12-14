@@ -3,23 +3,41 @@
 (()=>{
   const api=window.desktopAPI;
   if(!api)return;
+  const shouldScheduleAutosave=window.ProjectSaveStatus?.shouldScheduleAutosave||((snapshot,lastAutosaveHash)=>Boolean(snapshot)&&snapshot!==lastAutosaveHash);
+  const SAFE_MODE=new URLSearchParams(window.location.search).get("safeMode")==="1";
+  const AUTOSAVE_DELAY_MS=window.ProjectSaveStatus?.AUTOSAVE_DELAY_MS||5*60*1000;
+  const SOURCE_DRAFT_DELAY_MS=window.ProjectSaveStatus?.SOURCE_DRAFT_DELAY_MS||15*1000;
+  const HISTORY_MAX_BYTES=SAFE_MODE?16*1024*1024:32*1024*1024;
+  const HISTORY_MIN_ENTRIES=2;
+  const HISTORY_CAPTURE_DELAY_MS=SAFE_MODE?10*1000:2*1000;
   const escapeHtml=value=>String(value??"").replace(/[&<>"']/g,char=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[char]);
   const formatNumber=value=>(Number(value)||0).toLocaleString("ru-RU");
   const isEditable=target=>Boolean(target?.closest?.("input,textarea,select,[contenteditable=true],.monaco-editor"));
-  let projectRoot="",durableProjectJson="",autosaveTimer=null,autosaveInFlight=false,autosaveQueued=false,sourceTimer=null,suppressCapture=false,lastAutosaveHash="";
+  let projectRoot="",durableProjectJson="",autosaveTimer=null,autosaveInFlight=null,sourceTimer=null,sourceSaveInFlight=null,sourceWriteLane=Promise.resolve(),sourceDraftGeneration=0,pendingSourceDraft=null,suppressCapture=false,lastAutosaveHash="";
   let undoStack=[],undoIndex=-1,captureTimer=null,captureIdleHandle=null;
 
   const toolbar=document.querySelector(".toolbar"),saveButton=document.getElementById("saveProject"),moreMenu=document.querySelector(".toolbar-menu.more .toolbar-popover");
-  const status=document.createElement("span");status.className="productivity-status";status.dataset.state="saved";status.textContent="Сохранено";status.title="Состояние проекта и аварийного черновика";
-  saveButton?.insertAdjacentElement("afterend",status);
-  const setStatus=(text,state="saved")=>{status.textContent=text;status.dataset.state=state;};
-  const menuAction=(id,label)=>{const button=document.createElement("button");button.id=id;button.type="button";button.textContent=label;moreMenu?.prepend(button);return button;};
-  const gitButton=menuAction("openGitChanges","Что изменилось");
-  const historyButton=menuAction("openActionHistory","История и восстановление");
-  const commandsButton=menuAction("openCommandPalette","Палитра команд");
-  const helpButton=menuAction("openShortcutHelp","Горячие клавиши");
-  const aboutButton=menuAction("openAboutRelease","О программе и обновления");
-  const aiSafetyButton=menuAction("openAiSafetySettings","Безопасность и лимиты ИИ");
+  const status=document.createElement("span");status.className="productivity-status";status.dataset.state="saved";status.textContent="Сохранено";status.setAttribute("aria-hidden","true");
+  saveButton?.append(status);
+  const setStatus=(text,state="saved",key)=>{status.textContent=text;status.dataset.state=state;status.title=text;if(saveButton){saveButton.dataset.saveState=state;saveButton.title=`Сохранить проект · ${text}`;saveButton.setAttribute("aria-label",`Сохранить проект. ${text}`);}const i18n=window.CanvasI18n;if(i18n?.getState().applied){i18n.bind(status,'saveStatus.'+key);i18n.bind(status,'saveStatus.'+key,{attribute:'title'});const args=()=>({status:i18n.t('saveStatus.'+key)});if(saveButton){i18n.bind(saveButton,'saveStatus.buttonTitle',{attribute:'title',args});i18n.bind(saveButton,'saveStatus.buttonAria',{attribute:'aria-label',args});}}};
+  setStatus("Сохранено","saved","saved");
+  const menuAction=(id,label,key)=>{
+    const button=document.createElement("button");
+    button.id=id;button.type="button";button.textContent=label;moreMenu?.prepend(button);
+    window.CanvasI18n?.bind(button,'shell.menu.'+key);
+    return button;
+  };
+  const gitButton=menuAction("openGitChanges","Что изменилось","changes");
+  const historyButton=menuAction("openActionHistory","История и восстановление","history");
+  const commandsButton=menuAction("openCommandPalette","Палитра команд","commands");
+  const helpButton=menuAction("openShortcutHelp","Горячие клавиши","shortcuts");
+  const aboutButton=menuAction("openAboutRelease","О программе и обновления","aboutRelease");
+  const aiSafetyButton=menuAction("openAiSafetySettings","Безопасность и лимиты ИИ","aiSafety");
+  const accountSwitchButton=menuAction("openAccountSwitch","Аккаунты Codex","accounts");
+  const emergencyCloseButton=menuAction("emergencyCloseCanvas","Закрыть Canvas сейчас","emergencyClose");
+  emergencyCloseButton.title="Прервать ожидание остановки и закрыть Canvas";
+  window.CanvasI18n?.bind(emergencyCloseButton,'shell.menu.emergencyCloseTitle',{attribute:'title'});
+  emergencyCloseButton.addEventListener("click",()=>void api.closeAction("force"));
   api.release.onUpdateStatus?.(value=>{if(value?.status==="downloaded")toast("Обновление загружено. Оно установится после закрытия программы.");});
 
   function closeOverlay(overlay,value=null){
@@ -32,7 +50,16 @@
     overlay.querySelector("[data-close]")?.addEventListener("click",()=>closeOverlay(overlay));
     document.body.appendChild(overlay);overlay.querySelector("button,input,select")?.focus();return overlay;
   }
-  function confirmDialog(options){return new Promise(resolve=>{const overlay=dialog(options);let settled=false;const finish=value=>{if(settled)return;settled=true;resolve(value);closeOverlay(overlay,value);};overlay.addEventListener("productivity-close",()=>{if(!settled){settled=true;resolve(null);}},{once:true});overlay.querySelectorAll("[data-result]").forEach(button=>button.addEventListener("click",()=>finish(button.dataset.result)));});}
+  function confirmDialog(options,{cancelOnProjectOpen=false,allowWorkspaceNavigation=false}={}){return new Promise(resolve=>{
+    const overlay=dialog(options);let settled=false;
+    const position=()=>{overlay.style.top=Math.ceil(document.querySelector(".toolbar")?.getBoundingClientRect().bottom||0)+"px";};
+    const cleanup=()=>{window.removeEventListener("vsc-project-opened",abort);window.removeEventListener("vsc-workspace-navigation-requested",abort);window.removeEventListener("resize",position);};
+    const finish=value=>{if(settled)return;settled=true;cleanup();resolve(value);closeOverlay(overlay,value);},abort=()=>finish(null);
+    if(cancelOnProjectOpen)window.addEventListener("vsc-project-opened",abort,{once:true});
+    if(allowWorkspaceNavigation){position();overlay.querySelector("[role=dialog]")?.setAttribute("aria-modal","false");window.addEventListener("resize",position);window.addEventListener("vsc-workspace-navigation-requested",abort,{once:true});}
+    overlay.addEventListener("productivity-close",()=>{if(!settled){settled=true;cleanup();resolve(null);}},{once:true});
+    overlay.querySelectorAll("[data-result]").forEach(button=>button.addEventListener("click",()=>finish(button.dataset.result)));
+  });}
 
   function stableSnapshot(value=null){
     try{const snapshot=value===null?projectSnapshot():typeof value==="string"?JSON.parse(value):structuredClone(value);delete snapshot.exportedAt;return JSON.stringify(snapshot,null,2);}catch(error){return "";}
@@ -43,22 +70,58 @@
     const snapshot=currentSnapshot();if(!snapshot)return;
     if(!force&&undoStack[undoIndex]===snapshot)return;
     if(undoIndex<undoStack.length-1)undoStack=undoStack.slice(0,undoIndex+1);
-    undoStack.push(snapshot);if(undoStack.length>40)undoStack.shift();
-    let bytes=undoStack.reduce((sum,item)=>sum+item.length*2,0);while(undoStack.length>20&&bytes>96*1024*1024){bytes-=undoStack[0].length*2;undoStack.shift();}
+    undoStack.push(snapshot);if(undoStack.length>20)undoStack.shift();
+    let bytes=undoStack.reduce((sum,item)=>sum+item.length*2,0);while(undoStack.length>HISTORY_MIN_ENTRIES&&bytes>HISTORY_MAX_BYTES){bytes-=undoStack[0].length*2;undoStack.shift();}
     undoIndex=undoStack.length-1;
-    scheduleAutosave();
+    scheduleAutosave(snapshot);
   }
   function cancelCapture(){clearTimeout(captureTimer);captureTimer=null;if(captureIdleHandle!==null){if(window.cancelIdleCallback)window.cancelIdleCallback(captureIdleHandle);else clearTimeout(captureIdleHandle);}captureIdleHandle=null;}
-  function scheduleCapture(){cancelCapture();captureTimer=setTimeout(()=>{captureTimer=null;if(window.requestIdleCallback)captureIdleHandle=window.requestIdleCallback(()=>{captureIdleHandle=null;captureHistory();},{timeout:700});else captureIdleHandle=setTimeout(()=>{captureIdleHandle=null;captureHistory();},0);},350);}
-  async function autosave(){
-    if(!projectRoot||!api.recovery||suppressCapture)return;if(autosaveInFlight){autosaveQueued=true;return;}
-    const snapshot=currentSnapshot();if(!snapshot||snapshot===lastAutosaveHash)return;
-    const targetProject=projectRoot;autosaveInFlight=true;setStatus("Черновик…","saving");
-    try{const result=await api.recovery.saveSnapshot({projectJson:snapshot,reason:"idle"});lastAutosaveHash=snapshot;if(projectRoot===targetProject)setStatus(result.saved?"Черновик сохранён":"Без изменений","draft");}
-    catch(error){if(projectRoot===targetProject)setStatus("Ошибка черновика","error");}
-    finally{autosaveInFlight=false;if(autosaveQueued){autosaveQueued=false;scheduleAutosave();}}
+  function scheduleCapture(){cancelCapture();captureTimer=setTimeout(()=>{captureTimer=null;if(window.requestIdleCallback)captureIdleHandle=window.requestIdleCallback(()=>{captureIdleHandle=null;captureHistory();},{timeout:SAFE_MODE?10_000:4_000});else captureIdleHandle=setTimeout(()=>{captureIdleHandle=null;captureHistory();},0);},HISTORY_CAPTURE_DELAY_MS);}
+  function startAutosave(reason="idle"){
+    if(autosaveInFlight)return autosaveInFlight;
+    const snapshot=currentSnapshot();
+    if(!projectRoot||!api.recovery||suppressCapture||!snapshot||snapshot===lastAutosaveHash)return Promise.resolve({saved:true,unchanged:true,snapshot});
+    const targetProject=projectRoot;
+    setStatus(reason==="before-close"?"Сохраняем последние изменения…":"Автосохранение…","saving",(reason==="before-close"?"lastSaving":"autosaving"));
+    const operation=(async()=>{
+      const result=await api.recovery.saveSnapshot({projectJson:snapshot,reason});
+      if(projectRoot===targetProject){lastAutosaveHash=snapshot;setStatus(reason==="before-close"?"Последние изменения сохранены":result.saved?"Автосохранено":"Без изменений","draft",(reason==="before-close"?"lastSaved":(result.saved?"autosaved":"unchanged")));}
+      return {saved:true,result,snapshot};
+    })().catch(error=>{if(projectRoot===targetProject)setStatus("Ошибка автосохранения","error","autosaveError");throw error;});
+    autosaveInFlight=operation;
+    operation.finally(()=>{if(autosaveInFlight===operation){autosaveInFlight=null;if(projectRoot===targetProject&&currentSnapshot()!==lastAutosaveHash)scheduleAutosave();}}).catch(()=>{});
+    return operation;
   }
-  function scheduleAutosave(){clearTimeout(autosaveTimer);setStatus("Есть изменения","saving");autosaveTimer=setTimeout(()=>void autosave(),2200);}
+  async function autosave(){try{await startAutosave("idle");}catch(error){} }
+  async function flushProjectSnapshot(reason="before-close"){
+    clearTimeout(autosaveTimer);autosaveTimer=null;cancelCapture();
+    if(!projectRoot||!api.recovery)return {saved:true,skipped:true};
+    while(true){
+      if(autosaveInFlight){await autosaveInFlight;continue;}
+      const snapshot=currentSnapshot();
+      if(!snapshot)throw new Error("Не удалось подготовить состояние проекта для сохранения.");
+      if(snapshot!==lastAutosaveHash){await startAutosave(reason);continue;}
+      if(reason==="before-close"&&snapshot!==durableProjectJson){
+        const result=await api.recovery.saveSnapshot({projectJson:snapshot,reason});
+        return {saved:true,result,snapshot};
+      }
+      if(reason==="before-close"&&snapshot===durableProjectJson){
+        // A draft which the user left for later is older than the state being
+        // closed now. Preserve it in recovery history, but stop presenting it
+        // as the current crash draft after a confirmed normal close.
+        const result=await api.recovery.markDurable(durableProjectJson,{clearDraftBefore:new Date().toISOString()});
+        return {saved:true,unchanged:true,result,snapshot};
+      }
+      return {saved:true,unchanged:true,snapshot};
+    }
+  }
+  function scheduleAutosave(knownSnapshot=null){
+    const snapshot=knownSnapshot||currentSnapshot();
+    if(!shouldScheduleAutosave(snapshot,lastAutosaveHash)){clearTimeout(autosaveTimer);autosaveTimer=null;const durable=snapshot===durableProjectJson;setStatus(durable?"Сохранено":"Автосохранено",durable?"saved":"draft",(durable?"saved":"autosaved"));return;}
+    setStatus("Есть изменения","dirty","dirty");
+    if(autosaveTimer!==null)return;
+    autosaveTimer=setTimeout(()=>{autosaveTimer=null;void autosave();},AUTOSAVE_DELAY_MS);
+  }
   function restoreSnapshot(snapshot,{message="Состояние восстановлено"}={}){
     try{suppressCapture=true;state=JSON.parse(snapshot);clearSelection();renderNodes();updateTransform();suppressCapture=false;scheduleAutosave();toast(message);return true;}
     catch(error){suppressCapture=false;toast("Не удалось восстановить состояние.","error");return false;}
@@ -75,37 +138,80 @@
   }
   enhanceCanvasFocus();
 
-  async function inspectRecovery(){
+  let projectOpenGeneration=0,recoveryNavigationIntent=0;
+  window.addEventListener("vsc-workspace-navigation-requested",()=>{recoveryNavigationIntent+=1;});
+  async function inspectRecovery(expectedGeneration){
+    const expectedNavigationIntent=recoveryNavigationIntent;
+    const stillCurrent=()=>expectedGeneration===projectOpenGeneration&&expectedNavigationIntent===recoveryNavigationIntent;
     if(!projectRoot)return;
     const report=await api.recovery.inspect({durableProjectJson});
-    if(!report.recoverable)return;
-    const choice=await confirmDialog({title:report.abnormalSession?"Восстановить проект после прошлого запуска?":"Найден более новый черновик",subtitle:"Основной файл проекта не изменён — восстановление сначала откроется только в программе.",body:`<div class="productivity-card productivity-warning"><h3>Аварийный черновик</h3><p>Сохранён: ${escapeHtml(new Date(report.draft.savedAt).toLocaleString("ru-RU"))}</p><p>Можно открыть его, оставить на потом или удалить только аварийную копию.</p></div>`,footer:'<button data-result="discard">Удалить черновик</button><button data-result="later">Позже</button><button class="primary" data-result="restore">Восстановить</button>'});
-    if(choice==="restore"){const entry=await api.recovery.read();if(entry?.projectJson){restoreSnapshot(entry.projectJson,{message:"Черновик восстановлен. Для постоянной записи нажмите «Сохранить проект»."});captureHistory({force:true});}}
-    if(choice==="discard"){await api.recovery.discard();setStatus("Сохранено","saved");}
+    if(!stillCurrent())return;
+    if(!report.recoverable){if(report.corruptCurrent)toast("Последний аварийный снимок повреждён и не может быть восстановлен.","error");return;}
+    const recoveryMessage=report.fallbackUsed?"Последний снимок повреждён. Восстановлена предыдущая исправная версия.":"Последняя рабочая версия восстановлена";
+    const entry=await api.recovery.read(report.draft.id);
+    if(!stillCurrent()||!entry?.projectJson)return;
+    const draftRevision=Number(JSON.parse(entry.projectJson).canvasRevision),durableRevision=Number(JSON.parse(durableProjectJson).canvasRevision);
+    const revisionConflict=Number.isInteger(draftRevision)&&Number.isInteger(durableRevision)&&draftRevision<durableRevision;
+    if(report.draft?.reason==="before-close"&&!revisionConflict){
+      lastAutosaveHash=stableSnapshot(entry.projectJson);
+      if(restoreSnapshot(entry.projectJson,{message:recoveryMessage})){captureHistory({force:true});setStatus("Автосохранено","draft","autosaved");window.dispatchEvent(new CustomEvent("vsc-project-recovery-restored"));}
+      return;
+    }
+    const choice=await confirmDialog({title:revisionConflict?"Черновик и проект изменились отдельно":report.abnormalSession?"Восстановить проект после прошлого запуска?":"Найден более новый черновик",subtitle:revisionConflict?"Черновик создан на более старой версии. Основной проект сохранён, черновик остаётся доступен в истории.":"Основной файл проекта не изменён — восстановление сначала откроется только в программе.",body:`<div class="productivity-card productivity-warning"><h3>Аварийный черновик</h3><p>Сохранён: ${escapeHtml(new Date(report.draft.savedAt).toLocaleString("ru-RU"))}</p><p>${revisionConflict?"Вы можете продолжить с текущим проектом или открыть черновик для просмотра. Автоматически перезаписывать новый проект нельзя.":"Можно открыть его, оставить на потом или удалить только аварийную копию."}</p></div>`,footer:revisionConflict?'<button data-result="later">Продолжить с текущим проектом</button><button class="primary" data-result="restore">Открыть черновик</button>':'<button data-result="discard">Удалить черновик</button><button data-result="later">Позже</button><button class="primary" data-result="restore">Восстановить</button>'},{cancelOnProjectOpen:true,allowWorkspaceNavigation:true});
+    if(!stillCurrent())return;
+    if(choice==="restore"&&restoreSnapshot(entry.projectJson,{message:revisionConflict?"Открыт черновик предыдущей версии; основной проект не перезаписан.":report.fallbackUsed?recoveryMessage:"Черновик восстановлен. Для постоянной записи нажмите «Сохранить проект»."})){captureHistory({force:true});window.dispatchEvent(new CustomEvent("vsc-project-recovery-restored",{detail:{revisionConflict}}));}
+    if(choice==="discard"){await api.recovery.discard();setStatus("Сохранено","saved","saved");}
   }
   window.addEventListener("vsc-project-opened",event=>{event.detail.durableProjectJson=stableSnapshot(event.detail.durableProjectJson)||currentSnapshot();});
   window.addEventListener("vsc-project-saved",event=>{event.detail.projectJson=stableSnapshot(event.detail.projectJson)||currentSnapshot();});
   window.addEventListener("vsc-project-opened",event=>{
-    clearTimeout(autosaveTimer);clearTimeout(sourceTimer);cancelCapture();autosaveQueued=false;projectRoot=event.detail.projectRoot;durableProjectJson=event.detail.durableProjectJson||"";lastAutosaveHash=durableProjectJson;const opened=currentSnapshot();undoStack=opened?[opened]:[];undoIndex=undoStack.length-1;setStatus("Сохранено","saved");void inspectRecovery();
+    clearTimeout(autosaveTimer);clearTimeout(sourceTimer);cancelCapture();sourceDraftGeneration+=1;pendingSourceDraft=null;projectRoot=event.detail.projectRoot;durableProjectJson=event.detail.durableProjectJson||"";lastAutosaveHash=durableProjectJson;const opened=currentSnapshot();undoStack=opened?[opened]:[];undoIndex=undoStack.length-1;setStatus("Сохранено","saved","saved");const openedProjectRoot=projectRoot,openedGeneration=++projectOpenGeneration;void inspectRecovery(openedGeneration).catch(()=>{}).finally(()=>{if(openedGeneration===projectOpenGeneration)window.dispatchEvent(new CustomEvent("vsc-project-recovery-settled",{detail:{projectRoot:openedProjectRoot}}));});
   });
-  window.addEventListener("vsc-project-saved",async event=>{durableProjectJson=event.detail.projectJson||currentSnapshot();lastAutosaveHash=durableProjectJson;await api.recovery.markDurable(durableProjectJson);setStatus("Сохранено","saved");captureHistory({force:true});});
+  window.addEventListener("vsc-project-saved",async event=>{durableProjectJson=event.detail.projectJson||currentSnapshot();lastAutosaveHash=durableProjectJson;if(!event.detail.durableAcknowledged)await api.recovery.markDurable(durableProjectJson);setStatus("Сохранено","saved","saved");captureHistory({force:true});});
+  function startSourceDraftSave(){
+    if(sourceSaveInFlight)return sourceSaveInFlight;
+    const draft=pendingSourceDraft;if(!draft)return Promise.resolve({saved:true,unchanged:true});pendingSourceDraft=null;const targetProject=projectRoot;
+    const operation=sourceWriteLane.then(()=>projectRoot===targetProject?api.recovery.saveSourceDraft({relativePath:draft.relativePath,content:draft.content}):{saved:false,skipped:true}).then(result=>{if(projectRoot===targetProject&&draft.generation===sourceDraftGeneration)setStatus("Черновик кода сохранён","draft","sourceDraftSaved");return {saved:true,result};}).catch(error=>{if(projectRoot===targetProject&&draft.generation===sourceDraftGeneration)setStatus("Ошибка черновика кода","error","sourceDraftError");throw error;});
+    sourceWriteLane=operation.catch(()=>{});
+    sourceSaveInFlight=operation;operation.finally(()=>{if(sourceSaveInFlight===operation)sourceSaveInFlight=null;}).catch(()=>{});return operation;
+  }
+  async function flushSourceDraft(){
+    clearTimeout(sourceTimer);sourceTimer=null;
+    if(typeof codeMapEditorIsDirty!=="undefined"&&codeMapEditorIsDirty&&codeMapActiveFile)pendingSourceDraft={relativePath:codeMapActiveFile,content:codeMapEditorValue(),generation:++sourceDraftGeneration};
+    return drainPendingSourceDrafts();
+  }
+  async function drainPendingSourceDrafts(){
+    while(sourceSaveInFlight||pendingSourceDraft){if(sourceSaveInFlight)await sourceSaveInFlight;else await startSourceDraftSave();}
+    return {saved:true};
+  }
+  async function flushBeforeClose(){
+    const [projectResult]=await Promise.all([flushProjectSnapshot("before-close"),flushSourceDraft()]);
+    return projectResult;
+  }
   window.addEventListener("vsc-source-dirty",event=>{
-    clearTimeout(sourceTimer);if(!event.detail.dirty){setStatus("Сохранено","saved");return;}setStatus("Код изменён","saving");
-    sourceTimer=setTimeout(async()=>{try{await api.recovery.saveSourceDraft({relativePath:event.detail.relativePath,content:event.detail.content});setStatus("Черновик кода сохранён","draft");}catch(error){setStatus("Ошибка черновика кода","error");}},1800);
+    clearTimeout(sourceTimer);sourceTimer=null;sourceDraftGeneration+=1;if(!event.detail.dirty){pendingSourceDraft=null;setStatus("Сохранено","saved","saved");return;}pendingSourceDraft={relativePath:event.detail.relativePath,content:event.detail.content,generation:sourceDraftGeneration};setStatus("Код изменён","dirty","sourceDirty");
+    sourceTimer=setTimeout(()=>{sourceTimer=null;void flushSourceDraft().catch(()=>{});},SOURCE_DRAFT_DELAY_MS);
   });
   window.addEventListener("vsc-source-opened",async event=>{
+    await drainPendingSourceDrafts().catch(()=>{});
     const draft=await api.recovery.readSourceDraft({relativePath:event.detail.relativePath,currentHash:event.detail.currentHash});if(!draft)return;
     const choice=await confirmDialog({title:"Найден черновик исходного файла",subtitle:event.detail.relativePath,body:`<div class="productivity-card productivity-warning"><h3>Несохранённый текст</h3><p>Аварийная копия создана ${escapeHtml(new Date(draft.savedAt).toLocaleString("ru-RU"))}.</p><p>Восстановление заполнит редактор, но не перезапишет файл без команды сохранения.</p></div>`,footer:'<button data-result="discard">Удалить черновик</button><button data-result="later">Позже</button><button class="primary" data-result="restore">Восстановить текст</button>'});
-    if(choice==="restore"&&codeMapActiveFile===draft.relativePath){setCodeMapEditorValue(draft.content);codeMapEditorIsDirty=codeMapEditorValue()!==codeMapEditorOriginal;updateCodeMapEditorUi();setStatus("Черновик кода восстановлен","draft");}
+    if(choice==="restore"&&codeMapActiveFile===draft.relativePath){setCodeMapEditorValue(draft.content);codeMapEditorIsDirty=codeMapEditorValue()!==codeMapEditorOriginal;updateCodeMapEditorUi();setStatus("Черновик кода восстановлен","draft","sourceRestored");}
     if(choice==="discard")await api.recovery.discardSourceDraft(draft.relativePath);
   });
-  window.addEventListener("vsc-source-saved",event=>{void api.recovery.discardSourceDraft(event.detail.relativePath);setStatus("Код сохранён","saved");});
+  window.addEventListener("blur",()=>{if(typeof codeMapEditorIsDirty!=="undefined"&&codeMapEditorIsDirty)void flushSourceDraft().catch(()=>{});});
+  document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="hidden"&&typeof codeMapEditorIsDirty!=="undefined"&&codeMapEditorIsDirty)void flushSourceDraft().catch(()=>{});});
+  window.addEventListener("vsc-source-saved",event=>{
+    clearTimeout(sourceTimer);sourceTimer=null;const generation=++sourceDraftGeneration,targetProject=projectRoot;pendingSourceDraft=null;
+    const discard=sourceWriteLane.then(()=>projectRoot===targetProject?api.recovery.discardSourceDraft(event.detail.relativePath):{discarded:false,skipped:true});sourceWriteLane=discard.catch(()=>{});
+    void discard.then(()=>{if(projectRoot===targetProject&&generation===sourceDraftGeneration)setStatus("Код сохранён","saved","sourceSaved");}).catch(()=>{});
+  });
 
   async function showHistory(){
     if(!projectRoot){toast("Сначала откройте проект.","error");return;}
     const report=await api.recovery.inspect({durableProjectJson});
     const items=report.history.map(item=>`<button class="productivity-row" data-history-id="${escapeHtml(item.id)}"><span>${escapeHtml(new Date(item.savedAt).toLocaleString("ru-RU"))}</span><small>${escapeHtml(item.reason||"изменение")}</small></button>`).join("")||'<p>Сохранённых состояний пока нет.</p>';
-    const overlay=dialog({title:"История и восстановление",subtitle:"До 40 состояний. Выбор не меняет файлы проекта до явного сохранения.",body:`<div class="productivity-grid"><div class="productivity-card"><h3>Быстрая отмена</h3><p>В этой сессии: ${undoStack.length} состояний.</p><button data-undo ${undoIndex<=0?"disabled":""}>Отменить</button> <button data-redo ${undoIndex>=undoStack.length-1?"disabled":""}>Вернуть</button></div><div class="productivity-card"><h3>Аварийная копия</h3><p>${report.recoverable?"Есть более новое состояние.":"Основной проект и черновик согласованы."}</p></div></div><h3>Сохранённые состояния</h3><div class="productivity-list">${items}</div>`});
+    const overlay=dialog({title:"История и восстановление",subtitle:"Три циклических аварийных checkpoint. Явное сохранение проекта ими не удаляется.",body:`<div class="productivity-grid"><div class="productivity-card"><h3>Быстрая отмена</h3><p>В этой сессии: ${undoStack.length} состояний.</p><button data-undo ${undoIndex<=0?"disabled":""}>Отменить</button> <button data-redo ${undoIndex>=undoStack.length-1?"disabled":""}>Вернуть</button></div><div class="productivity-card"><h3>Аварийная копия</h3><p>${report.recoverable?"Есть более новое состояние.":"Основной проект и черновик согласованы."}</p></div></div><h3>Автоматические checkpoint</h3><div class="productivity-list">${items}</div>`});
     overlay.querySelector("[data-undo]")?.addEventListener("click",()=>{undo();closeOverlay(overlay);});overlay.querySelector("[data-redo]")?.addEventListener("click",()=>{redo();closeOverlay(overlay);});
     overlay.querySelectorAll("[data-history-id]").forEach(button=>button.addEventListener("click",async()=>{const entry=await api.recovery.read(button.dataset.historyId);if(entry?.projectJson&&restoreSnapshot(entry.projectJson,{message:"Выбранное состояние восстановлено"}))closeOverlay(overlay);}));
   }
@@ -123,11 +229,13 @@
     const host=document.getElementById("viewport"),existing=document.getElementById("gitChangesWorkspace");if(existing){existing.remove();return;}
     const refs=await api.git.refs();if(!refs.available){toast("В этой папке нет Git-репозитория или Git недоступен.","error");return;}
     const workspace=document.createElement("section");workspace.id="gitChangesWorkspace";workspace.className="git-workspace";workspace.innerHTML=`<div class="git-toolbar"><strong>Что изменилось</strong><label>От <select data-git-base><option value="HEAD">HEAD (${escapeHtml(refs.head)})</option>${refs.refs.filter(ref=>ref!=="HEAD").map(ref=>`<option value="${escapeHtml(ref)}">${escapeHtml(ref)}</option>`).join("")}</select></label><button data-git-refresh>Обновить</button><button data-git-close>Вернуться к карте</button></div><div class="git-content"><div class="git-list"><div class="git-empty">Считываем изменения…</div></div><pre class="git-diff">Выберите изменённый файл.</pre></div>`;host.appendChild(workspace);
+    const placeGit=()=>{const hostBox=host.getBoundingClientRect(),bounds=window.CanvasUiKit?.bounds(host,host);if(bounds){workspace.style.left=Math.max(0,bounds.left-hostBox.left)+"px";workspace.style.right=Math.max(0,hostBox.right-bounds.right)+"px";}};
+    const gitResize=new ResizeObserver(()=>{if(workspace.isConnected)placeGit();else gitResize.disconnect();});gitResize.observe(host);for(const node of [document.getElementById("leftDivider"),document.getElementById("rightDivider")])if(node)gitResize.observe(node);placeGit();
     const list=workspace.querySelector(".git-list"),diff=workspace.querySelector(".git-diff"),base=workspace.querySelector("[data-git-base]"),gitToolbar=workspace.querySelector(".git-toolbar"),targetLabel=document.createElement("label"),target=document.createElement("select");target.dataset.gitTarget="";target.innerHTML=`<option value="">Рабочая копия</option>${refs.refs.map(ref=>`<option value="${escapeHtml(ref)}">${escapeHtml(ref)}</option>`).join("")}`;targetLabel.append("До ",target);gitToolbar.insertBefore(targetLabel,workspace.querySelector("[data-git-refresh]"));
     const commitButton=document.createElement("button");commitButton.type="button";commitButton.textContent="Коммит / тег…";commitButton.title="Сравнить с конкретным хешем коммита или тегом";gitToolbar.insertBefore(commitButton,workspace.querySelector("[data-git-refresh]"));commitButton.addEventListener("click",()=>{const value=prompt("Хеш коммита, тег или другая Git-ссылка","")?.trim();if(!value)return;const option=document.createElement("option");option.value=value;option.textContent=value;base.appendChild(option);base.value=value;void refresh();});
     const loadDiff=async(button,item)=>{workspace.querySelectorAll(".git-change").forEach(row=>row.classList.toggle("active",row===button));diff.textContent="Загрузка сравнения…";try{const result=await api.git.diff({base:base.value,target:target.value||null,filePath:item.path});const impact=relatedImpact(item.path);diff.textContent=`${item.path}\n${impact.length?`\nМожет затронуть: ${impact.join(", ")}\n`:""}\n${result.content||"Различия отсутствуют или файл пока не отслеживается."}`;}catch(error){diff.textContent=error.message;}};
     const refresh=async()=>{list.innerHTML='<div class="git-empty">Считываем изменения…</div>';try{const result=await api.git.summary({base:base.value,target:target.value||null});if(!result.changes.length){list.innerHTML='<div class="git-empty">Изменений относительно выбранной версии нет.</div>';diff.textContent="Выбранные версии совпадают.";return;}list.innerHTML="";for(const item of result.changes){const button=document.createElement("button");button.className="git-change";button.dataset.status=item.status;button.innerHTML=`<span class="git-change-status">${escapeHtml(item.status)}</span><span class="git-change-path">${escapeHtml(item.path)}${item.previousPath?`<small>${escapeHtml(item.previousPath)} →</small>`:""}</span>`;button.addEventListener("click",()=>void loadDiff(button,item));list.appendChild(button);}list.firstElementChild?.click();}catch(error){list.innerHTML=`<div class="git-empty">${escapeHtml(error.message)}</div>`;}};
-    workspace.querySelector("[data-git-close]").addEventListener("click",()=>workspace.remove());workspace.querySelector("[data-git-refresh]").addEventListener("click",refresh);base.addEventListener("change",refresh);target.addEventListener("change",refresh);void refresh();
+    workspace.querySelector("[data-git-close]").addEventListener("click",()=>{gitResize.disconnect();workspace.remove();});workspace.querySelector("[data-git-refresh]").addEventListener("click",refresh);base.addEventListener("change",refresh);target.addEventListener("change",refresh);void refresh();
   }
 
   const commands=[
@@ -139,6 +247,11 @@
     {title:"История и восстановление",hint:"",run:showHistory},
     {title:"Карта идей",hint:"",run:()=>document.getElementById("ideaMapView")?.click()},
     {title:"Карта кода",hint:"",run:()=>document.getElementById("codeMapView")?.click()},
+    {title:"Проработка идей",hint:"",run:()=>document.getElementById("ideaArchitectView")?.click()},
+    {title:"Внедрение",hint:"",run:()=>document.getElementById("projectWorkflowView")?.click()},
+    {title:"Проверка проекта",hint:"",run:()=>document.getElementById("projectChecksView")?.click()},
+    {title:"Центр управления",hint:"",run:()=>document.getElementById("workspaceControlCenterButton")?.click()},
+    {title:"Ассистент",hint:"",run:()=>document.getElementById("advisorOpen")?.click()},
     {title:"Настройки интерфейса",hint:"",run:()=>document.getElementById("openInterfaceSettings")?.click()},
     {title:"Журнал",hint:"",run:()=>document.getElementById("openJournal")?.click()},
     {title:"О программе и обновления",hint:"",run:showAbout},
@@ -178,7 +291,7 @@
       includedUnit:"элемент",
       excludedTitle:"Требует внимания",
       excludedHint:"Вложения или данные, отмеченные правилами безопасности.",
-      autoApprove:!report?.blocked&&!(report?.secrets||[]).length&&!(report?.limitWarnings||[]).length&&!(report?.excluded||[]).length
+      autoApprove:window.AiPreflightPolicy.shouldAutoApprove(report)
     };
     if(kind==="task")return {
       kind,
@@ -189,7 +302,7 @@
       includedUnit:"файл",
       excludedTitle:"Исключено",
       excludedHint:"Служебные каталоги, секретные типы, пользовательские маски и слишком большие файлы.",
-      autoApprove:false
+      autoApprove:window.AiPreflightPolicy.shouldAutoApprove(report)
     };
     return {
       kind:"description",
@@ -241,6 +354,6 @@
       const element=document.activeElement?.closest?.(".node[data-id]");if(!element)return;const node=state.nodes.find(item=>item.id===element.dataset.id);if(!node)return;const amount=event.shiftKey?40:8;node.x+=event.key==="ArrowLeft"?-amount:event.key==="ArrowRight"?amount:0;node.y+=event.key==="ArrowUp"?-amount:event.key==="ArrowDown"?amount:0;renderNodes();element.focus();event.preventDefault();
     }
   });
-  gitButton?.addEventListener("click",()=>void showGitChanges());historyButton?.addEventListener("click",()=>void showHistory());commandsButton?.addEventListener("click",showCommandPalette);helpButton?.addEventListener("click",showShortcuts);aboutButton?.addEventListener("click",()=>void showAbout());aiSafetyButton?.addEventListener("click",()=>void showAiSafetySettings());
-  window.ProductivitySuite={reviewAiPreflight,reviewMessagePreflight,reviewManagedTaskPreflight,showGitChanges,showHistory,showCommandPalette,showAiSafetySettings,showAbout,undo,redo};
+  gitButton?.addEventListener("click",()=>void showGitChanges());historyButton?.addEventListener("click",()=>void showHistory());commandsButton?.addEventListener("click",showCommandPalette);helpButton?.addEventListener("click",showShortcuts);aboutButton?.addEventListener("click",()=>void showAbout());aiSafetyButton?.addEventListener("click",()=>void showAiSafetySettings());accountSwitchButton?.addEventListener("click",()=>void api.accountSwitch.openWindow());
+  window.ProductivitySuite={reviewAiPreflight,reviewMessagePreflight,reviewManagedTaskPreflight,showGitChanges,showHistory,showCommandPalette,showAiSafetySettings,showAbout,undo,redo,flushBeforeClose};
 })();

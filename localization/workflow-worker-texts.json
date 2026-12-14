@@ -1,0 +1,110 @@
+{
+  "workflow.worker.notStarted": [
+    "Внутренние разговоры появятся после запуска задачи.",
+    "Internal conversations appear after the task starts."
+  ],
+  "workflow.worker.waitingResponse": [
+    "Ход выполняется, ответ ещё не сохранён.",
+    "The turn is running; its response has not been saved yet."
+  ],
+  "workflow.worker.unavailable": [
+    "Сохранённая запись недоступна.",
+    "The saved record is unavailable."
+  ],
+  "workflow.worker.activities": [
+    "Действия · {count}",
+    "Actions · {count}"
+  ],
+  "workflow.worker.full": [
+    "Показать полный ответ",
+    "Show the full response"
+  ],
+  "workflow.worker.response": [
+    "Сохранённый ответ",
+    "Saved response"
+  ],
+  "workflow.worker.result": [
+    "Сохранённый итог",
+    "Saved result"
+  ],
+  "workflow.worker.reported": [
+    "В записи: {profile}",
+    "Recorded: {profile}"
+  ],
+  "workflow.worker.configured": [
+    "Назначено: {profile}",
+    "Assigned: {profile}"
+  ],
+  "workflow.worker.noModel": [
+    "модель не указана",
+    "model not specified"
+  ],
+  "workflow.worker.assignmentNumber": [
+    "Назначение {count}",
+    "Assignment {count}"
+  ],
+  "workflow.worker.threadNumber": [
+    "Разговор {count}",
+    "Conversation {count}"
+  ],
+  "workflow.worker.loading": [
+    "Загрузка…",
+    "Loading…"
+  ],
+  "workflow.worker.refresh": [
+    "Обновить разговор",
+    "Refresh conversation"
+  ],
+  "workflow.worker.assignment": [
+    "Назначение",
+    "Assignment"
+  ],
+  "workflow.worker.latest": [
+    "К последним ответам",
+    "Latest responses"
+  ],
+  "workflow.worker.previous": [
+    "Предыдущие ответы",
+    "Earlier responses"
+  ],
+  "workflow.worker.reading": [
+    "Читаем сохранённые ответы…",
+    "Reading saved responses…"
+  ],
+  "workflow.worker.noWorkerResponse": [
+    "Работник ещё не сохранил ответ.",
+    "The worker has not saved a response yet."
+  ],
+  "workflow.worker.empty": [
+    "Сохранённых ответов пока нет.",
+    "There are no saved responses yet."
+  ],
+  "workflow.worker.provenance": [
+    "Просмотр сохранённых ответов. Полная исходная переписка не записывалась.",
+    "Viewing saved responses. The full original conversation was not recorded."
+  ],
+  "workflow.worker.foreignAssignment": [
+    "Запись относится к другому назначению.",
+    "The record belongs to another assignment."
+  ],
+  "workflow.worker.foreignConversation": [
+    "Источник вернул другой разговор.",
+    "The source returned a different conversation."
+  ],
+  "workflow.worker.timeout": [
+    "Чтение разговора не завершилось. Можно повторить.",
+    "The conversation could not be read in time. You can retry."
+  ],
+  "workflow.worker.changed": [
+    "Разговор обновился. Нажмите ↻, чтобы прочитать свежую запись.",
+    "The conversation changed. Press ↻ to read the latest record."
+  ],
+  "workflow.worker.reportedWithoutModel": [
+    "В записи: модель не указана{effort}",
+    "Recorded: model not specified{effort}"
+  ],
+  "workflow.worker.configuredWithoutModel": [
+    "Назначено: модель не указана{effort}",
+    "Assigned: model not specified{effort}"
+  ]
+}

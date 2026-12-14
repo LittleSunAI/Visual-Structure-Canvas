@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; object-src 'none'; base-uri 'self'">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title data-aux-key="aux.workflowCenter.windowTitle">Центр управления — Visual Structure Canvas</title>
+  <link rel="stylesheet" href="ui/task-center.css">
+  <link rel="stylesheet" href="ui/workflow-center.css">
+<link rel="stylesheet" href="ui/control-interaction.css">
+<script src="ui/localization.js"></script>
+</head>
+<body>
+  <header class="command-bar">
+    <div class="brand"><span class="brand-mark">⌁</span><div><strong data-aux-key="aux.workflowCenter.title">Центр управления</strong><small id="projectName">Проект не выбран</small></div></div>
+    <div class="command-actions" role="group" aria-label="Управление задачей" data-aux-aria="aux.workflowCenter.taskCommands" data-automation-id="workflow-lifecycle-controls">
+      <button id="activateTask" class="icon-command" type="button" title="Открыть чат задачи" aria-label="Открыть чат задачи" data-automation-id="workflow-activate-task" disabled><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="7"></circle><circle cx="12" cy="12" r="2.2" class="icon-fill"></circle><path d="M12 2v3M12 19v3M2 12h3M19 12h3"></path></svg></button>
+      <button id="startTask" class="icon-command primary" type="button" title="Запустить задачу" data-aux-title="aux.workflowCenter.startTask" aria-label="Запустить задачу" data-aux-aria="aux.workflowCenter.startTask" data-automation-id="workflow-start-task" disabled><svg aria-hidden="true" viewBox="0 0 24 24"><path class="icon-fill" d="M8 5.8v12.4c0 .9 1 1.4 1.7.9l9-6.2c.7-.5.7-1.4 0-1.9l-9-6.1c-.7-.5-1.7 0-1.7.9Z"></path></svg></button>
+      <button id="continueTask" class="icon-command primary" type="button" title="Продолжить задачу" data-aux-title="aux.workflowCenter.continueTask" aria-label="Продолжить задачу" data-aux-aria="aux.workflowCenter.continueTask" data-automation-id="workflow-continue-task" disabled><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 5v14"></path><path class="icon-fill" d="M9 6.2v11.6c0 .8.9 1.3 1.6.8l8.2-5.8c.6-.4.6-1.2 0-1.6l-8.2-5.8c-.7-.5-1.6 0-1.6.8Z"></path></svg></button>
+      <button id="pauseTask" class="icon-command" type="button" title="Поставить на паузу после текущего хода" aria-label="Поставить на паузу после текущего хода" data-automation-id="workflow-pause-after-turn" disabled><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M7 5v14M12 5v14M17 8v8M15 14l2 2 2-2"></path></svg></button>
+      <button id="stopTask" class="icon-command" type="button" title="Остановить текущий ход сейчас" aria-label="Остановить текущий ход сейчас" data-automation-id="workflow-stop-now" disabled><svg aria-hidden="true" viewBox="0 0 24 24"><rect class="icon-fill" x="6" y="6" width="12" height="12" rx="2"></rect></svg></button>
+      <button id="restartTask" class="icon-command" type="button" title="Начать задачу заново" data-aux-title="aux.workflowCenter.restartTask" aria-label="Начать задачу заново" data-aux-aria="aux.workflowCenter.restartTask" data-automation-id="workflow-restart-task" disabled><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5.2 8.8A8 8 0 1 1 4 14"></path><path d="M5 4v5h5"></path></svg></button>
+      <button id="closeTask" class="icon-command danger" type="button" title="Закрыть задачу" data-aux-title="aux.workflowCenter.closeTask" aria-label="Закрыть задачу" data-aux-aria="aux.workflowCenter.closeTask" data-automation-id="workflow-close-task" disabled><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m7 7 10 10M17 7 7 17"></path></svg></button>
+    </div>
+    <div class="session-metrics">
+      <span><i id="codexDot"></i><b id="codexState">Codex</b></span>
+      <span><span data-aux-key="aux.workflowCenter.inProgress">В работе</span> <b id="activeCount">0</b></span>
+      <span><span data-aux-key="aux.workflowCenter.tokens">Токены</span> <b id="sessionTokens">—</b></span>
+      <span><span data-aux-key="aux.workflowCenter.time">Время</span> <b id="sessionTime">—</b></span>
+      <button id="taskSettings" class="icon" title="Настройки умной памяти" data-aux-title="aux.workflowCenter.smartMemorySettings" aria-label="Настройки умной памяти" data-aux-aria="aux.workflowCenter.smartMemorySettings">⚙</button>
+      <button id="chooseProject" class="icon" title="Выбрать проект" data-aux-title="aux.workflowCenter.chooseProject" aria-label="Выбрать проект" data-aux-aria="aux.workflowCenter.chooseProject">⌂</button>
+      <button id="refresh" class="icon" title="Обновить" data-aux-title="aux.workflowCenter.refresh" aria-label="Обновить" data-aux-aria="aux.workflowCenter.refresh">↻</button>
+    </div>
+  </header>
+
+  <main class="dispatcher" data-automation-id="workflow-dispatcher">
+    <aside class="task-sidebar">
+      <nav class="dispatcher-mode-tabs" aria-label="Режим Центра управления" data-aux-aria="aux.workflowCenter.centerMode">
+        <button id="managedModeTab" class="active" type="button" data-aux-key="aux.workflowCenter.managedTasks">Управляемые задачи</button>
+        <button id="ordinaryModeTab" type="button" data-aux-key="aux.workflowCenter.ordinaryChats">Обычные чаты</button>
+        <button id="projectChecksModeTab" type="button" data-aux-key="aux.workflowCenter.projectChecks">Проверки проекта</button>
+        <button id="projectsModeTab" type="button" data-aux-key="aux.workflowCenter.projects">Проекты</button>
+      </nav>
+      <section id="managedSidebar" class="dispatcher-sidebar-content">
+        <div class="sidebar-head">
+          <div><h1 data-aux-key="aux.workflowCenter.tasks">Задачи</h1><span id="taskCount">0</span></div>
+          <div class="filters"><input id="search" type="search" placeholder="Поиск" data-aux-placeholder="aux.workflowCenter.search"><select id="statusFilter" aria-label="Фильтр статуса" data-aux-aria="aux.workflowCenter.statusFilter"><option value="" data-aux-key="aux.workflowCenter.allStatuses">Все статусы</option><option value="discussion" data-aux-key="aux.workflowCenter.discussion">Обсуждение</option><option value="running" data-aux-key="aux.workflowCenter.inProgress">В работе</option><option value="confirming" data-aux-key="aux.workflowCenter.statusPending">Статус уточняется</option><option value="recovering" data-aux-key="aux.workflowCenter.recovery">Восстановление</option><option value="waiting" data-aux-key="aux.workflowCenter.awaitOverlap">Ждёт пересечения</option><option value="paused" data-aux-key="aux.workflowCenter.pause">Пауза</option><option value="needs-attention" data-aux-key="aux.workflowCenter.attention">Требует внимания</option><option value="closed" data-aux-key="aux.workflowCenter.closed">Закрыто</option><option value="completed" data-aux-key="aux.workflowCenter.done">Готово</option></select></div>
+        </div>
+        <div id="taskList" class="task-list"></div>
+      </section>
+      <section id="ordinarySidebar" class="dispatcher-sidebar-content ordinary-sidebar-content" hidden>
+        <div class="sidebar-head ordinary-sidebar-head"><div><h1 data-aux-key="aux.workflowCenter.ordinaryChats">Обычные чаты</h1><span id="ordinaryChatCount">0</span></div><button id="ordinaryNewChat" class="primary" type="button" data-aux-key="aux.workflowCenter.newChat">＋ Новый чат</button></div>
+        <div class="ordinary-chat-search"><input id="ordinaryChatSearch" type="search" placeholder="Поиск чатов" data-aux-placeholder="aux.workflowCenter.searchChats"></div>
+        <div id="ordinaryChatList" class="ordinary-chat-list"></div>
+      </section>
+      <section id="projectChecksSidebar" class="dispatcher-sidebar-content project-checks-sidebar" hidden>
+        <div class="sidebar-head ordinary-sidebar-head"><div><h1 data-aux-key="aux.workflowCenter.projectChecks">Проверки проекта</h1><span id="projectCheckCount">0</span></div><button id="projectCheckNew" class="primary" type="button" data-aux-key="aux.workflowCenter.newCheck">＋ Новая проверка</button></div>
+        <div id="projectCheckList" class="ordinary-chat-list"></div>
+      </section>
+      <section id="projectsSidebar" class="dispatcher-sidebar-content projects-sidebar" hidden>
+        <label class="project-selector-label"><span data-aux-key="aux.workflowCenter.project">Проект</span><select id="projectsProjectSelect" aria-label="Проект" data-aux-aria="aux.workflowCenter.project"></select></label>
+        <div class="sidebar-head"><div><h1 data-aux-key="aux.workflowCenter.projects">Проекты</h1><span id="projectsTaskCount">0</span></div></div>
+        <div class="ordinary-chat-search"><input id="projectsSearch" type="search" placeholder="Поиск задач проекта" data-aux-placeholder="aux.workflowCenter.searchProjectTasks"></div>
+        <div id="projectsTaskList" class="task-list"></div>
+      </section>
+    </aside>
+
+    <div id="managedDispatcher" class="dispatcher-content managed-dispatcher">
+      <section class="task-workspace">
+        <nav id="tabs" class="tabs" aria-label="Разделы задачи" data-aux-aria="aux.workflowCenter.taskSections">
+          <button class="active" data-tab="task" data-aux-key="aux.workflowCenter.task">Задача</button><button data-tab="plan" data-aux-key="aux.workflowCenter.plan">План</button><button data-tab="workflow" data-aux-key="aux.workflowCenter.work">Ход работы</button><button data-tab="checks" data-aux-key="aux.workflowCenter.checks">Проверки</button><button data-tab="models" data-aux-key="aux.workflowCenter.models">Модели</button><button data-tab="memory" data-aux-key="aux.workflowCenter.memory">Память</button><button data-tab="history" data-aux-key="aux.workflowCenter.history">История</button><button data-tab="result" data-aux-key="aux.workflowCenter.result">Результат</button>
+        </nav>
+        <header id="taskHeader" class="task-header" hidden>
+          <div class="task-title"><div class="title-row"><span id="detailStatus" class="status-pill"></span><span id="detailPhase" class="priority"></span></div><h2 id="detailTitle"></h2><p id="detailDescription"></p></div>
+          <div class="task-facts"><div><span data-aux-key="aux.workflowCenter.preset">Пресет</span><b id="detailPreset"></b></div><div><span data-aux-key="aux.workflowCenter.implementation">Внедрение</span><b id="detailImplementation"></b></div><div><span data-aux-key="aux.workflowCenter.check">Проверка</span><b id="detailVerification"></b></div><div><span data-aux-key="aux.workflowCenter.pass">Проход</span><b id="detailPass"></b></div><div><span data-aux-key="aux.workflowCenter.tokens">Токены</span><b id="detailTokens">—</b></div><div><span data-aux-key="aux.workflowCenter.time">Время</span><b id="detailTime">—</b></div></div>
+        </header>
+        <div id="emptyState" class="empty-state"><div class="empty-icon">⌁</div><h2 data-aux-key="aux.workflowCenter.chooseTask">Выберите задачу</h2><p data-aux-key="aux.workflowCenter.managedEmpty">Задачи создаются в главном чате при включённой Умной памяти. Здесь видны RunState, план, SourceSet, проверки, пересечения и история.</p></div>
+        <div id="taskDetail" hidden><div id="tabContent" class="tab-content"></div></div>
+      </section>
+
+      <aside class="task-sequence-rail" aria-label="Ход работы выбранной задачи" data-aux-aria="aux.workflowCenter.selectedTaskProgress" data-automation-id="task-sequence-rail">
+        <header><div><strong data-aux-key="aux.workflowCenter.work">Ход работы</strong><small id="taskSequenceSummary">Выберите задачу</small></div></header>
+        <div id="taskSequenceContent" class="task-sequence-content"></div>
+      </aside>
+    </div>
+
+    <div id="ordinaryDispatcher" class="dispatcher-content ordinary-dispatcher" hidden data-automation-id="ordinary-chat-dispatcher">
+      <section class="ordinary-chat-workspace"><div class="ordinary-chat-selection"><div class="empty-icon">◌</div><small data-aux-key="aux.workflowCenter.selectedChat">Выбранный чат</small><h2 id="ordinarySelectedTitle">Выберите чат слева</h2><p id="ordinarySelectedPreview">Нажатие на карточку только покажет его очередь справа.</p><button id="ordinaryOpenSelected" type="button" class="primary" disabled data-aux-key="aux.workflowCenter.openChat">Открыть чат ↗</button></div></section>
+      <aside class="ordinary-queue-rail"><header><div><strong id="ordinaryQueueTitle">Очередь сообщений</strong><small id="ordinaryQueueSummary">Нет сообщений</small></div></header><div id="ordinaryQueueList" class="ordinary-queue-list"></div></aside>
+    </div>
+
+    <div id="projectChecksDispatcher" class="dispatcher-content project-checks-dispatcher" hidden data-automation-id="project-checks-dispatcher">
+      <section class="project-checks-workspace">
+        <div id="projectCheckSetup" class="project-check-setup">
+          <div class="project-check-intro"><small data-aux-key="aux.workflowCenter.newSession">Новая сессия</small><h2 data-aux-key="aux.workflowCenter.projectCheck">Проверка проекта</h2><p data-aux-key="aux.workflowCenter.draftHelp">Создание черновика ничего не запускает. Чтение файлов начнётся только после отдельной команды «Запустить проверку».</p></div>
+          <div class="project-check-mode-cards" role="radiogroup" aria-label="Режим проверки" data-aux-aria="aux.workflowCenter.checkMode">
+            <label><input type="radio" name="projectCheckMode" value="quick"> <strong data-aux-key="aux.workflowCenter.quickCheck">Быстрая проверка</strong><span data-aux-key="aux.workflowCenter.quickCheckHelp">Несколько одинаковых проходов с компактным итогом.</span></label>
+            <label><input type="radio" name="projectCheckMode" value="semantic"> <strong data-aux-key="aux.workflowCenter.logicalParts">По смысловым частям</strong><span data-aux-key="aux.workflowCenter.logicalPartsHelp">Один анализ, затем последовательная проверка частей в одном чате.</span></label>
+            <label><input type="radio" name="projectCheckMode" value="structured" checked> <strong data-aux-key="aux.workflowCenter.stepCheck">Пошаговая проверка</strong><span data-aux-key="aux.workflowCenter.stepCheckHelp">Доказательные критерии, находки и видимый охват.</span></label>
+          </div>
+          <label><span data-aux-key="aux.workflowCenter.name">Название</span><input id="projectCheckTitle" maxlength="200" value="Проверка безопасности и оптимизации"></label>
+          <label><span data-aux-key="aux.workflowCenter.checkGoal">Цель проверки</span><textarea id="projectCheckInstruction" rows="4">Проверить проект на безопасность, уязвимости, надёжность и возможности оптимизации.</textarea></label>
+          <label><span data-aux-key="aux.workflowCenter.context">Контекст и комментарии</span><textarea id="projectCheckComments" rows="2" placeholder="Что особенно важно проверить" data-aux-placeholder="aux.workflowCenter.checkPriority"></textarea></label>
+          <label><span data-aux-key="aux.workflowCenter.exclusions">Исключения</span><textarea id="projectCheckExclusions" rows="2" placeholder="По одному относительному пути на строку" data-aux-placeholder="aux.workflowCenter.relativePaths"></textarea></label>
+          <fieldset id="projectCheckCheckerList" class="project-check-checkers"><legend data-aux-key="aux.workflowCenter.reviewers">Проверяющие</legend></fieldset><div><button id="projectCheckImportChecker" type="button" data-aux-key="aux.workflowCenter.importTemplate">Импорт шаблона</button><input id="projectCheckImportFile" type="file" accept=".txt,.md,.json" hidden></div>
+          <fieldset class="project-check-checkers"><legend data-aux-key="aux.workflowCenter.allowedMethods">Допустимые методы</legend><label><input type="checkbox" name="projectCheckMethod" value="static-read" checked> <span data-aux-key="aux.workflowCenter.staticRead">Статическое чтение</span></label><label><input type="checkbox" name="projectCheckMethod" value="command"> <span data-aux-key="aux.workflowCenter.commandsAndTests">Команды и тесты</span></label><label><input type="checkbox" name="projectCheckMethod" value="http"> HTTP</label><label><input type="checkbox" name="projectCheckMethod" value="visual"> <span data-aux-key="aux.workflowCenter.visualRun">Визуальный запуск</span></label></fieldset>
+          <div class="project-check-options"><label><span data-aux-key="aux.workflowCenter.network">Сеть</span><select id="projectCheckNetwork"><option value="forbidden" data-aux-key="aux.workflowCenter.networkForbidden">Запрещена</option><option value="allowed" data-aux-key="aux.workflowCenter.networkPlan">Разрешена по плану</option><option value="required" data-aux-key="aux.workflowCenter.networkRequired">Обязательна</option></select></label><label><span data-aux-key="aux.workflowCenter.visualMethod">Визуальный метод</span><select id="projectCheckVisual"><option value="forbidden" data-aux-key="aux.workflowCenter.methodForbidden">Запрещён</option><option value="allowed" data-aux-key="aux.workflowCenter.methodPlan">Разрешён по плану</option><option value="required" data-aux-key="aux.workflowCenter.methodRequired">Обязателен</option></select></label></div>
+          <details class="project-check-dynamic-setup"><summary data-aux-key="aux.workflowCenter.dynamicMethods">Точные параметры динамических методов</summary><label><span data-aux-key="aux.workflowCenter.commandArgv">Command argv (JSON-массив)</span><textarea id="projectCheckCommandArgv" rows="2" placeholder='["npm","test","--","--runInBand"]'></textarea></label><label><span data-aux-key="aux.workflowCenter.commandCwd">Command cwd</span><input id="projectCheckCommandCwd" value="."></label><label><span data-aux-key="aux.workflowCenter.httpUrl">HTTP URL</span><input id="projectCheckHttpUrl" type="url" placeholder="https://example.test/health"></label><label><span data-aux-key="aux.workflowCenter.httpMethod">HTTP method</span><input id="projectCheckHttpMethod" value="GET"></label><label><span data-aux-key="aux.workflowCenter.visualTarget">Visual URL или пусто для htmlPath</span><input id="projectCheckVisualUrl" placeholder="http://127.0.0.1:4173/"></label><label><span data-aux-key="aux.workflowCenter.visualHtmlPath">Visual htmlPath</span><input id="projectCheckVisualHtmlPath" placeholder="index.html"></label><label><span data-aux-key="aux.workflowCenter.endpoints">Разрешённые endpoints, по одному на строку</span><textarea id="projectCheckEndpoints" rows="2" placeholder="https://example.test/"></textarea></label><label><span data-aux-key="aux.workflowCenter.services">Сервисы (JSON-массив)</span><textarea id="projectCheckServices" rows="2" placeholder='[{"name":"preview","healthUrl":"http://127.0.0.1:4173/"}]'></textarea></label><label><span data-aux-key="aux.workflowCenter.cleanup">Cleanup (JSON-массив)</span><textarea id="projectCheckCleanup" rows="2" placeholder='[{"action":"stop-service","name":"preview"}]'></textarea></label></details>
+          <label id="projectCheckPassesLabel" hidden><span id="projectCheckPassesCaption" data-aux-key="aux.workflowCenter.passCount">Количество проходов</span><input id="projectCheckPasses" type="number" min="1" max="100" value="2"></label>
+          <div id="projectCheckScopeNote" class="project-check-scope-note">Область: весь подключённый проект.</div>
+          <button id="projectCheckCreate" class="primary" type="button" data-aux-key="aux.workflowCenter.createDraft">Создать черновик</button>
+        </div>
+        <div id="projectCheckWorkbench" class="project-check-workbench" hidden>
+          <header><div><span id="projectCheckPhase" class="status-pill"></span><h2 id="projectCheckSelectedTitle"></h2><p id="projectCheckSummary"></p></div><div class="project-check-actions"><button id="projectCheckPause" type="button" data-aux-key="aux.workflowCenter.pause">Пауза</button><button id="projectCheckStop" type="button" data-aux-key="aux.workflowCenter.stop">Стоп</button><button id="projectCheckLaunch" class="primary" type="button" data-aux-key="aux.workflowCenter.startCheck">Запустить проверку</button></div></header>
+          <nav id="projectCheckSections" class="project-check-sections" aria-label="Этапы проверки" data-aux-aria="aux.workflowCenter.checkStages"></nav>
+          <section id="projectCheckPlanPanel" class="project-check-plan-panel"></section>
+          <section id="projectCheckEvidence" class="project-check-evidence" hidden aria-live="polite"></section>
+          <div class="project-check-map" aria-label="AuditMapLayer карты кода" data-aux-aria="aux.workflowCenter.codeMapAuditLayer"><div id="projectCheckMapEmpty" class="empty-state"><div class="empty-icon">⌘</div><h2>Охват ещё не построен</h2><p>До запуска проект остаётся нетронутым.</p></div><svg id="projectCheckMapLinks" class="project-check-map-links" aria-hidden="true"></svg><div id="projectCheckMapNodes" class="project-check-map-nodes"></div></div>
+          <section id="projectCheckChat" class="project-check-chat"><header><strong data-aux-key="aux.workflowCenter.checkChat">Чат проверки</strong><small id="projectCheckChatMeta"></small></header><div id="projectCheckChatMessages" class="project-check-chat-messages"></div></section>
+        </div>
+      </section>
+      <aside class="project-check-rail"><header><strong data-aux-key="aux.workflowCenter.stateAndFindings">Состояние и находки</strong><small id="projectCheckRailSummary">Выберите сессию</small></header><div id="projectCheckFindings" class="project-check-findings"></div></aside>
+    </div>
+    <div id="projectsDispatcher" class="dispatcher-content projects-dispatcher" hidden data-automation-id="projects-dispatcher">
+      <section class="project-workspace-shell">
+        <header class="project-workspace-toolbar"><div><small data-aux-key="aux.workflowCenter.projectBackground">Фоновая работа проекта</small><strong id="projectsWorkspaceTitle">Выберите задачу</strong></div><div><button id="projectsOpenWorkspace" class="primary" type="button" disabled data-aux-key="aux.workflowCenter.openProjectDevelopment">Открыть проработку проекта</button><button id="projectsOpenMap" type="button" hidden data-aux-key="aux.workflowCenter.openMap">Открыть карту</button><button id="projectsVariant" type="button" disabled data-aux-key="aux.workflowCenter.createVariant">Создать вариант</button><button id="projectsSettings" type="button" data-aux-key="aux.workflowCenter.settings">Настройки</button></div></header>
+        <div id="projectsUnavailable" class="empty-state"><div class="empty-icon">◆</div><h2 data-aux-key="aux.workflowCenter.projects">Проекты</h2><p data-aux-key="aux.workflowCenter.noProjectTasks">Проектный control plane пока не содержит задач для текущего проекта.</p></div>
+        <main id="projectsWorkbench" class="project-center-management" hidden><div id="projectsDetail"></div><article class="project-runtime-card"><strong data-aux-key="aux.workflowCenter.workspaceLocation">Рабочая область не дублируется в Центре управления</strong><p data-aux-key="aux.workflowCenter.workspaceHelp">Документы, Советчик, Мыслитель и ответы на проектные развилки находятся в «Проработке проекта». Здесь остаются фоновые состояния и команды управления.</p></article></main>
+      </section>
+      <aside class="project-runtime-rail"><header><strong data-aux-key="aux.workflowCenter.projectProgress">Ход проекта</strong><small id="projectsRuntimeSummary">Нет выбранной задачи</small></header><div id="projectsRuntime"></div></aside>
+    </div>
+  </main>
+
+  <div id="toast" class="toast" hidden></div>
+  <dialog id="projectCheckDispositionDialog" class="plan-dialog check-decision-dialog" aria-labelledby="projectCheckDispositionTitle">
+    <form method="dialog">
+      <header><div>
+        <h2 id="projectCheckDispositionTitle" data-aux-key="aux.workflowCenter.findingDecision">Решение по находке</h2>
+        <p id="projectCheckDispositionTarget"></p>
+      </div></header>
+      <label class="plan-editor-label">
+        <span data-aux-key="aux.workflowCenter.findingDecisionReason">Причина решения</span>
+        <textarea id="projectCheckDispositionReason" rows="3" required autofocus></textarea>
+      </label>
+      <footer>
+        <button type="submit" value="cancel" formnovalidate data-aux-key="aux.workflowCenter.cancel">Отмена</button>
+        <button type="submit" value="save" class="primary" data-aux-key="aux.workflowCenter.save">Сохранить</button>
+      </footer>
+    </form>
+  </dialog>
+  <dialog id="stepDialog" class="plan-dialog"><form method="dialog"><header><div><h2 id="stepDialogTitle">Изменить будущий шаг</h2><p data-aux-key="aux.workflowCenter.editFutureStepHelp">Изменяется раздел единого plan.md. Текущий шаг заблокирован.</p></div><button id="stepDialogClose" type="button" class="icon" aria-label="Закрыть" data-aux-aria="aux.workflowCenter.close">×</button></header><label class="plan-editor-label"><span data-aux-key="aux.workflowCenter.stepText">Текст смыслового шага</span><textarea id="stepText"></textarea></label><footer><button id="stepCancel" type="button" data-aux-key="aux.workflowCenter.cancel">Отмена</button><button id="stepSave" type="button" class="primary" data-aux-key="aux.workflowCenter.save">Сохранить</button></footer></form></dialog>
+  <dialog id="queueEditDialog" class="plan-dialog queue-edit-dialog"><form method="dialog"><header><div><h2 data-aux-key="aux.workflowCenter.editQueueMessage">Редактировать сообщение очереди</h2><p data-aux-key="aux.workflowCenter.editQueueHelp">После сохранения сообщение останется на прежнем месте.</p></div><button id="queueEditClose" type="button" class="icon" aria-label="Закрыть" data-aux-aria="aux.workflowCenter.close">×</button></header><label class="plan-editor-label"><span data-aux-key="aux.workflowCenter.message">Сообщение</span><textarea id="queueEditText"></textarea></label><section><div class="section-head"><strong data-aux-key="aux.workflowCenter.filesAndImages">Файлы и изображения</strong><button id="queueAddFiles" type="button" data-aux-key="aux.workflowCenter.attachFiles">📎 Прикрепить файлы</button></div><div id="queueEditFiles" class="queue-edit-files"></div></section><footer><button id="queueEditCancel" type="button" data-aux-key="aux.workflowCenter.cancel">Отмена</button><button id="queueEditSave" type="button" class="primary" data-aux-key="aux.workflowCenter.saveQueue">Сохранить на месте</button></footer></form></dialog>
+  <dialog id="restartDialog" class="plan-dialog"><form method="dialog"><header><div><h2 data-aux-key="aux.workflowCenter.restartQuestion">Начать задачу заново?</h2><p id="restartDialogTitle"></p></div><button id="restartDialogClose" type="button" class="icon" aria-label="Закрыть" data-aux-aria="aux.workflowCenter.close">×</button></header><section><p data-aux-key="aux.workflowCenter.restartHelp">Будет создан новый проход с анализа. Без подтверждения Canvas продолжит текущий проход, если он был на паузе.</p></section><footer><button id="restartDialogContinue" type="button" class="primary" data-aux-key="aux.workflowCenter.continuePass">Продолжить текущий проход</button><button id="restartDialogConfirm" type="button" class="danger" data-aux-key="aux.workflowCenter.startAgain">Начать заново</button></footer></form></dialog>
+  <dialog id="projectsSettingsDialog" class="plan-dialog project-settings-dialog"><form method="dialog"><header><div><h2 data-aux-key="aux.workflowCenter.projectSettings">Настройки проекта</h2><p data-aux-key="aux.workflowCenter.futureSettings">Изменения применяются к следующей ещё не запущенной работе.</p></div><button id="projectsSettingsClose" type="button" class="icon" aria-label="Закрыть" data-aux-aria="aux.workflowCenter.close">×</button></header><nav id="projectsSettingsTabs" class="project-settings-tabs"><button class="active" type="button" data-settings-tab="models" data-aux-key="aux.workflowCenter.modelsAndReasoning">Модели и reasoning</button><button type="button" data-settings-tab="prompts">Prompts</button><button type="button" data-settings-tab="execution" data-aux-key="aux.workflowCenter.planAndExecution">План и исполнение</button><button type="button" data-settings-tab="checks" data-aux-key="aux.workflowCenter.checks">Проверки</button><button type="button" data-settings-tab="screenshots" data-aux-key="aux.workflowCenter.screenshots">Скриншоты</button><button type="button" data-settings-tab="map" data-aux-key="aux.workflowCenter.map">Карта</button></nav><section id="projectsSettingsBody" class="project-settings-body"></section><footer><button id="projectsSettingsCancel" type="button" data-aux-key="aux.workflowCenter.cancel">Отмена</button><button id="projectsSettingsSave" type="button" class="primary" data-aux-key="aux.workflowCenter.save">Сохранить</button></footer></form></dialog>
+  <script src="ui/localization-auxiliary-data.js"></script>
+  <script src="ui/localization-auxiliary.js"></script>
+  <script src="ui/workflow-center.js"></script>
+  <script src="ui/project-check-review-error.js"></script>
+  <script src="ui/project-checks-center.js"></script>
+  <script src="ui/project-ui-labels.js"></script>
+  <script src="ui/project-center.js"></script>
+</body>
+</html>

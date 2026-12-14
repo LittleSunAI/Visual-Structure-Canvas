@@ -1,0 +1,167 @@
+{
+  "schemaVersion": 1,
+  "entries": {
+    "logging.profile": {
+      "sourceHash": "d4edee68da790a6a09172f6a7cb24b7c021fd18703644c39a43992e6cc0c403a",
+      "label": [
+        "Logging profile"
+      ],
+      "text": [
+        "Selects the logging profile for the relevant form. Settings for preparing changes and settings for active event collection serve different purposes. Check which profile you are editing."
+      ]
+    },
+    "logging.categories": {
+      "sourceHash": "6832d3b165499ed84890ba1992b86bfcd22b7d268cbd2750bc954312cdfe1038",
+      "label": [
+        "Event categories"
+      ],
+      "text": [
+        "Defines event categories for the selected logging configuration. Categories help separate messages by purpose. Changing a category is not reading an already collected journal."
+      ]
+    },
+    "logging.custom-category": {
+      "sourceHash": "711ee8d85793342e08447ea8487258a90a9e86a1f5d8f102c636081b21502a7e",
+      "label": [
+        "Add category"
+      ],
+      "text": [
+        "Adds a custom category to the supported form. Give the category a clear name and settings. Adding a category alone does not mean the project code already writes such events."
+      ]
+    },
+    "logging.level": {
+      "sourceHash": "e8cb9872d946d76c824b27d6d032189e851009da27cf9a7cb1ab1478cbaa6967",
+      "label": [
+        "Category level"
+      ],
+      "text": [
+        "Sets the event level for the selected category. A more detailed level may produce more entries. Check the setting before applying it to the required profile."
+      ]
+    },
+    "logging.paths": {
+      "sourceHash": "460c32c052a00cefca91aa288869df428f7e6dc7f8d40c15b148c3908e7f33b0",
+      "label": [
+        "Logging paths"
+      ],
+      "text": [
+        "Sets the logging work scope using project paths. Check included and excluded locations before starting. This selection does not replace file modification permissions."
+      ]
+    },
+    "logging.start": {
+      "sourceHash": "bb28eac9797b9f72379bf8a7f698174b9c4138dd7aedd7841d4eaddc2d9c5261",
+      "label": [
+        "Start logging work"
+      ],
+      "text": [
+        "Starts the supported work with the selected logging settings. Check the task, scope and profile before starting. Viewing events already recorded is a separate action."
+      ]
+    },
+    "logging.active": {
+      "sourceHash": "a7f337d314586fc4a189fc2d61c1678ee6bcb17840eeb08d6a9b4808751ca156",
+      "label": [
+        "Active event collection"
+      ],
+      "text": [
+        "Controls categories in active event collection. These settings affect current collection, not a future code modification task. Check the active profile and required category."
+      ]
+    },
+    "logging.catalog": {
+      "sourceHash": "0834d2dfc5aef5945640019b94d2bf195b0fdc5b3d9b3d9d6d9e7bc169a70a44",
+      "label": [
+        "Logging point catalog"
+      ],
+      "text": [
+        "Shows the project’s logging point catalog. Filters help find the required source and category. Viewing a point does not add a new journal entry."
+      ]
+    },
+    "logging.journal": {
+      "sourceHash": "6d209f26b1c079c5da70d37ca739aa518b060635fedf1dbfa1f5994eadbf7cc8",
+      "label": [
+        "Event journal"
+      ],
+      "text": [
+        "Opens collected logging events. Use search and filters to inspect the required section. An entry missing from a filtered list does not mean the event never occurred."
+      ]
+    },
+    "logging.views": {
+      "sourceHash": "2062e574d9c7bf6c686032abeeaeee280473c5a59986125d593d9d3c09b6c7f4",
+      "label": [
+        "Map view"
+      ],
+      "text": [
+        "Switches between file, function and log views. This lets you examine the logging structure from the required perspective. Changing the view does not rewrite source files."
+      ]
+    },
+    "logging.reconcile": {
+      "sourceHash": "32e17876f8783aef90fb16746aee114d5692217024bc9aac062ae7d1ed92853f",
+      "label": [
+        "Reconcile state"
+      ],
+      "text": [
+        "Runs the standard logging state reconciliation. Use it to reconcile known points with current project data. Reconciliation differs from starting a new implementation task."
+      ]
+    },
+    "logging.remove": {
+      "sourceHash": "9c7a8ac30245096aa7892cfcd1236a074e37954f3c2c835f6d22277cf3ab58d8",
+      "label": [
+        "Remove logging"
+      ],
+      "text": [
+        "Opens the supported logging removal action. Check the scope and operation confirmation. This differs from simply hiding journal entries with a filter."
+      ]
+    },
+    "logging.convert": {
+      "sourceHash": "3f0274306039d8b24ba64796ba58f7574da85f2e771697b08c4c134f0cdd333c",
+      "label": [
+        "Existing logging"
+      ],
+      "text": [
+        "Defines how existing logging is handled in the selected task. Check the original entries and conversion scope. This setting is not a journal viewing filter."
+      ]
+    },
+    "logging.review": {
+      "sourceHash": "b7d98f396a9e036a59032ba474ae115d0f277cdfa15ad7a828de57eb9d5ff7a7",
+      "label": [
+        "Review before applying"
+      ],
+      "text": [
+        "Enables the supported result review before applying changes. Check the conditions of the selected logging task. Enabling this does not mean the result has already been reviewed."
+      ]
+    },
+    "logging.reconcile-first": {
+      "sourceHash": "4e6ed568270f723dd7fa2b1f4cfb7c4146c1b6c82dcb1e24df888a03e966da2a",
+      "label": [
+        "Reconcile before starting"
+      ],
+      "text": [
+        "Enables the supported state reconciliation before work begins. It helps account for the project’s current logging state. Viewing the point catalog does not replace running this reconciliation."
+      ]
+    },
+    "logging.save": {
+      "sourceHash": "9d1c81b0451d5a303690dad91e99172467aa03348e9d92e3f8369527b564e74a",
+      "label": [
+        "Save logging settings"
+      ],
+      "text": [
+        "Saves the selected logging form’s settings. Check whether they apply to new work or active collection. Saving the form does not mean the code modification task is complete."
+      ]
+    },
+    "logging.surface": {
+      "sourceHash": "8453fc29601ca8b96b06679e62edef578987c952e0e012ddbddde3ced06759be",
+      "label": [
+        "Logging map"
+      ],
+      "text": [
+        "Shows files, functions and logging points in the selected project. The catalog and journal open with separate commands. Switching views does not change source code."
+      ]
+    },
+    "logging.right-panel": {
+      "sourceHash": "99b30c78adef970736421b74d130b57c23e0905f10405c56e0e2d4b58c72299e",
+      "label": [
+        "Logging work, chats and history"
+      ],
+      "text": [
+        "The right panel shows the selected logging job’s state. Chats contain participant messages, while history helps trace actions. Active event collection settings serve a separate purpose."
+      ]
+    }
+  }
+}

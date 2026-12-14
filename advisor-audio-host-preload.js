@@ -1,0 +1,11 @@
+"use strict";
+const {contextBridge,ipcRenderer}=require('electron');
+const invoke=(channel,payload)=>ipcRenderer.invoke(channel,payload);
+const subscribe=(channel,callback)=>{const handler=(_event,value)=>callback(value);ipcRenderer.on(channel,handler);return()=>ipcRenderer.removeListener(channel,handler);};
+const advisor={};
+for(const [name,channel]of Object.entries({wakeStart:'wake-start',wakeMode:'wake-mode',wakeStop:'wake-stop',startLive:'start-live',liveEvent:'live-event',abandonLive:'abandon-live',enqueueMessage:'enqueue-message',resumeWakeQueue:'resume-wake-queue',setBehavior:'set-behavior',finishLiveNotification:'finish-live-notification',finishSpokenNotification:'finish-spoken-notification'}))advisor[name]=payload=>invoke('advisor:'+channel,payload);
+advisor.enqueueVoiceMessage=payload=>invoke('advisor:voice-input',payload);
+advisor.wakeAudio=payload=>ipcRenderer.send('advisor:wake-audio',payload);
+advisor.setAvailability=payload=>invoke('advisor:audio-host-availability',payload);
+const voice={};for(const [name,channel]of Object.entries({transcribe:'transcribe',cancelTranscription:'cancel',synthesize:'tts-synthesize',stopSynthesis:'tts-stop',getState:'get-state'}))voice[name]=payload=>invoke('voice:'+channel,payload);
+contextBridge.exposeInMainWorld('desktopAPI',{advisor,voice,audioHost:{subscribe:callback=>subscribe('advisor:audio-host-event',callback),ack:payload=>invoke('advisor:audio-host-ack',payload),report:payload=>invoke('advisor:audio-host-state',payload)}});

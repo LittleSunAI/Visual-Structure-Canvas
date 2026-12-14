@@ -1,0 +1,203 @@
+{
+  "schemaVersion": 1,
+  "entries": {
+    "design.new": {
+      "label": [
+        "New design task"
+      ],
+      "text": [
+        "Creates a UI design task with the specified initial parameters. Check the goal, materials and settings before creating it. Some initial parameters of an existing task are protected from later changes."
+      ],
+      "sourceHash": "a13226498c228063273cf15b30e00c10a426de97a7908556d6b05bf248edbf4e"
+    },
+    "design.preferences": {
+      "label": [
+        "Design preferences"
+      ],
+      "text": [
+        "Opens preferences for preparing the design. They refine the expected interface properties and permitted variation. Check whether editing is available for an existing task."
+      ],
+      "sourceHash": "c57c27831db1263157dd30a252f1292e747271890848d7ec1dac3047c8a35bf1"
+    },
+    "design.import": {
+      "label": [
+        "Add materials"
+      ],
+      "text": [
+        "Opens the addition of materials to a design task. Images and other materials can be linked to a screen. Adding a material does not automatically select it as the final variant."
+      ],
+      "sourceHash": "3cfcd78973d6861738d15d7175cb5ac9ad0d7f81e9c54be09e3e82a15dbed072"
+    },
+    "design.assign": {
+      "label": [
+        "Assign area"
+      ],
+      "text": [
+        "Links the selected material to a screen and one of its parts. Check both fields before assigning it. Comparison and preview then use the material in the correct area."
+      ],
+      "sourceHash": "109aa86e6d2317850ff1405559771fa2f099f945b7044b2cf36332694302decc"
+    },
+    "design.preview": {
+      "label": [
+        "Preview"
+      ],
+      "text": [
+        "Shows the composition of selected interface variants. Evaluate the overall appearance of a screen and its parts here. Preview does not implement the design in the source project."
+      ],
+      "sourceHash": "18f8ba1aba58bac57178a0015df5be9c063b834e6a2f2847db4d32885fe2c873"
+    },
+    "design.library": {
+      "label": [
+        "Demonstrations"
+      ],
+      "text": [
+        "Opens saved design demonstrations. They let you return to prepared variants. A demonstration may differ from the current working composition."
+      ],
+      "sourceHash": "f85e236e37f05401ec8325601740742817608cdc93d76de506292a66b09f8e51"
+    },
+    "design.compare": {
+      "label": [
+        "Compare"
+      ],
+      "text": [
+        "Opens a comparison of selected design variants. A divider view is available for two images. Changing comparison mode does not alter the images themselves."
+      ],
+      "sourceHash": "88574c6e337194f4c68e068bc7957736c0283890cad873948e5dde222c0bd7e2"
+    },
+    "design.apply": {
+      "label": [
+        "Use in preview"
+      ],
+      "text": [
+        "Selects a variant for the corresponding preview area. Check the screen and part to which the material belongs. This choice does not implement the design in the project."
+      ],
+      "sourceHash": "b7a87db823cef3730952517ea014f2d417dfacfc15311b318e8fa370f5189068"
+    },
+    "design.discuss": {
+      "label": [
+        "Send to current chat"
+      ],
+      "text": [
+        "Sends the selected material to the current design conversation. Check the participant and conversation context. Adding material does not replace your assignment text."
+      ],
+      "sourceHash": "54053b0863d427724166ffb9a3a4741dcbb4419ef5babcae42c553a34128a847"
+    },
+    "design.review": {
+      "label": [
+        "Design review settings"
+      ],
+      "text": [
+        "Opens design review criteria and strictness. Refine which interface properties should be evaluated. Reviewing a variant is not equivalent to accepting or implementing it."
+      ],
+      "sourceHash": "9cbe56d68986a25199948675a00b1812e4b70a46cd84a613ff2345f6fea57792"
+    },
+    "design.implement": {
+      "label": [
+        "Implement design"
+      ],
+      "text": [
+        "Sends the accepted design to the standard implementation workflow. Check the task and selected composition before sending. Subsequent implementation has its own settings and state."
+      ],
+      "sourceHash": "3ba85a781e5cb4ac8ccef2e411bddb7c8cfc0595f6dd49e91cd44497b55f1bb0"
+    },
+    "design.export": {
+      "label": [
+        "Export design task"
+      ],
+      "text": [
+        "Opens the standard export of a design task. Check the task and included materials. Export does not change the project’s selected composition."
+      ],
+      "sourceHash": "b8832f3d1d2cfbf73585becadb2ba213822b698d83daaf633a6dcb81aa8643d0"
+    },
+    "design.import-task": {
+      "label": [
+        "Import design task"
+      ],
+      "text": [
+        "Opens the standard import of a design task. Check the source and selected project before confirming. Hovering and viewing help do not perform an import."
+      ],
+      "sourceHash": "0b051ac1ac745d9de7608db192563eaffe2473b695c1c254072f985cf6822697"
+    },
+    "design.role": {
+      "label": [
+        "Conversation participant"
+      ],
+      "text": [
+        "Switches the conversation to the selected UI design role. Assistant, Analyst, Layout designer, Designer and Reviewer perform different tasks. Check the active role before sending a message."
+      ],
+      "sourceHash": "a5f5cb6faed6ed82d74ef9b384c07cc16371acd9959445cc22a4f5687fad5fc1"
+    },
+    "design.questions": {
+      "label": [
+        "Answer question"
+      ],
+      "text": [
+        "Sends an answer to a specific design task question. Read the question and fill in its associated field. Answering does not close other questions in the task."
+      ],
+      "sourceHash": "0308425817ee13adbabf5d582b7eac770c52579af98666c5b89fb5ef3906936b"
+    },
+    "design.comment": {
+      "label": [
+        "Save comment"
+      ],
+      "text": [
+        "Saves a comment on the selected design material. Specify what should be changed or considered. The comment applies to this material, not all screens."
+      ],
+      "sourceHash": "3dbc90c81da787a7969c5ea030123efc819316988a6a3c4685505fb0008d705d"
+    },
+    "design.answer": {
+      "label": [
+        "Question answer"
+      ],
+      "text": [
+        "Contains your answer to a specific design task question. Specify the requested choice or missing information. Send the answer using the button associated with this field."
+      ],
+      "sourceHash": "8c53b804c91dd4e9363218cf7a48710cae62cc13603a6ac9b0de11ba34f588e6"
+    },
+    "design.variations": {
+      "label": [
+        "Variation freedom"
+      ],
+      "text": [
+        "Determines the permitted freedom when preparing design variants. Specify how far they may depart from the initial decisions. This choice does not automatically accept every variant."
+      ],
+      "sourceHash": "39640ad02997b37bfec06cef3b089d54cc6e2dfe5a57ac3244cbad57fe41cb04"
+    },
+    "design.review-criteria": {
+      "label": [
+        "Design criteria"
+      ],
+      "text": [
+        "Selects interface properties to evaluate. Criteria distinguish style, colors, layout, dimensions, text and other supported properties. Check the selected set together with evaluation strictness."
+      ],
+      "sourceHash": "12fc5a1b3e0ecd05bc41c6296aeb8fc8fa06e3f4951b43e955c4f0626316e06c"
+    },
+    "design.models": {
+      "label": [
+        "Design models"
+      ],
+      "text": [
+        "Opens models for UI design workers. A setting belongs to the selected role. Check the model and reasoning level in the same role row."
+      ],
+      "sourceHash": "45e64ecfef7f9d51e1be59f45c5c1fea25987f2732c308e569238eb4668c8070"
+    },
+    "design.right": {
+      "label": [
+        "Work, documents and history"
+      ],
+      "text": [
+        "Switches the selected UI design task’s right panel. Work, documents and history retain information belonging to their owner. Internal conversation roles are selected separately in the chat panel."
+      ],
+      "sourceHash": "5e42057258549ff55e5b847c72046da4461f3e3d1c27220101d13fdd2b1a4056"
+    },
+    "design.surface": {
+      "label": [
+        "UI design canvas"
+      ],
+      "text": [
+        "Design materials are arranged by screen and screen part here. Preview and comparison help select suitable variants. A separate command implements the accepted design."
+      ],
+      "sourceHash": "59c413bf2afd144e2d8a9b4e86f8ef6a555ec991da4c7bd385c2f96f20cc29b5"
+    }
+  }
+}

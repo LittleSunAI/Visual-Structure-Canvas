@@ -1,0 +1,140 @@
+{
+  "schemaVersion": 1,
+  "entries": {
+    "code.projection": {
+      "sourceHash": "a41d35e0054ee4e44f942ef350f946ee37b5b7da83ab77068841009c3e08dcaa",
+      "label": [
+        "Map projection"
+      ],
+      "text": [
+        "Selects how the code structure is displayed. Different projections help you inspect the relevant relationships. Switching projection does not edit source files."
+      ]
+    },
+    "code.calls": {
+      "sourceHash": "e736ef3b65851b4fa736520a51bcfb6418e6a25a23dfd2cf0cdfcc76cf894f56",
+      "label": [
+        "Call direction"
+      ],
+      "text": [
+        "Selects the direction of displayed calls. You can inspect links to or from the selected element. This choice changes how relationships are shown on the map."
+      ]
+    },
+    "code.dependencies": {
+      "sourceHash": "c2480fe97b01e11ae7e9c187dfc8dc38393795a8c93f3c1794dbe0372efd3e02",
+      "label": [
+        "Dependency scope"
+      ],
+      "text": [
+        "Limits the dependencies shown. Select the relationship level needed to inspect the map. The map filter does not remove dependencies from source code."
+      ]
+    },
+    "code.descriptions": {
+      "sourceHash": "1cb8a7e632eb891e9308e0b293c285940401d263d8a1db7ca01123f2ba718909",
+      "label": [
+        "Code descriptions"
+      ],
+      "text": [
+        "Selects the mode for preparing code descriptions. Brief and detailed modes provide different amounts of explanation. Selecting a mode and starting description preparation are separate actions."
+      ]
+    },
+    "code.description-scope": {
+      "sourceHash": "952a3e9416f60293a908fe6f13713f9e15c14fa8e194ff76e2339228e1ba9244",
+      "label": [
+        "Description scope"
+      ],
+      "text": [
+        "Sets the area for preparing descriptions on the code map. Check the selected elements and required scope. This setting does not start implementation of code changes."
+      ]
+    },
+    "code.changed": {
+      "sourceHash": "5912add590ec139734ff0c112a3831eceede85b97e05057f9bb95e6de881618f",
+      "label": [
+        "Update changed elements"
+      ],
+      "text": [
+        "Allows descriptions of changed elements to be updated. This helps limit the amount of repeated preparation. Check the current project and available update data."
+      ]
+    },
+    "code.search": {
+      "sourceHash": "b6cf4216be46c868f3965bd748514066a8f321540eb39fd4f8c7a5be2d865300",
+      "label": [
+        "Search scope"
+      ],
+      "text": [
+        "Selects the parts of the code map to search for matches. After selecting them, enter a query in map search. Searching and preparing new descriptions are separate actions."
+      ]
+    },
+    "code.folders": {
+      "sourceHash": "28de905b00249cbe9218bbef9dd6c9a2f1262a1cc6e3f9ddcafc156cf8013fe3",
+      "label": [
+        "Folder display"
+      ],
+      "text": [
+        "Selects how folders appear on the code map. This helps make the structure clearer for the current task. Files on disk are not moved."
+      ]
+    },
+    "code.grouping": {
+      "sourceHash": "799b489b71515795cbe8aecdb19d2becc29fa6672de27d9a25c173acc5e8368e",
+      "label": [
+        "Folder grouping"
+      ],
+      "text": [
+        "Defines visual grouping of folders on the map. Choose a convenient organization for the view. This does not change the project’s directory structure."
+      ]
+    },
+    "code.columns": {
+      "sourceHash": "b4b1c609997739209be20355b8fe07fc66841585e7b42f948b4389ec8ae9dd78",
+      "label": [
+        "Folder columns"
+      ],
+      "text": [
+        "Sets the number of columns in the folder display. Adjust it to the available panel width. This is a map display setting."
+      ]
+    },
+    "code.colors": {
+      "sourceHash": "fb7527c55954b981da4aef59558b4688efc8d2326272ac670c88f50cbd5a9fe8",
+      "label": [
+        "Element colors"
+      ],
+      "text": [
+        "Selects how map elements are highlighted with color. Colors help distinguish the defined categories. They do not represent a code quality review result."
+      ]
+    },
+    "code.significance": {
+      "sourceHash": "df94c39b184d0c2394d2bb2aefb432647e3dcd17c529bafd0867b9f0f923b661",
+      "label": [
+        "Element significance"
+      ],
+      "text": [
+        "Controls displayed information about element significance. Use it as a guide when examining the structure. It does not replace reviewing a specific change."
+      ]
+    },
+    "code.code-view": {
+      "sourceHash": "3cf4e02deac291eaec8283a57d812c6e1885dad137886893280e70b8caa0d371",
+      "label": [
+        "Code view"
+      ],
+      "text": [
+        "Switches the code presentation in the selected viewer. Choose a convenient way to read the available material. Viewing code is not editing it."
+      ]
+    },
+    "code.surface": {
+      "sourceHash": "2f3cb84d972e24292a3ed9e93a71164978c41cb1e2fde3eb7667a694e53df3b7",
+      "label": [
+        "Code map canvas"
+      ],
+      "text": [
+        "Shows the code structure in the selected view. Selecting an element helps inspect its details and connections. An empty map does not mean that project review passed."
+      ]
+    },
+    "code.right-panel": {
+      "sourceHash": "90a739a3b27c9535ec2dd29f750bc5184768d5a2c9904a4c0b9e1526cdb3ef2a",
+      "label": [
+        "Code map right panel"
+      ],
+      "text": [
+        "The right panel separates the project, details and relationships. The selected map element determines the available details. Switching tabs does not edit source files."
+      ]
+    }
+  }
+}

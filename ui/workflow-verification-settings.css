@@ -1,0 +1,16 @@
+.verification-box {
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 12px;
+  display: grid;
+  gap: 12px;
+  background: var(--surface2);
+}
+.verification-box legend { padding: 0 6px; color: var(--muted); font-size: 11px; }
+.check-group { display: grid; gap: 8px; padding-left: 24px; }
+.check-group > span { color: var(--muted); font-size: 11px; }
+.settings-grid .check-row { display: flex; align-items: flex-start; gap: 9px; }
+.check-row input { margin: 3px 0 0; accent-color: var(--accent); }
+.check-row span { display: grid; gap: 2px; }
+.check-row b { font-size: 12px; }
+.check-row small { color: var(--muted); }

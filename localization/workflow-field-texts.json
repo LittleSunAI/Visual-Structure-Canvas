@@ -1,0 +1,202 @@
+{
+ "workflow.fields.workflowProfile.label": [
+  "Профиль",
+  "Profile"
+ ],
+ "workflow.fields.workflowProfile.option.fast": [
+  "Быстро",
+  "Fast"
+ ],
+ "workflow.fields.workflowProfile.option.balanced": [
+  "Баланс",
+  "Balanced"
+ ],
+ "workflow.fields.workflowProfile.option.deep": [
+  "Глубоко",
+  "Deep"
+ ],
+ "workflow.fields.workflowProfile.option.custom": [
+  "Свой",
+  "Custom"
+ ],
+ "workflow.fields.projectAutonomyMode.label": [
+  "Участие в работе",
+  "Participation"
+ ],
+ "workflow.fields.projectAutonomyMode.option.USER_LEADS": [
+  "Пользователь",
+  "User"
+ ],
+ "workflow.fields.projectAutonomyMode.option.COLLABORATIVE": [
+  "Решаем вместе",
+  "We decide together"
+ ],
+ "workflow.fields.projectAutonomyMode.option.AI_LEADS": [
+  "ИИ ведёт",
+  "AI leads"
+ ],
+ "workflow.fields.projectAutonomyMode.option.AUTONOMOUS": [
+  "Автономно",
+  "Autonomously"
+ ],
+ "workflow.fields.planningMode.label": [
+  "План внедрения",
+  "Implementation plan"
+ ],
+ "workflow.fields.planningMode.option.none": [
+  "Без плана",
+  "No plan"
+ ],
+ "workflow.fields.planningMode.option.reuseAccepted": [
+  "Принятый",
+  "Accepted plan"
+ ],
+ "workflow.fields.planningMode.option.generate": [
+  "Создать новый",
+  "Create new"
+ ],
+ "workflow.fields.executionMode.label": [
+  "Выполнение",
+  "Execution"
+ ],
+ "workflow.fields.executionMode.option.whole": [
+  "Целиком",
+  "As a whole"
+ ],
+ "workflow.fields.executionMode.option.steps": [
+  "По шагам",
+  "Step by step"
+ ],
+ "workflow.fields.planDetail.label": [
+  "Детализация нового плана",
+  "New plan detail"
+ ],
+ "workflow.fields.planDetail.option.standard": [
+  "Обычная",
+  "Standard"
+ ],
+ "workflow.fields.planDetail.option.highGuidance": [
+  "Подробная",
+  "Detailed"
+ ],
+ "workflow.fields.finalCheckScope.label": [
+  "Охват проверок",
+  "Review scope"
+ ],
+ "workflow.fields.finalCheckScope.option.whole": [
+  "Целиком",
+  "As a whole"
+ ],
+ "workflow.fields.finalCheckScope.option.items": [
+  "По пунктам",
+  "Item by item"
+ ],
+ "workflow.fields.verificationParticipation.label": [
+  "Проверка пользователем",
+  "User verification"
+ ],
+ "workflow.fields.verificationParticipation.option.ai": [
+  "Не выделять отдельно",
+  "Do not separate"
+ ],
+ "workflow.fields.verificationParticipation.option.userAndAi": [
+  "Отдельные задания",
+  "Separate assignments"
+ ],
+ "workflow.fields.finalCheckBehavior.label": [
+  "Поведение проверок",
+  "Review behavior"
+ ],
+ "workflow.fields.finalCheckBehavior.option.independent_audit": [
+  "Проверить и передать замечания",
+  "Check and report findings"
+ ],
+ "workflow.fields.finalCheckBehavior.option.check_and_fix": [
+  "Проверить и сразу исправить",
+  "Check and fix immediately"
+ ],
+ "workflow.fields.screenshotMode.label": [
+  "Скриншоты",
+  "Screenshots"
+ ],
+ "workflow.fields.screenshotMode.option.off": [
+  "Выключены",
+  "Disabled"
+ ],
+ "workflow.fields.screenshotMode.option.relevant": [
+  "По необходимости",
+  "If needed"
+ ],
+ "workflow.fields.screenshotMode.option.required": [
+  "Обязательны",
+  "Required"
+ ],
+ "workflow.toggle.specConsistencyEnabled": [
+  "Сверка пересечений спецификаций",
+  "Specification overlap check"
+ ],
+ "workflow.toggle.checkAfterEachStep": [
+  "Проверки после шагов",
+  "Checks after steps"
+ ],
+ "workflow.toggle.finalVerificationEnabled": [
+  "Финальные проверки",
+  "Final checks"
+ ],
+ "workflow.quickHow": [
+  "Как выполнять",
+  "Execution settings"
+ ],
+ "workflow.sourceLabel": [
+  "Источник",
+  "Source"
+ ],
+ "workflow.sourceProject": [
+  "Обсуждение / принятые документы",
+  "Discussion / accepted documents"
+ ],
+ "workflow.sourceDirect": [
+  "Прямое поручение",
+  "Direct assignment"
+ ],
+ "workflow.handedMaterials": [
+  "Переданные документы Проработки идеи",
+  "Documents handed over from Idea development"
+ ],
+ "workflow.whatCheck": [
+  "Что проверить",
+  "What to check"
+ ],
+ "workflow.check.SPEC": [
+  "Соответствие",
+  "Compliance"
+ ],
+ "workflow.check.UI_QUALITY": [
+  "Интерфейс",
+  "Interface"
+ ],
+ "workflow.check.SAFETY": [
+  "Безопасность",
+  "Security"
+ ],
+ "workflow.check.PERFORMANCE": [
+  "Производительность",
+  "Performance"
+ ],
+ "workflow.check.FUNCTIONAL": [
+  "Работоспособность",
+  "Functionality"
+ ],
+ "workflow.quickInstructions": [
+  "Инструкции",
+  "Instructions"
+ ],
+ "workflow.quickModels": [
+  "Модели и доступ",
+  "Models and access"
+ ],
+ "workflow.quickScreenshotInstructions": [
+  "Инструкции к снимкам",
+  "Screenshot instructions"
+ ]
+}

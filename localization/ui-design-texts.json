@@ -1,0 +1,480 @@
+{
+ "design.settings.revisionInvalid": ["Версия настроек UI-дизайна некорректна.", "The UI design settings revision is invalid."],
+ "design.settings.revisionMismatch": ["Настройки UI-дизайна уже изменились. Ваш выбор остался в форме.", "UI design settings changed. Your selection is still in the form."],
+ "design.rightPanel": [
+  "Правая панель UI-дизайна",
+  "UI Design right panel"
+ ],
+ "design.rightPanelModels": [
+  "Модели UI-дизайна",
+  "UI Design models"
+ ],
+ "design.task": [
+  "Дизайнерская задача",
+  "Design task"
+ ],
+ "design.savedTask": [
+  "Сохранённая задача",
+  "Saved task"
+ ],
+ "design.taskTitle": [
+  "Название задачи",
+  "Task title"
+ ],
+ "design.startFrom": [
+  "Начинаем",
+  "Start with"
+ ],
+ "design.origin.existing": [
+  "Обновить существующий интерфейс",
+  "Update existing interface"
+ ],
+ "design.origin.new": [
+  "Создать с нуля",
+  "Create from scratch"
+ ],
+ "design.create": [
+  "Создать задачу",
+  "Create task"
+ ],
+ "design.export": [
+  "Экспорт задачи",
+  "Export task"
+ ],
+ "design.what": [
+  "Что меняем",
+  "What to change"
+ ],
+ "design.wishesHelp": [
+  "Новые пожелания можно обсудить в чате.",
+  "Discuss new requests in chat."
+ ],
+ "design.creationHelp": [
+  "Настройки сохранятся при создании задачи.",
+  "Settings will be saved when the task is created."
+ ],
+ "design.owner.user": [
+  "Выбираю я",
+  "I choose"
+ ],
+ "design.owner.advisor": [
+  "Выбирает ассистент",
+  "Assistant chooses"
+ ],
+ "design.ownerHelp.user": [
+  "Существенный выбор остаётся за вами",
+  "Important choices remain yours"
+ ],
+ "design.ownerHelp.advisor": [
+  "Ассистент выбирает за вас и ведёт порученную работу",
+  "The Assistant chooses for you and manages the assigned work"
+ ],
+ "design.preferencesSection": [
+  "Предпочтения и варианты",
+  "Preferences and variations"
+ ],
+ "design.preferences": [
+  "Быстрые предпочтения",
+  "Quick preferences"
+ ],
+ "design.materialsSection": [
+  "Материалы и генерация",
+  "Materials and generation"
+ ],
+ "design.addMaterials": [
+  "Добавить референсы и описания",
+  "Add references and descriptions"
+ ],
+ "design.generation": [
+  "Генерация изображений",
+  "Image generation"
+ ],
+ "design.materialsHelp": [
+  "Можно работать по тексту, без референсов и генерации.",
+  "You can work from text, without references or generation."
+ ],
+ "design.models": [
+  "Модели работников",
+  "Worker models"
+ ],
+ "design.modelsAction": [
+  "Модель и reasoning каждой роли",
+  "Model and reasoning for each role"
+ ],
+ "design.reviewSection": [
+  "Проверка результата",
+  "Result review"
+ ],
+ "design.reviewAction": [
+  "Что и насколько строго проверять",
+  "What to review and how strictly"
+ ],
+ "design.role.advisor": [
+  "Ассистент",
+  "Assistant"
+ ],
+ "design.role.analyst": [
+  "Аналитик",
+  "Analyst"
+ ],
+ "design.role.layout": [
+  "Компоновщик",
+  "Layout designer"
+ ],
+ "design.role.designer": [
+  "Дизайнер",
+  "Designer"
+ ],
+ "design.role.reviewer": [
+  "Проверяющий",
+  "Reviewer"
+ ],
+ "design.modelForRole": [
+  "Модель · {role}",
+  "Model · {role}"
+ ],
+ "design.effortForRole": [
+  "Усилие · {role}",
+  "Reasoning effort · {role}"
+ ],
+ "design.criterion.layout": [
+  "Компоновка",
+  "Layout"
+ ],
+ "design.criterion.appearance": [
+  "Оформление",
+  "Appearance"
+ ],
+ "design.criterion.icons": [
+  "Значки",
+  "Icons"
+ ],
+ "design.criterion.effects": [
+  "Эффекты",
+  "Effects"
+ ],
+ "design.criterion.text": [
+  "Текст",
+  "Text"
+ ],
+ "design.criterion.states": [
+  "Состояния",
+  "States"
+ ],
+ "design.criterion.adaptation": [
+  "Адаптация",
+  "Adaptation"
+ ],
+ "design.criterion.variations": [
+  "Вариации",
+  "Variations"
+ ],
+ "design.review.title": [
+  "Проверка: что сравнивать",
+  "Review: what to compare"
+ ],
+ "design.review.legend": [
+  "Критерии проверки",
+  "Review criteria"
+ ],
+ "design.review.style": [
+  "Общий стиль",
+  "Overall style"
+ ],
+ "design.review.colors": [
+  "Цвета",
+  "Colors"
+ ],
+ "design.review.layout": [
+  "Расположение",
+  "Layout"
+ ],
+ "design.review.dimensions": [
+  "Размеры и отступы",
+  "Sizes and spacing"
+ ],
+ "design.review.text": [
+  "Подписи и числа",
+  "Labels and numbers"
+ ],
+ "design.review.icons": [
+  "Значки",
+  "Icons"
+ ],
+ "design.review.effects": [
+  "Поверхности и эффекты",
+  "Surfaces and effects"
+ ],
+ "design.review.behavior": [
+  "Поведение и состояния",
+  "Behavior and states"
+ ],
+ "design.review.adaptation": [
+  "Адаптация",
+  "Adaptation"
+ ],
+ "design.review.strictness": [
+  "Строгость",
+  "Strictness"
+ ],
+ "design.review.comment": [
+  "Комментарий",
+  "Comment"
+ ],
+ "design.review.styleMatch": [
+  "Передать общий характер",
+  "Convey the overall character"
+ ],
+ "design.review.closeMatch": [
+  "Близкое соответствие",
+  "Close match"
+ ],
+ "design.review.exactMatch": [
+  "Максимально точное соответствие",
+  "Closest possible match"
+ ],
+ "design.review.hint": [
+  "Передаётся то, что вы заполнили; обязательной анкеты нет.",
+  "Only what you fill in is submitted; there is no required questionnaire."
+ ],
+ "design.preferencesSaved": [
+  "Начальные предпочтения сохранены. Изменения можно согласовать в чате.",
+  "Initial preferences are saved. Changes can be agreed in chat."
+ ],
+ "design.effectsHint": [
+  "Впечатляющие — выразительный визуальный образ, а не увеличение перемещения кнопок.",
+  "Spectacular means a striking visual design, not more button movement."
+ ],
+ "design.iconsHint": [
+  "Значки: PNG. Точные размеры и отдельные цветовые образцы можно обсудить или приложить как материалы.",
+  "Icons: PNG. Exact sizes and individual color samples can be discussed or attached as materials."
+ ],
+ "design.selectedPreference": [
+  "· {value}",
+  "· {value}"
+ ],
+ "design.preferenceSummary": [
+  "{label} ",
+  "{label} "
+ ],
+ "design.preference.density.label": [
+  "Плотность",
+  "Density"
+ ],
+ "design.preference.density.compact": [
+  "Компактно",
+  "Compact"
+ ],
+ "design.preference.density.moderate": [
+  "Умеренно",
+  "Moderate"
+ ],
+ "design.preference.density.spacious": [
+  "Свободно",
+  "Spacious"
+ ],
+ "design.preference.width.label": [
+  "Использование ширины",
+  "Width usage"
+ ],
+ "design.preference.width.full": [
+  "Использовать ширину",
+  "Use full width"
+ ],
+ "design.preference.width.centered": [
+  "Содержимое по центру",
+  "Center content"
+ ],
+ "design.preference.palette.label": [
+  "Палитра",
+  "Palette"
+ ],
+ "design.preference.palette.existing": [
+  "Стиль программы",
+  "Application style"
+ ],
+ "design.preference.palette.blue": [
+  "Синяя",
+  "Blue"
+ ],
+ "design.preference.palette.dark": [
+  "Тёмная",
+  "Dark"
+ ],
+ "design.preference.palette.light": [
+  "Светлая",
+  "Light"
+ ],
+ "design.preference.surface.label": [
+  "Поверхности",
+  "Surfaces"
+ ],
+ "design.preference.surface.existing": [
+  "Как в программе",
+  "As in the application"
+ ],
+ "design.preference.surface.flat": [
+  "Плоские",
+  "Flat"
+ ],
+ "design.preference.surface.glass": [
+  "Стекло",
+  "Glass"
+ ],
+ "design.preference.surface.layered": [
+  "Объёмные",
+  "Layered"
+ ],
+ "design.preference.controlSize.label": [
+  "Размер кнопок и полей",
+  "Button and field size"
+ ],
+ "design.preference.controlSize.compact": [
+  "Маленькие",
+  "Small"
+ ],
+ "design.preference.controlSize.regular": [
+  "Средние",
+  "Medium"
+ ],
+ "design.preference.controlSize.large": [
+  "Крупные",
+  "Large"
+ ],
+ "design.preference.controlShape.label": [
+  "Форма кнопок и полей",
+  "Button and field shape"
+ ],
+ "design.preference.controlShape.existing": [
+  "Как в программе",
+  "As in the application"
+ ],
+ "design.preference.controlShape.rectangular": [
+  "Прямоугольные",
+  "Rectangular"
+ ],
+ "design.preference.controlShape.pill": [
+  "Капсулы",
+  "Capsules"
+ ],
+ "design.preference.rounding.label": [
+  "Скругление",
+  "Corner rounding"
+ ],
+ "design.preference.rounding.existing": [
+  "Как в программе",
+  "As in the application"
+ ],
+ "design.preference.rounding.none": [
+  "Без скругления",
+  "No rounding"
+ ],
+ "design.preference.rounding.subtle": [
+  "Небольшое",
+  "Subtle"
+ ],
+ "design.preference.rounding.round": [
+  "Выраженное",
+  "Pronounced"
+ ],
+ "design.preference.textSize.label": [
+  "Размер текста",
+  "Text size"
+ ],
+ "design.preference.textSize.compact": [
+  "Компактный",
+  "Compact"
+ ],
+ "design.preference.textSize.regular": [
+  "Обычный",
+  "Normal"
+ ],
+ "design.preference.textSize.large": [
+  "Крупный",
+  "Large"
+ ],
+ "design.preference.lineSpacing.label": [
+  "Расстояние между строками",
+  "Line spacing"
+ ],
+ "design.preference.lineSpacing.compact": [
+  "Плотно",
+  "Tight"
+ ],
+ "design.preference.lineSpacing.regular": [
+  "Обычно",
+  "Normal"
+ ],
+ "design.preference.lineSpacing.spacious": [
+  "Свободно",
+  "Loose"
+ ],
+ "design.preference.effects.label": [
+  "Декоративные эффекты",
+  "Decorative effects"
+ ],
+ "design.preference.effects.none": [
+  "Без декоративных",
+  "No decoration"
+ ],
+ "design.preference.effects.restrained": [
+  "Сдержанные",
+  "Restrained"
+ ],
+ "design.preference.effects.expressive": [
+  "Выразительные",
+  "Expressive"
+ ],
+ "design.preference.effects.spectacular": [
+  "Впечатляющие",
+  "Spectacular"
+ ],
+ "design.preference.animation.label": [
+  "Анимация",
+  "Animation"
+ ],
+ "design.preference.animation.none": [
+  "Без анимации",
+  "No animation"
+ ],
+ "design.preference.animation.restrained": [
+  "Сдержанная",
+  "Restrained"
+ ],
+ "design.preference.animation.expressive": [
+  "Выразительная",
+  "Expressive"
+ ],
+ "design.preference.variation.label": [
+  "Свобода вариантов",
+  "Variation freedom"
+ ],
+ "design.variation.position": [
+  "Расположение элементов",
+  "Element positions"
+ ],
+ "design.variation.size": [
+  "Размеры",
+  "Sizes"
+ ],
+ "design.variation.surface": [
+  "Поверхности",
+  "Surfaces"
+ ],
+ "design.variation.effects": [
+  "Эффекты",
+  "Effects"
+ ],
+ "design.variationChoice.preserve": [
+  "Сохранить решение",
+  "Preserve the design"
+ ],
+ "design.variationChoice.common": [
+  "Общее решение",
+  "Shared design"
+ ],
+ "design.variationChoice.free": [
+  "Разные варианты",
+  "Different variations"
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "help.locale.lesson.tour.chat.controls.title": [
+  "Общие элементы разговора",
+  "Shared conversation controls"
+ ],
+ "help.locale.lesson.tour.chat.controls.text": [
+  "Проверьте роль и разговор перед отправкой сообщения. Голосовой ввод и вложения дополняют сообщение. Управление ответом и задачей зависит от текущего инструмента и не должно смешиваться.",
+  "Check the role and conversation before sending a message. Voice input and attachments supplement the message. Response controls and task controls depend on the current tool and must remain distinct."
+ ],
+ "help.locale.lesson.tour.reading.document.title": [
+  "Чтение материалов",
+  "Reading materials"
+ ],
+ "help.locale.lesson.tour.reading.document.text": [
+  "Поиск, оглавление и расположение помогают читать документы. Проверяйте владельца материала и выбранную версию. Внешнее открытие и закрытие просмотра не равнозначны удалению файла.",
+  "Search, outline and layout help you read documents. Check the material’s owner and selected version. Opening externally and closing the viewer are not the same as deleting the file."
+ ],
+ "help.locale.lesson.tour.reading.material-controls.title": [
+  "Масштаб и поворот материала",
+  "Material zoom and rotation"
+ ],
+ "help.locale.lesson.tour.reading.material-controls.text": [
+  "Управление просмотром помогает рассмотреть изображение и поддерживаемые материалы. Подгонка и поворот меняют вид в просмотрщике. Исходный файл не редактируется.",
+  "Viewer controls help you inspect images and supported materials. Fit and rotate change the view in the viewer. The original file is not edited."
+ ]
+}

@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; object-src 'none'; base-uri 'self'">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title data-aux-key="aux.smartMemorySettings.title">Настройки умной памяти</title>
+  <link rel="stylesheet" href="ui/workflow-settings.css">
+  <link rel="stylesheet" href="ui/workflow-verification-settings.css">
+<link rel="stylesheet" href="ui/control-interaction.css">
+<script src="ui/localization.js"></script>
+</head>
+<body>
+  <header class="settings-header">
+    <div><h1 data-aux-key="aux.smartMemorySettings.title">Настройки умной памяти</h1><p data-aux-key="aux.smartMemorySettings.intro">Задают следующую задачу и выбранную задачу до её запуска. Начатая часть сохраняет свой план и модель; маршрут будущей части можно изменить в Центре управления.</p></div>
+    <button id="closeSettings" class="icon" type="button" aria-label="Закрыть" data-aux-aria="aux.smartMemorySettings.close">×</button>
+  </header>
+  <main>
+    <section class="settings-card">
+      <div class="settings-grid">
+        <label><span data-aux-key="aux.smartMemorySettings.preset">Пресет</span><select id="preset" data-automation-id="workflow-settings-preset"><option value="fast" data-aux-key="aux.smartMemorySettings.presetFast">Быстро</option><option value="balanced" data-aux-key="aux.smartMemorySettings.presetBalanced">Сбалансированно</option><option value="deep" data-aux-key="aux.smartMemorySettings.presetDeep">Глубоко</option><option value="custom" data-aux-key="aux.smartMemorySettings.presetCustom">Свой</option></select></label>
+        <fieldset class="verification-box wide" id="planSettings"><legend data-aux-key="aux.smartMemorySettings.plan">План внедрения</legend>
+          <label class="check-row"><input id="usePlan" type="checkbox"><span><b data-aux-key="aux.smartMemorySettings.usePlan">Использовать план</b><small data-aux-key="aux.smartMemorySettings.usePlanHelp">Без плана поручение выполняется целиком одним рабочим ходом.</small></span></label>
+          <label id="planSourceField"><span data-aux-key="aux.smartMemorySettings.planSource">Источник плана</span><select id="planSource"><option value="attached" data-aux-key="aux.smartMemorySettings.planAttached">Прикреплённый</option><option value="generated" data-aux-key="aux.smartMemorySettings.planGenerated">Создать новый</option></select><small id="attachedPlanStatus" data-aux-key="aux.smartMemorySettings.noPlanInitial">Прикреплённый план не найден.</small></label>
+          <label id="planDecompositionField"><span data-aux-key="aux.smartMemorySettings.planProfile">Профиль нового плана</span><select id="planDecompositionMode" data-automation-id="workflow-settings-plan-decomposition"><option value="standard" data-aux-key="aux.smartMemorySettings.profileStandard">Обычный</option><option value="detailed" data-aux-key="aux.smartMemorySettings.profileDetailed">Подробный</option></select><small data-aux-key="aux.smartMemorySettings.planProfileHelp">Подробный профиль подробнее разделяет самостоятельные части задачи без искусственного увеличения числа пунктов. Настройка не влияет на способ внедрения.</small></label>
+          <label id="attachedPlanProfileField" hidden><span data-aux-key="aux.smartMemorySettings.attachedPlanProfile">Профиль прикреплённого плана</span><input id="attachedPlanProfile" type="text" readonly value="—"></label>
+        </fieldset>
+        <label id="implementationField"><span data-aux-key="aux.smartMemorySettings.implementation">Внедрение</span><select id="implementationMode"><option value="whole" data-aux-key="aux.smartMemorySettings.implementationWhole">Одним потоком</option><option value="steps" data-aux-key="aux.smartMemorySettings.implementationSteps">По смысловым шагам</option></select></label>
+        <fieldset class="verification-box wide"><legend data-aux-key="aux.smartMemorySettings.checks">Проверки</legend>
+          <label class="check-row"><input id="stepCheckEnabled" type="checkbox"><span><b data-aux-key="aux.smartMemorySettings.checkEachStep">Проверять каждый изменённый шаг</b><small data-aux-key="aux.smartMemorySettings.checkEachStepHelp">Одна локальная проверка результата шага, без глобального аудита.</small></span></label>
+          <div class="check-group"><span data-aux-key="aux.smartMemorySettings.finalChecks">Финальные системные проверки</span>
+            <label class="check-row"><input id="finalCheckSpec" type="checkbox"><span><b data-aux-key="aux.smartMemorySettings.checkSpec">Соответствие плану и требованиям</b></span></label>
+            <label class="check-row"><input id="finalCheckSafety" type="checkbox"><span><b data-aux-key="aux.smartMemorySettings.checkSafety">Безопасность и целостность</b></span></label>
+            <label class="check-row"><input id="finalCheckPerformance" type="checkbox"><span><b data-aux-key="aux.smartMemorySettings.checkPerformance">Производительность и ресурсы</b></span></label>
+          </div>
+          <label class="check-row"><input id="plannerChecksEnabled" type="checkbox"><span><b data-aux-key="aux.smartMemorySettings.useFinalPlan">Использовать план финальной проверки</b><small data-aux-key="aux.smartMemorySettings.useFinalPlanHelp">Критерии фиксируются в VERIFICATION_PLAN.json до внедрения и выполняются после него.</small></span></label>
+          <label id="finalVerificationModeField"><span data-aux-key="aux.smartMemorySettings.finalPlanMode">План финальной проверки выполнять</span><select id="finalVerificationMode"><option value="whole" data-aux-key="aux.smartMemorySettings.finalPlanWhole">Целиком</option><option value="items" data-aux-key="aux.smartMemorySettings.finalPlanItems">По пунктам</option></select></label>
+          <label class="check-row"><input id="finalCheckFunctional" type="checkbox" checked disabled><span><b data-aux-key="aux.smartMemorySettings.checkFunctional">Работоспособность</b><small data-aux-key="aux.smartMemorySettings.checkFunctionalHelp">Завершающая обязательная проверка — после всех выбранных направлений и плана проверки.</small></span></label>
+          <label><span data-aux-key="aux.smartMemorySettings.correctionCycles">Максимум циклов исправления</span><input id="maxCorrectionCycles" type="number" min="1" max="10" step="1"></label>
+          <label><span data-aux-key="aux.smartMemorySettings.visualChecks">Визуальная проверка</span><select id="visualVerificationMode"><option value="off" data-aux-key="aux.smartMemorySettings.visualOff">Не использовать</option><option value="when_applicable" data-aux-key="aux.smartMemorySettings.visualApplicable">Когда применимо</option><option value="required" data-aux-key="aux.smartMemorySettings.visualRequired">Обязательно для применимых пунктов</option></select></label>
+        </fieldset>
+        <label id="participationField"><span data-aux-key="aux.smartMemorySettings.participation">Участие в проверке</span><select id="verificationParticipation"><option value="ai" data-aux-key="aux.smartMemorySettings.participationAi">Только ИИ</option><option value="user_ai" data-aux-key="aux.smartMemorySettings.participationUserAi">Пользователь + ИИ</option></select></label>
+        <label><span data-aux-key="aux.smartMemorySettings.agents">Агенты</span><select id="agentMode"><option value="solo" data-aux-key="aux.smartMemorySettings.agentsSolo">Solo — экономия трафика</option><option value="free" data-aux-key="aux.smartMemorySettings.agentsFree">Free — можно подключать агентов</option></select></label>
+        <label class="wide"><span data-aux-key="aux.smartMemorySettings.access">Доступ Smart Memory</span><select id="accessMode"><option value="workspaceWrite" data-aux-key="aux.smartMemorySettings.accessProject">Весь проект</option><option value="fullAccess" data-aux-key="aux.smartMemorySettings.accessFull">Полный доступ к компьютеру</option></select><small data-aux-key="aux.smartMemorySettings.accessHelp">«Весь проект» разрешает любые изменения внутри папки проекта. Полный доступ сохраняется для этого проекта между перезапусками и сменой аккаунта.</small></label>
+        <label class="wide"><span data-aux-key="aux.smartMemorySettings.commentary">Комментарии хода</span><select id="commentaryMode" data-automation-id="workflow-settings-commentary-mode"><option value="none" data-aux-key="aux.smartMemorySettings.commentaryOff">Выкл.</option><option value="concise" selected data-aux-key="aux.smartMemorySettings.commentaryConcise">Краткие</option><option value="detailed" data-aux-key="aux.smartMemorySettings.commentaryDetailed">Подробные</option></select><small data-aux-key="aux.smartMemorySettings.commentaryHelp">Комментарии модели и реальные события работы Canvas. Скрытые сырые мысли не показываются.</small></label>
+        <label class="wide"><span data-aux-key="aux.smartMemorySettings.analysisInstructions">Дополнительные указания для анализа</span><textarea id="analysisInstructions" rows="2" placeholder="Необязательно" data-aux-placeholder="aux.smartMemorySettings.optional"></textarea></label>
+        <label class="wide"><span data-aux-key="aux.smartMemorySettings.implementationInstructions">Дополнительные указания для внедрения</span><textarea id="implementationInstructions" rows="2" placeholder="Необязательно" data-aux-placeholder="aux.smartMemorySettings.optional"></textarea></label>
+        <label class="wide"><span data-aux-key="aux.smartMemorySettings.verificationInstructions">Дополнительные указания для проверки</span><textarea id="verificationInstructions" rows="2" placeholder="Например: проверить реальный интерфейс и сохранить лог" data-aux-placeholder="aux.smartMemorySettings.verificationExample"></textarea></label>
+      </div>
+    </section>
+
+    <section class="settings-card routes-card">
+      <header><div><h2 data-aux-key="aux.smartMemorySettings.phaseModels">Модели фаз</h2><p data-aux-key="aux.smartMemorySettings.phaseModelsHelp">Три маршрута задачи и отдельный профиль локальной проверки шага.</p></div></header>
+      <div class="route-list">
+        <article id="analysisRoute" class="route-row"><div><strong data-aux-key="aux.smartMemorySettings.phaseAnalysis">Анализ и план</strong><small data-aux-key="aux.smartMemorySettings.phaseAnalysisHelp">Анализ и авторитетный JSON-план по группам</small></div><label><span data-aux-key="aux.smartMemorySettings.model">Модель</span><select id="analysisPlanModel"></select></label><label><span data-aux-key="aux.smartMemorySettings.reasoning">Reasoning</span><select id="analysisPlanEffort"></select></label></article>
+        <article class="route-row"><div><strong data-aux-key="aux.smartMemorySettings.phaseExecution">Выполнение</strong><small data-aux-key="aux.smartMemorySettings.phaseExecutionHelp">Внедрение изменений</small></div><label><span data-aux-key="aux.smartMemorySettings.model">Модель</span><select id="executionModel"></select></label><label><span data-aux-key="aux.smartMemorySettings.reasoning">Reasoning</span><select id="executionEffort"></select></label></article>
+        <article id="stepCheckProfileRoute" class="route-row"><div><strong data-aux-key="aux.smartMemorySettings.phaseStepChecks">Проверка после шага</strong><small data-aux-key="aux.smartMemorySettings.phaseStepChecksHelp">Один локальный проход после каждого изменённого шага</small></div><label><span data-aux-key="aux.smartMemorySettings.model">Модель</span><select id="stepCheckProfileModel"></select></label><label><span data-aux-key="aux.smartMemorySettings.reasoning">Reasoning</span><select id="stepCheckProfileEffort"></select></label></article>
+        <article id="verificationRoute" class="route-row"><div><strong data-aux-key="aux.smartMemorySettings.phaseVerification">Проверка</strong><small data-aux-key="aux.smartMemorySettings.phaseVerificationHelp">Финальные проверочные проходы</small></div><label><span data-aux-key="aux.smartMemorySettings.model">Модель</span><select id="verificationModel"></select></label><label><span data-aux-key="aux.smartMemorySettings.reasoning">Reasoning</span><select id="verificationEffort"></select></label></article>
+      </div>
+    </section>
+  </main>
+  <footer class="settings-footer"><span id="settingsStatus" role="status"></span><button id="cancelSettings" type="button" data-aux-key="aux.smartMemorySettings.cancel">Отмена</button><button id="saveSettings" class="primary" type="button" data-automation-id="workflow-settings-save" data-aux-key="aux.smartMemorySettings.save">Сохранить</button></footer>
+  <script src="ui/localization-auxiliary-data.js"></script>
+  <script src="ui/localization-auxiliary.js"></script>
+  <script src="ui/workflow-settings.js"></script>
+</body>
+</html>

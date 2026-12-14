@@ -1,0 +1,54 @@
+{
+  "chat.transfer.workflow": [
+    "Передать во Внедрение",
+    "Hand off to Implementation"
+  ],
+  "chat.transfer.advisor": [
+    "Передать Ассистенту",
+    "Hand off to Assistant"
+  ],
+  "chat.transfer.busy": [
+    "Передача…",
+    "Handing off…"
+  ],
+  "chat.transfer.workflowHelp": [
+    "Открыть новую задачу Внедрения с отправленной перепиской и материалами. Выполнение запускается отдельно; неотправленный текст остаётся здесь.",
+    "Open a new Implementation task with the sent conversation and materials. Execution is started separately; unsent text stays here."
+  ],
+  "chat.transfer.advisorHelp": [
+    "Передать отправленную переписку и материалы в обычный разговор Ассистента и поставить поручение в его очередь. Ручная пауза очереди сохраняется; неотправленный текст остаётся здесь.",
+    "Send the sent conversation and materials to an ordinary Assistant conversation and add the task to its queue. A manually paused queue stays paused; unsent text stays here."
+  ],
+  "chat.transfer.pendingHelp": [
+    "Незавершённые передачи этого проекта; исходный чат может быть другим.",
+    "Unfinished handoffs for this project; the source chat may be different."
+  ],
+  "chat.transfer.pendingCount": [
+    "Передачи · {count}{partial}",
+    "Handoffs · {count}{partial}"
+  ],
+  "chat.transfer.resumeHelp": [
+    "Продолжить прежнюю передачу из этого чата",
+    "Resume the previous handoff from this chat"
+  ],
+  "chat.transfer.unconfirmed": [
+    "Сохранённая запись не подтверждена",
+    "Saved entry not confirmed"
+  ],
+  "chat.transfer.forgetHelp": [
+    "Убрать только запись из этого списка. Созданные задачи и файлы сохранятся.",
+    "Remove only the entry from this list. Created tasks and files are retained."
+  ],
+  "chat.transfer.forget": [
+    "Убрать запись о передаче",
+    "Remove handoff entry"
+  ],
+  "chat.transfer.partial": [
+    "Показана часть записей. Остальные доступны в исходных чатах.",
+    "Only some entries are shown. The rest are available in the source chats."
+  ],
+  "chat.transfer.pendingTitle": [
+    "{destination} · {title}",
+    "{destination} · {title}"
+  ]
+}

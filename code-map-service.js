@@ -5,6 +5,7 @@ const defaultPath = require("path");
 const {randomUUID,createHash} = require("crypto");
 const {spawn:defaultSpawn} = require("child_process");
 const ts = require("typescript");
+const {AtomicJsonStore}=require('./multi-project/atomic-json-store');
 
 const SCHEMA_VERSION = 2;
 const SCANNER_VERSION = "0.3.0";
@@ -130,10 +131,13 @@ function enrichSymbol(symbol,source,outgoingCalls=0){
 }
 
 class CodeMapService {
-  constructor({fs=defaultFs,path=defaultPath,spawn=defaultSpawn}={}){
+  constructor({fs=defaultFs,path=defaultPath,spawn=defaultSpawn,storageDirectoryProvider=null,ignoredRootsProvider=null}={}){
+    if(typeof storageDirectoryProvider!=="function")throw new Error("CodeMapService requires Canvas-owned project storage.");
     this.fs=fs;
     this.path=path;
     this.spawn=spawn;
+    this.storageDirectoryProvider=storageDirectoryProvider;
+    this.ignoredRootsProvider=typeof ignoredRootsProvider==="function"?ignoredRootsProvider:()=>[];
   }
 
   async roslynToolPath(){
@@ -201,7 +205,7 @@ class CodeMapService {
 
   paths(projectRoot){
     if(typeof projectRoot!=="string"||!this.path.isAbsolute(projectRoot))throw new Error("Code map project root must be absolute.");
-    const directory=this.path.join(projectRoot,"capsules","code-map");
+    const directory=this.path.resolve(this.storageDirectoryProvider(projectRoot));
     return {
       directory,
       index:this.path.join(directory,"index.json"),
@@ -363,6 +367,107 @@ class CodeMapService {
     }catch(error){return {exists:true,status:"invalid",error:error.message,paths};}
   }
 
+  descriptionTurnLocation(projectRoot,binding){
+    const {invariant}=require('./multi-project/errors');
+    invariant(binding&&['projectId','jobId','operationId','attemptId'].every(k=>typeof binding[k]==='string'&&binding[k]&&binding[k].length<=200&&!/[\r\n\0]/u.test(binding[k])),'TARGET_MISMATCH','Exact native CodeMap turn scope is required.');
+    const identity={projectId:binding.projectId,sourceRoot:this.path.resolve(projectRoot).toLowerCase(),jobId:binding.jobId,operationId:binding.operationId,attemptId:binding.attemptId},key=hash(JSON.stringify(identity)),root=this.path.join(this.paths(projectRoot).directory,'turn-history',key);
+    return {identity,root,index:this.path.join(root,'index.jsonl')};
+  }
+  // Optional native observation only. This data never controls execution or acceptance.
+  async saveDescriptionTurn(projectRoot,binding,accepted){
+    const {invariant}=require('./multi-project/errors'),{identity,root,index}=this.descriptionTurnLocation(projectRoot,binding);
+    invariant(accepted&&['threadId','turnId','role'].every(k=>typeof accepted[k]==='string'&&accepted[k]&&accepted[k].length<=200)&&typeof accepted.requestText==='string'&&typeof accepted.response==='string','TARGET_MISMATCH','A completed native CodeMap response needs exact thread/turn and delivered text.');
+    const clip=(text,limit)=>{const b=Buffer.from(text,'utf8');let end=Math.min(b.length,limit);if(end<b.length)while(end>0&&(b[end]&192)===128)end--;return {text:b.subarray(0,end).toString('utf8'),fullBytes:b.length,retainedBytes:end,complete:end===b.length,sha256:'sha256:'+hash(b)};},request=clip(accepted.requestText,64*1024),response=clip(accepted.response,256*1024),id=hash(JSON.stringify([accepted.threadId,accepted.turnId])),file=this.path.join(root,id+'.json'),delivery=accepted.instructionDelivery??null;
+    const body={schemaVersion:1,binding:identity,threadId:accepted.threadId,turnId:accepted.turnId,role:accepted.role,itemPath:accepted.itemPath??null,modelId:accepted.modelId??null,reasoningEffort:accepted.reasoningEffort??null,request,response,usage:accepted.usage??null,instructionDelivery:delivery&&Buffer.byteLength(JSON.stringify(delivery))<=32768?delivery:null,instructionDeliveryComplete:!delivery||Buffer.byteLength(JSON.stringify(delivery))<=32768};
+    invariant(Buffer.byteLength(JSON.stringify(body))<=480*1024,'READ_LIMIT','Optional CodeMap receipt is too large.');
+    const existing=await this.#readPassive(projectRoot,file,{maxBytes:512*1024});
+    if(existing){const {recordedAt,indexOffset,...prior}=existing;invariant(JSON.stringify(prior)===JSON.stringify(body),'CENTER_READ_CHANGED','Native turn receipt identity cannot be overwritten.');return {reference:'description-turn:'+id,recorded:false};}
+    body.indexOffset=(await this.fs.stat(index).catch(e=>{if(e.code!=='ENOENT')throw e;return null;}))?.size??0;body.recordedAt=new Date().toISOString();const bytes=Buffer.from(JSON.stringify(body,null,2)+'\n');await this.fs.mkdir(root,{recursive:true});const output=await this.fs.open(file,'wx');try{await output.writeFile(bytes);await output.sync();}finally{await output.close();}
+    const entry={schemaVersion:1,binding:identity,reference:'description-turn:'+id,sha256:'sha256:'+hash(bytes),threadId:body.threadId,turnId:body.turnId,role:body.role,itemPath:body.itemPath,modelId:body.modelId,reasoningEffort:body.reasoningEffort,recordedAt:body.recordedAt},line=JSON.stringify(entry)+'\n';invariant(Buffer.byteLength(line)<=8192,'READ_LIMIT','Native CodeMap receipt index line is too large.');
+    const handle=await this.fs.open(index,'a');try{await handle.writeFile(line);await handle.sync();}finally{await handle.close();}return {reference:entry.reference,recorded:true};
+  }
+  async descriptionTurnsReadonly(projectRoot,binding,target={}){
+    const {invariant}=require('./multi-project/errors'),{readNativeBytes}=require('./multi-project/bounded-file-read'),{identity,root,index}=this.descriptionTurnLocation(projectRoot,binding),{signal,cursor,reference,limit=30}=target;
+    invariant(Number.isSafeInteger(limit)&&limit>0&&limit<=100,'CENTER_READ_LIMIT','Invalid native turn page size.');signal?.throwIfAborted();
+    const check=async file=>{let current=this.paths(projectRoot).directory;for(const part of ['',...this.path.relative(current,file).split(this.path.sep)]){if(part)current=this.path.join(current,part);try{const st=await this.fs.lstat(current);invariant(!st.isSymbolicLink(),'TARGET_MISMATCH','Linked native turn source is unavailable.');}catch(e){if(e.code!=='ENOENT')throw e;}}};
+    const assertBody=value=>invariant(value?.schemaVersion===1&&JSON.stringify(value.binding)===JSON.stringify(identity),'TARGET_MISMATCH','Native CodeMap turn belongs to another exact source.');
+    if(reference!==undefined){
+      invariant(typeof reference==='string'&&/^description-turn:[a-f0-9]{64}$/u.test(reference)&&cursor===undefined,'TARGET_MISMATCH','Invalid native turn reference.');const file=this.path.join(root,reference.slice(17)+'.json');await check(file);const before=await this.fs.lstat(file).catch(e=>{if(e.code!=='ENOENT')throw e;return null;}),stamp=v=>v?[v.dev,v.ino,v.size,v.mtimeMs,v.ctimeMs]:null;const source=await new AtomicJsonStore({filePath:file,fs:this.fs,path:this.path}).readBounded(null,{signal,maxBytes:512*1024,withSource:true});await check(file);const after=await this.fs.lstat(file).catch(e=>{if(e.code!=='ENOENT')throw e;return null;});invariant(JSON.stringify(stamp(before))===JSON.stringify(stamp(after)),'CENTER_READ_CHANGED','Native turn body changed during read.');invariant(source,'CENTER_DETAIL_UNAVAILABLE','Native turn body was not retained.');assertBody(source.value);
+      invariant(reference==='description-turn:'+hash(JSON.stringify([source.value.threadId,source.value.turnId]))&&(target.threadId===undefined||target.threadId===source.value.threadId)&&(target.turnId===undefined||target.turnId===source.value.turnId)&&(target.expectedDocumentHash===undefined||target.expectedDocumentHash===source.sha256),'TARGET_MISMATCH','Native turn body/hash differs from the selected receipt.');
+      const indexed=await this.fs.lstat(index).catch(e=>{if(e.code!=='ENOENT')throw e;return null;});invariant(indexed,'CENTER_DETAIL_UNAVAILABLE','Native turn publication index is missing.');const revision='sha256:'+hash(JSON.stringify([identity,[indexed.dev,indexed.ino,indexed.size,indexed.mtimeMs,indexed.ctimeMs]])),published=await this.descriptionTurnsReadonly(projectRoot,binding,{signal,limit:1,cursor:{offset:source.value.indexOffset??0,sourceRevision:revision}});invariant(published.items[0]?.reference===reference&&published.items[0].sha256===source.sha256,'TARGET_MISMATCH','Native turn body was not published by its exact owner.');return {receipt:source.value,bytes:source.bytes,sha256:source.sha256,sourceRevision:source.sha256};
+    }
+    await check(index);let handle;try{handle=await this.fs.open(index,'r');}catch(e){if(e.code!=='ENOENT')throw e;invariant(cursor===undefined,'CENTER_READ_CHANGED','Native turn page source is absent.');return {items:[],cursor:null,total:null,available:false,sourceRevision:null,readBytes:0};}
+    try{const before=await handle.stat(),stamp=s=>[s.dev,s.ino,s.size,s.mtimeMs,s.ctimeMs],revision='sha256:'+hash(JSON.stringify([identity,stamp(before)]));invariant(before.isFile(),'TARGET_MISMATCH','Native turn index is not a file.');const offset=cursor?.offset??0;invariant(cursor===undefined||cursor.sourceRevision===revision&&Object.keys(cursor).length===2,'CENTER_READ_CHANGED','Native turn page changed or belongs to another source.');invariant(Number.isSafeInteger(offset)&&offset>=0&&offset<=before.size,'TARGET_MISMATCH','Native turn byte offset is invalid.');
+      let readBytes=0;if(offset){const prior=Buffer.alloc(1),r=await readNativeBytes(handle,prior,0,1,offset-1);readBytes+=r.bytesRead;invariant(r.bytesRead===1&&prior[0]===10,'TARGET_MISMATCH','Native turn cursor is not a line boundary.');}
+      const bytes=Buffer.alloc(Math.min(64*1024,before.size-offset));let used=0;while(used<bytes.length){signal?.throwIfAborted();const r=await readNativeBytes(handle,bytes,used,bytes.length-used,offset+used);invariant(r.bytesRead>0,'CENTER_READ_CHANGED','Native turn index truncated.');used+=r.bytesRead;readBytes+=r.bytesRead;}
+      let consumed=0;const items=[];while(items.length<limit){const end=bytes.indexOf(10,consumed);if(end<0)break;const line=bytes.subarray(consumed,end);invariant(line.length>0&&line.length<=8192,'CENTER_PROVIDER_INVALID','Native turn index line is invalid.');let entry;try{entry=JSON.parse(new TextDecoder('utf-8',{fatal:true}).decode(line));}catch{invariant(false,'CENTER_PROVIDER_INVALID','Native turn index encoding/JSON is invalid.');}assertBody(entry);invariant(/^description-turn:[a-f0-9]{64}$/u.test(entry.reference)&&entry.reference==='description-turn:'+hash(JSON.stringify([entry.threadId,entry.turnId]))&&/^sha256:[a-f0-9]{64}$/u.test(entry.sha256),'CENTER_PROVIDER_INVALID','Native turn index binding is invalid.');items.push(entry);consumed=end+1;}
+      invariant(consumed>0||offset===before.size,'CENTER_PROVIDER_INVALID','Native turn index has an incomplete or oversized line.');if(items.length<limit&&consumed<bytes.length&&offset+bytes.length===before.size)invariant(false,'CENTER_PROVIDER_INVALID','Native turn index has an incomplete final line.');const after=await handle.stat(),named=await this.fs.lstat(index);await check(index);invariant(JSON.stringify(stamp(before))===JSON.stringify(stamp(after))&&JSON.stringify(stamp(after))===JSON.stringify(stamp(named)),'CENTER_READ_CHANGED','Native turn index changed during read.');signal?.throwIfAborted();
+      return {items,cursor:offset+consumed<before.size?{offset:offset+consumed,sourceRevision:revision}:null,total:null,available:true,sourceRevision:revision,readBytes,scope:'recorded-completed-native-turns-only'};
+    }finally{await handle.close();}
+  }
+
+  async #readPassive(projectRoot,file,{signal,maxBytes=8*1024*1024}={}){
+    const root=this.paths(projectRoot).directory,relative=this.path.relative(root,file);if(!relative||relative.startsWith('..')||this.path.isAbsolute(relative))throw new Error('Code map source escaped its native store.');
+    const check=async()=>{let current=root;for(const part of ['',...relative.split(this.path.sep)]){if(part)current=this.path.join(current,part);try{if((await this.fs.lstat(current)).isSymbolicLink())throw new Error('Linked code map source is unavailable.');}catch(error){if(error.code!=='ENOENT')throw error;}}};
+    await check();const value=await new AtomicJsonStore({filePath:file,fs:this.fs,path:this.path}).readBounded(null,{signal,maxBytes});await check();return value;
+  }
+
+  async statusReadonly(projectRoot,options={}){
+    const index=await this.#readPassive(projectRoot,this.paths(projectRoot).index,options);
+    if(index===null)return {exists:false,status:'not-created'};
+    if(index.schemaVersion!==SCHEMA_VERSION||typeof index.projectId!=='string'||!Array.isArray(index.files)||!Array.isArray(index.symbols)||!Array.isArray(index.diagnostics))throw new Error('Saved code map schema is invalid.');
+    // index.projectId is a native map UUID, distinct from the catalog projectId.
+    return {exists:true,status:typeof index.status==='string'?index.status:'unknown',codeMapProjectId:index.projectId,generatedAt:index.generatedAt??null,files:index.files.length,symbols:index.symbols.length,diagnostics:index.diagnostics.length};
+  }
+
+  async descriptionJobsReadonly(projectRoot,{afterId=null,limit=30,signal,maxBytes=8*1024*1024}={}){
+    if(!Number.isSafeInteger(limit)||limit<1||limit>100||afterId!==null&&typeof afterId!=='string')throw new TypeError('Invalid code map job page.');
+    const stored=await this.#readPassive(projectRoot,this.paths(projectRoot).descriptions,{signal,maxBytes});
+    if(stored===null)return {records:[],nextCursor:null,coverage:{complete:true,storeAbsent:true,history:'latest-by-scope'}};
+    if(!stored||typeof stored!=='object'||Array.isArray(stored)||stored.jobs!==undefined&&(!stored.jobs||typeof stored.jobs!=='object'||Array.isArray(stored.jobs)))throw new Error('Saved code map jobs are invalid.');
+    const records=[],issues=[],seen=new Set();
+    for(const [scopeKey,job]of Object.entries(stored.jobs||{})){if(!job||typeof job.id!=='string'||!job.id||typeof job.status!=='string'||seen.has(job.id)){issues.push({code:'CODE_MAP_JOB_INVALID'});continue;}seen.add(job.id);if(afterId===null||job.id>afterId)records.push({...job,scopeKey});}
+    records.sort((a,b)=>a.id<b.id?-1:a.id>b.id?1:0);
+    return {records:records.slice(0,limit),nextCursor:records.length>limit?records[limit-1].id:null,coverage:{complete:!issues.length,issues,history:'latest-by-scope'}};
+  }
+
+  async descriptionJobReadonly(projectRoot,jobId,options={}){
+    if(typeof jobId!=='string'||!jobId||jobId.length>250)throw new TypeError('Invalid native code map job.');
+    const stored=await this.#readPassive(projectRoot,this.paths(projectRoot).descriptions,options);
+    if(stored===null)return null;
+    if(!stored||typeof stored!=='object'||Array.isArray(stored)||!stored.jobs||typeof stored.jobs!=='object'||Array.isArray(stored.jobs))throw new Error('Saved code map jobs are invalid.');
+    const matches=Object.entries(stored.jobs).filter(([,job])=>job?.id===jobId);
+    if(!matches.length)return null;if(matches.length!==1||typeof matches[0][1].status!=='string')throw new Error('Saved code map job identity is ambiguous.');
+    return {...matches[0][1],scopeKey:matches[0][0]};
+  }
+
+  async descriptionSnapshotReadonly(projectRoot,jobId,target={}){
+    const {invariant}=require('./multi-project/errors'),{savedRevision,savedPage}=require('./multi-project/control-center-read-utils'),{scopeIncludes}=require('./code-map-description-queue'),file=this.paths(projectRoot).descriptions;
+    invariant(typeof jobId==='string'&&jobId&&jobId.length<=250,'TARGET_MISMATCH','Select an exact native map job.');
+    const proof=await this.descriptionReadProofReadonly(projectRoot),stored=await this.#readPassive(projectRoot,file,{signal:target.signal,maxBytes:8*1024*1024});await this.assertDescriptionSnapshotReadonly(projectRoot,proof);
+    invariant(stored&&typeof stored==='object'&&!Array.isArray(stored),'CENTER_DETAIL_UNAVAILABLE','Native map descriptions are not recorded.');
+    const matches=Object.entries(stored.jobs||{}).filter(([,job])=>job?.id===jobId);invariant(matches.length>0,'CENTER_DETAIL_UNAVAILABLE','Native map job was replaced.');invariant(matches.length===1,'TARGET_MISMATCH','Native map job is ambiguous.');const job={...matches[0][1],scopeKey:matches[0][0]};invariant(typeof job.status==='string','CENTER_PROVIDER_INVALID','Native map job status is invalid.');
+    invariant((target.operationId===undefined||job.operationId===target.operationId)&&(target.attemptId===undefined||job.attemptId===target.attemptId),'TARGET_MISMATCH','Current map job belongs to another native operation/attempt.');
+    let output=null;
+    if(target.section==='materials'){
+      invariant(job.scope&&['project','folder','file'].includes(job.scope.kind)&&(job.scope.kind==='project'||typeof job.scope.path==='string'),'CENTER_PROVIDER_INVALID','Native map scope is not recorded.');
+      const lists={files:stored.files,folders:stored.folders,'code-files':stored.code?.files,symbols:stored.code?.symbols},selected=target.list??(job.mode==='code'?'code-files':'files');invariant(Object.hasOwn(lists,selected),'TARGET_MISMATCH','Select a native description list.');
+      const entries=lists[selected];invariant(entries!==undefined||target.cursor===undefined||target.cursor===null,'CENTER_READ_CHANGED','A cursor cannot select an unrecorded native list.');invariant(entries===undefined||entries&&typeof entries==='object'&&!Array.isArray(entries),'CENTER_PROVIDER_INVALID','Native description list is invalid.');
+      invariant(Object.values(entries||{}).every(value=>value&&typeof value==='object'&&!Array.isArray(value)),'CENTER_PROVIDER_INVALID','Native description entry is invalid.');
+      const rows=Object.entries(entries||{}).filter(([key,value])=>scopeIncludes(job.scope,selected==='symbols'?value.filePath:key)).map(([key,value])=>({key,...value})),revision=savedRevision([this.path.resolve(projectRoot).toLowerCase(),jobId,target.operationId??null,target.attemptId??null,selected,proof]);
+      output={scope:job.scope,list:selected,available:entries!==undefined,page:entries===undefined?{items:[],cursor:null,total:null}:savedPage(rows,{...target,list:selected},revision),sourceRevision:revision,versionBasis:'current-native-description-store-not-historical-output',currentSourceVerified:false};
+    }
+    return {job,output,proof};
+  }
+  async descriptionReadProofReadonly(projectRoot){
+    const root=this.paths(projectRoot).directory,file=this.paths(projectRoot).descriptions,relative=this.path.relative(root,file);let current=root;
+    for(const part of ['',...relative.split(this.path.sep)]){if(part)current=this.path.join(current,part);const stat=await this.fs.lstat(current).catch(error=>{if(error.code==='ENOENT')return null;throw error;});if(stat?.isSymbolicLink())throw Object.assign(Error('Linked map descriptions are unavailable.'),{code:'CENTER_PROVIDER_INVALID'});}
+    const stat=await this.fs.lstat(file).catch(error=>{if(error.code==='ENOENT')return null;throw error;});return stat?['dev','ino','size','mtimeMs','ctimeMs'].map(key=>stat[key]):null;
+  }
+  async assertDescriptionSnapshotReadonly(projectRoot,proof){
+    const fresh=await this.descriptionReadProofReadonly(projectRoot);if(JSON.stringify(proof)!==JSON.stringify(fresh))throw Object.assign(Error('Native description store changed during read.'),{code:'CENTER_READ_CHANGED'});
+  }
+
   async ensure(projectRoot){
     const paths=this.paths(projectRoot);
     await this.fs.mkdir(paths.directory,{recursive:true});
@@ -520,44 +625,100 @@ class CodeMapService {
     return parts.includes("capsules")&&parts.includes("code-map")||parts.some(part=>IGNORED_DIRECTORIES.has(part)||IGNORED_PROJECT_ROOTS.has(part));
   }
 
+  shouldIgnoreAbsolute(candidate){
+    const target=this.path.resolve(candidate);
+    return (this.ignoredRootsProvider()||[]).some(value=>{
+      if(!value)return false;
+      const root=this.path.resolve(value);
+      return target===root||target.startsWith(`${root}${this.path.sep}`);
+    });
+  }
+
+  async projectDirectoryEntries(root,directory,{strictNested=false}={}){
+    try{return await this.fs.readdir(directory,{withFileTypes:true});}
+    catch(error){
+      const nested=this.path.resolve(directory)!==this.path.resolve(root);
+      if(nested&&!strictNested&&(error?.code==="ENOENT"||error?.code==="ENOTDIR"))return [];
+      throw error;
+    }
+  }
+
   // This is deliberately not a second source-code index.  It only provides
   // the safe navigation topology for the right-hand project tree; symbols and
   // relations still come exclusively from scan().
-  async projectTree(projectRoot){
+  async projectTree(projectRoot,{excludeRoots=[],ignoreDirectory=null,strictDirectories=false,followInternalLinks=false,includeFileMetadata=true,signal}={}){
+    signal?.throwIfAborted();
     const root=this.path.resolve(projectRoot);
+    if(!Array.isArray(excludeRoots)||ignoreDirectory!==null&&typeof ignoreDirectory!=="function"||typeof strictDirectories!=="boolean"||typeof followInternalLinks!=="boolean")throw new TypeError("Invalid project tree exclusions.");
+    const excluded=[...excludeRoots,...(this.ignoredRootsProvider()||[])]
+      .filter(Boolean).map(value=>this.path.resolve(value));
+    const isExcluded=target=>excluded.some(value=>target===value||target.startsWith(`${value}${this.path.sep}`));
+    const skipDirectory=ignoreDirectory||((relative)=>this.shouldIgnoreDirectory(relative));
     const entries=[],directories=[root],files=[];
+    const seenDirectories=new Set([root]),seenFiles=new Set();
+    const withinRoot=target=>{
+      const relative=this.path.relative(root,target);
+      return relative===""||relative!==".."&&!relative.startsWith(`..${this.path.sep}`)&&!this.path.isAbsolute(relative);
+    };
     // Directory reads and file stats are bounded batches.  This keeps large
     // projects responsive without creating an unbounded Promise per file.
     for(let offset=0;offset<directories.length;){
-      const batch=directories.slice(offset,offset+24);offset+=batch.length;
-      const listings=await Promise.all(batch.map(async directory=>({directory,children:await this.fs.readdir(directory,{withFileTypes:true})})));
+      signal?.throwIfAborted();
+      const batch=directories.slice(offset,offset+8);offset+=batch.length;
+      const listings=await Promise.all(batch.map(async directory=>({directory,children:await this.projectDirectoryEntries(root,directory,{strictNested:strictDirectories})})));
       for(const {directory,children} of listings)for(const child of children){
-        if(child.isSymbolicLink())continue;
-        const fullPath=this.path.join(directory,child.name),relativePath=slash(this.path.relative(root,fullPath));
-        if(child.isDirectory()){
-          if(this.shouldIgnoreDirectory(relativePath))continue;
-          entries.push({path:relativePath,name:child.name,type:"directory"});directories.push(fullPath);continue;
+        signal?.throwIfAborted();
+        if(child.isSymbolicLink()&&!followInternalLinks)continue;
+        const linkedPath=this.path.join(directory,child.name);
+        let fullPath=linkedPath,kind=child;
+        if(child.isSymbolicLink()){
+          try{fullPath=await this.fs.realpath(linkedPath);kind=await this.fs.stat(linkedPath);}
+          catch(error){if(strictDirectories)throw error;continue;}
+          if(!withinRoot(fullPath)){
+            const error=new Error("Project link escapes the source root.");error.code="PRIVACY_BLOCKED";throw error;
+          }
         }
-        if(child.isFile())files.push({fullPath,relativePath,name:child.name});
+        const relativePath=slash(this.path.relative(root,fullPath));
+        if(kind.isDirectory()){
+          if(seenDirectories.has(fullPath)||relativePath&&skipDirectory(relativePath)||
+            (child.isSymbolicLink()&&skipDirectory(slash(this.path.relative(root,linkedPath))))||isExcluded(fullPath))continue;
+          seenDirectories.add(fullPath);
+          entries.push({path:relativePath,name:this.path.basename(fullPath),type:"directory"});directories.push(fullPath);continue;
+        }
+        if(kind.isFile()&&!isExcluded(fullPath)&&!seenFiles.has(fullPath)){
+          seenFiles.add(fullPath);files.push({fullPath,relativePath,name:this.path.basename(fullPath)});
+        }
       }
     }
-    for(let offset=0;offset<files.length;offset+=128){
-      entries.push(...await Promise.all(files.slice(offset,offset+128).map(async file=>{
-        const extension=this.path.extname(file.name).toLowerCase();let stat=null;
+    const fileEntry=(file,stat)=>{
+      const extension=this.path.extname(file.name).toLowerCase(),supported=SOURCE_EXTENSIONS.has(extension);
+      return {path:file.relativePath,name:file.name,type:"file",extension,
+        ...(includeFileMetadata?{size:Number(stat?.size)||0,mtimeMs:Number(stat?.mtimeMs)||0}:{}),
+        language:supported?languageForExtension(extension):null,supported};
+    };
+    if(!includeFileMetadata){
+      for(const file of files)entries.push(fileEntry(file));
+    }else for(let offset=0;offset<files.length;offset+=32){
+      signal?.throwIfAborted();
+      entries.push(...await Promise.all(files.slice(offset,offset+32).map(async file=>{
+        let stat=null;
         try{stat=await this.fs.stat(file.fullPath);}catch(error){stat=null;}
-        return {path:file.relativePath,name:file.name,type:"file",extension,size:Number(stat?.size)||0,mtimeMs:Number(stat?.mtimeMs)||0,language:SOURCE_EXTENSIONS.has(extension)?languageForExtension(extension):null,supported:SOURCE_EXTENSIONS.has(extension)};
+        return fileEntry(file,stat);
       })));
     }
-    entries.sort((left,right)=>left.path.localeCompare(right.path,undefined,{numeric:true,sensitivity:"base"}));
+    signal?.throwIfAborted();
+    const comparePaths=new Intl.Collator(undefined,{numeric:true,sensitivity:"base"}).compare;
+    entries.sort((left,right)=>comparePaths(left.path,right.path));
     return {rootName:this.path.basename(root)||root,entries};
   }
 
   async sourceFiles(projectRoot){
+    const root=this.path.resolve(projectRoot);
     const result=[];
     const visit=async directory=>{
-      const relative=slash(this.path.relative(projectRoot,directory));
-      if(relative&&this.shouldIgnoreDirectory(relative))return;
-      const entries=await this.fs.readdir(directory,{withFileTypes:true});
+      const relative=slash(this.path.relative(root,directory));
+      if(this.shouldIgnoreAbsolute(directory)||(relative&&this.shouldIgnoreDirectory(relative)))return;
+      const entries=await this.projectDirectoryEntries(root,directory);
       for(const entry of entries){
         if(entry.isSymbolicLink())continue;
         const full=this.path.join(directory,entry.name);
@@ -565,10 +726,10 @@ class CodeMapService {
         if(!entry.isFile())continue;
         const extension=this.path.extname(entry.name).toLowerCase();
         if(!SOURCE_EXTENSIONS.has(extension))continue;
-        result.push({absolutePath:full,relativePath:slash(this.path.relative(projectRoot,full)),extension,language:languageForExtension(extension)});
+        result.push({absolutePath:full,relativePath:slash(this.path.relative(root,full)),extension,language:languageForExtension(extension)});
       }
     };
-    await visit(projectRoot);
+    await visit(root);
     return result.sort((a,b)=>a.relativePath.localeCompare(b.relativePath));
   }
 
@@ -766,7 +927,7 @@ class CodeMapService {
     const root=this.path.resolve(projectRoot);
     const target=this.path.resolve(root,...normalized.split("/"));
     const inside=target.startsWith(`${root}${this.path.sep}`);
-    if(!inside||this.shouldIgnoreDirectory(this.path.dirname(normalized)))throw new Error("Исходный файл находится вне разрешённой области проекта.");
+    if(!inside||this.shouldIgnoreAbsolute(target)||this.shouldIgnoreDirectory(this.path.dirname(normalized)))throw new Error("Исходный файл находится вне разрешённой области проекта.");
     return {relativePath:normalized,target,extension,language:languageForExtension(extension)};
   }
 
@@ -776,7 +937,7 @@ class CodeMapService {
     if(this.path.isAbsolute(relativePath)||normalized.split("/").includes(".."))throw new Error("Недопустимый путь файла проекта.");
     const root=this.path.resolve(projectRoot);
     const target=this.path.resolve(root,...normalized.split("/"));
-    if(!target.startsWith(`${root}${this.path.sep}`)||this.shouldIgnoreDirectory(this.path.dirname(normalized)))throw new Error("Файл находится вне разрешённой области проекта.");
+    if(!target.startsWith(`${root}${this.path.sep}`)||this.shouldIgnoreAbsolute(target)||this.shouldIgnoreDirectory(this.path.dirname(normalized)))throw new Error("Файл находится вне разрешённой области проекта.");
     const extension=this.path.extname(normalized).toLowerCase();
     return {relativePath:normalized,target,extension,language:SOURCE_EXTENSIONS.has(extension)?languageForExtension(extension):this.previewLanguage(extension)};
   }
@@ -788,19 +949,21 @@ class CodeMapService {
     const root=this.path.resolve(projectRoot);
     const target=normalized?this.path.resolve(root,...normalized.split("/")):root;
     if(target!==root&&!target.startsWith(`${root}${this.path.sep}`))throw new Error("Папка находится вне выбранного проекта.");
+    if(this.shouldIgnoreAbsolute(target))throw new Error("Служебная папка Canvas не входит в рабочие файлы проекта.");
     if(normalized&&(this.shouldIgnoreDirectory(normalized)||normalized==="capsules"||normalized.startsWith("capsules/")))throw new Error("Создание объектов в служебной папке приложения запрещено.");
     return {relativePath:normalized,target,root};
   }
 
   validateProjectItemName(name){
-    if(typeof name!=="string")throw new Error("Введите имя нового объекта.");
+    const fail=(code,message)=>Object.assign(new Error(message),{code});
+    if(typeof name!=="string")throw fail("ITEM_NAME_REQUIRED","Введите имя нового объекта.");
     const normalized=name.trim();
-    if(!normalized||normalized==="."||normalized==="..")throw new Error("Введите корректное имя нового объекта.");
-    if(normalized.length>255)throw new Error("Имя не должно быть длиннее 255 символов.");
-    if(/[\x00-\x1f<>:"/\\|?*]/.test(normalized))throw new Error("Имя содержит запрещённые символы.");
-    if(/[. ]$/.test(normalized))throw new Error("Имя не может заканчиваться точкой или пробелом.");
+    if(!normalized||normalized==="."||normalized==="..")throw fail("ITEM_NAME_INVALID","Введите корректное имя нового объекта.");
+    if(normalized.length>255)throw fail("ITEM_NAME_TOO_LONG","Имя не должно быть длиннее 255 символов.");
+    if(/[\x00-\x1f<>:"/\\|?*]/.test(normalized))throw fail("ITEM_NAME_CHARACTERS","Имя содержит запрещённые символы.");
+    if(/[. ]$/.test(normalized))throw fail("ITEM_NAME_ENDING","Имя не может заканчиваться точкой или пробелом.");
     const base=normalized.split(".")[0].toUpperCase();
-    if(/^(CON|PRN|AUX|NUL|COM[1-9]|LPT[1-9])$/.test(base))throw new Error("Это имя зарезервировано Windows.");
+    if(/^(CON|PRN|AUX|NUL|COM[1-9]|LPT[1-9])$/.test(base))throw fail("ITEM_NAME_RESERVED","Это имя зарезервировано Windows.");
     return normalized;
   }
 
@@ -820,7 +983,7 @@ class CodeMapService {
       if(itemKind==="folder")await this.fs.mkdir(target,{recursive:false});
       else await this.fs.writeFile(target,"",{encoding:"utf8",flag:"wx"});
     }catch(error){
-      if(error?.code==="EEXIST")throw new Error(`Объект «${safeName}» уже существует.`);
+      if(error?.code==="EEXIST")throw Object.assign(new Error(`Объект «${safeName}» уже существует.`),{code:"PROJECT_ITEM_EXISTS"});
       throw error;
     }
     return {ok:true,kind:itemKind,parentPath:parent.relativePath,relativePath:slash(relativePath),name:safeName};
@@ -852,7 +1015,7 @@ class CodeMapService {
     if(realDestination!==realRoot&&!realDestination.startsWith(`${realRoot}${this.path.sep}`))throw new Error("Папка назначения находится вне выбранного проекта.");
     if(detectedKind==="folder"&&(realDestination===realSource||realDestination.startsWith(`${realSource}${this.path.sep}`)))throw new Error("Папку нельзя переместить внутрь самой себя или своей вложенной папки.");
     if(sameTarget)return {ok:true,moved:false,kind:detectedKind,sourcePath:source.relativePath,destinationDirectory:destination.relativePath,relativePath:source.relativePath,name:sourceName};
-    if(await this.exists(target))throw new Error(`В папке назначения уже существует «${sourceName}».`);
+    if(await this.exists(target))throw Object.assign(new Error(`В папке назначения уже существует «${sourceName}».`),{code:"PROJECT_MOVE_DESTINATION_EXISTS"});
     await this.fs.rename(source.target,target);
     return {ok:true,moved:true,kind:detectedKind,sourcePath:source.relativePath,destinationDirectory:destination.relativePath,relativePath:slash(relativePath),name:sourceName};
   }
@@ -884,7 +1047,7 @@ class CodeMapService {
     if(mediaMime)return {...base,kind:resolved.extension===".pdf"?"pdf":"media",mime:mediaMime,dataUrl:`data:${mediaMime};base64,${buffer.toString("base64")}`};
     if(this.isTextPreview(resolved.extension,buffer)){
       const content=buffer.toString("utf8");
-      return {...base,kind:"text",content,editable:true,markdown:[".md",".markdown"].includes(resolved.extension),source:SOURCE_EXTENSIONS.has(resolved.extension),symbols:(await this.load(projectRoot)).index.symbols.filter(symbol=>symbol.filePath===resolved.relativePath)};
+      return {...base,kind:"text",content,editable:true,markdown:[".md",".markdown"].includes(resolved.extension),tabular:resolved.extension===".csv"?"csv":resolved.extension===".tsv"?"tsv":null,source:SOURCE_EXTENSIONS.has(resolved.extension),symbols:(await this.load(projectRoot)).index.symbols.filter(symbol=>symbol.filePath===resolved.relativePath)};
     }
     return {...base,kind:"binary",editable:false,preview:"Встроенный просмотр для этого бинарного формата пока недоступен."};
   }
@@ -900,7 +1063,7 @@ class CodeMapService {
     if(imageMime)return {...base,kind:"image",mime:imageMime,dataUrl:`data:${imageMime};base64,${buffer.toString("base64")}`};
     const mediaMime=MEDIA_MIME_TYPES.get(extension);
     if(mediaMime)return {...base,kind:extension===".pdf"?"pdf":"media",mime:mediaMime,dataUrl:`data:${mediaMime};base64,${buffer.toString("base64")}`};
-    if(this.isTextPreview(extension,buffer))return {...base,kind:"text",content:buffer.toString("utf8"),editable:false,markdown:[".md",".markdown"].includes(extension),source:SOURCE_EXTENSIONS.has(extension),symbols:[]};
+    if(this.isTextPreview(extension,buffer))return {...base,kind:"text",content:buffer.toString("utf8"),editable:false,markdown:[".md",".markdown"].includes(extension),tabular:extension===".csv"?"csv":extension===".tsv"?"tsv":null,source:SOURCE_EXTENSIONS.has(extension),symbols:[]};
     return {...base,kind:"binary",editable:false,preview:"Встроенный просмотр для этого бинарного формата пока недоступен."};
   }
 
@@ -920,7 +1083,7 @@ class CodeMapService {
     await this.fs.writeFile(temporary,content,"utf8");
     await this.fs.rename(temporary,resolved.target);
     const next=await this.fs.stat(resolved.target);
-    return {ok:true,relativePath:resolved.relativePath,hash:hash(Buffer.from(content,"utf8")),previousHash:current.hash,mtimeMs:Math.round(next.mtimeMs),revisionPath:slash(this.path.relative(projectRoot,revision))};
+    return {ok:true,relativePath:resolved.relativePath,hash:hash(Buffer.from(content,"utf8")),previousHash:current.hash,mtimeMs:Math.round(next.mtimeMs),revisionPath:revision};
   }
 
   async saveTextDraft(projectRoot,{relativePath,content}={}){
@@ -930,7 +1093,7 @@ class CodeMapService {
     const draft=this.path.join(paths.revisions,"drafts",stamp,...resolved.relativePath.split("/"));
     await this.fs.mkdir(this.path.dirname(draft),{recursive:true});
     await this.fs.writeFile(draft,content,"utf8");
-    return {ok:true,relativePath:resolved.relativePath,draftPath:slash(this.path.relative(projectRoot,draft)),hash:hash(Buffer.from(content,"utf8"))};
+    return {ok:true,relativePath:resolved.relativePath,draftPath:draft,hash:hash(Buffer.from(content,"utf8"))};
   }
 
   async readSourceFile(projectRoot,relativePath){
@@ -978,7 +1141,7 @@ class CodeMapService {
       hash:hash(content),
       previousHash:current.hash,
       mtimeMs:Math.round(stat.mtimeMs),
-      revisionPath:slash(this.path.relative(projectRoot,revision))
+      revisionPath:revision
     };
   }
 
@@ -991,7 +1154,7 @@ class CodeMapService {
     const draft=this.path.join(paths.revisions,"drafts",stamp,...resolved.relativePath.split("/"));
     await this.fs.mkdir(this.path.dirname(draft),{recursive:true});
     await this.fs.writeFile(draft,content,"utf8");
-    return {ok:true,relativePath:resolved.relativePath,draftPath:slash(this.path.relative(projectRoot,draft)),hash:hash(content)};
+    return {ok:true,relativePath:resolved.relativePath,draftPath:draft,hash:hash(content)};
   }
 
   async rescanSourceFile(projectRoot,relativePath){

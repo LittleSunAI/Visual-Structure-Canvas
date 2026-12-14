@@ -1,0 +1,182 @@
+{
+ "autotests.settings.stale": [
+  "Настройки изменились. Ваши правки остались в форме.",
+  "Autotest settings changed. Your edits are still in the form."
+ ],
+  "autotests.view.title": [
+    "Автотесты",
+    "Automated tests"
+  ],
+  "autotests.view.hidden": [
+    "Скрытых отметок: {count}. Поиск меняет только отображение.",
+    "Hidden selections: {count}. Search only changes the display."
+  ],
+  "autotests.view.catalogCount": [
+    "Файлов: {files} · имён: {tests}",
+    "Files: {files} · names: {tests}"
+  ],
+  "autotests.view.files": [
+    "Файлов: {count}",
+    "Files: {count}"
+  ],
+  "autotests.view.runs": [
+    "Запуски",
+    "Runs"
+  ],
+  "autotests.view.noRuns": [
+    "Запусков пока нет.",
+    "No runs yet."
+  ],
+  "autotests.view.noRunsFound": [
+    "Запусков не найдено.",
+    "No runs found."
+  ],
+  "autotests.view.line": [
+    "строка {line}",
+    "line {line}"
+  ],
+  "autotests.view.notStarted": [
+    "Не запущено",
+    "Not started"
+  ],
+  "autotests.view.passed": [
+    "Прошло",
+    "Passed"
+  ],
+  "autotests.view.failed": [
+    "Упало",
+    "Failed"
+  ],
+  "autotests.view.errors": [
+    "Ошибок",
+    "Errors"
+  ],
+  "autotests.view.fileLabel": [
+    "Файлов",
+    "Files"
+  ],
+  "autotests.view.skipped": [
+    "Пропущено: {skipped} · TODO: {todo}",
+    "Skipped: {skipped} · TODO: {todo}"
+  ],
+  "autotests.view.stale": [
+    "Код теста изменился — результат устарел.",
+    "The test code has changed — the result is outdated."
+  ],
+  "autotests.view.partial": [
+    "Набор выполнен частично.",
+    "The test set was only partially run."
+  ],
+  "autotests.view.actual": [
+    "Фактически выполнено проверок: {count}.",
+    "Tests actually run: {count}."
+  ],
+  "autotests.view.selectSet": [
+    "Выберите набор слева. Каталог открывается без обращения к модели.",
+    "Choose a test set on the left. Opening the catalog does not call a model."
+  ],
+  "autotests.view.fileSummary": [
+    "{kind} · статических имён: {count} · {outcome}",
+    "{kind} · static names: {count} · {outcome}"
+  ],
+  "autotests.view.pause": [
+    "Пауза после файла",
+    "Pause after file"
+  ],
+  "autotests.view.stop": [
+    "Стоп сейчас",
+    "Stop now"
+  ],
+  "autotests.view.resume": [
+    "Продолжить",
+    "Resume"
+  ],
+  "autotests.view.resumeReply": [
+    "Продолжить ответ",
+    "Resume reply"
+  ],
+  "autotests.view.stopReply": [
+    "Остановить ответ",
+    "Stop reply"
+  ],
+  "autotests.view.output": [
+    "Вывод runner",
+    "Runner output"
+  ],
+  "autotests.view.truncated": [
+    "Длинный вывод сокращён; фактические итоговые счётчики сохранены.",
+    "Long output is truncated; the actual final counters are retained."
+  ],
+  "autotests.view.runFile": [
+    "Запустить этот файл",
+    "Run this file"
+  ],
+  "autotests.view.chatFilter": [
+    "Роль, поручение, текст…",
+    "Role, assignment, text…"
+  ],
+  "autotests.view.historyFilter": [
+    "Статус, тип, путь…",
+    "Status, type, path…"
+  ],
+  "autotests.view.older": [
+    "Предыдущие сообщения",
+    "Previous messages"
+  ],
+  "autotests.view.noMessages": [
+    "Сообщений пока нет.",
+    "No messages yet."
+  ],
+  "autotests.view.discussionOnly": [
+    "Обсуждение само по себе ничего не запускает.",
+    "Discussion alone does not start anything."
+  ],
+  "autotests.view.durationMs": [
+    "{value} мс",
+    "{value} ms"
+  ],
+  "autotests.view.durationSeconds": [
+    "{value} с",
+    "{value} s"
+  ],
+  "autotests.view.durationMinutes": [
+    "{minutes} мин {seconds} с",
+    "{minutes} min {seconds} s"
+  ],
+  "autotests.view.date": [
+    "{date}",
+    "{date}"
+  ],
+  "autotests.view.navigation": [
+    "Просматриваемый запуск Автотестов",
+    "Viewed automated test run"
+  ],
+  "autotests.view.noRunSelected": [
+    "Запуск не выбран",
+    "No run selected"
+  ],
+  "autotests.view.runOption": [
+    "{status} · {date}",
+    "{status} · {date}"
+  ],
+  "autotests.view.chatPlaceholder": [
+    "Например: добавь тест восстановления настроек после перезапуска…",
+    "For example: add a test for restoring settings after restart…"
+  ],
+  "autotests.view.attach": [
+    "Прикрепить референсы",
+    "Attach references"
+  ],
+  "autotests.view.removeAttachment": [
+    "Убрать вложение",
+    "Remove attachment"
+  ],
+  "autotests.view.modelRole": [
+    "Роль модели",
+    "Model role"
+  ],
+  "autotests.view.changed": [
+    "Изменено: {paths}",
+    "Changed: {paths}"
+  ]
+}

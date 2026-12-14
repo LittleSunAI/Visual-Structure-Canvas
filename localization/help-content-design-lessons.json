@@ -1,0 +1,58 @@
+{
+ "help.locale.lesson.tour.content.materials.title": [
+  "Задачи и материалы",
+  "Tasks and materials"
+ ],
+ "help.locale.lesson.tour.content.materials.text": [
+  "В наполнении материалы связаны с задачей и группой. Можно добавить выбранное или получить материал по адресу. Поиск и фильтры работают с доступным набором.",
+  "In Content, materials belong to a task and group. Add selected materials or fetch a material from an address. Search and filters work with the available set."
+ ],
+ "help.locale.lesson.tour.content.result.title": [
+  "Требования, подготовка и оценка",
+  "Requirements, preparation and evaluation"
+ ],
+ "help.locale.lesson.tour.content.result.text": [
+  "Требования уточняют ожидаемый результат. Подготовить и подготовить с применением — разные команды. Оценка имеет собственные область и критерии.",
+  "Requirements refine the expected result. Prepare and prepare with application are different commands. Evaluation has its own scope and criteria."
+ ],
+ "help.locale.lesson.tour.content.right.title": [
+  "Работа, информация и чаты",
+  "Work, information and chats"
+ ],
+ "help.locale.lesson.tour.content.right.text": [
+  "У наполнения справа вкладки «Работа», «Информация» и «Чаты». Они показывают выбранную задачу без подмены её владельца. Перед отправкой проверьте активный канал.",
+  "Content has Work, Information and Chats tabs on the right. They show the selected task without substituting another owner. Check the active channel before sending."
+ ],
+ "help.locale.lesson.tour.design.setup.title": [
+  "Задача и исходные материалы",
+  "Task and source materials"
+ ],
+ "help.locale.lesson.tour.design.setup.text": [
+  "Материалы дизайна связываются с экранами и их частями. Предпочтения и свобода вариантов задают границы подготовки. Для существующей задачи часть исходных параметров может быть недоступна.",
+  "Design materials are linked to screens and their parts. Preferences and variation freedom define preparation boundaries. Some initial parameters may be unavailable for an existing task."
+ ],
+ "help.locale.lesson.tour.design.variants.title": [
+  "Просмотр и сравнение",
+  "Viewing and comparison"
+ ],
+ "help.locale.lesson.tour.design.variants.text": [
+  "Предпросмотр показывает выбранную сборку дизайна. В сравнении можно рассмотреть варианты рядом или через разделитель. Выбор в предпросмотр не внедряет дизайн в проект.",
+  "Preview shows the selected design composition. Comparison lets you examine variants side by side or with a divider. Selecting a variant for preview does not implement it in the project."
+ ],
+ "help.locale.lesson.tour.design.review.title": [
+  "Обсуждение и передача",
+  "Discussion and handoff"
+ ],
+ "help.locale.lesson.tour.design.review.text": [
+  "Роли дизайна помогают обсуждать, компоновать и проверять варианты. На вопросы задачи отвечайте в соответствующих карточках. Принятый дизайн передаётся в штатное внедрение отдельно.",
+  "Design roles help discuss, compose and review variants. Answer task questions in their corresponding cards. The accepted design is sent to the standard implementation workflow separately."
+ ],
+ "help.locale.lesson.tour.design.right.title": [
+  "Правая панель дизайна",
+  "Design right panel"
+ ],
+ "help.locale.lesson.tour.design.right.text": [
+  "Справа находятся работа, документы и история выбранной задачи дизайна. Внутренние разговоры по ролям доступны в панели чата. Общая форма интерфейса сохраняет это различие.",
+  "The right panel contains work, documents and history for the selected design task. Internal role conversations are available in the chat panel. The shared interface layout preserves this distinction."
+ ]
+}

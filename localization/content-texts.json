@@ -1,0 +1,1385 @@
+{
+ "content.taskSettingsPending": ["Настройки ещё не подтверждены. Повторите их сохранение.", "Settings are still unconfirmed. Retry saving them."],
+ "content.taskSettingsStale": ["Настройки задачи уже изменились. Ваши правки остались в черновике.", "This task's settings changed. Your edits remain in the draft."],
+ "content.taskSettingsOwnerMissing": ["Задача больше недоступна. Черновик сохранён.", "The task is no longer available. Your draft is kept."],
+ "content.taskSaveFailure": ["Не сохранено: {detail}", "Settings were not saved. {detail}"],
+ "content.taskLoadFailure": ["{detail}", "Could not load content tasks. {detail}"],
+ "content.taskCreateFailure": ["{detail}", "Could not create the content task. {detail}"],
+ "content.taskStartFailure": ["{detail}", "Could not start the content operation. {detail}"],
+ "content.requirements": [
+  "Требования и оформление",
+  "Requirements and formatting"
+ ],
+ "content.requirementScope": [
+  "Область требований",
+  "Requirements scope"
+ ],
+ "content.target.group": [
+  "Группа: {title}",
+  "Group: {title}"
+ ],
+ "content.target.material": [
+  "Материал: {title}",
+  "Material: {title}"
+ ],
+ "content.target.new": [
+  "Добавление: {title}",
+  "Addition: {title}"
+ ],
+ "content.requirement.language": [
+  "Язык",
+  "Language"
+ ],
+ "content.requirement.style": [
+  "Стиль",
+  "Style"
+ ],
+ "content.requirement.structure": [
+  "Структура",
+  "Structure"
+ ],
+ "content.requirement.typography.fontFamily": [
+  "Шрифт",
+  "Font"
+ ],
+ "content.requirement.typography.fontSize": [
+  "Размер шрифта",
+  "Font size"
+ ],
+ "content.requirement.typography.color": [
+  "Цвет текста",
+  "Text color"
+ ],
+ "content.requirement.typography.lineHeight": [
+  "Межстрочный интервал",
+  "Line spacing"
+ ],
+ "content.requirement.typography.letterSpacing": [
+  "Межбуквенный интервал",
+  "Letter spacing"
+ ],
+ "content.requirement.clear": [
+  "Снять ограничение: {label}",
+  "Remove restriction: {label}"
+ ],
+ "content.requirement.unlimited": [
+  "Без ограничения",
+  "No restriction"
+ ],
+ "content.requirement.inherit": [
+  "Наследовать",
+  "Inherit"
+ ],
+ "content.requirement.length.unit": [
+  "Единица объёма",
+  "Length unit"
+ ],
+ "content.requirement.length.min": [
+  "Объём от",
+  "Minimum length"
+ ],
+ "content.requirement.length.max": [
+  "Объём до",
+  "Maximum length"
+ ],
+ "content.requirement.from": [
+  "От",
+  "From"
+ ],
+ "content.requirement.to": [
+  "До",
+  "To"
+ ],
+ "content.requirement.unit.words": [
+  "Слова",
+  "Words"
+ ],
+ "content.requirement.unit.characters": [
+  "Символы",
+  "Characters"
+ ],
+ "content.requirement.unit.paragraphs": [
+  "Абзацы",
+  "Paragraphs"
+ ],
+ "content.requirement.clearLength": [
+  "Снять ограничение объёма",
+  "Remove length restriction"
+ ],
+ "content.chat.filter": [
+  "Фильтр сообщений",
+  "Message filter"
+ ],
+ "content.chat.filter.all": [
+  "Все сообщения",
+  "All messages"
+ ],
+ "content.chat.filter.user": [
+  "Мои сообщения",
+  "My messages"
+ ],
+ "content.chat.filter.assistant": [
+  "Ответы работника",
+  "Worker replies"
+ ],
+ "content.chat.filter.system": [
+  "Служебные",
+  "System messages"
+ ],
+ "content.chat.older": [
+  "Ранее",
+  "Earlier"
+ ],
+ "content.chat.loading": [
+  "Загрузка канала…",
+  "Loading channel…"
+ ],
+ "content.chat.empty": [
+  "Сообщений пока нет.",
+  "No messages yet."
+ ],
+ "content.chat.selectTask": [
+  "Создайте или выберите задачу слева.",
+  "Create or select a task on the left."
+ ],
+ "content.chat.executorNotice": [
+  "Просмотр реальных ходов дочернего Внедрения. Поручения задаются через принимаемый комплект.",
+  "View actual turns of the child Implementation. Assignments are provided through the accepted package."
+ ],
+ "content.chat.pendingNotice": [
+  "Отправка не подтверждена. Повтор использует прежнюю команду.",
+  "Sending is unconfirmed. Retry uses the same command."
+ ],
+ "content.chat.busyNotice": [
+  "Сообщение сохранится и поступит в текущий чат при доступном выполнении.",
+  "The message will be saved and delivered to the current chat when execution is available."
+ ],
+ "content.chat.linksNotice": [
+  "Прикреплены ссылки; весь документ пока не передаётся модели.",
+  "References are attached; the complete document is not yet sent to the model."
+ ],
+ "content.chat.discussionNotice": [
+  "Обсуждение без изменения исходного проекта.",
+  "Discussion without changing the source project."
+ ],
+ "content.chat.unsupportedNotice": [
+  "Отправка этого работника ещё не подключена.",
+  "Sending messages to this worker is not connected yet."
+ ],
+ "content.chat.you": [
+  "Вы",
+  "You"
+ ],
+ "content.chat.delivery.delivered": [
+  "Доставлено в чат",
+  "Delivered to chat"
+ ],
+ "content.chat.delivery.sending": [
+  "Доставка не подтверждена",
+  "Delivery unconfirmed"
+ ],
+ "content.chat.delivery.queued": [
+  "Ожидает отправки",
+  "Waiting to send"
+ ],
+ "content.chat.pendingText": [
+  "Текст сообщения ещё подгружается из рабочего чата.",
+  "The message text is still loading from the work chat."
+ ],
+ "content.chat.active": [
+  "выполняется",
+  "in progress"
+ ],
+ "content.chat.returnToDocument": [
+  "Вернуться к документу",
+  "Return to document"
+ ],
+ "content.chat.removeReference": [
+  "Убрать ссылку",
+  "Remove reference"
+ ],
+ "content.chat.fragment": [
+  " · фрагмент",
+  " · fragment"
+ ],
+ "content.receive.urlPlaceholder": [
+  "https://…",
+  "https://…"
+ ],
+ "content.fixMode": [
+  "Исправление материалов",
+  "Material correction"
+ ],
+ "content.fix.collect": [
+  "Сначала собрать замечания",
+  "Collect findings first"
+ ],
+ "content.fix.immediate": [
+  "Исправлять по мере проверки",
+  "Fix during review"
+ ],
+ "content.receive.retry": [
+  "Повторить получение",
+  "Retry retrieval"
+ ],
+ "content.receive.searchLink": [
+  "Найти и сохранить ссылку",
+  "Find and save link"
+ ],
+ "content.receive.searchFile": [
+  "Найти и получить файл",
+  "Find and retrieve file"
+ ],
+ "content.receive.link": [
+  "Проверить и сохранить ссылку",
+  "Check and save link"
+ ],
+ "content.receive.download": [
+  "Скачать файл",
+  "Download file"
+ ],
+ "content.receive.searchHelp": [
+  "Выполнить поиск, проверить найденный адрес и назначить материал выбранному месту. Подготовка и применение выполняются отдельно.",
+  "Search, check the resulting address and assign the material to the selected destination. Preparation and application are separate."
+ ],
+ "content.receive.linkHelp": [
+  "Проверить доступность и сохранить адрес для выбранного места. Подключение к проекту готовится отдельно.",
+  "Check availability and save the address for the selected destination. Adding it to the project is prepared separately."
+ ],
+ "content.receive.fileHelp": [
+  "Сохранить отдельную копию и назначить выбранному месту. Подготовка и проверка качества выполняются отдельно.",
+  "Save a separate copy and assign it to the selected destination. Preparation and quality review are separate."
+ ],
+ "content.receive.query": [
+  "Поисковый запрос",
+  "Search query"
+ ],
+ "content.receive.url": [
+  "Ссылка на материал",
+  "Material link"
+ ],
+ "content.receive.queryPlaceholder": [
+  "Что найти…",
+  "What to find…"
+ ],
+ "content.loadedCount": [
+  "Загружено материалов: {count}{more}",
+  "Materials loaded: {count}{more}"
+ ],
+ "content.nextPage": [
+  " · есть следующая порция",
+  " · more available"
+ ],
+ "content.catalogNotLoaded": [
+  "Каталог ещё не загружен",
+  "Catalog not loaded yet"
+ ],
+ "content.selectedCount": [
+  "Выбрано: {count}",
+  "Selected: {count}"
+ ],
+ "content.execution.created": [
+  "Создано",
+  "Created"
+ ],
+ "content.execution.waiting": [
+  "Ожидание",
+  "Waiting"
+ ],
+ "content.execution.running": [
+  "Выполняется",
+  "Running"
+ ],
+ "content.execution.paused": [
+  "Пауза",
+  "Paused"
+ ],
+ "content.execution.unknown": [
+  "Результат неизвестен",
+  "Result unknown"
+ ],
+ "content.execution.completed": [
+  "Завершено",
+  "Completed"
+ ],
+ "content.execution.cancelled": [
+  "Отменено",
+  "Cancelled"
+ ],
+ "content.execution.failed": [
+  "Ошибка",
+  "Error"
+ ],
+ "content.execution.none": [
+  "Нет операции",
+  "No operation"
+ ],
+ "content.error.receiptRequired": [
+  "Для продолжения нужна сохранённая квитанция о завершении хода.",
+  "A saved receipt confirming the end of the turn is required to continue."
+ ],
+ "content.error.receiptAddressChanged": [
+  "Квитанция относится к другому вызову.",
+  "The receipt belongs to another invocation."
+ ],
+ "content.error.receiptReviewChanged": [
+  "Квитанция проверяющего расходится с сохранённой версией материала.",
+  "The reviewer's receipt does not match the saved review input."
+ ],
+ "content.error.receiptMissingOrChanged": [
+  "Сохранённая квитанция отсутствует, повреждена или относится к другому ходу.",
+  "The saved receipt is missing, corrupted, or belongs to another turn."
+ ],
+ "content.error.receiptOutcomeUnconfirmed": [
+  "Квитанция не подтверждает завершение хода или остановку до отправки.",
+  "The receipt does not prove the turn ended or stopped before dispatch."
+ ],
+ "content.error.preparationUnchanged": [
+  "Подготовка приостановлена: повторный ход не продвинул работу над материалами.",
+  "Preparation paused because the repeated turn made no progress on the materials."
+ ],
+ "content.error.evaluationUnconfirmed": [
+  "Отчёт ещё не подтверждён целиком.",
+  "The full report has not been confirmed yet."
+ ],
+ "content.queueStatus": [
+  "Очередь: {state}",
+  "Queue: {state}"
+ ],
+ "content.child.title": [
+  "Дочернее Внедрение · {status}",
+  "Child Implementation · {status}"
+ ],
+ "content.executionTitle.current": [
+  "Наполнение · {title}",
+  "Content · {title}"
+ ],
+ "content.executionTitle.paused": [
+  "Наполнение · {title} · Пауза",
+  "Content · {title} · Paused"
+ ],
+ "content.executionTitle.unconfirmed": [
+  "Наполнение · {title} · Остановка не подтверждена",
+  "Content · {title} · Stop unconfirmed"
+ ],
+ "content.child.progress": [
+  "{stage} · выполнено заданий: {jobs} · проверок: {checks}",
+  "{stage} · jobs done: {jobs} · checks: {checks}"
+ ],
+ "content.panelInformation": [
+  "Информация Наполнения",
+  "Content information"
+ ],
+ "content.coverage.partial": [
+  "Анализ частичный",
+  "Partial analysis"
+ ],
+ "content.coverage.reported": [
+  "Охват указан анализатором",
+  "Coverage reported by the analyzer"
+ ],
+ "content.retryRead": [
+  "Повторить чтение",
+  "Retry reading"
+ ],
+ "content.layoutSaveFailed": [
+  "Макет не сохранён: {detail}",
+  "Layout was not saved: {detail}"
+ ],
+ "content.retryLayoutSave": [
+  "Повторить сохранение",
+  "Retry saving"
+ ],
+ "content.currentTurn": [
+  "{role} · ход {sequence}",
+  "{role} · turn {sequence}"
+ ],
+ "content.actualModel": [
+  "Фактически: {model} · {effort}",
+  "Actual model and reasoning: {model} · {effort}"
+ ],
+ "content.modelUnavailable": [
+  "модель не указана",
+  "model unspecified"
+ ],
+ "content.effortUnavailable": [
+  "effort не указан",
+  "reasoning unspecified"
+ ],
+ "content.cancelExecution": [
+  "Отменить",
+  "Cancel"
+ ],
+ "content.progress.filter": [
+  "Фильтр текущих действий",
+  "Current activity filter"
+ ],
+ "content.progress.all": [
+  "Все действия",
+  "All activity"
+ ],
+ "content.progress.commentary": [
+  "Сообщения работника",
+  "Worker messages"
+ ],
+ "content.progress.activity": [
+  "Инструменты",
+  "Tools"
+ ],
+ "content.progress.answer": [
+  "Текущий ответ",
+  "Current reply"
+ ],
+ "content.progress.partial": [
+  "Показана часть сообщений. Полная квитанция сохраняется у операции.",
+  "Only some messages are shown. The full receipt is saved with the operation."
+ ],
+ "content.progress.tool.completed": [
+  "Инструмент завершён: {tool}.",
+  "Tool completed: {tool}."
+ ],
+ "content.progress.tool.failed": [
+  "Инструмент не выполнил операцию: {tool}.",
+  "Tool could not complete the operation: {tool}."
+ ],
+ "content.channelCount": [
+  "{role} · {count}",
+  "{role} · {count}"
+ ],
+ "content.channelsHelp": [
+  "Собственные каналы ролей и реальные ходы связанного дочернего Внедрения.",
+  "Dedicated role channels and actual turns of the linked child Implementation."
+ ],
+ "content.openMaterial": [
+  "Открыть материал",
+  "Open material"
+ ],
+ "content.goInstruction": [
+  "К поручению",
+  "Go to assignment"
+ ],
+ "content.loadingMaterials": [
+  "Загрузка материалов…",
+  "Loading materials…"
+ ],
+ "content.createOrSelect": [
+  "Создайте задачу или выберите существующую.",
+  "Create a task or select an existing one."
+ ],
+ "content.presentation": [
+  "Представление материалов",
+  "Material presentation"
+ ],
+ "content.choice.set": [
+  "Набор",
+  "Set"
+ ],
+ "content.choice.grouping": [
+  "Группировка",
+  "Grouping"
+ ],
+ "content.choice.view": [
+  "Вид",
+  "View"
+ ],
+ "content.materialView": [
+  "Вид материалов",
+  "Material view"
+ ],
+ "content.view.found": [
+  "Найдено",
+  "Found"
+ ],
+ "content.view.selected": [
+  "Отобранное",
+  "Selection"
+ ],
+ "content.view.plan": [
+  "План работы",
+  "Work plan"
+ ],
+ "content.view.folders": [
+  "Папки",
+  "Folders"
+ ],
+ "content.view.usage": [
+  "Места использования",
+  "Usage locations"
+ ],
+ "content.view.types": [
+  "Типы",
+  "Types"
+ ],
+ "content.view.table": [
+  "Таблица",
+  "Table"
+ ],
+ "content.view.list": [
+  "Список",
+  "List"
+ ],
+ "content.view.small": [
+  "Мелкие",
+  "Small"
+ ],
+ "content.view.medium": [
+  "Средние",
+  "Medium"
+ ],
+ "content.view.large": [
+  "Крупные",
+  "Large"
+ ],
+ "content.searchMaterialsField": [
+  "Поиск материалов",
+  "Search materials"
+ ],
+ "content.showInstructions": [
+  "Показывать поручения",
+  "Show assignments"
+ ],
+ "content.showCardInstructions": [
+  "Показывать поручения на карточках",
+  "Show assignments on cards"
+ ],
+ "content.more": [
+  "Ещё",
+  "More"
+ ],
+ "content.loading": [
+  "Загрузка…",
+  "Loading…"
+ ],
+ "content.addSelection": [
+  "В отобранное",
+  "Add to selection"
+ ],
+ "content.filterTypes": [
+  "Фильтровать найденные материалы",
+  "Filter found materials"
+ ],
+ "content.typeFilter": [
+  "Типы{suffix}",
+  "Types{suffix}"
+ ],
+ "content.allMaterials": [
+  "Все материалы",
+  "All materials"
+ ],
+ "content.closeGroup": [
+  "Закрыть группу",
+  "Close group"
+ ],
+ "content.column.title": [
+  "Название",
+  "Title"
+ ],
+ "content.column.type": [
+  "Тип",
+  "Type"
+ ],
+ "content.column.size": [
+  "Объём",
+  "Size"
+ ],
+ "content.column.instructions": [
+  "Поручения",
+  "Assignments"
+ ],
+ "content.chooseItem": [
+  "Выбрать {title}",
+  "Select {title}"
+ ],
+ "content.openGroup": [
+  "Открыть отдельную группу",
+  "Open a separate group"
+ ],
+ "content.noInstructions": [
+  "Нет поручений",
+  "No assignments"
+ ],
+ "content.materialCount.one": [
+  "{count} материалов",
+  "{count} material"
+ ],
+ "content.materialCount.other": [
+  "{count} материалов",
+  "{count} materials"
+ ],
+ "content.inSelection": [
+  "В отобранном",
+  "In selection"
+ ],
+ "content.emptyArea": [
+  "В этой области нет загруженных материалов.",
+  "There are no loaded materials in this area."
+ ],
+ "content.report": [
+  "Отчёт",
+  "Report"
+ ],
+ "content.evaluation.reportTitle": [
+  "Отчёт · {kind}",
+  "Report · {kind}"
+ ],
+ "content.evaluation.criteriaHeading": [
+  "Критерии",
+  "Criteria"
+ ],
+ "content.evaluation.defaultCriteria": [
+  "Уместные критерии выбранного вида оценки",
+  "Criteria appropriate to the evaluation type"
+ ],
+ "content.evaluation.result": [
+  "Результат оценки",
+  "Evaluation result"
+ ],
+ "content.evaluation.completed": [
+  "Отдельная оценка завершена.",
+  "The independent evaluation is complete."
+ ],
+ "content.evaluation.limits": [
+  "Охват частичный. Материалы не приняты; изменения не применялись.",
+  "Coverage is partial. No materials were accepted and no changes were applied."
+ ],
+ "content.evaluation.project": [
+  "Проект",
+  "Project"
+ ],
+ "content.evaluation.selectedCount": [
+  "Отобранных материалов: {count}",
+  "Selected materials: {count}"
+ ],
+ "content.evaluation.reportScope": [
+  "{scope} · {types}",
+  "{scope} · {types}"
+ ],
+ "content.evaluation.closeReport": [
+  "Закрыть просмотр",
+  "Close report"
+ ],
+ "content.folder": [
+  "Папка",
+  "Folder"
+ ],
+ "content.discussion": [
+  "Обсуждение материалов",
+  "Discuss materials"
+ ],
+ "content.sendDiscussion": [
+  "Отправить обсуждение",
+  "Send discussion message"
+ ],
+ "content.chatImport": [
+  "Добавить материалы через импорт Ассистента",
+  "Add materials through Assistant import"
+ ],
+ "content.chatTask": [
+  "Задача Наполнения",
+  "Content task"
+ ],
+ "content.chatNewTask": [
+  "Новая задача Наполнения",
+  "New content task"
+ ],
+ "content.newTaskName": [
+  "Название новой задачи",
+  "New task title"
+ ],
+ "content.task": [
+  "Задача",
+  "Task"
+ ],
+ "content.selectTask": [
+  "Выберите задачу",
+  "Select a task"
+ ],
+ "content.searchMaterials": [
+  "Искать материалы",
+  "Find materials"
+ ],
+ "content.analysis": [
+  "Анализировать",
+  "Analyze"
+ ],
+ "content.retryAnalysis": [
+  "Повторить анализ",
+  "Retry analysis"
+ ],
+ "content.retryEvaluation": [
+  "Повторить оценку",
+  "Retry evaluation"
+ ],
+ "content.evaluateSelected": [
+  "Оценить отобранное",
+  "Evaluate selection"
+ ],
+ "content.evaluationHelpMaterials": [
+  "Отдельная оценка подтверждённого отбора; каталог и исходники не изменяются",
+  "Separate evaluation of the confirmed selection; catalog and source files remain unchanged"
+ ],
+ "content.evaluationHelpProject": [
+  "Отдельная оценка проекта по выбранным видам; каталог и исходники не изменяются",
+  "Separate project evaluation for the selected types; catalog and source files remain unchanged"
+ ],
+ "content.analysisHelpRetry": [
+  "Повтор использует прежнюю сохранённую команду",
+  "Retry uses the previously saved command"
+ ],
+ "content.analysisHelpConnecting": [
+  "Подключение аналитика проверяется",
+  "Checking the analyst connection"
+ ],
+ "content.analysisHelpBusy": [
+  "Текущая операция ещё выполняется",
+  "The current operation is still running"
+ ],
+ "content.analysisHelpTypes": [
+  "Выберите виды содержимого",
+  "Select content types"
+ ],
+ "content.analysisHelpReady": [
+  "Поиск по сохранённым настройкам; исходники не изменяются",
+  "Search using saved settings; source files remain unchanged"
+ ],
+ "content.separateEvaluation": [
+  "Отдельная оценка",
+  "Separate evaluation"
+ ],
+ "content.evaluationScope": [
+  "Область оценки",
+  "Evaluation scope"
+ ],
+ "content.evaluationKind": [
+  "Вид оценки",
+  "Evaluation type"
+ ],
+ "content.evaluationCriteria": [
+  "Критерии оценки",
+  "Evaluation criteria"
+ ],
+ "content.criteriaPlaceholder": [
+  "Критерии и пожелания",
+  "Criteria and requests"
+ ],
+ "content.scope.project": [
+  "Весь проект",
+  "Entire project"
+ ],
+ "content.scope.materials": [
+  "Отобранные материалы",
+  "Selected materials"
+ ],
+ "content.selectEvaluation": [
+  "Выберите оценку",
+  "Select an evaluation"
+ ],
+ "content.evaluateProject": [
+  "Оценить проект",
+  "Evaluate project"
+ ],
+ "content.type.text": [
+  "Тексты",
+  "Text"
+ ],
+ "content.type.image": [
+  "Изображения",
+  "Images"
+ ],
+ "content.type.video": [
+  "Видео",
+  "Video"
+ ],
+ "content.type.audio": [
+  "Аудио",
+  "Audio"
+ ],
+ "content.materialType.text": [
+  "text",
+  "Text"
+ ],
+ "content.materialType.image": [
+  "image",
+  "Image"
+ ],
+ "content.materialType.video": [
+  "video",
+  "Video"
+ ],
+ "content.materialType.audio": [
+  "audio",
+  "Audio"
+ ],
+ "content.document.list": [
+  "Список поручений",
+  "Assignment list"
+ ],
+ "content.document.source": [
+  "Исходный текст",
+  "Source text"
+ ],
+ "content.document.rendered": [
+  "Вид документа",
+  "Document view"
+ ],
+ "content.document.discussDocument": [
+  "Обсудить документ",
+  "Discuss document"
+ ],
+ "content.document.editor": [
+  "Редактор поручений",
+  "Assignment editor"
+ ],
+ "content.document.search": [
+  "Поиск поручений",
+  "Search assignments"
+ ],
+ "content.document.listView": [
+  "Вид списка поручений",
+  "Assignment list layout"
+ ],
+ "content.document.whatToDo": [
+  "Что сделать",
+  "What to do"
+ ],
+ "content.document.heading.fragment": [
+  "К выделенному фрагменту",
+  "For the selected passage"
+ ],
+ "content.document.heading.whole": [
+  "Ко всему документу",
+  "For the whole document"
+ ],
+ "content.document.mode.fragment": [
+  "Способ поручения fragment",
+  "Passage assignment mode"
+ ],
+ "content.document.mode.whole": [
+  "Способ поручения whole",
+  "Document assignment mode"
+ ],
+ "content.document.mode.instruction": [
+  "Поручение модели",
+  "Instruction for the model"
+ ],
+ "content.document.literal": [
+  "Точная замена",
+  "Exact replacement"
+ ],
+ "content.document.instruction": [
+  "Поручение",
+  "Instruction"
+ ],
+ "content.document.text.fragment": [
+  "Текст поручения fragment",
+  "Passage instruction text"
+ ],
+ "content.document.text.whole": [
+  "Текст поручения whole",
+  "Document instruction text"
+ ],
+ "content.document.placeholder": [
+  "Что сделать или на что заменить",
+  "What to do or what to replace it with"
+ ],
+ "content.document.save": [
+  "Сохранить поручение",
+  "Save instruction"
+ ],
+ "content.document.discuss": [
+  "Обсудить",
+  "Discuss"
+ ],
+ "content.document.clear": [
+  "Очистить черновик",
+  "Clear draft"
+ ],
+ "content.document.clear.fragment": [
+  "Очистить черновик fragment",
+  "Clear passage draft"
+ ],
+ "content.document.clear.whole": [
+  "Очистить черновик whole",
+  "Clear document draft"
+ ],
+ "content.document.selectFragment": [
+  "Выделите текст в документе",
+  "Select text in the document"
+ ],
+ "content.document.scope.fragment": [
+  "Фрагмент",
+  "Passage"
+ ],
+ "content.document.scope.group": [
+  "Группа",
+  "Group"
+ ],
+ "content.document.scope.material": [
+  "Весь документ",
+  "Whole document"
+ ],
+ "content.document.row": [
+  "{scope} · {mode}",
+  "{scope} · {mode}"
+ ],
+ "content.document.empty": [
+  "Поручений нет.",
+  "No assignments yet."
+ ],
+ "content.document.status.stale": [
+  "Материал изменился после анализа. Просмотр показывает текущую версию.",
+  "The material has changed since analysis. The viewer shows the current version."
+ ],
+ "content.document.status.draftWriteFailed": [
+  "Не удалось сохранить локальный черновик.",
+  "The local draft could not be saved."
+ ],
+ "content.document.status.fragmentUnavailable": [
+  "Фрагмент не отображается в этой версии. Откройте исходный текст или обновите адрес.",
+  "This version does not show the passage. Open the source text or update its location."
+ ],
+ "content.document.status.useSource": [
+  "Для точного выбора этого фрагмента откройте «Исходный текст».",
+  "Open Source text to select this passage precisely."
+ ],
+ "content.document.status.previousFragment": [
+  "Сначала сохраните или очистите поручение к прежнему фрагменту.",
+  "Save or clear the instruction for the previous passage first."
+ ],
+ "content.document.status.saving": [
+  "Сохраняется поручение…",
+  "Saving instruction…"
+ ],
+ "content.document.status.saved": [
+  "Поручение сохранено. Исходный материал не изменён.",
+  "Instruction saved. The source material is unchanged."
+ ],
+ "content.document.status.saveFailed": [
+  "Не сохранено: {detail}",
+  "Could not save: {detail}"
+ ],
+ "content.document.status.previousDraft": [
+  "Сохраните или очистите текущий черновик перед выбором другого поручения.",
+  "Save or clear the current draft before selecting another instruction."
+ ],
+ "content.document.status.selected.group": [
+  "К группе: {text}",
+  "For the group: {text}"
+ ],
+ "content.document.status.selected.fragment": [
+  "К фрагменту: {text}",
+  "For the passage: {text}"
+ ],
+ "content.document.status.selected.material": [
+  "Ко всему документу: {text}",
+  "For the whole document: {text}"
+ ],
+ "content.evaluation.errors": [
+  "Ошибки",
+  "Errors"
+ ],
+ "content.evaluation.quality": [
+  "Качество",
+  "Quality"
+ ],
+ "content.evaluation.balance": [
+  "Тематический баланс",
+  "Thematic balance"
+ ],
+ "content.models": [
+  "Модели Наполнения",
+  "Content tool models"
+ ],
+ "content.role.advisor": [
+  "Ассистент",
+  "Assistant"
+ ],
+ "content.role.analyst": [
+  "Аналитик",
+  "Analyst"
+ ],
+ "content.role.editor": [
+  "Редактор",
+  "Editor"
+ ],
+ "content.role.material-reviewer": [
+  "Проверка материалов",
+  "Material review"
+ ],
+ "content.role.implementation-reviewer": [
+  "Проверка внедрения",
+  "Implementation review"
+ ],
+ "content.role.executor": [
+  "Дочернее Внедрение",
+  "Child Implementation"
+ ],
+ "content.modelRole": [
+  "Модель: {role}",
+  "Model: {role}"
+ ],
+ "content.effortRole": [
+  "Рассуждение: {role}",
+  "Reasoning: {role}"
+ ],
+ "content.applicationReasoning": [
+  "Настройка приложения",
+  "Application setting"
+ ],
+ "content.receive": [
+  "Получить материалы",
+  "Receive materials"
+ ],
+ "content.receiveSource": [
+  "Источник материала",
+  "Material source"
+ ],
+ "content.source.url": [
+  "По ссылке",
+  "From a link"
+ ],
+ "content.source.search": [
+  "Найти в интернете",
+  "Search the web"
+ ],
+ "content.receiveType": [
+  "Тип получаемого материала",
+  "Material type to receive"
+ ],
+ "content.receiveMethod": [
+  "Способ получения",
+  "Retrieval method"
+ ],
+ "content.method.file": [
+  "Скачать файл",
+  "Download file"
+ ],
+ "content.method.link": [
+  "Сохранить ссылку",
+  "Save link"
+ ],
+ "content.receiveTarget": [
+  "Назначение получаемого материала",
+  "Destination of received material"
+ ],
+ "content.target.none": [
+  "Без назначения",
+  "No destination"
+ ],
+ "content.target.task": [
+  "Вся задача",
+  "Entire task"
+ ],
+ "content.imports": [
+  "Ваши материалы",
+  "Your materials"
+ ],
+ "content.import.fileType": [
+  "Тип {title}",
+  "Type of {title}"
+ ],
+ "content.import.removeFile": [
+  "Убрать {title}",
+  "Remove {title}"
+ ],
+ "content.import.history": [
+  "Показать сохранённые копии",
+  "Show saved copies"
+ ],
+ "content.import.cancelled": [
+  "Копии отменённого импорта",
+  "Copies from cancelled import"
+ ],
+ "content.import.saved": [
+  "Сохранённый импорт",
+  "Saved import"
+ ],
+ "content.import.moreHistory": [
+  "Ещё записи",
+  "More entries"
+ ],
+ "content.import.received": [
+  "Полученные материалы · {count}",
+  "Received materials · {count}"
+ ],
+ "content.import.copies": [
+  "Свои копии · {count}",
+  "Your copies · {count}"
+ ],
+ "content.import.row": [
+  "{title} · {type} · {source} · {origin}",
+  "{title} · {type} · {source} · {origin}"
+ ],
+ "content.import.link": [
+  "Ссылка · доступность подтверждена",
+  "Link · availability confirmed"
+ ],
+ "content.import.byte": [
+  "{count} байт",
+  "{count} byte"
+ ],
+ "content.import.bytes": [
+  "{count} байт",
+  "{count} bytes"
+ ],
+ "content.import.added": [
+  "Вы добавили",
+  "Added by you"
+ ],
+ "content.import.found": [
+  "Найдено",
+  "Found"
+ ],
+ "content.import.open": [
+  "Открыть",
+  "Open"
+ ],
+ "content.import.externalHelp": [
+  "Внешний просмотр и подключение ещё не реализованы",
+  "External preview and linking are not available yet"
+ ],
+ "content.import.mediaHelp": [
+  "Просмотр аудио/видео ещё не подключён",
+  "Audio and video preview is not available yet"
+ ],
+ "content.import.openHelp": [
+  "Проверить формат и прочитать сохранённые байты",
+  "Check the format and read the saved copy"
+ ],
+ "content.import.nextPage": [
+  "Следующая порция",
+  "Next page"
+ ],
+ "content.import.previewUsage": [
+  "Ваш материал\n{usage}",
+  "Your material\n{usage}"
+ ],
+ "content.import.previewNoUsage": [
+  "Ваш материал\nНазначение пока не задано",
+  "Your material\nNo intended use yet"
+ ],
+ "content.import.previewStatus": [
+  "Формат прочитан. Качество ещё не проверено. Исходный проект не изменён.",
+  "Format read. Quality has not been reviewed yet. The source project is unchanged."
+ ],
+ "content.import.previewTitle": [
+  "Своя копия",
+  "Your copy"
+ ],
+ "content.import.target": [
+  "Назначение {title}",
+  "Where to use {title}"
+ ],
+ "content.import.chooseTarget": [
+  "Куда использовать",
+  "Where to use"
+ ],
+ "content.import.group": [
+  "Группа: {title}",
+  "Group: {title}"
+ ],
+ "content.import.material": [
+  "Материал: {title}",
+  "Material: {title}"
+ ],
+ "content.import.addition": [
+  "Добавление: {title}",
+  "Addition: {title}"
+ ],
+ "content.import.usageField": [
+  "Как использовать {title}",
+  "How to use {title}"
+ ],
+ "content.import.usage": [
+  "Как использовать",
+  "How to use"
+ ],
+ "content.import.assign": [
+  "Назначить",
+  "Assign"
+ ],
+ "content.import.assignHelp": [
+  "Сохранить назначение материала для этой задачи",
+  "Save how this material is assigned to the task"
+ ],
+ "content.import.staleTarget": [
+  "Назначение требует обновления",
+  "Assignment needs updating"
+ ],
+ "content.import.removeAssignment": [
+  "Убрать назначение",
+  "Remove assignment"
+ ],
+ "content.error.unconfirmedImport": [
+  "Повторите неподтверждённый импорт перед выбором новых файлов.",
+  "Retry the unconfirmed import before choosing more files."
+ ],
+ "content.error.sourcePath": [
+  "Файл не содержит native sourcePath.",
+  "Canvas did not receive the local path for this file."
+ ],
+ "content.error.importLimit": [
+  "За один импорт выберите не более 100 файлов.",
+  "Choose up to 100 files per import."
+ ],
+ "content.error.foreignHistory": [
+  "История импорта относится к другой задаче.",
+  "The import history belongs to another task."
+ ],
+ "content.error.foreignCopies": [
+  "Копии относятся к другой задаче.",
+  "The copies belong to another task."
+ ],
+ "content.error.copyChanged": [
+  "Версия копии изменилась.",
+  "The saved copy has changed."
+ ],
+ "content.error.assignmentsChanged": [
+  "Назначения изменились в другой операции. Черновик сохранён; обновите задачу.",
+  "Another operation changed the assignments. The draft is saved. Refresh the task."
+ ],
+ "content.error.draftPending": [
+  "Дождитесь подтверждения сохранения черновика.",
+  "Wait for confirmation that the draft is saved."
+ ],
+ "content.error.assignmentLimit": [
+  "Не более 100 назначений в задаче.",
+  "Each task can have up to 100 assignments."
+ ],
+ "content.error.preparationUnconfirmed": [
+  "Версия подготовки не подтверждена.",
+  "The prepared version is unconfirmed."
+ ],
+ "content.error.preparationChanged": [
+  "Подготовленная версия изменилась.",
+  "The prepared version has changed."
+ ],
+ "content.prepared.heading": [
+  "Подготовленный комплект · {count}",
+  "Prepared set · {count}"
+ ],
+ "content.prepared.fragmentLabel": [
+  " {title} · фрагмент",
+  " {title} · fragment"
+ ],
+ "content.prepared.preview": [
+  "Просмотреть",
+  "Preview"
+ ],
+ "content.prepared.back": [
+  "Назад",
+  "Back"
+ ],
+ "content.prepared.next": [
+  "Далее",
+  "Next"
+ ],
+ "content.prepared.accept": [
+  "Принять выбранное",
+  "Accept selected"
+ ],
+ "content.prepared.retryAccept": [
+  "Повторить принятие",
+  "Retry acceptance"
+ ],
+ "content.prepared.apply": [
+  "Применить принятую версию",
+  "Apply accepted version"
+ ],
+ "content.prepared.retryApply": [
+  "Повторить применение",
+  "Retry application"
+ ],
+ "content.prepared.accepted": [
+  "Версия принята. Применение не запускалось.",
+  "Version accepted. Application has not started."
+ ],
+ "content.prepared.acceptedPaired": [
+  "Версия принята. Продолжение применения учитывает все паузы; ход работы — во вкладке Выполнение.",
+  "Version accepted. The application respects all pauses. Track progress in Work."
+ ],
+ "content.prepared.previewTitle": [
+  "Подготовленный материал",
+  "Prepared material"
+ ],
+ "content.prepared.literal": [
+  "Точная замена: {text}",
+  "Exact replacement: {text}"
+ ],
+ "content.prepared.instruction": [
+  "Поручение: {text}",
+  "Instruction: {text}"
+ ],
+ "content.prepared.statusReference": [
+  "Назначение подключения проверено. Содержимое и отображение ещё не проверены.",
+  "The purpose of the link or attachment was checked. Its content and display have yet to be checked."
+ ],
+ "content.prepared.statusPaired": [
+  "Подготовленная версия; применение показано во вкладке Выполнение.",
+  "Prepared version. See application progress in Work."
+ ],
+ "content.prepared.statusReviewed": [
+  "Материалы проверены. Исходник не изменён.",
+  "The materials were reviewed. The source is unchanged."
+ ],
+ "content.prepared.scopeFragment": [
+  "Замена конкретного фрагмента.",
+  "Replacement of a specific fragment."
+ ],
+ "content.prepared.scopeWhole": [
+  "Весь назначенный материал.",
+  "Entire assigned material."
+ ],
+ "content.chooseFiles": [
+  "Выбрать файлы",
+  "Choose files"
+ ],
+ "content.saveCopies": [
+  "Сохранить свои копии",
+  "Save your copies"
+ ],
+ "content.retryImport": [
+  "Повторить импорт",
+  "Retry import"
+ ],
+ "content.copyHelp": [
+  "Оригиналы не изменяются. Копирование ещё не означает проверки качества или применения.",
+  "Originals remain unchanged. Copying does not mean quality has been verified or the materials have been applied."
+ ],
+ "content.prepareLegend": [
+  "Подготовка материалов",
+  "Material preparation"
+ ],
+ "content.preparationInstruction": [
+  "Поручение подготовки",
+  "Preparation assignment"
+ ],
+ "content.preparationPlaceholder": [
+  "Что подготовить по сохранённым поручениям",
+  "What to prepare from saved assignments"
+ ],
+ "content.prepare": [
+  "Подготовить",
+  "Prepare"
+ ],
+ "content.retryPreparation": [
+  "Повторить подготовку",
+  "Retry preparation"
+ ],
+ "content.prepareAndApply": [
+  "Подготовить и применить",
+  "Prepare and apply"
+ ],
+ "content.retryRun": [
+  "Повторить запуск",
+  "Retry run"
+ ],
+ "content.prepareHelp": [
+  "Подготовка и независимая проверка; исходники пока не меняются",
+  "Preparation and independent review; source files remain unchanged for now"
+ ],
+ "content.pairedHelp": [
+  "Сначала весь комплект и независимая проверка, затем ваше принятие, применение и отдельная проверка результата",
+  "First the complete set and independent review, then your acceptance, application and a separate result review"
+ ]
+}

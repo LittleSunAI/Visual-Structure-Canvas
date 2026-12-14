@@ -1,0 +1,42 @@
+{
+ "help.locale.lesson.tour.architect.ideas.title": [
+  "Новая и сохранённые идеи",
+  "New and saved ideas"
+ ],
+ "help.locale.lesson.tour.architect.ideas.text": [
+  "Слева можно начать новую проработку или открыть сохранённую идею. Архив и полное удаление имеют разный результат. Обучение не создаёт и не удаляет записи.",
+  "Start a new development or open a saved idea on the left. Archiving and permanent deletion have different results. The tutorial does not create or delete records."
+ ],
+ "help.locale.lesson.tour.architect.foundation.title": [
+  "Замысел и запуск",
+  "Concept and start"
+ ],
+ "help.locale.lesson.tour.architect.foundation.text": [
+  "Опишите замысел и приложите исходные материалы. Проверьте доступ и участие в решениях. Проработка начинается отдельной командой.",
+  "Describe the concept and attach source materials. Check access and participation in decisions. Development starts through a separate command."
+ ],
+ "help.locale.lesson.tour.architect.documents.title": [
+  "Этапы и документы",
+  "Stages and documents"
+ ],
+ "help.locale.lesson.tour.architect.documents.text": [
+  "Документы сгруппированы по этапам выбранной идеи. Переход и оглавление помогают читать материал, сравнение — разбирать версии. Подготовка нового документа или плана выполняется отдельно.",
+  "Documents are grouped by stage of the selected idea. Navigation and outlines help read materials; comparison helps examine versions. Preparing a new document or plan is a separate action."
+ ],
+ "help.locale.lesson.tour.architect.exchange.title": [
+  "Обмен материалами",
+  "Material exchange"
+ ],
+ "help.locale.lesson.tour.architect.exchange.text": [
+  "Обмен позволяет подготовить экспорт или импорт документов. Перед применением проверьте версии, состав и конфликты. Открытие окна обмена не подтверждает замену материалов.",
+  "Exchange lets you prepare document exports or imports. Check versions, contents and conflicts before applying. Opening the exchange window does not confirm material replacement."
+ ],
+ "help.locale.lesson.tour.architect.commands.title": [
+  "Контекстная навигация и остановка",
+  "Context navigation and stopping"
+ ],
+ "help.locale.lesson.tour.architect.commands.text": [
+  "Меню по правой кнопке помогает переходить по этапам и документам. Выбор команды выполняется отдельно от раскрытия подменю. Остановка относится к указанной работе, а не ко всем задачам Canvas.",
+  "The right-click menu helps navigate stages and documents. Executing a command is separate from opening a submenu. Stopping applies to the specified work, not every Canvas task."
+ ]
+}

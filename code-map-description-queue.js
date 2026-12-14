@@ -1,6 +1,21 @@
 "use strict";
 
 const {createHash}=require("crypto");
+const path=require("node:path");
+
+function descriptionInvocationFingerprint(projectRoot,{operationId,attemptId,jobId,jobType}={}){
+  const valid=value=>typeof value==='string'&&value.trim()===value&&value.length>0&&value.length<=160&&!/[\r\n\0]/u.test(value);
+  if(typeof projectRoot!=='string'||!path.isAbsolute(projectRoot)||![operationId,attemptId,jobId].every(valid)||!['code-map-description','code-map-code-description'].includes(jobType))throw Object.assign(Error('Exact native Code Map operation binding is invalid.'),{code:'TARGET_MISMATCH'});
+  return createHash('sha256').update(JSON.stringify(['code-map-native-operation',path.resolve(projectRoot).toLowerCase(),operationId,attemptId,jobId,jobType])).digest('hex');
+}
+
+function descriptionActivityReadonly(jobs){
+  const rows=[];for(const [projectRoot,job]of jobs){
+    if(job?.localCallbackActive!==true||job.modelPending===true||typeof job.executionProjectId!=='string'||!job.executionProjectId||!job.activityOperationId||!job.activityAttemptId)continue;
+    let commandFingerprint;try{commandFingerprint=descriptionInvocationFingerprint(projectRoot,{operationId:job.activityOperationId,attemptId:job.activityAttemptId,jobId:job.id,jobType:job.mode==='code'?'code-map-code-description':'code-map-description'});}catch{continue;}
+    rows.push({projectId:job.executionProjectId,ownerType:'auxiliary',ownerId:job.id,commandFingerprint,status:job.controller?.signal.aborted||job.requestedAction?'pausing':'running'});
+  }return rows;
+}
 
 function slash(value){
   return String(value||"").replace(/\\/g,"/").replace(/^\/+|\/+$/g,"");
@@ -74,6 +89,8 @@ function addUsage(total={},usage={}){
 }
 
 module.exports={
+  descriptionActivityReadonly,
+  descriptionInvocationFingerprint,
   addUsage,
   contentHash,
   descriptionQueue,

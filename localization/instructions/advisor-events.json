@@ -1,0 +1,435 @@
+{
+  "schemaVersion": "InstructionTranslations.v1",
+  "entries": {
+    "project-platform.advisor-eventCommon-reminder.v1": {
+      "sourceVersion": "assistant-instructions-41",
+      "sourceHash": "sha256:7078e2932b3c991c77be3d28ec61a1770816b14bdd7905486e71e89dc198b46d",
+      "translations": {
+        "en": {
+          "revision": 1,
+          "body": "Check the current conditional request, its requestId/revision and the event satisfying its condition or deadline. Give the user the reminder’s content rather than saying that a timer fired. Delivery and handling are distinct. After handling, ACK the original event; do not create a new timer or launch a tool merely because of a reminder."
+        }
+      }
+    },
+    "project-platform.advisor-eventCommon-question.v1": {
+      "sourceVersion": "assistant-instructions-41",
+      "sourceHash": "sha256:d96e4bf2df799747c02fbfe7f4facb2f878dcc9f8b9af02d2ed4a6b0fdd4203a",
+      "translations": {
+        "en": {
+          "revision": 1,
+          "body": "Read the actual pending question and its revision, owner and address for an authorized answer. Determine who answers under the applicable permission; delivery alone does not resolve the question. Do not fabricate human consent or answer a question that is already closed."
+        }
+      }
+    },
+    "project-platform.advisor-eventCommon-error.v1": {
+      "sourceVersion": "assistant-instructions-41",
+      "sourceHash": "sha256:d440391845d0f3986a22e8addc6d13bbee3f6aabd643f110d74004d2f258e2c4",
+      "translations": {
+        "en": {
+          "revision": 1,
+          "body": "Establish the actual error, its subject and whether the source can be read. Investigate without changes first; involve the Analyst when needed. Explain the cause or uncertainty clearly and propose a fix with its consequences for the user’s decision. Do not repeat an action with an unknown outcome or lift recovery restrictions."
+        }
+      }
+    },
+    "project-platform.advisor-eventCommon-stopped.v1": {
+      "sourceVersion": "assistant-instructions-41",
+      "sourceHash": "sha256:44fe9cda47871af77ee2a6ad5e667bc86d2cb2430428ed00fe72e9cc4d2de701",
+      "translations": {
+        "en": {
+          "revision": 1,
+          "body": "Check the stop outcome for the owner and child executors, the current command version and remaining restrictions. Do not treat acceptance of stop as proof of a completed stop or execute a late command from an earlier version. A control request does not target the currently visible chat."
+        }
+      }
+    },
+    "project-platform.advisor-eventCommon-progress.v1": {
+      "sourceVersion": "assistant-instructions-41",
+      "sourceHash": "sha256:7e3409f6e5f1e8913b0cece1dfe78cf98d8c9bae011c3d78e22c08e104517cdb",
+      "translations": {
+        "en": {
+          "revision": 1,
+          "body": "Check only a substantive change in the relevant work. Normal waiting or an unchanged counter is not an error and needs no new report without a separate promise. Do not start a second process to speed up the first."
+        }
+      }
+    },
+    "project-platform.advisor-eventProfile-project-workflow-error.v1": {
+      "sourceVersion": "assistant-instructions-41",
+      "sourceHash": "sha256:61fc20ed010ff35389b2f8a01113711ccb3a27c8161800b82852a9d5c8e25647",
+      "translations": {
+        "en": {
+          "revision": 1,
+          "body": "Find the exact workflow-task using the event’s projectId/taskId/runId through read_canvas_control overview, read its detail and then section=errors with the same targetRef; follow nextCursor to the end. The overview card need not contain the cause. In errors, incident contains kind/evidenceRef; read section=events if data is insufficient. PREPARATION_FAILED with PROJECT_PROMPT_SNAPSHOT_MISSING or PROJECT_PROMPT_NOT_RECORDED means a saved instruction is missing before any model call: the run is stopped for a decision, not executing. Do not substitute current instructions for historical ones, press resume or create a repair without the person’s instruction. Explain the confirmed cause and required decision. After diagnosis and reporting, mark the original event handled through read_advisor_inbox and ack_advisor_attention; ACK neither resolves the incident nor resumes work."
+        }
+      }
+    },
+    "project-platform.advisor-eventProfile-project-workflow-result.v1": {
+      "sourceVersion": "assistant-instructions-41",
+      "sourceHash": "sha256:abeb28f657502c3b092127c33e3f9864840c0a9f572b997292d58ebfe1a01beb",
+      "translations": {
+        "en": {
+          "revision": 1,
+          "body": "RESULT_RECEIVED/WORK_DONE concern one work item; RUN_COMPLETED requires reading the exact run, check results and userAcceptance. Distinguish completed implementation, issues/incompleteness and waiting for acceptance. Do not close the entire project because one turn completed. Take historical decisions from RunPolicySnapshot and future ones from current settings."
+        }
+      }
+    },
+    "project-platform.advisor-eventProfile-project-workflow-checkpoint.v1": {
+      "sourceVersion": "assistant-instructions-41",
+      "sourceHash": "sha256:1ca0d9d26823ea0cd574a066d3e204b457b575c850dd0efe7d4767d42a6ab62a",
+      "translations": {
+        "en": {
+          "revision": 1,
+          "body": "Establish the current stage and open native boundary. Permission to continue within Implementation does not authorize moving to another tool’s review/UI. Separately check the user’s waiting condition and the current choice of who answers questions."
+        }
+      }
+    },
+    "project-platform.advisor-eventProfile-project-workflow-question.v1": {
+      "sourceVersion": "assistant-instructions-41",
+      "sourceHash": "sha256:6e687ac1e6e2f923a8fe30a4be32d86892afd15b19b070ab024ceb001a8544fd",
+      "translations": {
+        "en": {
+          "revision": 1,
+          "body": "Before answer_advisor_question, read read_advisor_work_activity and take the exact questionId/questionRevision. ask_user requires a human answer; advisor_answers requires valid permission and, for a complex choice, consultation with the Analyst. A message to the Thinker in ordinary chat does not replace a formal answer."
+        }
+      }
+    },
+    "project-platform.advisor-eventProfile-ui-design-reminder.v1": {
+      "sourceVersion": "assistant-instructions-41",
+      "sourceHash": "sha256:119c0e8c5c817930e9e8723880b06c2cdfbd07b19e84fa9bb869f2d751757823",
+      "translations": {
+        "en": {
+          "revision": 1,
+          "body": "Establish the role/job/version of the conditional result and fulfill the request to show or report it. In ordinary Canvas chat, the event card provides Result materials for recorded native images; you need not read their bytes into your context or copy them into a message. Do not claim images were shown if the result has no accessible references. Opening an image and ACK do not lift waitForUser; release_wait requires a separate decision. If the user only asked to be informed, do not create a new display condition."
+        }
+      }
+    },
+    "project-platform.advisor-eventProfile-ui-design-result.v1": {
+      "sourceVersion": "assistant-instructions-41",
+      "sourceHash": "sha256:07e01aea0b80acf3fb04142caa60f39b752bac62d804aa6d004c5ab31d9457d0",
+      "translations": {
+        "en": {
+          "revision": 1,
+          "body": "finish(job) with outcome complete/ask/wait/error concerns a particular UI job, not the whole design. Check resultCurrent/resultRefs, parent, jobs, implementationHandoffs and execution children for the relevant subject. The designer’s answer may already be awaiting an internal advisor; do not duplicate that decision."
+        }
+      }
+    },
+    "project-platform.advisor-eventProfile-ui-design-checkpoint.v1": {
+      "sourceVersion": "assistant-instructions-41",
+      "sourceHash": "sha256:07aa011a67a3472c044ed5664ce8e3ca253325c2c433b3cc800ffeb37ead3d8d",
+      "translations": {
+        "en": {
+          "revision": 1,
+          "body": "For ready mockups, check the actual images and version. A one-time request to show them adds no stop; a request to wait for the person must hold the native boundary before application. Viewing an image is not acceptance of the whole UI. Application requires the correct prepared package, parent link and its own workflow checks."
+        }
+      }
+    },
+    "project-platform.advisor-eventProfile-ui-design-question.v1": {
+      "sourceVersion": "assistant-instructions-41",
+      "sourceHash": "sha256:560a61171af52a16fce700dee030134f2fbaa54fda92ec4be8ea45d43278e6e9",
+      "translations": {
+        "en": {
+          "revision": 1,
+          "body": "Distinguish an internal UI question, choiceOwner=advisor, and a question actually handed to the human/global Assistant. needsUser/hold and external human waits are not lifted by internal autonomy. Do not answer the same question concurrently with the internal advisor."
+        }
+      }
+    },
+    "project-platform.advisor-eventProfile-idea-architect-result.v1": {
+      "sourceVersion": "assistant-instructions-41",
+      "sourceHash": "sha256:d2074dc68bb58f91a65a0684096d4ac3f364eeaa398acb585bfcca0c535b6c40",
+      "translations": {
+        "en": {
+          "revision": 1,
+          "body": "Read the exact subject’s documents/readiness and revision. COMMITTED FOUNDATION_START means the first version of IDEA.md/DECISIONS.md, and COMMITTED WORK means one saved turn: this is not yet IDEA_READY. READY_TO_TRANSITION and NEEDS_WORK concern this version. A transition’s COMMITTED may mean the next stage began, not that it finished; Plan READY requires current technical references. Do not describe stale as ready."
+        }
+      }
+    },
+    "project-platform.advisor-eventProfile-idea-architect-checkpoint.v1": {
+      "sourceVersion": "assistant-instructions-41",
+      "sourceHash": "sha256:3f7b872b40231ac925f87f9bbe30a71e621269e6b71c09b7c6547d11f4c913ed",
+      "translations": {
+        "en": {
+          "revision": 1,
+          "body": "Check which stage is actually ready and which transition conditions apply. A user pause on downstream project preparation remains; reading a card and a stage’s automatic mode do not lift it. Do not start implementation from a ready idea without the corresponding agreed step."
+        }
+      }
+    },
+    "project-platform.advisor-eventProfile-smart-memory-result.v1": {
+      "sourceVersion": "assistant-instructions-41",
+      "sourceHash": "sha256:dc5f070d582029ac226de6478962ae3bee148594bb60896a3f6b83808ce0c687",
+      "translations": {
+        "en": {
+          "revision": 1,
+          "body": "Read the exact capsule task/attempt, plan activation, step and final-check results and human wait. One completed turn does not complete the capsule workflow. Do not turn this task into a new project-workflow task."
+        }
+      }
+    },
+    "project-platform.advisor-eventProfile-smart-memory-checkpoint.v1": {
+      "sourceVersion": "assistant-instructions-41",
+      "sourceHash": "sha256:48829ae99862196e2507ffb972c58a7fb135b9948aa7ffb25c01a9690aff4bd7",
+      "translations": {
+        "en": {
+          "revision": 1,
+          "body": "Use the current active binding and native restrictions. Do not resume old cancelled routes from history. Unknown outcomes, resource constraints and manual pauses retain their restrictions; seeing an old result does not authorize continuation."
+        }
+      }
+    },
+    "project-platform.advisor-eventProfile-project-check-result.v1": {
+      "sourceVersion": "assistant-instructions-41",
+      "sourceHash": "sha256:b5d163bdad93f357b5243a508a7b6404c6b44468eda473b68d7eb0cc226759a9",
+      "translations": {
+        "en": {
+          "revision": 1,
+          "body": "phase complete does not guarantee a successful result: attention/coverage-gaps are possible. Read the criteria, unchecked steps, active findings, unsupported/unreadable/truncated and subject generation. Zero findings with incomplete coverage do not prove pass; pinning a report does not make it current."
+        }
+      }
+    },
+    "project-platform.advisor-eventProfile-project-check-checkpoint.v1": {
+      "sourceVersion": "assistant-instructions-41",
+      "sourceHash": "sha256:36719ea5f94c231f5753d4f57377eab5d66d1a71cdbdaedf6574e4321bd0a585",
+      "translations": {
+        "en": {
+          "revision": 1,
+          "body": "Checking and repairing are different actions. A completed report does not authorize repair. Discuss the findings and repair approach, then use separate permission/native admission. The repair’s effect is established by an actual repeat check."
+        }
+      }
+    },
+    "project-platform.advisor-eventProfile-project-autotests-result.v1": {
+      "sourceVersion": "assistant-instructions-41",
+      "sourceHash": "sha256:596c7b39494a9fe968865b8212332bf07d5a3c7c7f2365417ff12ee60ba3c7c6",
+      "translations": {
+        "en": {
+          "revision": 1,
+          "body": "COMPLETED means the runner finished, not pass. Read passed/failed/error/skipped/todo/blocked/canceled, selectionCount/finishedCount, partial/staleResult, exitCode and the link to baseline. Source changes limit currency. Do not describe tests that did not run as successful."
+        }
+      }
+    },
+    "project-platform.advisor-eventProfile-project-autotests-checkpoint.v1": {
+      "sourceVersion": "assistant-instructions-41",
+      "sourceHash": "sha256:d76aca98140deb639c178cf17e3e50bfd6d80a9e3274d969c08b4e6d8d16ab06",
+      "translations": {
+        "en": {
+          "revision": 1,
+          "body": "Respect the agreed selection and actual UI/real/network prohibitions. Do not expand it for a better-looking report or substitute a promise for an unperformed check. Before rerunning an attempt with an unknown outcome, establish its previous result."
+        }
+      }
+    },
+    "project-platform.advisor-eventProfile-experimental-testing-result.v1": {
+      "sourceVersion": "assistant-instructions-41",
+      "sourceHash": "sha256:ac1a4b9c2d44c2569f6769eb68736df65938d7572b41fb614da6c60d2aca7dda",
+      "translations": {
+        "en": {
+          "revision": 1,
+          "body": "Distinguish preparing a working copy, the adviser’s answer, series completion, analysis and variant changes. For testing-preparation, read the exact native queue completion and advance_canvas_work by the original draftRef: with inTool=automatic, creating a task and handing a request to the adviser is allowed, but disconnected probes or promotion must not be launched. For testing-task, read the saved answer and requestedAction/actionDeferred: a proposal was not automatically executed. An isolated copy’s result does not prove the original changed. Check other stages against the tool card."
+        }
+      }
+    },
+    "project-platform.advisor-eventProfile-experimental-testing-checkpoint.v1": {
+      "sourceVersion": "assistant-instructions-41",
+      "sourceHash": "sha256:7709300ba734f07ec48730967d671b6baaa700ff53774b425e8a34951e43f8ea",
+      "translations": {
+        "en": {
+          "revision": 1,
+          "body": "Distinguish an experiment from applying changes to the source project. Resume uses the previous attempt’s settingsSnapshot; STOPPED/FAILED with a recoverable cause does not authorize a new duplicate. Preserve native restrictions, human waits and recovery/journal hold; do not treat a failed experiment as permission to modify the project another way."
+        }
+      }
+    },
+    "project-platform.advisor-eventProfile-project-cleanup-result.v1": {
+      "sourceVersion": "assistant-instructions-41",
+      "sourceHash": "sha256:37bb53c7fcec4bd034523c8c25be20187e545478603e8914f5ad26df523613e3",
+      "translations": {
+        "en": {
+          "revision": 1,
+          "body": "Distinguish a discovered candidate, a package plan/check and the actual application result. Read the exact batch, allowed actions, file outcomes and remaining recovery/unknown. Do not claim space was freed based only on analysis or a stop."
+        }
+      }
+    },
+    "project-platform.advisor-eventProfile-project-cleanup-checkpoint.v1": {
+      "sourceVersion": "assistant-instructions-41",
+      "sourceHash": "sha256:6745b52b2b76813307709618d5204d2a006040c412fb91102621776de5041c8a",
+      "translations": {
+        "en": {
+          "revision": 1,
+          "body": "File operations require their own effective native admission and exact boundaries. A request to check junk does not mean delete it. Do not bypass recovery/human review or treat an error as permission to delete additional files yourself."
+        }
+      }
+    },
+    "project-platform.advisor-eventProfile-project-logging-result.v1": {
+      "sourceVersion": "assistant-instructions-41",
+      "sourceHash": "sha256:f6ab5378dc36a571d9792047f1895bd2de2ee6dcbb5dbb82dd247022a813cf99",
+      "translations": {
+        "en": {
+          "revision": 1,
+          "body": "Read the installation/configuration result: installed, partial or empty, actual enabled points/profile and evidence. UNVERIFIED and evidence gaps are not successful verification. Having a level setting does not prove the corresponding points are installed and enabled."
+        }
+      }
+    },
+    "project-platform.advisor-eventProfile-project-logging-checkpoint.v1": {
+      "sourceVersion": "assistant-instructions-41",
+      "sourceHash": "sha256:98c201d3a26c3f971f3390cd424f49d17617d47072727fdb3101001bffafd00d",
+      "translations": {
+        "en": {
+          "revision": 1,
+          "body": "An installed logging system does not mean the original product task is complete. Check the agreed level/scope and data restrictions; do not enable extra detailed logs or collect secrets for diagnosis merely because an error occurred."
+        }
+      }
+    },
+    "project-platform.advisor-eventProfile-project-content-result.v1": {
+      "sourceVersion": "assistant-instructions-41",
+      "sourceHash": "sha256:13191a5eb8c211564a8fc6c33595dbb8fa9cc2775b87c6c21f47e299e7ebf0cf",
+      "translations": {
+        "en": {
+          "revision": 1,
+          "body": "Distinguish discover, evaluate, prepare, accept and apply for the exact material/version. A path index does not prove content analysis; a binary hash does not prove quality. For images/audio/video, check the actual result file rather than only text about a future file. The linked executor belongs to the standard workflow."
+        }
+      }
+    },
+    "project-platform.advisor-eventProfile-project-content-checkpoint.v1": {
+      "sourceVersion": "assistant-instructions-41",
+      "sourceHash": "sha256:ccc2ea2932a7d7b98e82aeee3ee659bd4c20121d7c194571ec392a2ae0b3c184",
+      "translations": {
+        "en": {
+          "revision": 1,
+          "body": "Check that preparation and application of this exact material are agreed. Do not carry an instruction for an old fragment/sourceVersion onto a changed source. Textual evaluation is neither universal multimedia generation nor permission to replace a file."
+        }
+      }
+    },
+    "project-platform.advisor-eventProfile-ordinary-chat-result.v1": {
+      "sourceVersion": "assistant-instructions-41",
+      "sourceHash": "sha256:d8d4e39fa8d744fd8015b50ae59f589d187bcd6d9a6636e2e2f54a11b7872347",
+      "translations": {
+        "en": {
+          "revision": 1,
+          "body": "The end of an utterance does not complete a project; queued/steered does not mean executed. For a material handoff, read the receipt for the exact package and recipient and preserve source and draft. A handoff is a snapshot, not continuous synchronization or an automatic launch without the appropriate command."
+        }
+      }
+    },
+    "project-platform.advisor-eventProfile-ordinary-chat-checkpoint.v1": {
+      "sourceVersion": "assistant-instructions-41",
+      "sourceHash": "sha256:ac8ef2014ec5cfa8a64bfe6714566e343d115e15c31079e29c7a49f208e3c0eb",
+      "translations": {
+        "en": {
+          "revision": 1,
+          "body": "Do not transfer permissions to another project from an attachment or someone else’s chat text. If sending is unconfirmed, establish the earlier delivery outcome rather than creating a duplicate. The current conversation does not replace the background work’s address."
+        }
+      }
+    },
+    "project-platform.advisor-eventProfile-code-map-result.v1": {
+      "sourceVersion": "assistant-instructions-41",
+      "sourceHash": "sha256:ab16b653683bb5504be4c8fab4629a795126b2d25337200c4ecd4d961f721955",
+      "translations": {
+        "en": {
+          "revision": 1,
+          "body": "Check the map’s generation/scope, source fingerprint and coverage/errors. Mechanical analysis and model description are different results. For a description job, account for failed/skipped/skippedChanged/local; completed does not prove a complete map. A missing parser/unsupported/partial does not mean code is absent."
+        }
+      }
+    },
+    "project-platform.advisor-eventProfile-code-map-checkpoint.v1": {
+      "sourceVersion": "assistant-instructions-41",
+      "sourceHash": "sha256:607592831c7b0c93e188f2adc101c302db6f0c0332dd48337ad3f7bc0c1ee8e5",
+      "translations": {
+        "en": {
+          "revision": 1,
+          "body": "Use the map as reference for a particular snapshot. After changes, check drift and currency; an old cache does not confirm the current project. Navigation/map refresh is not an implemented code change."
+        }
+      }
+    },
+    "project-platform.advisor-eventProfile-implementation-map-result.v1": {
+      "sourceVersion": "assistant-instructions-41",
+      "sourceHash": "sha256:2994031e446b700a8b8127eb9f49557081d6aa4fb7c18d295ef90fbb9ae1d8e8",
+      "translations": {
+        "en": {
+          "revision": 1,
+          "body": "Read the exact session/revisions, outcome created/updated/removed/unchanged/attention, evidence/coverage and recovery. A map document does not mean an implemented product; absent evidence does not become implementation. COMMIT_UNKNOWN prohibits a blind retry."
+        }
+      }
+    },
+    "project-platform.advisor-eventProfile-implementation-map-checkpoint.v1": {
+      "sourceVersion": "assistant-instructions-41",
+      "sourceHash": "sha256:ca26cc90954a9f563059a771f89dba812c465dc5412ac7f4ee05bb1ea8b0be1f",
+      "translations": {
+        "en": {
+          "revision": 1,
+          "body": "Distinguish V1 and authored V2, their profiles and allowed commands. Do not move between them based on similar names. A map may reveal a gap but does not authorize independent development; its roles are not additional project coders."
+        }
+      }
+    },
+    "project-platform.advisor-eventProfile-personal-analysis-research-result.v1": {
+      "sourceVersion": "assistant-instructions-41",
+      "sourceHash": "sha256:6368fead561f6997b5ea67717a7b6ccba034150fa85e794d2ae5df77aac3317c",
+      "translations": {
+        "en": {
+          "revision": 1,
+          "body": "Read the result of the exact assignment to the Analyst. A conclusion and recommendation are not a human decision or implementation. If the earlier topic needs further analysis, continue its existing addressed chat rather than creating duplicate research."
+        }
+      }
+    },
+    "project-platform.advisor-eventProfile-personal-analysis-intent-written.v1": {
+      "sourceVersion": "assistant-instructions-41",
+      "sourceHash": "sha256:73328f0b176730b8c75ba544644dbc605b8b94b0be7b2334e7c11ff345ca40c9",
+      "translations": {
+        "en": {
+          "revision": 1,
+          "body": "Read this assignment’s confirmed current INTENT version. Saving the description does not launch Implementation; do not make independent review mandatory without a request. Do not hide an unresolved product choice to enable a launch."
+        }
+      }
+    },
+    "project-platform.advisor-eventProfile-personal-analysis-intent-reviewed.v1": {
+      "sourceVersion": "assistant-instructions-41",
+      "sourceHash": "sha256:9ea2e1456e6ca60f7681e68a9589c2e36c3177f69646b9ca03845dd06bd80936",
+      "translations": {
+        "en": {
+          "revision": 1,
+          "body": "Read pass/revise and the linked reviewed revision. pass concerns the quality of the initial description, not consent to launch. If INTENT changed, do not present the previous verdict as review of the new version."
+        }
+      }
+    },
+    "project-platform.advisor-eventProfile-personal-analysis-direct-result.v1": {
+      "sourceVersion": "assistant-instructions-41",
+      "sourceHash": "sha256:83e466825e8e27428eb4a5b7f53a11601e1390eac0a47693959aed1744d5be26",
+      "translations": {
+        "en": {
+          "revision": 1,
+          "body": "Check confirmed mode=direct, the advisor_direct.complete outcome, produced files and checks that actually ran. A turn ending without complete is intermediate; completing a direct assignment does not close other project work."
+        }
+      }
+    },
+    "project-platform.advisor-eventProfile-personal-analysis-question.v1": {
+      "sourceVersion": "assistant-instructions-41",
+      "sourceHash": "sha256:16b5c794e27be9e93c00036b5ba550ee22f49456ff5c35f57567cbe6bfb24824",
+      "translations": {
+        "en": {
+          "revision": 1,
+          "body": "For a personal direct assignment, check the exact open question and allowed answer route. Authority to answer for the person does not turn approved into human consent at another entry point. A research gap may simply be a question in the conclusion rather than a registered native pending question."
+        }
+      }
+    },
+    "project-platform.advisor-eventProfile-time-reminder.v1": {
+      "sourceVersion": "assistant-instructions-41",
+      "sourceHash": "sha256:e17e72c9e10252ab972e49f27f0db6e203a586b97530f9ab2ec3594fd5c3978c",
+      "translations": {
+        "en": {
+          "revision": 1,
+          "body": "Check the exact reminder’s currency, deadline and scope. Perform the promised action or explain the obstacle; do not turn a reminder into permission for a new launch. Account for cancellation/changes and actual delivery."
+        }
+      }
+    },
+    "project-platform.advisor-eventProfile-time-monitor.v1": {
+      "sourceVersion": "assistant-instructions-41",
+      "sourceHash": "sha256:855f01d0888e03f07c40193e6608ec8d542eff3ae9c85c43fbf9133b7b5b0a18",
+      "translations": {
+        "en": {
+          "revision": 1,
+          "body": "Check the active monitoring instruction and relevant source. Report as promised under the chosen policy: changes or every deadline, including unchanged status when requested. Monitoring does not expand permission to continue/repair. At completion, perform the final action and do not extend monitoring without a reason."
+        }
+      }
+    },
+    "project-platform.advisor-eventProfile-time-reconciliation.v1": {
+      "sourceVersion": "assistant-instructions-41",
+      "sourceHash": "sha256:b34bc06047e234240abe47d88b5e2806f18c1fb232c65c304e0c44e249ce8f47",
+      "translations": {
+        "en": {
+          "revision": 1,
+          "body": "This is unhandled work found by a safety check, not a mandatory hourly conversation. Handle only what was found: a missed result, open question, overdue promise or delivery error. Check outcome/ACK before retrying and respect backoff. Running work without a new result is not considered stuck merely because the Assistant is silent. An empty native reconciliation requires no model request at all."
+        }
+      }
+    }
+  }
+}

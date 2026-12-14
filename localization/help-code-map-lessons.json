@@ -1,0 +1,26 @@
+{
+ "help.locale.lesson.tour.code.structure.title": [
+  "Структура и связи",
+  "Structure and relationships"
+ ],
+ "help.locale.lesson.tour.code.structure.text": [
+  "Карта кода помогает рассмотреть структуру и связи проекта. Проекция и направление вызовов выбирают удобное представление. Эти переключатели не редактируют исходники.",
+  "The code map helps examine the project’s structure and relationships. Projection and call direction let you choose a useful view. These switches do not edit source files."
+ ],
+ "help.locale.lesson.tour.code.read.title": [
+  "Описания и поиск",
+  "Descriptions and search"
+ ],
+ "help.locale.lesson.tour.code.read.text": [
+  "Описания помогают читать карту кода, а поиск находит нужные элементы. Для подготовки описаний выбираются режим и область. Поиск не запускает подготовку автоматически.",
+  "Descriptions help you read the code map, while search finds the required elements. Choose a mode and scope to prepare descriptions. Searching does not start preparation automatically."
+ ],
+ "help.locale.lesson.tour.code.view.title": [
+  "Отображение карты",
+  "Map display"
+ ],
+ "help.locale.lesson.tour.code.view.text": [
+  "Здесь настраиваются папки, цветовые обозначения и вид кода. Подберите представление под текущую задачу. Расположение на карте не меняет каталоги на диске.",
+  "Configure folders, color coding and code view here. Choose a presentation suited to the current task. Arrangement on the map does not change directories on disk."
+ ]
+}

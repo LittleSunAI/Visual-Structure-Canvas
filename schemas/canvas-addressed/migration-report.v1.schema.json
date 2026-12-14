@@ -1,0 +1,46 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://visual-structure-canvas.local/schemas/canvas-addressed/migration-report.v1.schema.json",
+  "title": "Visual Structure Canvas addressed migration report v1",
+  "type": "object",
+  "required": ["format", "schemaVersion", "migrationId", "toolVersion", "runtimeVersion", "canvasSchemaVersion", "startedAt", "finishedAt", "discoveredStoreCount", "statusCounts", "stores"],
+  "properties": {
+    "format": {"const": "vsc.canvas.addressed-migration-report"},
+    "schemaVersion": {"const": 1},
+    "migrationId": {"$ref": "#/$defs/safeString"},
+    "toolVersion": {"type": "string", "minLength": 1},
+    "runtimeVersion": {"type": "string", "minLength": 1},
+    "canvasSchemaVersion": {"const": 1},
+    "startedAt": {"$ref": "#/$defs/timestamp"},
+    "finishedAt": {"$ref": "#/$defs/timestamp"},
+    "discoveredStoreCount": {"type": "integer", "minimum": 0},
+    "statusCounts": {"type": "object", "propertyNames": {"enum": ["verified", "skipped_current", "unchanged_invalid", "unchanged_unsupported", "rolled_back", "recovery_required", "dry_run_ready"]}, "additionalProperties": {"type": "integer", "minimum": 0}},
+    "stores": {"type": "array", "items": {"$ref": "#/$defs/store"}}
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "timestamp": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}T.*Z$"},
+    "safeString": {"type": "string", "minLength": 1, "not": {"pattern": "(?:^[A-Za-z]:|[/\\\\])"}},
+    "store": {
+      "type": "object",
+      "required": ["storeId", "attemptId", "startedAt", "finishedAt", "status", "errors", "warnings"],
+      "properties": {
+        "storeId": {"$ref": "#/$defs/safeString"},
+        "attemptId": {"type": "string", "minLength": 1},
+        "startedAt": {"$ref": "#/$defs/timestamp"},
+        "finishedAt": {"$ref": "#/$defs/timestamp"},
+        "status": {"enum": ["verified", "skipped_current", "unchanged_invalid", "unchanged_unsupported", "rolled_back", "recovery_required", "dry_run_ready"]},
+        "errors": {"type": "array", "items": {"$ref": "#/$defs/diagnostic"}},
+        "warnings": {"type": "array"},
+        "source": {"type": "object"}, "preflight": {"type": "object"}, "equivalence": {"type": "object"}, "attachmentAvailability": {"type": "object"}, "writeSmoke": {"type": "object"}, "readSmoke": {"type": "object"}, "target": {"type": "object"}, "recovery": {"type": "object"}, "chatCleanup": {"type": "object"}, "rollbackEligibility": {"type": "object"}, "terminalRecordSha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}
+      },
+      "additionalProperties": false
+    },
+    "diagnostic": {
+      "type": "object",
+      "required": ["phase", "code", "retryable", "message"],
+      "properties": {"phase": {"type": "string"}, "code": {"type": "string", "pattern": "^[a-z0-9_]+$"}, "retryable": {"type": "boolean"}, "message": {"type": "string"}},
+      "additionalProperties": false
+    }
+  }
+}

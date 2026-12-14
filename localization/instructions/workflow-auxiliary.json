@@ -1,0 +1,35 @@
+{
+  "schemaVersion": "InstructionTranslations.v1",
+  "entries": {
+    "project-platform.supervisor-request.v1": {
+      "sourceVersion": "project-platform.v1",
+      "sourceHash": "sha256:c4a19575149c02c5bce6d9af8ce87cab3b17a7f64acf7bcf3b36ae7acc6b815e",
+      "translations": {
+        "en": {
+          "revision": 1,
+          "body": "Diagnose the remaining recovery ambiguity without changing the project."
+        }
+      }
+    },
+    "project-platform.supervisor-boundary.v1": {
+      "sourceVersion": "project-platform.v1",
+      "sourceHash": "sha256:25b086c6fdcf0bcade0bb3d3dbd6182a9b1d6285bec675b57c5cf3630e4cf2a2",
+      "translations": {
+        "en": {
+          "revision": 1,
+          "body": "The supervisor neither selects nor applies a lifecycle command. Provide only a short diagnosis of the remaining ambiguity. The dispatcher always leaves an unknown mutating effect in NEEDS_ATTENTION."
+        }
+      }
+    },
+    "project-platform.map-request.v1": {
+      "sourceVersion": "project-platform.v1",
+      "sourceHash": "sha256:0671430afde85eafdd3ecfc30bdfb7cc8d1e27ce8025c9dc6bd35cd5dead37b4",
+      "translations": {
+        "en": {
+          "revision": 1,
+          "body": "Update the project map from the accepted result."
+        }
+      }
+    }
+  }
+}

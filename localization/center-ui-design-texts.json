@@ -1,0 +1,690 @@
+{
+  "cc.uiDesignCenter.overviewBody.firstSavedMessageToTheAssistant": [
+    "Первое сохранённое сообщение ассистенту",
+    "First saved message to the assistant"
+  ],
+  "cc.uiDesignCenter.overviewBody.savedInterfaceDescription": [
+    "Сохранённое описание интерфейса",
+    "Saved interface description"
+  ],
+  "cc.uiDesignCenter.overviewBody.developmentStatus": [
+    "Состояние разработки",
+    "Development status"
+  ],
+  "cc.uiDesignCenter.overviewBody.stage": [
+    "Этап",
+    "Stage"
+  ],
+  "cc.uiDesignCenter.overviewBody.discussion": [
+    "Обсуждение",
+    "Discussion"
+  ],
+  "cc.uiDesignCenter.overviewBody.completed": [
+    "Завершено",
+    "Completed"
+  ],
+  "cc.uiDesignCenter.overviewBody.implementation": [
+    "Внедрение",
+    "Implementation"
+  ],
+  "cc.uiDesignCenter.overviewBody.manualLocalPause": [
+    "Локальная ручная пауза",
+    "Manual local pause"
+  ],
+  "cc.uiDesignCenter.overviewBody.created": [
+    "Создано",
+    "Created"
+  ],
+  "cc.uiDesignCenter.overviewBody.lastRecordedEvent": [
+    "Последний сохранённый факт",
+    "Last recorded event"
+  ],
+  "cc.uiDesignCenter.overviewBody.screenPlanVersion": [
+    "Версия плана экранов",
+    "Screen plan version"
+  ],
+  "cc.uiDesignCenter.overviewBody.planAccepted": [
+    "План принят",
+    "Plan accepted"
+  ],
+  "cc.uiDesignCenter.overviewBody.acceptedDocumentsQuestionsAndImplementationLink": [
+    "Принятые документы, вопросы и привязка внедрения",
+    "Accepted documents, questions and Implementation link"
+  ],
+  "cc.uiDesignCenter.jobsBody.completed": [
+    "Завершено",
+    "Completed"
+  ],
+  "cc.uiDesignCenter.jobsBody.awaitingADecision": [
+    "Ожидает решения",
+    "Awaiting a decision"
+  ],
+  "cc.uiDesignCenter.jobsBody.canceled": [
+    "Отменено",
+    "Canceled"
+  ],
+  "cc.uiDesignCenter.jobsBody.error": [
+    "Ошибка",
+    "Error"
+  ],
+  "cc.uiDesignCenter.jobsBody.markedAsRunningInTheSavedStatus": [
+    "Выполняется по сохранённому статусу",
+    "Marked as running in the saved status"
+  ],
+  "cc.uiDesignCenter.jobsBody.submittedForExecution": [
+    "Передавалось на выполнение",
+    "Submitted for execution"
+  ],
+  "cc.uiDesignCenter.jobsBody.planForCompleteScreensCountVersionVersion": [
+    "План целых экранов · {count} · версия {version}",
+    "Plan for complete screens · {count} · version {version}"
+  ],
+  "cc.uiDesignCenter.jobsBody.screen": [
+    "Экран",
+    "Screen"
+  ],
+  "cc.uiDesignCenter.jobsBody.dependsOn": [
+    "Зависит от",
+    "Depends on"
+  ],
+  "cc.uiDesignCenter.jobsBody.noDependenciesInThisRecord": [
+    "Нет зависимостей в этой записи",
+    "No dependencies in this record"
+  ],
+  "cc.uiDesignCenter.jobsBody.parts": [
+    "Части",
+    "Parts"
+  ],
+  "cc.uiDesignCenter.jobsBody.thisSourceHasNoSavedCopyOfTheAcceptedScreenPlan": [
+    "Принятый план экранов не сохранён в этом источнике.",
+    "This source has no saved copy of the accepted screen plan."
+  ],
+  "cc.uiDesignCenter.jobsBody.assignmentsForAllFiveRolesCountInSavedHistoryTheRecordsStatusDoesNotConfirmCurrentActivity": [
+    "Задания всех пяти ролей · {count} в сохранённой истории. Статус записи не подтверждает текущую активность.",
+    "Assignments for all five roles · {count} in saved history. The record’s status does not confirm current activity."
+  ],
+  "cc.uiDesignCenter.jobsBody.roleNotSaved": [
+    "Роль не сохранена",
+    "Role not saved"
+  ],
+  "cc.uiDesignCenter.jobsBody.entireTask": [
+    "Задача целиком",
+    "Entire task"
+  ],
+  "cc.uiDesignCenter.jobsBody.sentToRoleHistory": [
+    "Передано роли · история",
+    "Sent to role · history"
+  ],
+  "cc.uiDesignCenter.jobsBody.unknown": [
+    "Неизвестно",
+    "Unknown"
+  ],
+  "cc.uiDesignCenter.jobsBody.assignment": [
+    "Поручение",
+    "Assignment"
+  ],
+  "cc.uiDesignCenter.jobsBody.openRoleAssignment": [
+    "Открыть поручение роли",
+    "Open role assignment"
+  ],
+  "cc.uiDesignCenter.jobsBody.assignmentTextNotSaved": [
+    "Текст поручения не сохранён",
+    "Assignment text not saved"
+  ],
+  "cc.uiDesignCenter.jobsBody.scope": [
+    "Область",
+    "Scope"
+  ],
+  "cc.uiDesignCenter.jobsBody.fullScreenTask": [
+    "Целый экран / задача",
+    "Full screen / task"
+  ],
+  "cc.uiDesignCenter.jobsBody.savedResponse": [
+    "Получено",
+    "Saved response"
+  ],
+  "cc.uiDesignCenter.jobsBody.thisRecordHasNoSavedResponseFromTheRole": [
+    "Ответ роли в этой записи не сохранён.",
+    "This record has no saved response from the role."
+  ],
+  "cc.uiDesignCenter.jobsBody.theResponseRefersToAnEarlierScreenBaseline": [
+    "Ответ относится к прежней основе экрана.",
+    "The response refers to an earlier screen baseline."
+  ],
+  "cc.uiDesignCenter.jobsBody.theRoleAssignmentFailedDetailsAreInTheSavedRecord": [
+    "Ошибка задания роли;подробности в сохранённой записи.",
+    "The role assignment failed. Details are in the saved record."
+  ],
+  "cc.uiDesignCenter.jobsBody.assignmentProfileAndExactDetails": [
+    "Назначение, профиль и точные сведения",
+    "Assignment, profile and exact details"
+  ],
+  "cc.uiDesignCenter.jobsBody.roleAssignment": [
+    "Задание роли",
+    "Role assignment"
+  ],
+  "cc.uiDesignCenter.jobsBody.screenBaseline": [
+    "Основание экрана",
+    "Screen baseline"
+  ],
+  "cc.uiDesignCenter.jobsBody.parentAssignment": [
+    "Родительское задание",
+    "Parent assignment"
+  ],
+  "cc.uiDesignCenter.jobsBody.chat": [
+    "Чат",
+    "Chat"
+  ],
+  "cc.uiDesignCenter.jobsBody.turn": [
+    "Ход",
+    "Turn"
+  ],
+  "cc.uiDesignCenter.jobsBody.reportedNativeProfile": [
+    "Сообщённый native-профиль",
+    "Reported native profile"
+  ],
+  "cc.uiDesignCenter.jobsBody.created": [
+    "Создано",
+    "Created"
+  ],
+  "cc.uiDesignCenter.jobsBody.updated": [
+    "Обновлено",
+    "Updated"
+  ],
+  "cc.uiDesignCenter.jobsBody.resultsEvidenceAndExactDetails": [
+    "Результат, evidence и точные сведения",
+    "Results, evidence and exact details"
+  ],
+  "cc.uiDesignCenter.jobsBody.noRoleAssignmentsOnThisPage": [
+    "Заданий ролей в этой странице нет.",
+    "No role assignments on this page."
+  ],
+  "cc.uiDesignCenter.jobsBody.handoffsToImplementation": [
+    "Передачи в родной Workflow",
+    "Handoffs to Implementation"
+  ],
+  "cc.uiDesignCenter.materialsBody.uiDesignMaterials": [
+    "Материалы UI-дизайна",
+    "UI Design materials"
+  ],
+  "cc.uiDesignCenter.materialsBody.materials": [
+    "Материалы",
+    "Materials"
+  ],
+  "cc.uiDesignCenter.materialsBody.materialsAndImagesCount": [
+    "Материалы и изображения · {count}",
+    "Materials and images · {count}"
+  ],
+  "cc.uiDesignCenter.materialsBody.workingHTMLScenesCount": [
+    "Рабочие HTML-сцены · {count}",
+    "Working HTML scenes · {count}"
+  ],
+  "cc.uiDesignCenter.materialsBody.savedCopiesOfTheTaskThePresenceOfAVariantOrWorkingSampleAloneDoesNotMeanItHasBeenAcceptedOrImplemented": [
+    "Сохранённые собственные копии задачи. Наличие варианта или рабочего образца само по себе не означает принятие и внедрение.",
+    "Saved copies of the task. The presence of a variant or working sample alone does not mean it has been accepted or implemented."
+  ],
+  "cc.uiDesignCenter.materialsBody.screen": [
+    "Экран",
+    "Screen"
+  ],
+  "cc.uiDesignCenter.materialsBody.part": [
+    "Часть",
+    "Part"
+  ],
+  "cc.uiDesignCenter.materialsBody.theme": [
+    "Тема",
+    "Theme"
+  ],
+  "cc.uiDesignCenter.materialsBody.type": [
+    "Тип",
+    "Type"
+  ],
+  "cc.uiDesignCenter.materialsBody.referenceMaterial": [
+    "Справочный материал",
+    "Reference material"
+  ],
+  "cc.uiDesignCenter.materialsBody.image": [
+    "Изображение",
+    "Image"
+  ],
+  "cc.uiDesignCenter.materialsBody.text": [
+    "Текст",
+    "Text"
+  ],
+  "cc.uiDesignCenter.materialsBody.table": [
+    "Таблица",
+    "Table"
+  ],
+  "cc.uiDesignCenter.materialsBody.sample": [
+    "Образец",
+    "Sample"
+  ],
+  "cc.uiDesignCenter.materialsBody.workingScene": [
+    "Рабочая сцена",
+    "Working scene"
+  ],
+  "cc.uiDesignCenter.materialsBody.material": [
+    "Материал",
+    "Material"
+  ],
+  "cc.uiDesignCenter.materialsBody.openSourceHTML": [
+    "Открыть исходный HTML",
+    "Open source HTML"
+  ],
+  "cc.uiDesignCenter.materialsBody.openSavedMaterial": [
+    "Открыть сохранённый материал",
+    "Open saved material"
+  ],
+  "cc.uiDesignCenter.materialsBody.linkAndProvenance": [
+    "Привязка и происхождение",
+    "Link and provenance"
+  ],
+  "cc.uiDesignCenter.materialsBody.noSavedMaterialsInThisList": [
+    "В этом списке сохранённых материалов нет.",
+    "No saved materials in this list."
+  ],
+  "cc.uiDesignCenter.materialsBody.currentAssemblySelectionThemesAndScreens": [
+    "Текущий выбор сборки, темы и экраны",
+    "Current assembly selection, themes and screens"
+  ],
+  "cc.uiDesignCenter.checksBody.passedForThisScreenBase": [
+    "Пройдено для этой основы",
+    "Passed for this screen base"
+  ],
+  "cc.uiDesignCenter.checksBody.needsFixing": [
+    "Требует исправления",
+    "Needs fixing"
+  ],
+  "cc.uiDesignCenter.checksBody.outdatedBase": [
+    "Устаревшая основа",
+    "Outdated base"
+  ],
+  "cc.uiDesignCenter.checksBody.unconfirmed": [
+    "Не подтверждено",
+    "Unconfirmed"
+  ],
+  "cc.uiDesignCenter.checksBody.uiChecksReferToTheSavedScreenBaselineSavedFinalChecksFromALinkedImplementationRunAppearSeparatelyOnceTheL": [
+    "Проверки UI привязаны к основе экрана. Сохранённые финальные проверки связанного Workflow показаны отдельно при подтверждённой привязке.",
+    "UI checks refer to the saved screen baseline. Saved final checks from a linked Implementation run appear separately once the link is confirmed."
+  ],
+  "cc.uiDesignCenter.checksBody.checkConditions": [
+    "Условия проверки",
+    "Check conditions"
+  ],
+  "cc.uiDesignCenter.checksBody.focusAreas": [
+    "Направления",
+    "Focus areas"
+  ],
+  "cc.uiDesignCenter.checksBody.strictness": [
+    "Строгость",
+    "Strictness"
+  ],
+  "cc.uiDesignCenter.checksBody.independentPOST": [
+    "Независимая POST",
+    "Independent POST"
+  ],
+  "cc.uiDesignCenter.checksBody.savedChecksForTheLinkedRunBelow": [
+    "Сохранённые проверки связанного запуска ниже",
+    "Saved checks for the linked run below"
+  ],
+  "cc.uiDesignCenter.checksBody.requiresExactNativeConfirmationOfTheLinkedRun": [
+    "Требует точного native-подтверждения связанного запуска",
+    "Requires exact native confirmation of the linked run"
+  ],
+  "cc.uiDesignCenter.checksBody.entireTask": [
+    "Задача целиком",
+    "Entire task"
+  ],
+  "cc.uiDesignCenter.checksBody.theBaseIsStillCurrent": [
+    "Основа всё ещё текущая",
+    "The base is still current"
+  ],
+  "cc.uiDesignCenter.checksBody.savedComments": [
+    "Сохранённые замечания",
+    "Saved comments"
+  ],
+  "cc.uiDesignCenter.checksBody.verdictEvidenceAndExactScopeUnderReview": [
+    "Вердикт, evidence и точная проверяемая область",
+    "Verdict, evidence and exact scope under review"
+  ],
+  "cc.uiDesignCenter.checksBody.reviewerAssignment": [
+    "Задание проверяющего",
+    "Reviewer assignment"
+  ],
+  "cc.uiDesignCenter.checksBody.screenBase": [
+    "Основание экрана",
+    "Screen base"
+  ],
+  "cc.uiDesignCenter.checksBody.chat": [
+    "Чат",
+    "Chat"
+  ],
+  "cc.uiDesignCenter.checksBody.turn": [
+    "Ход",
+    "Turn"
+  ],
+  "cc.uiDesignCenter.checksBody.thereAreNoReviewerChecksOnThisPageASuccessfulResultHasNotBeenConfirmed": [
+    "Проверок проверяющего в этой странице нет. Успешный результат не подтверждён.",
+    "There are no reviewer checks on this page. A successful result has not been confirmed."
+  ],
+  "cc.uiDesignCenter.settingsBody.settingsSection": [
+    "Раздел настроек",
+    "Settings section"
+  ],
+  "cc.uiDesignCenter.settingsBody.conditions": [
+    "Условия",
+    "Conditions"
+  ],
+  "cc.uiDesignCenter.settingsBody.roleAssignmentHistory": [
+    "История заданий ролей",
+    "Role assignment history"
+  ],
+  "cc.uiDesignCenter.settingsBody.futureAssignments": [
+    "Будущие задания",
+    "Future assignments"
+  ],
+  "cc.uiDesignCenter.settingsBody.resourcesAndPauses": [
+    "Ресурсы и паузы",
+    "Resources and pauses"
+  ],
+  "cc.uiDesignCenter.settingsBody.modelsInNativeUIDesign": [
+    "Модели в родном UI-дизайне",
+    "Models in native UI design"
+  ],
+  "cc.uiDesignCenter.settingsBody.currentUITaskSettingsForFutureTasksTheyDoNotReplaceSnapshotsOfInstructionsAlreadyIssued": [
+    "Текущие настройки UI-задачи для будущих заданий. Они не заменяют снимки уже выданных инструкций.",
+    "Current UI task settings for future tasks. They do not replace snapshots of instructions already issued."
+  ],
+  "cc.uiDesignCenter.settingsBody.interfacePreparationSequence": [
+    "Порядок подготовки интерфейса",
+    "Interface preparation sequence"
+  ],
+  "cc.uiDesignCenter.settingsBody.basis": [
+    "Основание",
+    "Basis"
+  ],
+  "cc.uiDesignCenter.settingsBody.existingInterface": [
+    "Существующий интерфейс",
+    "Existing interface"
+  ],
+  "cc.uiDesignCenter.settingsBody.newInterface": [
+    "Новый интерфейс",
+    "New interface"
+  ],
+  "cc.uiDesignCenter.settingsBody.whoChooses": [
+    "Кто выбирает",
+    "Who chooses"
+  ],
+  "cc.uiDesignCenter.settingsBody.assistant": [
+    "Ассистент",
+    "Assistant"
+  ],
+  "cc.uiDesignCenter.settingsBody.user": [
+    "Пользователь",
+    "User"
+  ],
+  "cc.uiDesignCenter.settingsBody.imageGeneration": [
+    "Генерация изображений",
+    "Image generation"
+  ],
+  "cc.uiDesignCenter.settingsBody.reviewCriteria": [
+    "Направления",
+    "Review criteria"
+  ],
+  "cc.uiDesignCenter.settingsBody.acceptanceStrictness": [
+    "Строгость приёмки",
+    "Acceptance strictness"
+  ],
+  "cc.uiDesignCenter.settingsBody.profilesForFiveRoles": [
+    "Профили пяти ролей",
+    "Profiles for five roles"
+  ],
+  "cc.uiDesignCenter.settingsBody.profilesAreNotSaved": [
+    "Профили не сохранены.",
+    "Profiles are not saved."
+  ],
+  "cc.uiDesignCenter.settingsBody.densityStylingPermittedChangesAndReviewOrder": [
+    "Плотность, оформление, допустимые изменения и порядок проверки",
+    "Density, styling, permitted changes, and review order"
+  ],
+  "cc.uiDesignCenter.settingsBody.futureSettingsAreNotSaved": [
+    "Будущие настройки не сохранены.",
+    "Future settings are not saved."
+  ],
+  "cc.uiDesignCenter.settingsBody.savedConditionsForRoleAssignmentsTheReportedNativeProfileIsShownSeparatelyFromEvidenceOfTheModelUsed": [
+    "Сохранённые условия заданий ролей. Сообщённый native-профиль отделён от квитанции фактической модели.",
+    "Saved conditions for role assignments. The reported native profile is shown separately from evidence of the model used."
+  ],
+  "cc.uiDesignCenter.settingsBody.role": [
+    "Роль",
+    "Role"
+  ],
+  "cc.uiDesignCenter.settingsBody.entireTask": [
+    "Задача целиком",
+    "Entire task"
+  ],
+  "cc.uiDesignCenter.settingsBody.assignment": [
+    "Задание",
+    "Assignment"
+  ],
+  "cc.uiDesignCenter.settingsBody.chat": [
+    "Чат",
+    "Chat"
+  ],
+  "cc.uiDesignCenter.settingsBody.turn": [
+    "Ход",
+    "Turn"
+  ],
+  "cc.uiDesignCenter.settingsBody.reportedProfile": [
+    "Сообщённый профиль",
+    "Reported profile"
+  ],
+  "cc.uiDesignCenter.settingsBody.actualModel": [
+    "Фактическая модель",
+    "Actual model"
+  ],
+  "cc.uiDesignCenter.settingsBody.thisSourceDoesNotConfirmWhichModelTheProviderUsed": [
+    "Однозначная provider-квитанция этим источником не подтверждена",
+    "This source does not confirm which model the provider used."
+  ],
+  "cc.uiDesignCenter.settingsBody.issuedSnapshot": [
+    "Выданный снимок",
+    "Issued snapshot"
+  ],
+  "cc.uiDesignCenter.settingsBody.theIssuedSnapshotWasNotSavedTheCurrentSettingsCannotReplaceIt": [
+    "Выданный снимок не сохранён; текущие настройки вместо него не подставляются.",
+    "The issued snapshot was not saved. The current settings cannot replace it."
+  ],
+  "cc.uiDesignCenter.settingsBody.instructionDeliveryAndExactLinkage": [
+    "Выдача инструкций и точная привязка",
+    "Instruction delivery and exact linkage"
+  ],
+  "cc.uiDesignCenter.settingsBody.noHistoricalRoleAssignmentsAreSavedOnThisPage": [
+    "Исторические задания ролей в этой странице не сохранены.",
+    "No historical role assignments are saved on this page."
+  ],
+  "cc.uiDesignCenter.errorsBody.recoveryWarning": [
+    "Предупреждение восстановления",
+    "Recovery warning"
+  ],
+  "cc.uiDesignCenter.errorsBody.role": [
+    "Роль",
+    "Role"
+  ],
+  "cc.uiDesignCenter.errorsBody.resultError": [
+    "Ошибка результата",
+    "Result error"
+  ],
+  "cc.uiDesignCenter.errorsBody.assignment": [
+    "Задание",
+    "Assignment"
+  ],
+  "cc.uiDesignCenter.errorsBody.screen": [
+    "Экран",
+    "Screen"
+  ],
+  "cc.uiDesignCenter.errorsBody.code": [
+    "Код",
+    "Code"
+  ],
+  "cc.uiDesignCenter.errorsBody.chat": [
+    "Чат",
+    "Chat"
+  ],
+  "cc.uiDesignCenter.errorsBody.turn": [
+    "Ход",
+    "Turn"
+  ],
+  "cc.uiDesignCenter.errorsBody.exactErrorAndSavedResult": [
+    "Точная ошибка и сохранённый результат",
+    "Exact error and saved result"
+  ],
+  "cc.uiDesignCenter.errorsBody.noSavedTaskErrorsAreAvailableOnThisPageThisDoesNotConfirmThatTheIncidentHistoryIsComplete": [
+    "В доступной странице нет сохранённых ошибок заданий. Это не подтверждает полноту истории инцидентов.",
+    "No saved task errors are available on this page. This does not confirm that the incident history is complete."
+  ],
+  "cc.uiDesignCenter.nativeHandoffs.notConfirmed": [
+    "Не подтверждено",
+    "Not confirmed"
+  ],
+  "cc.uiDesignCenter.nativeHandoffs.oldVersionResultNotConfirmed": [
+    "Старая версия · результат не подтверждён",
+    "Old version · result not confirmed"
+  ],
+  "cc.uiDesignCenter.nativeHandoffs.passedForVersionVersion": [
+    "Пройдено для версии {version}",
+    "Passed for version {version}"
+  ],
+  "cc.uiDesignCenter.nativeHandoffs.failed": [
+    "Не пройдено",
+    "Failed"
+  ],
+  "cc.uiDesignCenter.nativeHandoffs.linkedImplementationRun": [
+    "Связанный Workflow",
+    "Linked Implementation run"
+  ],
+  "cc.uiDesignCenter.nativeHandoffs.status": [
+    "Состояние",
+    "Status"
+  ],
+  "cc.uiDesignCenter.nativeHandoffs.resultVersion": [
+    "Версия результата",
+    "Result version"
+  ],
+  "cc.uiDesignCenter.nativeHandoffs.interfaceCheck": [
+    "Проверка интерфейса",
+    "Interface check"
+  ],
+  "cc.uiDesignCenter.nativeHandoffs.featureChecks": [
+    "Проверка функций",
+    "Feature checks"
+  ],
+  "cc.uiDesignCenter.nativeHandoffs.currentFilesHaveNotBeenRecheckedInThisView": [
+    "Текущие файлы этим просмотром не перепроверены.",
+    "Current files have not been rechecked in this view."
+  ],
+  "cc.uiDesignCenter.nativeHandoffs.exactHandoffRunAndCheckReceipts": [
+    "Точная передача, запуск и квитанции проверок",
+    "Exact handoff, run and check receipts"
+  ],
+  "cc.uiDesignCenter.nativeHandoffs.theStatusOfTheLinkedRunIsNotConfirmed": [
+    "Состояние связанного запуска не подтверждено.",
+    "The status of the linked run is not confirmed."
+  ],
+  "cc.uiDesignCenter.nativeHandoffs.handoffToImplementation": [
+    "Передача во внедрение",
+    "Handoff to Implementation"
+  ],
+  "cc.uiDesignCenter.nativeHandoffs.savedState": [
+    "Сохранено: {state}",
+    "Saved: {state}"
+  ],
+  "cc.uiDesignCenter.nativeHandoffs.exactHandoffAndLinkedNativeRun": [
+    "Точная передача и связанный родной запуск",
+    "Exact handoff and linked native run"
+  ],
+  "cc.uiDesignCenter.linkageBody.sourceChangesAreConfirmedByReceiptsFromTheExactLinkedImplementationRunThisSourceHasNoSavedPathListOrCurre": [
+    "Изменения исходников подтверждаются квитанциями точного связанного Workflow. Список путей и текущий diff в этом источнике не сохранены.",
+    "Source changes are confirmed by receipts from the exact linked Implementation run. This source has no saved path list or current diff."
+  ],
+  "cc.uiDesignCenter.linkageBody.savedUISelectionAndLinkedImplementationRunTheChecksBelowReferToTheStatedResultVersion": [
+    "Сохранённый выбор UI и родной связанный Workflow. Проверки ниже относятся к указанной версии результата.",
+    "Saved UI selection and linked Implementation run. The checks below refer to the stated result version."
+  ],
+  "cc.uiDesignCenter.linkageBody.savedUISelectionAndHandoffToImplementationTheFinalPOSTAndActualImplementationRequireSeparateNativeConfirm": [
+    "Сохранённый выбор UI и передачи во внедрение. Итоговая POST и фактическое внедрение отдельно требуют native-подтверждения.",
+    "Saved UI selection and handoff to Implementation. The final POST and actual implementation require separate native confirmation."
+  ],
+  "cc.uiDesignCenter.linkageBody.selectedAssembly": [
+    "Выбранная сборка",
+    "Selected assembly"
+  ],
+  "cc.uiDesignCenter.linkageBody.theme": [
+    "Тема",
+    "Theme"
+  ],
+  "cc.uiDesignCenter.linkageBody.materialSelection": [
+    "Выбор материалов",
+    "Material selection"
+  ],
+  "cc.uiDesignCenter.linkageBody.countLinks": [
+    "{count} привязок",
+    "{count} links"
+  ],
+  "cc.uiDesignCenter.linkageBody.exactMaterialAndWorkingSceneSelection": [
+    "Точные выбранные материалы и рабочие сцены",
+    "Exact material and working scene selection"
+  ],
+  "cc.uiDesignCenter.linkageBody.savedDemos": [
+    "Сохранённые демонстрации",
+    "Saved demos"
+  ],
+  "cc.uiDesignCenter.linkageBody.noHandoffsToImplementationAreSavedOnTheAvailablePage": [
+    "Передач во внедрение в доступной странице не сохранено.",
+    "No handoffs to Implementation are saved on the available page."
+  ],
+  "cc.uiDesignCenter.linkageBody.currentSavedImplementationLink": [
+    "Текущая сохранённая связь внедрения",
+    "Current saved Implementation link"
+  ],
+  "cc.uiDesignCenter.criterion.layout": [
+    "Компоновка",
+    "Layout"
+  ],
+  "cc.uiDesignCenter.criterion.appearance": [
+    "Оформление",
+    "Appearance"
+  ],
+  "cc.uiDesignCenter.criterion.icons": [
+    "Значки",
+    "Icons"
+  ],
+  "cc.uiDesignCenter.criterion.effects": [
+    "Эффекты",
+    "Effects"
+  ],
+  "cc.uiDesignCenter.criterion.style": [
+    "Стиль",
+    "Style"
+  ],
+  "cc.uiDesignCenter.criterion.behavior": [
+    "Поведение",
+    "Behavior"
+  ],
+  "cc.uiDesignCenter.strictness.veryCloseToTheReference": [
+    "Очень близко к образцу",
+    "Very close to the reference"
+  ],
+  "cc.uiDesignCenter.strictness.strict": [
+    "Строго",
+    "Strict"
+  ],
+  "cc.uiDesignCenter.strictness.exactMatch": [
+    "Точное соответствие",
+    "Exact match"
+  ],
+  "cc.uiDesignCenter.strictness.moreFlexible": [
+    "Свободнее",
+    "More flexible"
+  ]
+}

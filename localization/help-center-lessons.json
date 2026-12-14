@@ -1,0 +1,34 @@
+{
+ "help.locale.lesson.tour.center.overview.title": [
+  "Центр управления",
+  "Control Center"
+ ],
+ "help.locale.lesson.tour.center.overview.text": [
+  "Центр собирает сведения о работе разных проектов и инструментов. Проверяйте владельца и фактическое состояние записи перед действием. Обучение не возобновляет задачи автоматически.",
+  "The center brings together work information from different projects and tools. Check a record’s owner and actual state before acting. The tutorial does not resume tasks automatically."
+ ],
+ "help.locale.lesson.tour.center.overview-list.title": [
+  "Общий обзор и очередь",
+  "Overview and queue"
+ ],
+ "help.locale.lesson.tour.center.overview-list.text": [
+  "В обзоре можно найти работу по проектам и состояниям. Очередь принятых заданий отличается от сохранённых черновиков. Внимание показывает записи, по которым нужно решение пользователя.",
+  "Find work by project and state in the overview. The queue of accepted assignments differs from saved drafts. Attention shows records that need a user decision."
+ ],
+ "help.locale.lesson.tour.center.detail.title": [
+  "Карточка выбранной работы",
+  "Selected work card"
+ ],
+ "help.locale.lesson.tour.center.detail.text": [
+  "Карточка объединяет сведения об одной выбранной работе. Ход работы, чаты, изменения и проверки показывают разные стороны её состояния. Недоступный раздел не подменяется данными другой записи.",
+  "The card brings together details of one selected work item. Progress, chats, changes and checks show different aspects of its state. An unavailable section is not replaced with another record’s data."
+ ],
+ "help.locale.lesson.tour.center.settings.title": [
+  "Условия и управление",
+  "Conditions and controls"
+ ],
+ "help.locale.lesson.tour.center.settings.text": [
+  "Условия выданного запуска и параметры будущей работы различаются. Пауза области управляет выдачей новых заданий, а выполняющаяся работа останавливается отдельно. Переход к штатному инструменту сохраняет владельца записи.",
+  "An issued run’s conditions differ from future work settings. A scope pause controls new assignments; running work is stopped separately. Opening the standard tool preserves the record’s owner."
+ ]
+}

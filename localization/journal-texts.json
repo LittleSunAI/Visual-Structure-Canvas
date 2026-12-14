@@ -1,0 +1,678 @@
+{
+ "journal.interfaceEvent.clicked": [
+  "Нажатие: {label}",
+  "Clicked: {label}"
+ ],
+ "journal.interfaceEvent.changed": [
+  "Изменён элемент: {label}",
+  "Changed control: {label}"
+ ],
+ "journal.interfaceEvent.keyPressed": [
+  "Клавиша: {label}",
+  "Key: {label}"
+ ],
+ "journal.interfaceEvent.interfaceElement": [
+  "элемент интерфейса",
+  "interface element"
+ ],
+ "journal.interfaceEvent.interface": [
+  "интерфейс",
+  "interface"
+ ],
+ "journal.applicationEvent.workspaceViewChanged": [
+  "Переключён основной слой проекта.",
+  "Switched the main project view."
+ ],
+ "journal.applicationEvent.codeViewChanged": [
+  "Переключено представление кода.",
+  "Switched the code view."
+ ],
+ "journal.applicationEvent.codeMapPrepareStarted": [
+  "Подготовка хранилища карты кода.",
+  "Preparing Code Map storage."
+ ],
+ "journal.applicationEvent.codeMapPrepared": [
+  "Хранилище карты кода подготовлено.",
+  "Code Map storage is ready."
+ ],
+ "journal.applicationEvent.codeMapPrepareFailed": [
+  "Не удалось подготовить карту кода.",
+  "Could not prepare the Code Map."
+ ],
+ "journal.applicationEvent.codeMapScanStarted": [
+  "Начато сканирование исходного кода.",
+  "Started scanning source code."
+ ],
+ "journal.applicationEvent.codeMapScanned": [
+  "Карта кода обновлена.",
+  "Updated the Code Map."
+ ],
+ "journal.applicationEvent.codeMapScanFailed": [
+  "Не удалось просканировать код.",
+  "Could not scan source code."
+ ],
+ "journal.applicationEvent.codeMapScanCancelled": [
+  "Применение результата сканирования отменено пользователем.",
+  "The user cancelled applying the scan results."
+ ],
+ "journal.applicationEvent.codeMapFoldersRefreshed": [
+  "Быстро обновлена структура папок и файлов без сканирования кода.",
+  "Refreshed the folder and file structure without scanning source code."
+ ],
+ "journal.applicationEvent.codeMapFolderCreated": [
+  "Создана папка проекта.",
+  "Created a project folder."
+ ],
+ "journal.applicationEvent.codeMapFileCreated": [
+  "Создан файл проекта.",
+  "Created a project file."
+ ],
+ "journal.applicationEvent.codeMapFolderMoved": [
+  "Папка проекта перемещена.",
+  "Moved a project folder."
+ ],
+ "journal.applicationEvent.codeMapFileMoved": [
+  "Файл проекта перемещён.",
+  "Moved a project file."
+ ],
+ "journal.applicationEvent.projectExternalChangeApplied": [
+  "Внешнее изменение project.json передано на обновление карты.",
+  "Forwarded the external change to project.json to refresh the map."
+ ],
+ "journal.applicationEvent.projectExternalChangeFailed": [
+  "Не удалось подготовить внешнее изменение project.json.",
+  "Could not prepare the external change to project.json."
+ ],
+ "journal.applicationEvent.projectFileWatchFailed": [
+  "Наблюдение за project.json остановлено с ошибкой.",
+  "Stopped watching project.json because of an error."
+ ],
+ "journal.applicationEvent.codeMapItemTrashed": [
+  "Объект проекта отправлен в корзину после отдельного подтверждения.",
+  "Moved the project item to the Recycle Bin after confirmation."
+ ],
+ "journal.applicationEvent.codeMapDescriptionHistoryFailed": [
+  "Не удалось сохранить дополнительную запись хода Карты кода.",
+  "Could not save the additional Code Map turn record."
+ ],
+ "journal.applicationEvent.codeMapFileDescriptionStarted": [
+  "Запущена расшифровка файлов и папок карты кода.",
+  "Started describing Code Map files and folders."
+ ],
+ "journal.applicationEvent.codeMapInsightStarted": [
+  "Запущена отдельная расшифровка назначения кода.",
+  "Started analyzing the purpose of code elements."
+ ],
+ "journal.applicationEvent.codeMapFileDescriptionCompleted": [
+  "Расшифровка карты кода завершена.",
+  "Finished describing the Code Map."
+ ],
+ "journal.applicationEvent.codeMapFileDescriptionCompletedWithErrors": [
+  "Расшифровка завершена с отдельными ошибками.",
+  "Finished generating descriptions with some errors."
+ ],
+ "journal.applicationEvent.codeMapInsightCompleted": [
+  "Расшифровка назначения кода завершена.",
+  "Finished analyzing the purpose of code elements."
+ ],
+ "journal.applicationEvent.codeMapInsightCompletedWithErrors": [
+  "Расшифровка кода завершена с отдельными ошибками.",
+  "Finished analyzing the code with some errors."
+ ],
+ "journal.applicationEvent.codeMapDescriptionFailed": [
+  "Расшифровка карты кода завершилась ошибкой.",
+  "Code Map description failed."
+ ],
+ "journal.applicationEvent.codeMapDescriptionStopped": [
+  "Расшифровка карты кода остановлена.",
+  "Stopped generating Code Map descriptions."
+ ],
+ "journal.applicationEvent.codeMapDescriptionPaused": [
+  "Расшифровка карты кода остановлена.",
+  "Paused the Code Map description."
+ ],
+ "journal.applicationEvent.windowOpened": [
+  "Открыто отдельное окно журнала.",
+  "Opened the Journal window."
+ ],
+ "journal.applicationEvent.projectConnected": [
+  "Проект подключён через рабочий интерфейс.",
+  "Connected the project from the workspace."
+ ],
+ "journal.applicationEvent.projectOpened": [
+  "Проект открыт.",
+  "Opened the project."
+ ],
+ "journal.applicationEvent.projectStorageRepaired": [
+  "Папка подключена, профиль Canvas восстановлен.",
+  "Connected the folder and restored the Canvas profile."
+ ],
+ "journal.applicationEvent.projectSaved": [
+  "Проект сохранён.",
+  "Saved the project."
+ ],
+ "journal.applicationEvent.capsuleDocumentRead": [
+  "Прочитан технический документ капсулы.",
+  "Read the capsule’s technical document."
+ ],
+ "journal.applicationEvent.capsuleDocumentCreated": [
+  "Создан технический документ капсулы.",
+  "Created the capsule’s technical document."
+ ],
+ "journal.applicationEvent.capsuleDocumentUpdated": [
+  "Обновлён документ капсулы.",
+  "Updated the capsule document."
+ ],
+ "journal.applicationEvent.capsuleDocumentAdded": [
+  "К капсуле добавлен самостоятельный документ.",
+  "Added a standalone document to the capsule."
+ ],
+ "journal.applicationEvent.projectCheckRecoveryFailed": [
+  "Не удалось восстановить проверку проекта.",
+  "Could not recover the project check."
+ ],
+ "journal.applicationEvent.projectCheckStartupRecoveryFailed": [
+  "Не удалось восстановить проверку проекта и применить retention.",
+  "Could not recover the project check and apply the retention policy."
+ ],
+ "journal.applicationEvent.updateCheckFailed": [
+  "Не удалось проверить обновления.",
+  "Could not check for updates."
+ ],
+ "journal.applicationEvent.updateAvailable": [
+  "Найдена новая версия приложения.",
+  "A new version is available."
+ ],
+ "journal.applicationEvent.updateDownloaded": [
+  "Обновление загружено и будет установлено после закрытия приложения.",
+  "The update has downloaded and will be installed after Canvas closes."
+ ],
+ "journal.category.project-checks": [
+  "Проверка проекта",
+  "Project check"
+ ],
+ "journal.category.release": [
+  "Обновления",
+  "Updates"
+ ],
+ "journal.settings": [
+  "Настройки журнала",
+  "Journal settings"
+ ],
+ "journal.source": [
+  "Источник",
+  "Source"
+ ],
+ "journal.product": [
+  "Продукт текущего проекта",
+  "Current project’s product"
+ ],
+ "journal.enabled": [
+  "Журнал: ВКЛ",
+  "Journal: ON"
+ ],
+ "journal.persist": [
+  "Запись в файл",
+  "Write to file"
+ ],
+ "journal.detail": [
+  "Подробность",
+  "Detail level"
+ ],
+ "journal.onlyErrors": [
+  "Только ошибки",
+  "Errors only"
+ ],
+ "journal.level.error": [
+  "Ошибка",
+  "Error"
+ ],
+ "journal.level.important": [
+  "Важное",
+  "Important"
+ ],
+ "journal.level.work": [
+  "Рабочее",
+  "Work"
+ ],
+ "journal.level.diagnostic": [
+  "Диагностика",
+  "Diagnostics"
+ ],
+ "journal.fullDiagnostic": [
+  "Подробная диагностика",
+  "Detailed diagnostics"
+ ],
+ "journal.searchActions": [
+  "Поиск и действия",
+  "Search and actions"
+ ],
+ "journal.search": [
+  "Поиск по сообщениям и данным",
+  "Search messages and data"
+ ],
+ "journal.allLevels": [
+  "Все уровни",
+  "All levels"
+ ],
+ "journal.errors": [
+  "Ошибки",
+  "Errors"
+ ],
+ "journal.allSections": [
+  "Все разделы",
+  "All sections"
+ ],
+ "journal.allCategories": [
+  "Все категории",
+  "All categories"
+ ],
+ "journal.view": [
+  "Вид",
+  "View"
+ ],
+ "journal.normal": [
+  "Обычный",
+  "Normal"
+ ],
+ "journal.detailed": [
+  "Подробный",
+  "Detailed"
+ ],
+ "journal.refresh": [
+  "Обновить",
+  "Refresh"
+ ],
+ "journal.test": [
+  "Тест записи",
+  "Test recording"
+ ],
+ "journal.export": [
+  "Экспорт JSON",
+  "Export JSON"
+ ],
+ "journal.clear": [
+  "Очистить память сеанса",
+  "Clear session memory"
+ ],
+ "journal.diagnostics": [
+  "Диагностика карты кода",
+  "Code map diagnostics"
+ ],
+ "journal.diagnosticHelp": [
+  "Проверяет проект и интерфейс вручную, результаты сохраняются в журнале.",
+  "Checks the project and interface on demand; results are saved in the journal."
+ ],
+ "journal.checks": [
+  "Проверки карты кода",
+  "Code map checks"
+ ],
+ "journal.check.storage": [
+  "Хранилище",
+  "Storage"
+ ],
+ "journal.check.tree": [
+  "Дерево",
+  "Tree"
+ ],
+ "journal.check.index": [
+  "Индекс",
+  "Index"
+ ],
+ "journal.check.read": [
+  "Исходник",
+  "Source file"
+ ],
+ "journal.check.interface": [
+  "Интерфейс",
+  "Interface"
+ ],
+ "journal.check.storageTitle": [
+  "Проверить служебное хранилище карты",
+  "Check the map’s internal storage"
+ ],
+ "journal.check.treeTitle": [
+  "Проверить дерево открытого проекта",
+  "Check the open project’s tree"
+ ],
+ "journal.check.indexTitle": [
+  "Пересобрать индекс и проверить капсулы",
+  "Rebuild the index and check capsules"
+ ],
+ "journal.check.readTitle": [
+  "Проверить чтение исходного файла",
+  "Check source file reading"
+ ],
+ "journal.check.interfaceTitle": [
+  "Проверить элементы интерфейса карты",
+  "Check map interface elements"
+ ],
+ "journal.run": [
+  "▶ Проверить карту",
+  "▶ Check map"
+ ],
+ "journal.runTitle": [
+  "Запустить выбранные проверки в открытом проекте",
+  "Run selected checks in the open project"
+ ],
+ "journal.persistInitial": [
+  "Запись в файл включена",
+  "Writing to file is on"
+ ],
+ "journal.independent": [
+  "Окно независимое: карту и чат можно продолжать использовать.",
+  "This window is independent: you can keep using the map and chat."
+ ],
+ "journal.category.project": [
+  "Проект",
+  "Project"
+ ],
+ "journal.category.canvas": [
+  "Капсулы и карта",
+  "Capsules and map"
+ ],
+ "journal.category.code-map": [
+  "Карта кода",
+  "Code map"
+ ],
+ "journal.category.task": [
+  "Задачи",
+  "Tasks"
+ ],
+ "journal.category.codex": [
+  "Codex",
+  "Codex"
+ ],
+ "journal.category.system": [
+  "Система",
+  "System"
+ ],
+ "journal.category.ui": [
+  "Интерфейс",
+  "Interface"
+ ],
+ "journal.category.application": [
+  "Приложение",
+  "Application"
+ ],
+ "journal.category.errors": [
+  "Ошибки",
+  "Errors"
+ ],
+ "journal.category.lifecycle": [
+  "Жизненный цикл",
+  "Lifecycle"
+ ],
+ "journal.category.actions": [
+  "Действия",
+  "Actions"
+ ],
+ "journal.category.data": [
+  "Данные",
+  "Data"
+ ],
+ "journal.category.external": [
+  "Внешние операции",
+  "External operations"
+ ],
+ "journal.category.performance": [
+  "Производительность",
+  "Performance"
+ ],
+ "journal.category.security": [
+  "Доступ и безопасность",
+  "Access and security"
+ ],
+ "journal.category.domain": [
+  "Предметные события",
+  "Domain events"
+ ],
+ "journal.preparing": [
+  "Подготовка",
+  "Preparing"
+ ],
+ "journal.launching": [
+  "запускаем выбранные проверки…",
+  "starting selected checks…"
+ ],
+ "journal.failed": [
+  "Не выполнено",
+  "Not completed"
+ ],
+ "journal.running": [
+  "Выполняется: готово {count}…",
+  "Running: {count} completed…"
+ ],
+ "journal.completed": [
+  "Завершено: {passed} пройдено, {failed} ошибок. Подробности записаны ниже в журнале.",
+  "Completed: {passed} passed, {failed} errors. Details are recorded below in the journal."
+ ],
+ "journal.needCheck": [
+  "Выберите хотя бы одну проверку.",
+  "Select at least one check."
+ ],
+ "journal.diagnosticFailed": [
+  "Не удалось выполнить диагностику.",
+  "Could not run diagnostics."
+ ],
+ "journal.diagnosticResult.label.storage": [
+  "Хранилище",
+  "Storage"
+ ],
+ "journal.diagnosticResult.label.tree": [
+  "Дерево проекта",
+  "Project tree"
+ ],
+ "journal.diagnosticResult.label.index": [
+  "Индекс и капсулы",
+  "Index and capsules"
+ ],
+ "journal.diagnosticResult.label.read": [
+  "Чтение исходника",
+  "Read source file"
+ ],
+ "journal.diagnosticResult.label.interface": [
+  "Интерфейс карты",
+  "Map interface"
+ ],
+ "journal.diagnosticResult.passed": [
+  "Пройдено · {duration} мс",
+  "Passed · {duration} ms"
+ ],
+ "journal.diagnosticResult.storageUnavailable": [
+  "Служебное хранилище не подготовлено.",
+  "Internal storage is not ready."
+ ],
+ "journal.diagnosticResult.treeUnavailable": [
+  "Дерево выбранного проекта не получено.",
+  "Could not load the selected project’s tree."
+ ],
+ "journal.diagnosticResult.invalidIndex": [
+  "Индекс карты имеет неверный формат.",
+  "The map index has an invalid format."
+ ],
+ "journal.diagnosticResult.noCapsules": [
+  "Капсулы не появились на полотне.",
+  "No capsules appeared on the canvas."
+ ],
+ "journal.diagnosticResult.noSource": [
+  "В карте нет доступного исходного файла для чтения.",
+  "The map has no readable source file."
+ ],
+ "journal.diagnosticResult.invalidSource": [
+  "Файл прочитан без обязательных данных ревизии.",
+  "The file was read without the required revision data."
+ ],
+ "journal.diagnosticResult.interfaceUnavailable": [
+  "Панель навигации карты недоступна.",
+  "The map navigation panel is unavailable."
+ ],
+ "journal.diagnosticResult.interfaceEmpty": [
+  "Интерфейс не отрисовал дерево или капсулы.",
+  "The interface did not display the tree or capsules."
+ ],
+ "journal.diagnosticResult.finished": [
+  "Диагностика карты пройдена: {passed} проверок.",
+  "Map diagnostics passed: {passed} checks."
+ ],
+ "journal.diagnosticResult.finishedWithErrors": [
+  "Диагностика: {passed} пройдено, {failed} ошибок.",
+  "Diagnostics: {passed} passed, {failed} errors."
+ ],
+ "journal.diagnosticEvent.started": [
+  "Запущена ручная диагностика карты кода.",
+  "Manual code map diagnostics started."
+ ],
+ "journal.diagnosticEvent.finished": [
+  "Диагностика карты кода успешно завершена.",
+  "Code map diagnostics completed successfully."
+ ],
+ "journal.diagnosticEvent.finishedWithErrors": [
+  "Диагностика карты кода завершена с ошибками.",
+  "Code map diagnostics completed with errors."
+ ],
+ "journal.diagnosticEvent.check.passed": [
+  "Диагностика карты кода: {check} пройдена.",
+  "Code map diagnostics: {check} passed."
+ ],
+ "journal.diagnosticEvent.check.failed": [
+  "Диагностика карты кода: {check} не пройдена.",
+  "Code map diagnostics: {check} failed."
+ ],
+ "journal.task": [
+  "Задача",
+  "Task"
+ ],
+ "journal.capsule": [
+  "Капсула",
+  "Capsule"
+ ],
+ "journal.place": [
+  "Место",
+  "Location"
+ ],
+ "journal.screen": [
+  "Экран",
+  "Screen"
+ ],
+ "journal.duration": [
+  "Длительность",
+  "Duration"
+ ],
+ "journal.milliseconds": [
+  "{value} мс",
+  "{value} ms"
+ ],
+ "journal.event": [
+  "Событие",
+  "Event"
+ ],
+ "journal.time": [
+  "Время",
+  "Time"
+ ],
+ "journal.technical": [
+  "Технические данные",
+  "Technical data"
+ ],
+ "journal.hide": [
+  "Скрыть детали события",
+  "Hide event details"
+ ],
+ "journal.show": [
+  "Показать детали события",
+  "Show event details"
+ ],
+ "journal.repeated": [
+  "Повторов: {count}",
+  "Repetitions: {count}"
+ ],
+ "journal.noValues": [
+  "Значения не записаны",
+  "No values recorded"
+ ],
+ "journal.projectMetric": [
+  "Проект",
+  "Project"
+ ],
+ "journal.shown": [
+  "Показано",
+  "Shown"
+ ],
+ "journal.clearPoint": [
+  "Снять фильтр точки",
+  "Clear point filter"
+ ],
+ "journal.notInstrumented": [
+  "Логирование не внедрено",
+  "Logging not installed"
+ ],
+ "journal.productOff": [
+  "Сбор продукта выключен",
+  "Product event collection is off"
+ ],
+ "journal.productReceived": [
+  "События продукта получены",
+  "Product events received"
+ ],
+ "journal.productWaiting": [
+  "Сбор включён; событий пока нет",
+  "Collection is on; no events yet"
+ ],
+ "journal.noPoints": [
+  "Для проекта ещё нет управляемых точек.",
+  "The project has no managed logging points yet."
+ ],
+ "journal.productDisabled": [
+  "Сбор событий продукта выключен.",
+  "Product event collection is off."
+ ],
+ "journal.noPointEvents": [
+  "Для этой точки событий пока нет.",
+  "No events for this point yet."
+ ],
+ "journal.noProductEvents": [
+  "Событий продукта пока нет. Запустите инструментированную программу.",
+  "No product events yet. Start the instrumented application."
+ ],
+ "journal.productReadFailed": [
+  "Не удалось прочитать события текущего проекта: {error}",
+  "Could not read the current project’s events: {error}"
+ ],
+ "journal.session": [
+  "Сеанс",
+  "Session"
+ ],
+ "journal.inList": [
+  "В списке",
+  "In list"
+ ],
+ "journal.collectionOff": [
+  "Сбор журнала выключен",
+  "Journal collection is off"
+ ],
+ "journal.fileOn": [
+  "Запись в файл приложения включена",
+  "Writing to the application file is on"
+ ],
+ "journal.memoryOnly": [
+  "Только память текущего сеанса",
+  "Current session memory only"
+ ],
+ "journal.saveFailed": [
+  "Настройка не сохранена: {error}",
+  "Setting not saved: {error}"
+ ],
+ "journal.emptyTitle": [
+  "Записей по выбранным условиям пока нет.",
+  "No entries match the selected conditions yet."
+ ],
+ "journal.emptyHelp": [
+  "Нажмите «Тест записи» или включите «Подробную диагностику».",
+  "Click “Test recording” or enable “Detailed diagnostics”."
+ ],
+ "journal.literal": [
+  "{value}",
+  "{value}"
+ ]
+}

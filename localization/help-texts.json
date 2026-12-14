@@ -1,0 +1,246 @@
+{
+ "help.locale.entry.shell.projects.label": [
+  "Проекты",
+  "Projects"
+ ],
+ "help.locale.entry.shell.projects.text": [
+  "Открывает список проектов Canvas. Здесь можно выбрать рабочий проект и вернуться к уже открытым проектам. У каждого проекта сохраняются собственные идеи, документы и задачи.",
+  "Opens the Canvas project list. Select a working project or return to projects that are already open. Each project retains its own ideas, documents and tasks."
+ ],
+ "help.locale.entry.shell.center.label": [
+  "Центр управления",
+  "Control Center"
+ ],
+ "help.locale.entry.shell.center.text": [
+  "Открывает общий обзор работы в Canvas. Здесь можно увидеть задачи и ожидающие решения, не обходя каждый инструмент отдельно. Перед действием проверьте, к какому проекту и задаче относится запись.",
+  "Opens an overview of work in Canvas. See tasks and pending decisions without visiting each tool separately. Before acting, check which project and task the entry belongs to."
+ ],
+ "help.locale.entry.shell.assistant.label": [
+  "Ассистент",
+  "Assistant"
+ ],
+ "help.locale.entry.shell.assistant.text": [
+  "Открывает разговор с глобальным ассистентом. В нём можно задавать вопросы, обсуждать материалы и давать явные поручения в пределах предоставленного доступа. Закрытие окна разговора не равнозначно выключению ассистента.",
+  "Opens a conversation with the global Assistant. Ask questions, discuss materials and give explicit assignments within the access you grant. Closing the conversation window does not turn off the Assistant."
+ ],
+ "help.locale.entry.shell.save.label": [
+  "Сохранить",
+  "Save"
+ ],
+ "help.locale.entry.shell.save.text": [
+  "Сохраняет текущий проект штатной командой Canvas. Проверьте выбранную вкладку проекта перед сохранением. Эта кнопка не запускает внедрение или проверку кода.",
+  "Saves the current project using the standard Canvas command. Check the selected project tab before saving. This button does not start implementation or code checking."
+ ],
+ "help.locale.entry.shell.settings.label": [
+  "Настройки",
+  "Settings"
+ ],
+ "help.locale.entry.shell.settings.text": [
+  "Открывает общие настройки интерфейса, подключений и голоса. Настройки конкретной задачи остаются в её инструменте. Здесь можно отключить подробные подсказки при наведении.",
+  "Opens general interface, connection and voice settings. Settings for a specific task remain in its tool. Detailed hover tooltips can be disabled here."
+ ],
+ "help.locale.entry.shell.help.label": [
+  "Помощь",
+  "Help"
+ ],
+ "help.locale.entry.shell.help.text": [
+  "Открывает разделы «О программе», «Обучение» и «Энциклопедия». Обучение показывает элементы настоящего интерфейса по порядку. Открытие помощи не запускает задачи и не меняет их параметры.",
+  "Opens About, Tutorials and Encyclopedia. Tutorials present the actual interface elements in sequence. Opening help does not start tasks or change their settings."
+ ],
+ "help.locale.entry.settings.model.label": [
+  "Модель роли",
+  "Role model"
+ ],
+ "help.locale.entry.settings.model.text": [
+  "Выбирает модель для указанного работника. Проверьте название роли в этой строке перед изменением. Список доступных моделей зависит от подключённой службы.",
+  "Selects the model for the specified worker. Check the role name in this row before changing it. Available models depend on the connected service."
+ ],
+ "help.locale.entry.settings.reasoning.label": [
+  "Уровень рассуждения роли",
+  "Role reasoning level"
+ ],
+ "help.locale.entry.settings.reasoning.text": [
+  "Задаёт уровень рассуждения выбранной модели для этой роли. Доступные значения зависят от модели и её подключения. Этот параметр не выбирает права доступа к файлам.",
+  "Sets the reasoning level of the selected model for this role. Available values depend on the model and its connection. This setting does not select file access permissions."
+ ],
+ "help.locale.entry.settings.voice-provider.label": [
+  "Служба распознавания",
+  "Recognition service"
+ ],
+ "help.locale.entry.settings.voice-provider.text": [
+  "Выбирает службу перевода записанной речи в текст. Пробуждение по обращению и синтез ответа настраиваются отдельно. После выбора проверьте запись с обычной речью.",
+  "Selects the service that converts recorded speech into text. Wake-phrase detection and speech synthesis are configured separately. After choosing, test a recording of normal speech."
+ ],
+ "help.locale.footer": [
+  "Можно отключить в настройках",
+  "Can be disabled in settings"
+ ],
+ "help.locale.messages.help.title": [
+  "Помощь",
+  "Help"
+ ],
+ "help.locale.messages.help.aboutTab": [
+  "О программе",
+  "About"
+ ],
+ "help.locale.messages.help.learningTab": [
+  "Обучение",
+  "Tutorials"
+ ],
+ "help.locale.messages.help.encyclopediaTab": [
+  "Энциклопедия",
+  "Encyclopedia"
+ ],
+ "help.locale.messages.help.searchPlaceholder": [
+  "Найти статью или настройку…",
+  "Find an article or setting…"
+ ],
+ "help.locale.messages.help.noResultsTitle": [
+  "Ничего не найдено",
+  "Nothing found"
+ ],
+ "help.locale.messages.help.noResultsBody": [
+  "Попробуйте другое слово или выберите тему в списке.",
+  "Try another word or select a topic from the list."
+ ],
+ "help.locale.messages.tour.all": [
+  "Вся программа",
+  "Whole application"
+ ],
+ "help.locale.messages.tour.screen": [
+  "Текущий экран",
+  "Current screen"
+ ],
+ "help.locale.messages.tour.topics": [
+  "Темы обучения",
+  "Tutorial topics"
+ ],
+ "help.locale.messages.tour.start": [
+  "Начать",
+  "Start"
+ ],
+ "help.locale.messages.tour.continue": [
+  "Продолжить",
+  "Continue"
+ ],
+ "help.locale.messages.tour.restart": [
+  "Начать сначала",
+  "Start over"
+ ],
+ "help.locale.messages.tour.back": [
+  "Назад",
+  "Back"
+ ],
+ "help.locale.messages.tour.next": [
+  "Далее",
+  "Next"
+ ],
+ "help.locale.messages.tour.close": [
+  "Закрыть",
+  "Close"
+ ],
+ "help.locale.messages.tour.readArticle": [
+  "Открыть статью",
+  "Open article"
+ ],
+ "help.locale.messages.tour.completedTitle": [
+  "Тема пройдена",
+  "Topic completed"
+ ],
+ "help.locale.messages.tour.completedBody": [
+  "Вы просмотрели доступные шаги этой темы. Можно перейти к следующей теме или вернуться к работе.",
+  "You have viewed the available steps in this topic. Continue to the next topic or return to your work."
+ ],
+ "help.locale.messages.tour.prepare": [
+  "Открываю нужную область интерфейса…",
+  "Opening the relevant interface area…"
+ ],
+ "help.locale.messages.tour.optionalProject": [
+  "Сейчас нет выбранного проекта. Когда откроете проект, здесь появится его вкладка.",
+  "No project is selected. Its tab will appear here when you open a project."
+ ],
+ "help.locale.messages.tour.noTask": [
+  "Сначала выберите существующую задачу. Обучение не создаёт задачу автоматически.",
+  "Select an existing task first. The tutorial does not create a task automatically."
+ ],
+ "help.locale.messages.tour.noDocument": [
+  "Документ ещё не подготовлен или недоступен в этой задаче. Обучение не подставляет другой материал.",
+  "The document is not ready or is unavailable in this task. The tutorial does not substitute other material."
+ ],
+ "help.locale.messages.tour.disabled": [
+  "Эта команда сейчас недоступна. Условия её использования описаны ниже.",
+  "This command is currently unavailable. Its conditions of use are described below."
+ ],
+ "help.locale.messages.tour.bindingErrorTitle": [
+  "Не удалось показать элемент",
+  "Could not show the element"
+ ],
+ "help.locale.messages.tour.bindingErrorBody": [
+  "Нужный элемент не найден на текущем экране. Можно вернуться к теме, открыть статью или закрыть обучение.",
+  "The required element was not found on this screen. Return to the topic, open an article or close the tutorial."
+ ],
+ "help.locale.messages.tour.navigationChanged": [
+  "Рабочая область изменилась. Выберите обучение для текущего экрана или вернитесь к теме.",
+  "The workspace has changed. Choose a tutorial for the current screen or return to the topic."
+ ],
+ "help.locale.messages.hover.settingsFooter": [
+  "Можно отключить в настройках",
+  "Can be disabled in settings"
+ ],
+ "help.locale.messages.hover.toggleLabel": [
+  "Подробные подсказки",
+  "Detailed tooltips"
+ ],
+ "help.locale.messages.hover.toggleDescription": [
+  "Показывать пояснения при наведении на кнопки, подписи и настройки.",
+  "Show explanations when hovering over buttons, labels and settings."
+ ],
+ "help.locale.about.0.title": [
+  "Для чего нужен Canvas",
+  "What Canvas is for"
+ ],
+ "help.locale.about.0.text": [
+  "Visual Structure Canvas объединяет идеи, документы, код и задачи проекта в одном рабочем пространстве. На карте можно расположить материалы, а в инструментах — подготовить решение, внедрить изменение и проверить результат. Открытый проект определяет, какие материалы и задачи вы видите.",
+  "Visual Structure Canvas brings a project’s ideas, documents, code and tasks together in one workspace. Arrange materials on the map and use the tools to develop a solution, implement a change and check the result. The open project determines which materials and tasks you see."
+ ],
+ "help.locale.about.1.title": [
+  "От замысла к документам",
+  "From idea to documents"
+ ],
+ "help.locale.about.1.text": [
+  "В «Моих идеях» удобно собирать заметки, файлы и связи. «Проработка идей» помогает развивать замысел через документы и этапы. Карта реализации показывает отдельное представление реализации проекта.",
+  "Use My ideas to collect notes, files and links. Idea development helps develop your concept through documents and stages. The implementation map provides a separate view of the project’s implementation."
+ ],
+ "help.locale.about.2.title": [
+  "От документов к изменению",
+  "From documents to changes"
+ ],
+ "help.locale.about.2.text": [
+  "Во «Внедрении» выбираются источник поручения, участие в решениях, план и способ выполнения. Проверки после шагов относятся к пошаговому внедрению. Финальные проверки оценивают уже готовый результат.",
+  "In Implementation, choose the assignment source, participation in decisions, a plan and an execution mode. Checks after steps belong to step-by-step implementation. Final checks evaluate the completed result."
+ ],
+ "help.locale.about.3.title": [
+  "Специальные инструменты",
+  "Specialized tools"
+ ],
+ "help.locale.about.3.text": [
+  "Карта кода помогает разбирать структуру проекта. Проверка проекта, тестирование, очистка, логирование, наполнение, UI-дизайн и автотесты решают собственные задачи. У каждого инструмента сохраняются его настройки, материалы и результаты.",
+  "The code map helps you explore the project’s structure. Project checking, testing, cleanup, logging, content, UI design and automated tests each address their own tasks. Each tool retains its own settings, materials and results."
+ ],
+ "help.locale.about.4.title": [
+  "Ассистент и обзор работы",
+  "Assistant and work overview"
+ ],
+ "help.locale.about.4.text": [
+  "Ассистент предназначен для вопросов, обсуждения и явных поручений в пределах предоставленного доступа. Голосовой ввод, пробуждение и озвучка настраиваются раздельно. Центр управления помогает видеть состояние задач и ожидающие решения по проектам.",
+  "The Assistant handles questions, discussion and explicit assignments within the access you grant. Voice input, wake detection and speech output are configured separately. The Control Center shows task status and pending decisions across projects."
+ ],
+ "help.locale.about.5.title": [
+  "Как устроена помощь",
+  "How help works"
+ ],
+ "help.locale.about.5.text": [
+  "«Обучение» показывает настоящий интерфейс по порядку или отдельной теме. «Энциклопедия» объясняет возможности и настройки. Подробные пояснения при наведении можно отключить в настройках интерфейса.",
+  "Tutorials guide you through the real interface in sequence or by topic. The Encyclopedia explains features and settings. Detailed hover explanations can be disabled in interface settings."
+ ]
+}

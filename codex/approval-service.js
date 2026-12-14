@@ -9,6 +9,18 @@ const APPROVAL_METHODS = new Set([
   "item/permissions/requestApproval"
 ]);
 
+function clone(value) { return value == null ? value : JSON.parse(JSON.stringify(value)); }
+function grantedPermissions(requested) {
+  const result={};
+  if(requested?.network)result.network=clone(requested.network);
+  if(requested?.fileSystem)result.fileSystem=clone(requested.fileSystem);
+  return result;
+}
+function permissionSummary(requested) {
+  const fileSystem=requested?.fileSystem||null;
+  return requested?{network:Boolean(requested.network?.enabled),read:Array.isArray(fileSystem?.read)?fileSystem.read.length:0,write:Array.isArray(fileSystem?.write)?fileSystem.write.length:0,entries:Array.isArray(fileSystem?.entries)?fileSystem.entries.length:0}:null;
+}
+
 class ApprovalService extends EventEmitter {
   constructor({rpcProvider}) {
     super();
@@ -24,14 +36,39 @@ class ApprovalService extends EventEmitter {
       threadId: params.threadId || null, turnId: params.turnId || null,
       reason: params.reason || "Codex запрашивает разрешение.",
       command: params.command || null, cwd: params.cwd || null,
-      files: params.files || params.changes || null, createdAt: new Date().toISOString()
+      files: params.files || params.changes || null, grantRoot:params.grantRoot||null,
+      networkApprovalContext:clone(params.networkApprovalContext||null), availableDecisions:Array.isArray(params.availableDecisions)?[...params.availableDecisions]:null,
+      requestedPermissions:clone(params.permissions||null), permissionSummary:permissionSummary(params.permissions), createdAt: new Date().toISOString()
     };
     this.pending.set(approval.id, approval);
     this.emit("changed", this.list());
     return true;
   }
 
-  list() { return [...this.pending.values()].map(item => ({...item})); }
+  list() { return [...this.pending.values()].map(({requestedPermissions,...item}) => ({...item})); }
+
+  discardWhere(predicate) {
+    const removed = [];
+    for (const [id, approval] of this.pending) {
+      if (!predicate(approval)) continue;
+      this.pending.delete(id);
+      removed.push(approval);
+    }
+    if (removed.length) this.emit("changed", this.list());
+    return removed.map(({requestedPermissions,...item}) => ({...item}));
+  }
+
+  discardTurn(threadId, turnId) {
+    const expectedThread = String(threadId || "");
+    const expectedTurn = String(turnId || "");
+    if (!expectedThread && !expectedTurn) return [];
+    return this.discardWhere(approval => {
+      if (expectedThread && String(approval.threadId || "") !== expectedThread) return false;
+      return !expectedTurn || String(approval.turnId || "") === expectedTurn;
+    });
+  }
+
+  discardAll() { return this.discardWhere(() => true); }
 
   async decide(id, decision) {
     if (!new Set(["accept", "acceptForSession", "decline", "cancel"]).has(decision)) {
@@ -42,9 +79,8 @@ class ApprovalService extends EventEmitter {
     const rpc = this.rpcProvider();
     if (!rpc) throw userError("process_stopped", "Codex не запущен.", "Cannot respond to approval without RPC.");
     if (approval.method === "item/permissions/requestApproval") {
-      // This protocol has no decline enum. Granting an empty profile confines
-      // the request just as a denial while keeping a valid server response.
-      rpc.respond(approval.requestId, {permissions: {}, scope: decision === "acceptForSession" ? "session" : "turn"});
+      const accepted=decision==="accept"||decision==="acceptForSession";
+      rpc.respond(approval.requestId, {permissions:accepted?grantedPermissions(approval.requestedPermissions):{}, scope:decision === "acceptForSession" ? "session" : "turn"});
     } else {
       rpc.respond(approval.requestId, {decision});
     }
@@ -54,4 +90,4 @@ class ApprovalService extends EventEmitter {
   }
 }
 
-module.exports = {ApprovalService};
+module.exports = {ApprovalService,grantedPermissions,permissionSummary};

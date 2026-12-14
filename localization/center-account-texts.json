@@ -1,0 +1,62 @@
+{
+  "cc.account.generalLimits": [
+    "Общие ограничения аккаунта",
+    "General account limits"
+  ],
+  "cc.account.shortWindow": [
+    "Короткое окно — снимок",
+    "Short window — snapshot"
+  ],
+  "cc.account.weeklyWindow": [
+    "Недельное окно — снимок",
+    "Weekly window — snapshot"
+  ],
+  "cc.account.snapshotCompleteness": [
+    "Полнота снимка",
+    "Snapshot completeness"
+  ],
+  "cc.account.staleSnapshot": [
+    "Снимок устарел",
+    "Snapshot is stale"
+  ],
+  "cc.account.measurementGenerationUnconfirmed": [
+    "Поколение замера не подтверждено",
+    "Measurement generation unconfirmed"
+  ],
+  "cc.account.sourceConfirmed": [
+    "Подтверждена источником",
+    "Confirmed by source"
+  ],
+  "cc.account.snapshotNotConfirmed": [
+    "Не подтверждена",
+    "Not confirmed"
+  ],
+  "cc.account.providerAccess": [
+    "Доступ провайдера",
+    "Provider access"
+  ],
+  "cc.account.nativeServiceConfirmed": [
+    "Подтверждён native-службой",
+    "Confirmed by native service"
+  ],
+  "cc.account.providerNotConfirmed": [
+    "Не подтверждён",
+    "Not confirmed"
+  ],
+  "cc.account.sharedSourceAndAccess": [
+    "Источник общего лимита и доступ",
+    "Shared limit source and access"
+  ],
+  "cc.account.windowUsage": [
+    "Использовано {used} · осталось {remaining}{reset}",
+    "Used {used} · remaining {remaining}{reset}"
+  ],
+  "cc.account.resetAt": [
+    " · сброс {at}",
+    " · resets {at}"
+  ],
+  "cc.account.percent": [
+    "{value}%",
+    "{value}%"
+  ]
+}

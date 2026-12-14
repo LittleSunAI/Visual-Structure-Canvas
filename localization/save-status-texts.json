@@ -1,0 +1,62 @@
+{
+  "saveStatus.saved": [
+    "Сохранено",
+    "Saved"
+  ],
+  "saveStatus.lastSaving": [
+    "Сохраняем последние изменения…",
+    "Saving the latest changes…"
+  ],
+  "saveStatus.autosaving": [
+    "Автосохранение…",
+    "Autosaving…"
+  ],
+  "saveStatus.lastSaved": [
+    "Последние изменения сохранены",
+    "Latest changes saved"
+  ],
+  "saveStatus.autosaved": [
+    "Автосохранено",
+    "Autosaved"
+  ],
+  "saveStatus.unchanged": [
+    "Без изменений",
+    "No changes"
+  ],
+  "saveStatus.autosaveError": [
+    "Ошибка автосохранения",
+    "Autosave failed"
+  ],
+  "saveStatus.dirty": [
+    "Есть изменения",
+    "Unsaved changes"
+  ],
+  "saveStatus.sourceDraftSaved": [
+    "Черновик кода сохранён",
+    "Code draft saved"
+  ],
+  "saveStatus.sourceDraftError": [
+    "Ошибка черновика кода",
+    "Code draft error"
+  ],
+  "saveStatus.sourceDirty": [
+    "Код изменён",
+    "Code changed"
+  ],
+  "saveStatus.sourceRestored": [
+    "Черновик кода восстановлен",
+    "Code draft restored"
+  ],
+  "saveStatus.sourceSaved": [
+    "Код сохранён",
+    "Code saved"
+  ],
+  "saveStatus.buttonTitle": [
+    "Сохранить проект · {status}",
+    "Save project · {status}"
+  ],
+  "saveStatus.buttonAria": [
+    "Сохранить проект. {status}",
+    "Save project. {status}"
+  ]
+}

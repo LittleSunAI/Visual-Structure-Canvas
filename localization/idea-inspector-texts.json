@@ -1,0 +1,194 @@
+{
+ "ideas.capsuleUnavailable": [
+  "Капсула больше недоступна",
+  "This capsule is no longer available"
+ ],
+ "ideas.detailsTab": [
+  "Подробности",
+  "Details"
+ ],
+ "ideas.searchTab": [
+  "Поиск",
+  "Search"
+ ],
+ "ideas.panelAccessible": [
+  "Панель капсул",
+  "Capsule panel"
+ ],
+ "ideas.searchPlaceholder": [
+  "Поиск капсул на полотне…",
+  "Search capsules on canvas…"
+ ],
+ "ideas.searchAccessible": [
+  "Поиск капсул на полотне",
+  "Search capsules on canvas"
+ ],
+ "ideas.clearSearch": [
+  "Сбросить поиск капсул",
+  "Clear capsule search"
+ ],
+ "ideas.selectOne": [
+  "Выберите одну капсулу",
+  "Select one capsule"
+ ],
+ "ideas.searchHint": [
+  "Введите название капсулы.",
+  "Enter a capsule name."
+ ],
+ "ideas.foundQuery": [
+  "Найдено капсул: {count} · «{query}»",
+  "Capsules found: {count} · “{query}”"
+ ],
+ "ideas.searchEmpty": [
+  "Введите название капсулы в поле поиска слева.",
+  "Enter a capsule name in the search field on the left."
+ ],
+ "ideas.noMatches": [
+  "Капсулы с таким названием не найдены.",
+  "No capsules with that name were found."
+ ],
+ "ideas.showCapsule": [
+  "Показать капсулу на полотне",
+  "Show capsule on canvas"
+ ],
+ "ideas.selectionHint": [
+  "Выберите одну капсулу на полотне — здесь появится её полное описание, параметры и файлы.",
+  "Select one capsule on the canvas to see its full description, settings and files here."
+ ],
+ "ideas.connectionSelected": [
+  "Выбрана связь. Нажмите Delete, чтобы удалить её.",
+  "A connection is selected. Press Delete to remove it."
+ ],
+ "ideas.multipleSelected": [
+  "Выбрано капсул: {count}. Выберите одну для подробного просмотра.",
+  "Capsules selected: {count}. Select one to view its details."
+ ],
+ "ideas.notFound": [
+  "Капсула не найдена.",
+  "Capsule not found."
+ ],
+ "ideas.parameters": [
+  "Параметры",
+  "Parameters"
+ ],
+ "ideas.description": [
+  "Описание",
+  "Description"
+ ],
+ "ideas.noDescription": [
+  "Описание не задано.",
+  "No description provided."
+ ],
+ "ideas.filesCount": [
+  "Прикреплённые файлы · {count}",
+  "Attached files · {count}"
+ ],
+ "ideas.nestedCount": [
+  "Вложенные капсулы · {count}",
+  "Nested capsules · {count}"
+ ],
+ "ideas.position": [
+  "Положение",
+  "Position"
+ ],
+ "ideas.compactPosition": [
+  "x {x} · y {y} · компактная ширина",
+  "x {x} · y {y} · compact width"
+ ],
+ "ideas.normalPosition": [
+  "x {x} · y {y}",
+  "x {x} · y {y}"
+ ],
+ "ideas.incoming": [
+  "Входов: {count}",
+  "Incoming: {count}"
+ ],
+ "ideas.outgoing": [
+  "Выходов: {count}",
+  "Outgoing: {count}"
+ ],
+ "ideas.noCategory": [
+  "Без категории",
+  "No category"
+ ],
+ "ideas.type.core": [
+  "ядро",
+  "core"
+ ],
+ "ideas.type.signal": [
+  "сигнал",
+  "signal"
+ ],
+ "ideas.type.system": [
+  "система",
+  "system"
+ ],
+ "ideas.type.subsystem": [
+  "подсистема",
+  "subsystem"
+ ],
+ "ideas.type.memory": [
+  "память",
+  "memory"
+ ],
+ "ideas.type.micro": [
+  "механизм",
+  "mechanism"
+ ],
+ "ideas.fileFallback": [
+  "Файл",
+  "File"
+ ],
+ "ideas.pathPending": [
+  "Путь будет сохранён при экспорте",
+  "The path will be saved on export"
+ ],
+ "ideas.architectIntro": [
+  "Разработайте выбранный объект по фазам внутри отдельного полотна документов.",
+  "Develop the selected object through phases in a separate document canvas."
+ ],
+ "ideas.architectOpen": [
+  "Разработать идею",
+  "Develop idea"
+ ],
+ "ideas.checkObject": [
+  "Проверить объект",
+  "Review object"
+ ],
+ "ideas.openIdeas": [
+  "Открыть идеи · {count}",
+  "Open ideas · {count}"
+ ],
+ "ideas.fromGroup": [
+  "Создать идею из группы",
+  "Create idea from group"
+ ],
+ "ideas.materialStats": [
+  "Материалы: прямые {direct}, производные {derived}, связанные группы {groups}.",
+  "Materials: direct {direct}, derived {derived}, related groups {groups}."
+ ],
+ "ideas.badge.idea": [
+  "Идея",
+  "Idea"
+ ],
+ "ideas.badge.checked": [
+  "Идея проверена",
+  "Idea reviewed"
+ ],
+ "ideas.badge.developed": [
+  "Идея разработана",
+  "Idea developed"
+ ],
+ "ideas.badge.technical": [
+  "Технический проект",
+  "Technical design"
+ ],
+ "ideas.badge.technicalReady": [
+  "Технический проект готов",
+  "Technical design ready"
+ ],
+ "ideas.badge.plans": [
+  "Планы",
+  "Plans"
+ ]
+}

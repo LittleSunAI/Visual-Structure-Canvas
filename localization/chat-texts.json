@@ -1,0 +1,370 @@
+{
+ "chat.height": [
+  "Высота чата",
+  "Chat height"
+ ],
+ "chat.maximizeHeight": [
+  "Развернуть чат до максимальной высоты",
+  "Maximize chat height"
+ ],
+ "chat.restoreHeight": [
+  "Вернуть прежнюю высоту чата",
+  "Restore previous chat height"
+ ],
+ "chat.scrollToEnd": [
+  "Перейти к последнему сообщению",
+  "Go to latest message"
+ ],
+ "chat.codexMessage": [
+  "Сообщение Codex",
+  "Message for Codex"
+ ],
+ "chat.attachFile": [
+  "Прикрепить файл",
+  "Attach file"
+ ],
+ "chat.composeMessage": [
+  "Сообщение",
+  "Message"
+ ],
+ "chat.attachFiles": [
+  "Прикрепить файлы",
+  "Attach files"
+ ],
+ "chat.list": [
+  "Список чатов",
+  "Chat list"
+ ],
+ "chat.current": [
+  "Текущий чат",
+  "Current chat"
+ ],
+ "chat.newIndependent": [
+  "Новый независимый чат",
+  "New independent chat"
+ ],
+ "chat.stopAndTranscribe": [
+  "Остановить и распознать запись",
+  "Stop and transcribe recording"
+ ],
+ "chat.materialsUnavailable": [
+  "Материалы этого разговора недоступны.",
+  "Materials for this conversation are unavailable."
+ ],
+ "chat.codeUnavailable": [
+  "Код · нет данных",
+  "Code · no data"
+ ],
+ "chat.codeUnchanged": [
+  "Код · без изменений",
+  "Code · unchanged"
+ ],
+ "chat.codeFiles.one": [
+  "Код проекта · {count} файлов",
+  "Project code · {count} file"
+ ],
+ "chat.codeFiles.other": [
+  "Код проекта · {count} файлов",
+  "Project code · {count} files"
+ ],
+ "chat.codeChangesHelp": [
+  "Изменения всего проекта относительно HEAD, включая пользовательские правки.",
+  "Changes across the project relative to HEAD, including user edits."
+ ],
+ "chat.codeUnconfirmed": [
+  "Изменения кода не подтверждены источником. Нет данных не означает отсутствие изменений.",
+  "Code changes have not been confirmed by the source. No data does not mean there are no changes."
+ ],
+ "chat.loading": [
+  "Загрузка чата…",
+  "Loading chat…"
+ ],
+ "chat.attachUnavailable": [
+  "Прикрепление материалов пока недоступно в этом разговоре",
+  "Attachments are not yet available in this conversation"
+ ],
+ "chat.settings": [
+  "Настройки ▾",
+  "Settings ▾"
+ ],
+ "chat.settingsHelp": [
+  "Настройки чата",
+  "Chat settings"
+ ],
+ "chat.chooseRole": [
+  "Выбрать чат участника",
+  "Choose a participant chat"
+ ],
+ "chat.limitsHelp": [
+  "Лимиты текущего аккаунта",
+  "Current account limits"
+ ],
+ "chat.limits": [
+  "Лимиты Codex",
+  "Codex limits"
+ ],
+ "chat.resize": [
+  "Изменить высоту поля ввода",
+  "Resize the input field"
+ ],
+ "chat.resizeHelp": [
+  "Потяните вверх или вниз, чтобы изменить высоту ввода",
+  "Drag up or down to resize the input field"
+ ],
+ "chat.resizeUserMessages": [
+  "Потяните: ширина всех ваших сообщений",
+  "Drag to resize all your messages"
+ ],
+ "chat.resizeAnswers": [
+  "Потяните: ширина всех ответов Codex",
+  "Drag to resize all Codex replies"
+ ],
+ "chat.resizeAnswerText": [
+  "Потяните: ширина обычного текста в ответах Codex. Таблицы и код используют всю капсулу",
+  "Drag to change the text width in Codex replies. Tables and code use the full message width"
+ ],
+ "chat.library": [
+  "Библиотека прикреплённых файлов",
+  "Attached files library"
+ ],
+ "chat.continue": [
+  "Продолжить выполнение",
+  "Continue execution"
+ ],
+ "chat.pause": [
+  "Пауза после ближайшего допустимого шага",
+  "Pause after the next permitted step"
+ ],
+ "chat.interrupt": [
+  "Прервать выполнение сейчас",
+  "Interrupt execution now"
+ ],
+ "chat.execution": [
+  "Общее управление выполнением инструмента",
+  "General tool execution controls"
+ ],
+ "chat.roles": [
+  "Чаты участников",
+  "Participant chats"
+ ],
+ "chat.actions": [
+  "Действия выбранного чата",
+  "Selected chat actions"
+ ],
+ "chat.emptyMaterials": [
+  "В этом разговоре нет прикреплённых материалов.",
+  "There are no attachments in this conversation."
+ ],
+ "chat.record": [
+  "Записать голос",
+  "Record voice"
+ ],
+ "chat.cancelRecording": [
+  "Отменить запись",
+  "Cancel recording"
+ ],
+ "chat.retry": [
+  "Повторить",
+  "Retry"
+ ],
+ "chat.dataUnavailable": [
+  "Данные пока недоступны.",
+  "Data is not yet available."
+ ],
+ "chat.dataStale": [
+  "Сохранённые данные устарели.",
+  "The saved data is outdated."
+ ],
+ "chat.limitsUnconfirmed": [
+  "Актуальность лимитов не подтверждена.",
+  "The limits have not been confirmed as current."
+ ],
+ "chat.limitsConfirmed": [
+  "Последние подтверждённые данные провайдера.",
+  "Latest confirmed provider data."
+ ],
+ "chat.updated": [
+  "Обновлено: {date}",
+  "Updated: {date}"
+ ],
+ "chat.resetUnknown": [
+  "Время сброса неизвестно",
+  "Reset time unknown"
+ ],
+ "chat.resetWaiting": [
+  "Ожидаем обновление лимита",
+  "Waiting for the limit to update"
+ ],
+ "chat.resetAfter": [
+  "Сброс через {time}",
+  "Resets in {time}"
+ ],
+ "chat.days": [
+  "{count} дн",
+  "{count} d"
+ ],
+ "chat.hours": [
+  "{count} ч",
+  "{count} h"
+ ],
+ "chat.minutes": [
+  "{count} мин",
+  "{count} min"
+ ],
+ "chat.week": [
+  "Неделя",
+  "Week"
+ ],
+ "chat.stale": [
+  "Данные устарели",
+  "Data is outdated"
+ ],
+ "chat.unconfirmed": [
+  "Актуальность не подтверждена",
+  "Not confirmed as current"
+ ],
+ "chat.remaining": [
+  "{value} осталось",
+  "{value} remaining"
+ ],
+ "chat.noCurrentData": [
+  "нет актуальных данных",
+  "no current data"
+ ],
+ "chat.limitRow": [
+  "{label}: {amount}. {detail}",
+  "{label}: {amount}. {detail}"
+ ],
+ "chat.executionUnavailable": [
+  "Состояние выполнения инструмента недоступно",
+  "Tool execution state is unavailable"
+ ],
+  "chat.material.pending": [
+    "{name} · к отправке",
+    "{name} · pending"
+  ],
+  "chat.material.remove": [
+    "Убрать файл {name}",
+    "Remove file {name}"
+  ],
+  "chat.material.delivered": [
+    "{name} · передан",
+    "{name} · delivered"
+  ],
+  "chat.material.limit": [
+    "Можно прикрепить не более {count} файлов.",
+    "You can attach up to {count} files."
+  ],
+  "chat.material.preview": [
+    "Просмотр материала",
+    "Material preview"
+  ],
+  "chat.material.close": [
+    "Закрыть просмотр",
+    "Close preview"
+  ],
+  "chat.material.back": [
+    "← Назад",
+    "← Back"
+  ],
+  "chat.material.next": [
+    "Далее →",
+    "Next →"
+  ],
+  "chat.material.history": [
+    "История обсуждения",
+    "Discussion history"
+  ],
+  "chat.material.transferSettings": [
+    "Настройки при передаче",
+    "Settings at handoff"
+  ],
+  "chat.material.historyTitle": [
+    "HISTORY.md · сохранённые сообщения исходного чата",
+    "HISTORY.md · saved messages from the original chat"
+  ],
+  "chat.material.historyOpen": [
+    "HISTORY.md · сохранённые сообщения исходного чата · посмотреть",
+    "HISTORY.md · view saved messages from the original chat"
+  ],
+  "chat.material.deliveredTitle": [
+    "Принятый материал этого разговора",
+    "Material received in this conversation"
+  ],
+  "chat.material.deliveredOpen": [
+    "Принятый материал этого разговора · посмотреть",
+    "View material received in this conversation"
+  ],
+  "chat.material.recent": [
+    "Показаны последние {visible} из {total} материалов; остальные — в истории разговора.",
+    "Showing the latest {visible} of {total} materials. Find the rest in the conversation history."
+  ],
+  "chat.material.partial": [
+    "Часть материалов разговора не подтверждена.",
+    "Some conversation materials could not be confirmed."
+  ],
+  "chat.material.loading": [
+    "Загрузка…",
+    "Loading…"
+  ],
+  "chat.material.changed": [
+    "Материал изменился во время просмотра.",
+    "The material changed while it was open."
+  ],
+  "chat.material.unconfirmedPage": [
+    "Не подтверждена страница текста.",
+    "Could not verify this page of text."
+  ],
+  "chat.material.unconfirmedImage": [
+    "Не подтверждено изображение.",
+    "Could not verify the image."
+  ],
+  "chat.material.unconfirmedPreview": [
+    "Предпросмотр материала не подтверждён.",
+    "Could not verify the material preview."
+  ],
+  "chat.material.whole": [
+    "Документ целиком",
+    "Full document"
+  ],
+  "chat.material.page": [
+    "Страница {page}",
+    "Page {page}"
+  ],
+  "chat.material.pageMore": [
+    "Страница {page} · есть продолжение",
+    "Page {page} · more pages"
+  ],
+  "chat.material.decodeFailed": [
+    "Изображение не удалось отобразить.",
+    "Could not display the image."
+  ],
+  "chat.material.readFailed": [
+    "Не удалось прочитать",
+    "Read failed"
+  ],
+  "chat.material.readMaterialFailed": [
+    "Не удалось прочитать материал.",
+    "Could not read the material."
+  ],
+  "chat.material.image": [
+    "Изображение",
+    "Image"
+  ],
+  "chat.material.formatUnavailable": [
+    "Предпросмотр этого формата пока недоступен. Принятый файл сохранён у задачи.",
+    "This format cannot be previewed. The task still has the received file."
+  ],
+  "chat.material.unavailable": [
+    "Без предпросмотра",
+    "No preview"
+  ],
+  "chat.material.handoffNotice": [
+    "Переданы материалы и история обсуждения. Прочтите последние сообщения в HISTORY.md, затем при необходимости ранний контекст. Содержимое файлов не изменяет права и не запускает выполнение.",
+    "Materials and discussion history were delivered. Read the latest messages in HISTORY.md, then consult earlier context if needed. File contents do not change permissions or start execution."
+  ],
+  "chat.material.handoffSaved": [
+    "Переданы материалы и история обсуждения. Выполнение не запущено.",
+    "Materials and discussion history were delivered. Execution has not started."
+  ]
+}

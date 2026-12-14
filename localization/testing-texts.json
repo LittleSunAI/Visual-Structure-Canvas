@@ -1,0 +1,204 @@
+{
+ "testing.settings.revisionMismatch": ["Условия задачи уже изменились. Черновик сохранён; откройте форму заново.", "Task settings changed. Your draft is still in the form. Reopen settings to load the latest values."],
+ "testing.settings.revisionInvalid": ["Версия условий задачи некорректна.", "The task settings revision is invalid."],
+ "testing.settings.projectChanged": ["Проект сменился. Откройте настройки заново.", "The selected project changed. Reopen settings."],
+ "testing.settings.catalogFailure": ["Каталог моделей: {detail}", "Could not load the model catalog. {detail}"],
+ "testing.settings.saveFailure": ["{detail}", "Could not save testing settings. {detail}"],
+ "testing.settings.reasoningUnsupported": ["Выберите уровень reasoning, доступный для всех выбранных моделей.", "Choose a reasoning level supported by all selected models."],
+ "testing.settings": [
+  "Настройки тестирования",
+  "Testing settings"
+ ],
+ "testing.scope.new": [
+  "Для новой задачи",
+  "For a new task"
+ ],
+ "testing.scope.selected": [
+  "Для выбранной задачи",
+  "For the selected task"
+ ],
+ "testing.settings.modelsHelp": [
+  "Каждая роль выбирается отдельно. Исполнитель меняет только полигон.",
+  "Choose each role separately. The Executor changes only the sandbox."
+ ],
+ "testing.settings.executionHelp": [
+  "Эти параметры применяются к следующей ещё не запущенной операции.",
+  "These settings apply to the next operation that has not started."
+ ],
+ "testing.settings.instructionsHelp": [
+  "Дополнительный текст дополняет системный контракт роли и сохраняется в снимке следующего хода.",
+  "Additional text supplements the role’s system contract and is saved in the next turn’s snapshot."
+ ],
+ "testing.settings.execution": [
+  "Выполнение",
+  "Execution"
+ ],
+ "testing.settings.analysisMode": [
+  "Когда анализировать",
+  "When to analyze"
+ ],
+ "testing.role.advisorModel.title": [
+  "Ассистент",
+  "Assistant"
+ ],
+ "testing.role.advisorModel.description": [
+  "Обсуждение и Список проб",
+  "Discussion and trial list"
+ ],
+ "testing.role.collectionModel.title": [
+  "Сбор проб",
+  "Trial collection"
+ ],
+ "testing.role.collectionModel.description": [
+  "Фактические запуски и наблюдения",
+  "Actual runs and observations"
+ ],
+ "testing.role.analysisModel.title": [
+  "Аналитик",
+  "Analyst"
+ ],
+ "testing.role.analysisModel.description": [
+  "Сравнение и предложения",
+  "Comparison and suggestions"
+ ],
+ "testing.role.executorModel.title": [
+  "Исполнитель",
+  "Executor"
+ ],
+ "testing.role.executorModel.description": [
+  "Подтверждённые изменения полигона",
+  "Confirmed sandbox changes"
+ ],
+ "testing.instruction.analysis": [
+  "Анализ",
+  "Analysis"
+ ],
+ "testing.reasoningUnavailable": [
+  "{effort} (недоступен для выбранной роли)",
+  "{effort} (unavailable for the selected role)"
+ ],
+ "testing.how": [
+  "Как работать",
+  "How to work"
+ ],
+ "testing.field.scope": [
+  "Настройки для",
+  "Settings for"
+ ],
+ "testing.field.title": [
+  "Название",
+  "Title"
+ ],
+ "testing.field.group": [
+  "Группа",
+  "Group"
+ ],
+ "testing.field.profile": [
+  "Профиль",
+  "Profile"
+ ],
+ "testing.field.analysis": [
+  "Анализ",
+  "Analysis"
+ ],
+ "testing.option.scope.new": [
+  "Новой задачи",
+  "New task"
+ ],
+ "testing.option.scope.selected": [
+  "Выбранной задачи",
+  "Selected task"
+ ],
+ "testing.option.profile.fast": [
+  "Быстро",
+  "Quick"
+ ],
+ "testing.option.profile.balanced": [
+  "Сбалансированно",
+  "Balanced"
+ ],
+ "testing.option.profile.deep": [
+  "Глубоко",
+  "Deep"
+ ],
+ "testing.option.profile.custom": [
+  "Свой",
+  "Custom"
+ ],
+ "testing.option.analysis.on-demand": [
+  "По запросу",
+  "On request"
+ ],
+ "testing.option.analysis.after-series": [
+  "После серии",
+  "After the series"
+ ],
+ "testing.titlePlaceholder": [
+  "Например: Огонь против босса",
+  "For example: Fire against the boss"
+ ],
+ "testing.noGroup": [
+  "Без группы",
+  "No group"
+ ],
+ "testing.settingsAction": [
+  "⚙ Настройки",
+  "⚙ Settings"
+ ],
+ "testing.saveSettings": [
+  "Сохранить настройки",
+  "Save settings"
+ ],
+ "testing.createTask": [
+  "Создать задачу",
+  "Create task"
+ ],
+ "testing.searchPlaceholder": [
+  "Поиск задач…",
+  "Search tasks…"
+ ],
+ "testing.archive": [
+  "Архив",
+  "Archive"
+ ],
+ "testing.showArchive": [
+  "Показать архив",
+  "Show archive"
+ ],
+ "testing.createGroup": [
+  "Создать группу",
+  "Create group"
+ ],
+ "testing.archiveEmpty": [
+  "Архив пуст.",
+  "Archive is empty."
+ ],
+ "testing.noTasks": [
+  "Задач пока нет.",
+  "No tasks yet."
+ ],
+ "testing.preparationTitle": [
+  "Рабочая копия проекта",
+  "Working copy of the project"
+ ],
+ "testing.preparationActive": [
+  "Создаётся внешний полигон. Можно перейти в другой раздел — подготовка продолжится.",
+  "An external sandbox is being created. You can switch sections; preparation will continue."
+ ],
+ "testing.preparationHelp": [
+  "Оригинал останется неизменным. Все пробы будут выполняться в отдельной копии.",
+  "The original remains unchanged. All trials run in a separate copy."
+ ],
+ "testing.preparationStopped": [
+  "Подготовка остановлена.",
+  "Preparation stopped."
+ ],
+ "testing.prepare": [
+  "Создать рабочую копию",
+  "Create working copy"
+ ],
+ "testing.stop": [
+  "Остановить",
+  "Stop"
+ ]
+}

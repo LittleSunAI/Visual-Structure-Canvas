@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Control Center Command v1",
+  "type": "object",
+  "required": ["commandId", "centerSessionId", "taskId", "type"],
+  "properties": {
+    "commandId": {"type": "string", "minLength": 1},
+    "centerSessionId": {"type": "string", "minLength": 1},
+    "taskId": {"type": "string", "minLength": 1},
+    "type": {"type": "string", "minLength": 1},
+    "expectedTaskRevision": {"type": ["integer", "null"]},
+    "expectedRunRevision": {"type": ["integer", "null"]},
+    "payload": {"type": "object"}
+  },
+  "additionalProperties": true
+}

@@ -1,0 +1,18 @@
+"use strict";
+const {physicalPath}=require("../multi-project/model-source-permissions"),{invariant}=require("../multi-project/errors"),{randomUUID}=require("node:crypto");
+function loggingClaims({sourceRoot,loggingRoot,kind}){return [{resourceRoot:sourceRoot,namespace:"project-baseline",domain:"source",mode:["advisor","reconcile"].includes(kind)?"read":"write",confidence:"exact"},{resourceRoot:loggingRoot,namespace:"project-baseline",domain:"logging",mode:"write",confidence:"exact"}];}
+function createLoggingLifecycle({runtimes,admission,context,rootForProject,accountGeneration=()=>0,cycleForInvocation=()=>null}){
+ return {
+  async mutate(input,operation){const runtime=runtimes.get(input.projectId),active=[...runtime.activeExecutions.values()].find(value=>value.ownerType==="project-logging"&&value.ownerId===String(input.ownerId)&&value.operationId===String(input.operationId));invariant(active?.admissionLeaseId,"DISPATCH_WITHOUT_ADMISSION","Logging mutation has no original lifecycle admission.");admission.validateLease(active.admissionLeaseId,{projectId:input.projectId,ownerType:"project-logging",ownerId:input.ownerId});invariant(!input.signal?.aborted,"LOGGING_STOPPED","Logging mutation stopped.");return operation();},
+  async run(input,operation){
+   const inherited=cycleForInvocation(input),nativeInvocationId=input.nativeInvocationId||inherited?.nativeInvocationId||randomUUID(),runtime=runtimes.get(input.projectId,{allowClosing:true}),ownerId=String(input.ownerId),sourceRoot=physicalPath(runtime.sourceRoot),loggingRoot=physicalPath(rootForProject(input.projectId)),kind=["advisor","reconcile"].includes(input.kind)?input.kind:"writer",claims=loggingClaims({sourceRoot,loggingRoot,kind}),cycle=(input.cyclePermit||inherited?.permit)?.validate(claims,{requiresModel:false});
+   invariant(!input.sourceRoot||physicalPath(input.sourceRoot)===sourceRoot,"TARGET_MISMATCH","Logging targets another original project.");
+   const lease=await admission.acquire({projectId:input.projectId,ownerType:"project-logging",ownerId,class:kind==="advisor"?"interactive":"background",requiresModel:false,idempotencyKey:`project-logging:${nativeInvocationId}`,accountGeneration:Number(accountGeneration()),resourceClaims:claims,...(cycle?{resourceParent:{leaseId:cycle.leaseId,generation:cycle.generation,parentOwnerType:cycle.ownerType,parentOwnerId:cycle.ownerId}}:{})},{signal:input.signal,requestScopedCancellation:true});
+   const key=JSON.stringify(["project-logging",ownerId,nativeInvocationId]);let record=null,timer=null,outcome="completed",failure=null;
+   try{admission.validateLease(lease.leaseId,{projectId:input.projectId,ownerType:"project-logging",ownerId});const fresh=runtimes.get(input.projectId,{allowClosing:true});invariant(fresh===runtime&&physicalPath(fresh.sourceRoot)===sourceRoot&&(!fresh.lifecycle||fresh.lifecycle==="open"),"TARGET_MISMATCH","Logging runtime changed while waiting.");invariant(!input.signal?.aborted,"LOGGING_STOPPED","Logging stopped before native dispatch.");record=Object.freeze({ownerType:"project-logging",ownerId,operationId:String(input.operationId),nativeInvocationId,kind,admissionLeaseId:lease.leaseId});runtime.activeExecutions.set(key,record);timer=setInterval(()=>admission.heartbeat(lease.leaseId).catch(error=>input.onLeaseLost?.(error)),10000);timer.unref?.();return await context.run(runtime,operation);}
+   catch(error){failure=error;outcome=input.signal?.aborted||error.code==="LOGGING_STOPPED"?"stopped":"error";throw error;}
+   finally{clearInterval(timer);if(record&&runtime.activeExecutions.get(key)===record)runtime.activeExecutions.delete(key);await admission.release(lease.leaseId,{outcome,error:failure});}
+  }
+ };
+}
+module.exports={createLoggingLifecycle,loggingClaims};

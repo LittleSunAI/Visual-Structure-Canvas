@@ -1,0 +1,210 @@
+{
+  "checks.work.dispositionComment": [
+    "Комментарий к решению {disposition} (необязательно):",
+    "Comment on “{disposition}” (optional):"
+  ],
+  "checks.work.coverage": [
+    "Фактический охват",
+    "Actual coverage"
+  ],
+  "checks.work.included": [
+    "Включено",
+    "Included"
+  ],
+  "checks.work.excluded": [
+    "Исключено",
+    "Excluded"
+  ],
+  "checks.work.unsupported": [
+    "Неподдерживаемо",
+    "Unsupported"
+  ],
+  "checks.work.unreadable": [
+    "Нечитаемо",
+    "Unreadable"
+  ],
+  "checks.work.truncated": [
+    "Обрезано",
+    "Truncated"
+  ],
+  "checks.work.criteria": [
+    "Критерии",
+    "Criteria"
+  ],
+  "checks.work.phase": [
+    "Фаза",
+    "Phase"
+  ],
+  "checks.work.mode": [
+    "Режим",
+    "Mode"
+  ],
+  "checks.work.passes": [
+    "Проходы",
+    "Passes"
+  ],
+  "checks.work.seriesResult": [
+    "Итог серии",
+    "Series result"
+  ],
+  "checks.work.preparing": [
+    "Подготовка проверки",
+    "Preparing a review"
+  ],
+  "checks.work.preparingHint": [
+    "Выберите параметры слева. Можно сразу начать или предварительно обсудить задание с Ассистентом.",
+    "Choose the settings on the left. Start immediately or discuss the task with the assistant first."
+  ],
+  "checks.work.findings": [
+    "Находки",
+    "Findings"
+  ],
+  "checks.work.empty": [
+    "Результаты появятся после проверки.",
+    "Results will appear after the review."
+  ],
+  "checks.work.findingsCount": [
+    "{count} из {total}",
+    "{count} of {total}"
+  ],
+  "checks.work.sessionHistory": [
+    "История сессии",
+    "Session history"
+  ],
+  "checks.work.attachments": [
+    "Явно добавленные вложения",
+    "Explicitly added attachments"
+  ],
+  "checks.work.showGaps": [
+    "Показать пробелы",
+    "Show coverage gaps"
+  ],
+  "checks.work.runtimeGaps": [
+    "Пробелы выполнения",
+    "Execution gaps"
+  ],
+  "checks.work.delivery": [
+    "Передача материалов",
+    "Material delivery"
+  ],
+  "checks.work.role": [
+    "Роль",
+    "Role"
+  ],
+  "checks.work.model": [
+    "Модель",
+    "Model"
+  ],
+  "checks.work.effort": [
+    "Рассуждение",
+    "Reasoning"
+  ],
+  "checks.work.documents": [
+    "Документы",
+    "Documents"
+  ],
+  "checks.work.warnings": [
+    "Предупреждения",
+    "Warnings"
+  ],
+  "checks.work.context": [
+    "Контекст",
+    "Context"
+  ],
+  "checks.work.deliveryContents": [
+    "Состав последней передачи",
+    "Contents of the latest delivery"
+  ],
+  "checks.work.receiptHint": [
+    "Квитанция создаётся только после реального ответа модели.",
+    "A receipt is created only after an actual model response."
+  ],
+  "checks.work.notDelivered": [
+    "Модель ещё не получала материалы этой проверки.",
+    "The model has not received this review’s materials yet."
+  ],
+  "checks.work.delivered": [
+    "{count} доставлено",
+    "{count} delivered"
+  ],
+  "checks.work.filters": [
+    "Фильтры",
+    "Filters"
+  ],
+  "checks.work.filter.severity": [
+    "Важность",
+    "Severity"
+  ],
+  "checks.work.filter.status": [
+    "Состояние",
+    "State"
+  ],
+  "checks.work.filter.checker": [
+    "Проверяющий",
+    "Reviewer"
+  ],
+  "checks.work.filter.scope": [
+    "Привязка к коду",
+    "Code mapping"
+  ],
+  "checks.work.findingConfidence": [
+    "уверенность",
+    "confidence"
+  ],
+  "checks.work.findingUnmapped": [
+    "не сопоставлено",
+    "unmapped"
+  ],
+  "checks.work.filter.confidence": [
+    "Уверенность",
+    "Confidence"
+  ],
+  "checks.work.filter.autoFix": [
+    "Исправление",
+    "Correction"
+  ],
+  "checks.work.query": [
+    "Поиск находок",
+    "Search findings"
+  ],
+  "checks.work.queryPlaceholder": [
+    "Поиск находок…",
+    "Search findings…"
+  ],
+  "checks.work.disposition.active": [
+    "Активна",
+    "Active"
+  ],
+  "checks.work.disposition.false-positive": [
+    "Ложная",
+    "False positive"
+  ],
+  "checks.work.disposition.deferred": [
+    "Отложить",
+    "Defer"
+  ],
+  "checks.work.disposition.excluded": [
+    "Исключить",
+    "Exclude"
+  ],
+  "checks.work.addToPlan": [
+    "В план",
+    "Add to plan"
+  ],
+  "checks.work.unit.bytes": [
+    "Б",
+    "B"
+  ],
+  "checks.work.unit.kilobytes": [
+    "КБ",
+    "KB"
+  ],
+  "checks.work.unit.megabytes": [
+    "МБ",
+    "MB"
+  ],
+  "checks.work.unit.gigabytes": [
+    "ГБ",
+    "GB"
+  ]
+}

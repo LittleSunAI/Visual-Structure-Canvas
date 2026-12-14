@@ -1,0 +1,21 @@
+{
+  "project": "ggml-org/whisper.cpp",
+  "version": "v1.9.1",
+  "source": "https://github.com/ggml-org/whisper.cpp/releases/download/v1.9.1/whisper-bin-x64.zip",
+  "archiveSha256": "7d8be46ecd31828e1eb7a2ecdd0d6b314feafd82163038ab6092594b0a063539",
+  "files": {
+    "ggml.dll": "db753141098018ab482796052a61e727ee0106cbc280f28397f6a111b5e667d7",
+    "ggml-base.dll": "8be6f3e06388b3a9aac75d29bec86363e2e2f5b0cee86ce6438866bcac0bcf86",
+    "ggml-cpu-alderlake.dll": "323408503da53ccc67248b26d711f16d73d2d6239f7703a00a6a18b60ed5b8b8",
+    "ggml-cpu-cannonlake.dll": "0f659d98b823bb871c7845787bba7485facd220099cf58aa773652b9b842ab2e",
+    "ggml-cpu-cascadelake.dll": "8116b0e516134139de29400c536ecf06fe708ce1a078a96d30b562b30d524fbe",
+    "ggml-cpu-haswell.dll": "e5925923a47672392f9e9c8c92e4b9b65ea473948bf4f568a0300a3a42485135",
+    "ggml-cpu-icelake.dll": "b726d528bee0c811c6b2ad8775357379d651cabb487bbf800331697fe73da187",
+    "ggml-cpu-sandybridge.dll": "1c49c64817233b2447ca305b41c66afa4bed31b058bc190a98af2a30cc703542",
+    "ggml-cpu-skylakex.dll": "06082dc62a09a82fbba4aab49b2c049b96db84c5fc561a446a8ddbfb9b20bf86",
+    "ggml-cpu-sse42.dll": "9a8f55ff1dfad231aa6250ac52c330c5bfa5c4c37691c8b591a68b52090ce40c",
+    "ggml-cpu-x64.dll": "45ff644d301b8a1fffc7c5e3864205047360eb197814c7311f366d106bb5b19f",
+    "whisper.dll": "b31690c12461517fe9774e61318ab63a69972b948151feed98b913be35f708b6",
+    "whisper-cli.exe": "58245314fb73b30fbd0cf0542c5c172e23f02b6eb7cad7b51e792439cf5e1755"
+  }
+}

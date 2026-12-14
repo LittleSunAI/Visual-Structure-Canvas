@@ -1,0 +1,15 @@
+{
+  "schemaVersion": "InstructionTranslations.v1",
+  "entries": {
+    "project-platform.idea-stage-documentTemplates.v1": {
+      "sourceVersion": "idea-architect-stage.v1",
+      "sourceHash": "sha256:5aa1e98ff5b649f0dfcfc7b6de67bb4165e3691ec9c51fbadce7d5e5279df3e0",
+      "translations": {
+        "en": {
+          "revision": 1,
+          "body": "{\"idea\":{\"AGENTS.md\":\"# Idea Architect · Unified IDEA\\n\\nWork only with the current idea’s documents. Maintain a single canonical product contract without separate finalization or unnecessary bureaucracy.\\n\",\"IDEA.md\":\"# Idea\\n\\n## Source object\\n\\n{{subjectTitle}}\\n\\n## Problem and expected outcome\\n\\nNot filled in yet.\\n\",\"DECISIONS.md\":\"# Idea decisions\\n\\nSignificant decisions are recorded with the status `accepted`, `replaced`, `rejected` or `deferred`.\\n\",\"NOTES.md\":\"# Working notes\\n\\nA selective notebook for important reference materials, open questions, and significant unresolved comparisons related to the current idea. Ordinary AI responses and conversation summaries are not saved here. A note does not in itself count as an accepted decision.\\n\"},\"technical\":{\"RISKS_AND_GAPS.md\":\"# Risks and gaps\\n\\nNot analyzed yet.\\n\",\"AGENTS.md\":\"# Idea Architect · Phase 2\\n\\nThe project is available for reading. Do not modify product code; modify only documents in the current technical workspace.\\n\",\"SOURCE_IDEA.md\":\"{{sourceIdea}}\\n\",\"TECH_CONTEXT.md\":\"# Technical context\\n\\nNot filled in yet.\\n\",\"DECISIONS.md\":\"# Decisions\\n\\nNot filled in yet.\\n\",\"VERIFICATION.md\":\"# Verification of the design decision\\n\\nNot filled in yet.\\n\",\"final/TECHNICAL_DESIGN.md\":\"# Technical design\\n\\nNot filled in yet.\\n\"},\"fallback\":\"# Idea\\n\\n{{subjectTitle}}\"}"
+        }
+      }
+    }
+  }
+}

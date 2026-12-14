@@ -1,0 +1,765 @@
+{
+  "schemaVersion": 1,
+  "articles": {
+    "workspace": {
+      "sourceHash": "41bfb10ed98a7985d882e2f728d9f0e0b53447a740a00926b28128c9a75f95d6",
+      "title": [
+        "Projects and workspace"
+      ],
+      "aliases": [
+        [
+          "project"
+        ],
+        [
+          "project tabs"
+        ],
+        [
+          "opening"
+        ],
+        [
+          "saving"
+        ]
+      ],
+      "paragraphs": [
+        [
+          "The top bar shows open projects. Selecting a tab changes the workspace: the canvas, documents and tasks must belong to the selected project. If no project is open, the tutorial skips only its optional tab."
+        ],
+        [
+          "File commands open, save and transfer project data. Switching tabs, closing a project and deleting data serve different purposes. Before acting, check the selected project and the standard confirmation."
+        ]
+      ]
+    },
+    "ideas": {
+      "sourceHash": "8438b2e62bb4e382edd9562010982c2cbb315a8190274696c7350f744066fc2f",
+      "title": [
+        "My ideas and capsules"
+      ],
+      "aliases": [
+        [
+          "idea"
+        ],
+        [
+          "capsule"
+        ],
+        [
+          "text card"
+        ],
+        [
+          "template"
+        ],
+        [
+          "group"
+        ]
+      ],
+      "paragraphs": [
+        [
+          "Regular capsules are placed in My ideas. Text, files, images, music and links each have their own forms. Groups bring related elements together, while templates add independent copies of prepared capsules."
+        ],
+        [
+          "Available actions depend on the selected capsule type. Editing changes its fields, reading opens an available document, and copying creates a separate element. System capsules in the implementation map do not receive every action available for regular capsules."
+        ]
+      ]
+    },
+    "realization": {
+      "sourceHash": "f72297d6d43c820dd92bb9565ffe15678202865b5afa6a6a3afb2c4e5e44fae9",
+      "title": [
+        "Implementation map"
+      ],
+      "aliases": [
+        [
+          "implementation map"
+        ],
+        [
+          "my ideas"
+        ],
+        [
+          "map update"
+        ],
+        [
+          "project capsules"
+        ]
+      ],
+      "paragraphs": [
+        [
+          "My ideas and Implementation map are two independent spaces within the idea map. The implementation map shows system capsules for the current project and their linked documents. It must remain available regardless of the state of the Implementation tool."
+        ],
+        [
+          "Selecting a capsule opens its details, document and table of contents. Search helps find the required object. Including capsules in an update, selecting a scope and starting the update are separate actions."
+        ]
+      ]
+    },
+    "code": {
+      "sourceHash": "c39b464306fc807f34057e2ba68eeb1c266f4a79c0f5c90a59ad4c0d6863f4ac",
+      "title": [
+        "Reading the code map"
+      ],
+      "aliases": [
+        [
+          "code"
+        ],
+        [
+          "calls"
+        ],
+        [
+          "dependencies"
+        ],
+        [
+          "folders"
+        ],
+        [
+          "descriptions"
+        ]
+      ],
+      "paragraphs": [
+        [
+          "Projection, call direction and dependency scope determine which relationships appear on the code map. Folder, column and color settings change the presentation. They do not move files on disk."
+        ],
+        [
+          "Code descriptions are prepared for the selected scope and level of detail. Search uses available map data and does not update descriptions by itself. When examining a change, compare the description with the current source code."
+        ]
+      ]
+    },
+    "architect": {
+      "sourceHash": "b9b29cd04e884a484c6b4ae906bf19654de7a2fb2b2ad8d278f479162361d1e8",
+      "title": [
+        "Developing an idea in stages"
+      ],
+      "aliases": [
+        [
+          "development"
+        ],
+        [
+          "concept"
+        ],
+        [
+          "stages"
+        ],
+        [
+          "documents"
+        ],
+        [
+          "idea archive"
+        ]
+      ],
+      "paragraphs": [
+        [
+          "Select a saved idea or prepare a new one. The original concept and materials provide the basis for development; participation and access limit how independently workers act. Preparation starts with a separate command."
+        ],
+        [
+          "Stages bring together documents and conversations for the selected idea. The table of contents and comparison help you read and compare versions. Archiving retains the record outside the working list; deletion is a separate action requiring confirmation."
+        ]
+      ]
+    },
+    "exchange": {
+      "sourceHash": "d172b1d50cdbfc1fcd91bda9bb8fae15534b4cbeaa3becea7a90c167acf300cb",
+      "title": [
+        "Exchanging development documents"
+      ],
+      "aliases": [
+        [
+          "export"
+        ],
+        [
+          "import"
+        ],
+        [
+          "conflict"
+        ],
+        [
+          "snapshot"
+        ],
+        [
+          "merge"
+        ]
+      ],
+      "paragraphs": [
+        [
+          "The exchange window lets you prepare document transfers and inspect their contents. Export, import, merge and saving a separate copy are different actions. Opening the window alone does not confirm replacement of materials."
+        ],
+        [
+          "Before applying an import, check its owner, versions and conflicts. Exchange snapshots help compare document sets; they are not project recovery drafts. The tutorial shows the window without importing or replacing anything."
+        ]
+      ]
+    },
+    "workflow-route": {
+      "sourceHash": "468bf9ba46b0065ad1c54c708a0582a5077e0b6c4d5ede6657a950caeefb22fd",
+      "title": [
+        "Assignment source and participation"
+      ],
+      "aliases": [
+        [
+          "source"
+        ],
+        [
+          "direct assignment"
+        ],
+        [
+          "thinker"
+        ],
+        [
+          "participation"
+        ],
+        [
+          "autonomy"
+        ]
+      ],
+      "paragraphs": [
+        [
+          "The source determines the work route. Discussion and documents use the Thinker and prepare missing materials according to settings. A direct assignment goes to the Executor without preparing TECH and PLAN."
+        ],
+        [
+          "Participation determines which decisions the user makes and how independently AI acts. This choice applies to the entire work. It does not replace access permissions or user-check cards."
+        ]
+      ]
+    },
+    "implementation-plan": {
+      "sourceHash": "47362867f9ca1eb6bf7c321b792290b8557840b94de1fb8b623bb1a320a6cdec",
+      "title": [
+        "Implementation plan and execution"
+      ],
+      "aliases": [
+        [
+          "plan"
+        ],
+        [
+          "create plan"
+        ],
+        [
+          "accepted plan"
+        ],
+        [
+          "as a whole"
+        ],
+        [
+          "step by step"
+        ]
+      ],
+      "paragraphs": [
+        [
+          "The implementation plan describes implementation groups and steps. Existing settings allow you to prepare a new plan, use an accepted plan from documents or work without a plan. Without a plan, execution proceeds as a whole."
+        ],
+        [
+          "Step-by-step execution applies when using a plan. The level of detail applies only to a new plan. The additional cross-check looks for contradictions between specifications; it does not replace preparing and checking each individual specification."
+        ]
+      ]
+    },
+    "step-checks": {
+      "sourceHash": "bbe4c7b4ab6cbb01feaff679d6b1b23d5e17565e193e383fa2033ee00df55492",
+      "title": [
+        "Checks after steps"
+      ],
+      "aliases": [
+        [
+          "step check"
+        ],
+        [
+          "after a step"
+        ],
+        [
+          "after steps"
+        ]
+      ],
+      "paragraphs": [
+        [
+          "Checks after steps verify the result of each implementation step. They require an implementation plan and step-by-step execution. The switch is in the execution group, below the related settings."
+        ],
+        [
+          "This mode does not apply when executing as a whole or without a plan. An inactive setting must remain understandable without changing its meaning. Final checks are enabled separately and evaluate the completed result after implementation."
+        ]
+      ]
+    },
+    "final-checks": {
+      "sourceHash": "7c258293c57e684f5cbccb8f11a370ed48998e325ea0ac286f9fbafa65b0d7ff",
+      "title": [
+        "Final implementation checks"
+      ],
+      "aliases": [
+        [
+          "final check"
+        ],
+        [
+          "coverage"
+        ],
+        [
+          "check categories"
+        ],
+        [
+          "passes"
+        ],
+        [
+          "findings"
+        ]
+      ],
+      "paragraphs": [
+        [
+          "Final checks run after the completed result has been implemented. Selected categories determine what is checked: compliance with the assignment, interface, security, performance and functionality. The main switch and the categories serve different purposes."
+        ],
+        [
+          "Coverage selects checking the whole result or the results of parts of the implementation plan. Behavior determines how findings are handled, while the maximum passes setting limits repeated checking and correction. This interface does not add a separate user choice to create a new checking plan or use an accepted one."
+        ]
+      ]
+    },
+    "manual-checks": {
+      "sourceHash": "91c2d31c5c25835165371f387dd14f2eea6308beef9274316f5376887ca69b7e",
+      "title": [
+        "User checks and screenshots"
+      ],
+      "aliases": [
+        [
+          "manual acceptance"
+        ],
+        [
+          "user"
+        ],
+        [
+          "passed"
+        ],
+        [
+          "skip"
+        ],
+        [
+          "screenshots"
+        ]
+      ],
+      "paragraphs": [
+        [
+          "When separate user-check tasks are provided, Canvas shows cards with an action and an expected result. Mark a check as passed only after performing it. Skipping differs from passing, and findings follow the standard route."
+        ],
+        [
+          "Screenshots may be unnecessary, requested as needed or mandatory. Additional requirements are specified separately. A screenshot confirms a particular appearance of the result and does not replace functional testing."
+        ]
+      ]
+    },
+    "models": {
+      "sourceHash": "32c5184770309bc6dbd60043a8104855083ddb87537cdc39975b689d81e99b10",
+      "title": [
+        "Models, reasoning, access and instructions"
+      ],
+      "aliases": [
+        [
+          "model"
+        ],
+        [
+          "reasoning"
+        ],
+        [
+          "role"
+        ],
+        [
+          "instructions"
+        ],
+        [
+          "access"
+        ]
+      ],
+      "paragraphs": [
+        [
+          "A model is selected for a specific worker role. Reasoning level sets the available depth of task processing; values depend on the model. Instructions supplement the role’s purpose, while access limits permitted actions."
+        ],
+        [
+          "Tool settings differ. In Testing, four model fields share one reasoning level. Content settings differ from Implementation settings; use the fields available in the form."
+        ]
+      ]
+    },
+    "project-checks": {
+      "sourceHash": "f3cf8e126a5657b41f8513000ce51ded1921beb384839e1c982654c781065a04",
+      "title": [
+        "Independent project check"
+      ],
+      "aliases": [
+        [
+          "checkers"
+        ],
+        [
+          "findings"
+        ],
+        [
+          "evidence"
+        ],
+        [
+          "fix plan"
+        ]
+      ],
+      "paragraphs": [
+        [
+          "Project checking has its own scope, set of checkers and criteria. Its results include findings and related evidence. Filters change the displayed list without deleting hidden records."
+        ],
+        [
+          "Compare each finding with the current file version. Decisions, a fix plan, rechecking and restoring the original state have different consequences. This tool does not replace final checks for an implementation task."
+        ]
+      ]
+    },
+    "testing": {
+      "sourceHash": "2ba1e33b9b7f8de3b88133c09f7e29b2ed23231e1ba086e0b0503c013907637e",
+      "title": [
+        "Experiments and applying a variant"
+      ],
+      "aliases": [
+        [
+          "testing"
+        ],
+        [
+          "experiment"
+        ],
+        [
+          "series"
+        ],
+        [
+          "metric"
+        ],
+        [
+          "variant"
+        ]
+      ],
+      "paragraphs": [
+        [
+          "In Testing, tasks and groups bring together materials, experiments and observations. Preparation, execution and analysis use separate commands. A metric refers to specific results in the selected series."
+        ],
+        [
+          "Before applying a variant, compare results and proposed files. Preparing application requires separate confirmation. Standard rollback and recovery tools handle cancellation or incomplete application."
+        ]
+      ]
+    },
+    "cleanup": {
+      "sourceHash": "09c4737ab7c9e7a4273de6665f531609612f9146203c58a4297456ee2dc71d95",
+      "title": [
+        "Project cleanup"
+      ],
+      "aliases": [
+        [
+          "unneeded"
+        ],
+        [
+          "candidate"
+        ],
+        [
+          "protected paths"
+        ],
+        [
+          "categories"
+        ],
+        [
+          "deletion"
+        ]
+      ],
+      "paragraphs": [
+        [
+          "The cleanup preset and categories define what to look for. Scope, included paths and protected paths limit changes. Depth, policy and confirmation define the intended working method."
+        ],
+        [
+          "A candidate is a proposal to examine, not an already deleted file. Review the reasoning, make a decision and check the changes actually made. Analysis, execution, result checking and recovery information retain their own stages."
+        ]
+      ]
+    },
+    "logging": {
+      "sourceHash": "b0c144dc517c080cfa25f90aae5ee1c15ae6184d1160ecf4a8d40494f080b58e",
+      "title": [
+        "Preparing logging and collecting events"
+      ],
+      "aliases": [
+        [
+          "logs"
+        ],
+        [
+          "logging"
+        ],
+        [
+          "categories"
+        ],
+        [
+          "levels"
+        ],
+        [
+          "journal"
+        ]
+      ],
+      "paragraphs": [
+        [
+          "Preparing logging concerns changes to the project. Categories, levels, scope and handling existing entries are configured before starting this work. The corresponding setting enables review of the result before application."
+        ],
+        [
+          "Active event collection has its own profile. The catalog shows logging points, while the journal shows collected events. Filtering the journal does not change code or remove logging."
+        ]
+      ]
+    },
+    "content": {
+      "sourceHash": "570a534016ccb1315147d78b11c2eb35e0ae6e023d8be2ec8ff5446d171813d6",
+      "title": [
+        "Materials and content"
+      ],
+      "aliases": [
+        [
+          "content"
+        ],
+        [
+          "content enrichment"
+        ],
+        [
+          "requirements"
+        ],
+        [
+          "evaluation"
+        ],
+        [
+          "application"
+        ]
+      ],
+      "paragraphs": [
+        [
+          "Materials belong to a task, group or selected content object. Add them using the supported methods and find them with search and filters. Check each material’s origin and suitability."
+        ],
+        [
+          "Requirements clarify the expected result. Preparation, preparation with application, analysis and evaluation have different effects. The right panel contains Work, Information and Chats; a shared template must not replace them with invented sections."
+        ]
+      ]
+    },
+    "design": {
+      "sourceHash": "6cb2e1a1cdaa5044ceec463eb690d6f6ee63e1bbdbb406cca0792a8a1127ea78",
+      "title": [
+        "UI design screens and variants"
+      ],
+      "aliases": [
+        [
+          "design"
+        ],
+        [
+          "screen"
+        ],
+        [
+          "screen area"
+        ],
+        [
+          "preview"
+        ],
+        [
+          "demonstrations"
+        ]
+      ],
+      "paragraphs": [
+        [
+          "Design material is linked to a screen and its area. Preferences and variation freedom define permitted changes. Some initial settings may be protected from editing in an existing task."
+        ],
+        [
+          "Preview shows the current build, comparison helps choose a variant, and demonstrations retain prepared presentations. Discussing and checking a design does not mean implementing it. An accepted result is handed to the standard Implementation workflow with a separate command."
+        ]
+      ]
+    },
+    "autotests": {
+      "sourceHash": "5f6a3a5cf8ab68b4e290a48849d0e9e2ce3459a3d4cde889e3073bfe22866261",
+      "title": [
+        "Automated tests and run results"
+      ],
+      "aliases": [
+        [
+          "unit"
+        ],
+        [
+          "smoke"
+        ],
+        [
+          "real"
+        ],
+        [
+          "UI"
+        ],
+        [
+          "integration"
+        ],
+        [
+          "tests"
+        ]
+      ],
+      "paragraphs": [
+        [
+          "Choose test types and filters, then select the required set. Refreshing the list and selecting checkboxes do not start execution. Each run retains its own results, checks and output."
+        ],
+        [
+          "The chat helps prepare and examine tests through the supported roles. Stopping a response and stopping test execution are different commands. An earlier successful run does not prove that a new project version works."
+        ]
+      ]
+    },
+    "assistant": {
+      "sourceHash": "f37c9c303be14aba530529c877abc4f031546811aeba471ae26b222b2099dab6",
+      "title": [
+        "Assistant, assignments and notifications"
+      ],
+      "aliases": [
+        [
+          "chat"
+        ],
+        [
+          "analyst"
+        ],
+        [
+          "executor"
+        ],
+        [
+          "assignments"
+        ],
+        [
+          "do not disturb"
+        ]
+      ],
+      "paragraphs": [
+        [
+          "The Assistant brings together conversation, materials, assignments, questions and saved agreements. Discussion alone must not create work without an explicit assignment. Permissions to read and change files are configured separately."
+        ],
+        [
+          "Answers to questions and task notifications serve different purposes. Viewing a notification does not restart the task. Pausing conversation, closing its window and turning off the Assistant must remain distinct; the state is shown in the panel and overlay."
+        ]
+      ]
+    },
+    "voice": {
+      "sourceHash": "998a065ae40a90f47544a0eb0733cb03563fc8263168e0d9a51a9b1f39030765",
+      "title": [
+        "Wake detection, recognition and speech output"
+      ],
+      "aliases": [
+        [
+          "voice"
+        ],
+        [
+          "Vosk"
+        ],
+        [
+          "OpenWakeWord"
+        ],
+        [
+          "wake phrase"
+        ],
+        [
+          "Silero"
+        ],
+        [
+          "Piper"
+        ]
+      ],
+      "paragraphs": [
+        [
+          "Wake detection listens for the wake phrase, recognition converts the following speech to text, and speech output plays the completed answer. These services are selected and tested separately. The speech queue must not replace the message queue."
+        ],
+        [
+          "Vosk works with recognized phrases. OpenWakeWord uses a prepared wake-phrase model; a custom name requires samples and model preparation. Speech voices depend on the selected service and installed models, so a single promised list for every service would be incorrect."
+        ]
+      ]
+    },
+    "reading": {
+      "sourceHash": "b664b3ed096fc78c031d97a43f520ed9554c6c79f1f772c78f15d6f1c4fe0faf",
+      "title": [
+        "Documents, search and versions"
+      ],
+      "aliases": [
+        [
+          "document"
+        ],
+        [
+          "table of contents"
+        ],
+        [
+          "search"
+        ],
+        [
+          "version"
+        ],
+        [
+          "viewing"
+        ]
+      ],
+      "paragraphs": [
+        [
+          "A document belongs to a specific task, idea or capsule and has its own version. Navigation, the table of contents and search help you read without changing its contents. Selecting a different owner must also change the available material."
+        ],
+        [
+          "Comparison shows differences between versions without automatically accepting either one. Opening in an external application depends on the file type. Closing the viewer does not delete the source material."
+        ]
+      ]
+    },
+    "center": {
+      "sourceHash": "6bdd00a514f3dc552b5394de6d716dd001c6b9fb8fdbaff09d1be8a28a72e068",
+      "title": [
+        "Control Center"
+      ],
+      "aliases": [
+        [
+          "center"
+        ],
+        [
+          "all tasks"
+        ],
+        [
+          "pending decisions"
+        ],
+        [
+          "projects"
+        ]
+      ],
+      "paragraphs": [
+        [
+          "The Control Center gathers information about work across projects and tools. It helps locate tasks, pending questions and current states. Check the owner of every entry."
+        ],
+        [
+          "Opening the overview does not resume all tasks. Actions operate in the selected entry’s context using the standard access and state checks. Tutorials can present these areas but do not run the actions."
+        ]
+      ]
+    },
+    "interface-help": {
+      "sourceHash": "d051e38763c568ea4aeb4532d8b589fd217404df8864396f15b8d72dc673552e",
+      "title": [
+        "Interface settings and detailed tooltips"
+      ],
+      "aliases": [
+        [
+          "tooltips"
+        ],
+        [
+          "disable"
+        ],
+        [
+          "scale"
+        ],
+        [
+          "density"
+        ],
+        [
+          "help"
+        ]
+      ],
+      "paragraphs": [
+        [
+          "Interface scale, text sizes, density and theme help adapt Canvas to your screen. Canvas zoom is controlled separately. Explanations and buttons must remain readable when text size increases."
+        ],
+        [
+          "Detailed tooltips are enabled in Settings → Interface. Disabling them removes expanded hover explanations while preserving accessible element names and short labels for icon buttons. Tutorials and the encyclopedia remain available through Help."
+        ]
+      ]
+    },
+    "journal": {
+      "sourceHash": "9cc23376dd4841d7de10905e425700ae94f508e73c43d6f12f3695b64ad30aac",
+      "title": [
+        "Canvas and product journal"
+      ],
+      "aliases": [
+        [
+          "journal"
+        ],
+        [
+          "events"
+        ],
+        [
+          "diagnostics"
+        ],
+        [
+          "file logging"
+        ]
+      ],
+      "paragraphs": [
+        [
+          "The journal shows events from Canvas and the current project’s product. The selected source determines available entries and commands. Collection detail and the displayed-level filter serve different purposes."
+        ],
+        [
+          "Refresh, export, write testing, clearing session memory and diagnostics use separate commands. Opening help does not execute them. The file logging path and status appear in the journal’s bottom bar."
+        ]
+      ]
+    }
+  }
+}

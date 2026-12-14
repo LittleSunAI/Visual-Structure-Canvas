@@ -1,0 +1,1002 @@
+{
+  "cc.overview.chat.roleMissing": [
+    "Роль не записана",
+    "Role not recorded"
+  ],
+  "cc.overview.chat.replySaved": [
+    "Ответ сохранён",
+    "Response saved"
+  ],
+  "cc.overview.chat.replyUnconfirmed": [
+    "Ответ не подтверждён",
+    "Response not confirmed"
+  ],
+  "cc.overview.chat.attempt": [
+    "Попытка",
+    "Attempt"
+  ],
+  "cc.overview.chat.replyReceived": [
+    "Ответ получен",
+    "Response received"
+  ],
+  "cc.overview.chat.savedReplyUnavailable": [
+    "Сохранённый ответ этого хода недоступен. Квитанция не заменяется пустым успешным ответом.",
+    "The saved response for this turn is unavailable. The receipt alone does not establish a successful response."
+  ],
+  "cc.overview.chat.outputAndTurnBinding": [
+    "Полный выход, модель и точная привязка хода",
+    "Full output, model, and exact turn association"
+  ],
+  "cc.overview.chat.nativeModel": [
+    "Модель native-записи",
+    "Native record model"
+  ],
+  "cc.overview.chat.providerModel": [
+    "Модель провайдера",
+    "Provider model"
+  ],
+  "cc.overview.chat.sourceDoesNotConfirm": [
+    "Не подтверждена этим источником",
+    "Not confirmed by this source"
+  ],
+  "cc.overview.chat.noSavedTurns": [
+    "В доступной странице нет сохранённых ходов выбранной области.",
+    "The available page has no saved turns for the selected area."
+  ],
+  "cc.overview.chat.historyCoverage": [
+    "Источник и полнота истории",
+    "Source and history completeness"
+  ],
+  "cc.overview.chat.ideaOutcome": [
+    "Состояние в сохранённом ответе",
+    "State in the saved response"
+  ],
+  "cc.overview.chat.ideaFullReply": [
+    "Полный сохранённый ответ",
+    "Full saved response"
+  ],
+  "cc.overview.chat.autotestActionBlock": [
+    "Служебный блок действий Canvas",
+    "Canvas action block"
+  ],
+  "cc.overview.check.project": [
+    "Проверка проекта",
+    "Project check"
+  ],
+  "cc.overview.check.fixAnalyst": [
+    "Аналитик исправлений",
+    "Fix analyst"
+  ],
+  "cc.overview.check.fixPlanAuthor": [
+    "Автор плана исправлений",
+    "Fix plan author"
+  ],
+  "cc.overview.check.reviewer": [
+    "Проверяющий",
+    "Reviewer"
+  ],
+  "cc.overview.check.quick": [
+    "Быстрая проверка",
+    "Quick check"
+  ],
+  "cc.overview.check.scopeAnalyst": [
+    "Аналитик области",
+    "Scope analyst"
+  ],
+  "cc.overview.check.semanticAnalyst": [
+    "Аналитик смысловых частей",
+    "Semantic section analyst"
+  ],
+  "cc.overview.check.findingGrouping": [
+    "Группировка находок",
+    "Finding grouping"
+  ],
+  "cc.overview.check.fixImplementer": [
+    "Исполнитель исправлений",
+    "Fix implementer"
+  ],
+  "cc.overview.check.stepReviewer": [
+    "Проверяющий шага",
+    "Step reviewer"
+  ],
+  "cc.overview.check.visual": [
+    "Визуальная проверка",
+    "Visual review"
+  ],
+  "cc.overview.check.assistantPreparation": [
+    "Ассистент · подготовка",
+    "Assistant · preparation"
+  ],
+  "cc.overview.check.findingsAssistant": [
+    "Ассистент · разбор находок",
+    "Assistant · finding analysis"
+  ],
+  "cc.overview.check.specAuthor": [
+    "Автор спецификации",
+    "Specification author"
+  ],
+  "cc.overview.check.specReviewer": [
+    "Проверяющий спецификации",
+    "Specification reviewer"
+  ],
+  "cc.overview.check.specAnalyst": [
+    "Аналитик спецификаций",
+    "Specification analyst"
+  ],
+  "cc.overview.check.specEditor": [
+    "Редактор спецификаций",
+    "Specification editor"
+  ],
+  "cc.overview.check.specSetReviewer": [
+    "Проверяющий комплекта спецификаций",
+    "Specification set reviewer"
+  ],
+  "cc.overview.check.roleRecord": [
+    "Запись роли",
+    "Role record"
+  ],
+  "cc.overview.check.cause": [
+    "Причина",
+    "Cause"
+  ],
+  "cc.overview.check.recommendation": [
+    "Рекомендация",
+    "Recommendation"
+  ],
+  "cc.overview.check.proposedSolution": [
+    "Вариант решения",
+    "Proposed solution"
+  ],
+  "cc.overview.check.descriptionMissing": [
+    "Описание не сохранено",
+    "Description not saved"
+  ],
+  "cc.overview.check.risks": [
+    "Риски",
+    "Risks"
+  ],
+  "cc.overview.check.questions": [
+    "Вопросы для решения",
+    "Questions to resolve"
+  ],
+  "cc.overview.check.questionMissing": [
+    "Текст вопроса не сохранён",
+    "Question text not saved"
+  ],
+  "cc.overview.brief.presetErrors": [
+    "Ошибки",
+    "Errors"
+  ],
+  "cc.overview.brief.presetBehavior": [
+    "Поведение",
+    "Behavior"
+  ],
+  "cc.overview.brief.presetPerformance": [
+    "Производительность",
+    "Performance"
+  ],
+  "cc.overview.brief.presetFull": [
+    "Полная диагностика",
+    "Full diagnostics"
+  ],
+  "cc.overview.brief.mapUpdate": [
+    "Обновить все капсулы кода",
+    "Update all code capsules"
+  ],
+  "cc.overview.brief.mapMissing": [
+    "Добавить недостающие капсулы кода",
+    "Add missing code capsules"
+  ],
+  "cc.overview.brief.mapRebuild": [
+    "Перестроить капсулы кода",
+    "Restructure code capsules"
+  ],
+  "cc.overview.brief.mapSelected": [
+    "Обновить выбранные капсулы кода",
+    "Update selected code capsules"
+  ],
+  "cc.overview.brief.testUnit": [
+    "Модульные",
+    "Unit tests"
+  ],
+  "cc.overview.brief.testIntegration": [
+    "Интеграционные",
+    "Integration tests"
+  ],
+  "cc.overview.brief.testUi": [
+    "Интерфейс",
+    "UI tests"
+  ],
+  "cc.overview.brief.testBasic": [
+    "Базовые",
+    "Basic tests"
+  ],
+  "cc.overview.brief.testReal": [
+    "Реальные",
+    "Real tests"
+  ],
+  "cc.overview.brief.contentDiscuss": [
+    "Обсудить задание",
+    "Discuss the task"
+  ],
+  "cc.overview.brief.contentAnalyze": [
+    "Проанализировать материалы",
+    "Analyze the materials"
+  ],
+  "cc.overview.brief.contentPrepare": [
+    "Подготовить материалы",
+    "Prepare the materials"
+  ],
+  "cc.overview.brief.contentApply": [
+    "Передать во Внедрение",
+    "Hand over to Implementation"
+  ],
+  "cc.overview.brief.contentPrepareApply": [
+    "Подготовить материалы и передать во Внедрение",
+    "Prepare the materials and hand over to Implementation"
+  ],
+  "cc.overview.brief.ideaSubject": [
+    "Предмет: {subject}",
+    "Subject: {subject}"
+  ],
+  "cc.overview.brief.describeCode": [
+    "Описать код",
+    "Describe the code"
+  ],
+  "cc.overview.brief.describeMap": [
+    "Описать карту проекта",
+    "Describe the project map"
+  ],
+  "cc.overview.brief.installLogging": [
+    "Установить логирование",
+    "Set up logging"
+  ],
+  "cc.overview.brief.mapOperationMissing": [
+    "Операция капсул кода не записана",
+    "Code capsule operation not recorded"
+  ],
+  "cc.overview.brief.runAutotests": [
+    "Запуск автотестов",
+    "Run automated tests"
+  ],
+  "cc.overview.brief.roleAssistant": [
+    "Ассистент",
+    "Assistant"
+  ],
+  "cc.overview.brief.roleAnalyst": [
+    "Аналитик",
+    "Analyst"
+  ],
+  "cc.overview.brief.roleLayout": [
+    "Компоновщик",
+    "Layout designer"
+  ],
+  "cc.overview.brief.roleDesigner": [
+    "Дизайнер",
+    "Designer"
+  ],
+  "cc.overview.brief.roleReviewer": [
+    "Проверяющий",
+    "Reviewer"
+  ],
+  "cc.overview.brief.rolePlanAuthor": [
+    "Автор плана",
+    "Plan author"
+  ],
+  "cc.overview.brief.rolePlanReview": [
+    "Проверка плана",
+    "Plan review"
+  ],
+  "cc.overview.brief.roleExecutor": [
+    "Исполнитель",
+    "Executor"
+  ],
+  "cc.overview.brief.roleStepReview": [
+    "Проверка шага",
+    "Step review"
+  ],
+  "cc.overview.brief.roleFinalReview": [
+    "Итоговая проверка",
+    "Final review"
+  ],
+  "cc.overview.brief.roleFixPlanner": [
+    "План исправления",
+    "Fix planner"
+  ],
+  "cc.overview.brief.roleFixPlanReview": [
+    "Проверка плана исправления",
+    "Fix plan review"
+  ],
+  "cc.overview.brief.roleFixExecutor": [
+    "Исполнитель исправления",
+    "Fix implementer"
+  ],
+  "cc.overview.brief.roleFixReview": [
+    "Проверка исправления",
+    "Fix review"
+  ],
+  "cc.overview.brief.roleLocalFile": [
+    "Локальная проверка файла",
+    "Local file test"
+  ],
+  "cc.overview.brief.roleStructureAuthor": [
+    "Автор структуры",
+    "Structure author"
+  ],
+  "cc.overview.brief.roleStructureReview": [
+    "Проверка структуры",
+    "Structure review"
+  ],
+  "cc.overview.brief.roleMapping": [
+    "Сопоставление кода",
+    "Code mapping"
+  ],
+  "cc.overview.brief.roleSectionAuthor": [
+    "Автор раздела",
+    "Section author"
+  ],
+  "cc.overview.brief.roleSectionReview": [
+    "Проверка раздела",
+    "Section review"
+  ],
+  "cc.overview.brief.roleDocumentAuthor": [
+    "Автор документа",
+    "Document author"
+  ],
+  "cc.overview.brief.roleTechnicalReview": [
+    "Техническая проверка",
+    "Technical review"
+  ],
+  "cc.overview.brief.roleEditorialReview": [
+    "Редакторская проверка",
+    "Editorial review"
+  ],
+  "cc.overview.brief.queued": [
+    "В очереди",
+    "Queued"
+  ],
+  "cc.overview.brief.now": [
+    "Сейчас",
+    "Current"
+  ],
+  "cc.overview.brief.savedTurn": [
+    "Сохранённый ход",
+    "Saved turn"
+  ],
+  "cc.overview.brief.testFile": [
+    "Файл проверки: {path}",
+    "Test file: {path}"
+  ],
+  "cc.overview.brief.sourceChanged": [
+    "Основание изменилось",
+    "Source basis changed"
+  ],
+  "cc.overview.brief.failedTests": [
+    "Только неуспешные",
+    "Failures only"
+  ],
+  "cc.overview.brief.quickTests": [
+    "Быстрые",
+    "Quick tests"
+  ],
+  "cc.overview.brief.excludeSlow": [
+    "Без медленных",
+    "Exclude slow tests"
+  ],
+  "cc.overview.brief.excludeUi": [
+    "Без UI",
+    "Exclude UI tests"
+  ],
+  "cc.overview.brief.excludeReal": [
+    "Без реальных",
+    "Exclude real tests"
+  ],
+  "cc.overview.brief.scopeWhole": [
+    "Область: весь проект",
+    "Scope: entire project"
+  ],
+  "cc.overview.brief.file": [
+    "Файл: {path}",
+    "File: {path}"
+  ],
+  "cc.overview.brief.folder": [
+    "Папка: {path}",
+    "Folder: {path}"
+  ],
+  "cc.overview.brief.notRecorded": [
+    "не записано",
+    "not recorded"
+  ],
+  "cc.overview.brief.scopeMissing": [
+    "Область не записана",
+    "Scope not recorded"
+  ],
+  "cc.overview.brief.cleanupRemoved": [
+    "удалено {count}",
+    "Deleted: {count}"
+  ],
+  "cc.overview.brief.cleanupReturned": [
+    "возвращено {count}",
+    "Returned: {count}"
+  ],
+  "cc.overview.brief.cleanupDeferred": [
+    "отложено {count}",
+    "Deferred: {count}"
+  ],
+  "cc.overview.brief.cleanupErrors": [
+    "ошибок {count}",
+    "Errors: {count}"
+  ],
+  "cc.overview.brief.characters": [
+    "символов",
+    "characters"
+  ],
+  "cc.overview.brief.words": [
+    "слов",
+    "words"
+  ],
+  "cc.overview.brief.paragraphs": [
+    "абзацев",
+    "paragraphs"
+  ],
+  "cc.overview.brief.language": [
+    "Язык: {language}",
+    "Language: {language}"
+  ],
+  "cc.overview.brief.languageRussian": [
+    "русский",
+    "Russian"
+  ],
+  "cc.overview.brief.languageEnglish": [
+    "английский",
+    "English"
+  ],
+  "cc.overview.brief.length": [
+    "Объём: {length} {unit}",
+    "Length: {length} {unit}"
+  ],
+  "cc.overview.brief.selectionMissing": [
+    "Выбор этого запуска не записан",
+    "This run’s selection was not recorded"
+  ],
+  "cc.overview.brief.originalAssignment": [
+    "Исходное поручение:",
+    "Original task:"
+  ],
+  "cc.overview.brief.assignmentMissing": [
+    "Поручение не записано в доступном источнике",
+    "Task not recorded in the available source"
+  ],
+  "cc.overview.brief.runConditions": [
+    "Условия этого запуска: {conditions}",
+    "Conditions for this run: {conditions}"
+  ],
+  "cc.overview.brief.savedResults": [
+    "Сохранённые результаты доступны в сведениях",
+    "Saved results are available in the details"
+  ],
+  "cc.overview.brief.savedOutcome": [
+    "Сохранённый итог: {outcome}",
+    "Saved outcome: {outcome}"
+  ],
+  "cc.overview.brief.scopePaths": [
+    "Область: {paths}",
+    "Scope: {paths}"
+  ],
+  "cc.overview.brief.pathsMissing": [
+    "выбранные пути не записаны",
+    "selected paths not recorded"
+  ],
+  "cc.overview.brief.partial": [
+    "Краткие данные неполные",
+    "Summary data is incomplete"
+  ],
+  "cc.overview.workflow.contextMissing": [
+    "Поручение и ход пока недоступны · откройте сведения",
+    "Assignment and progress unavailable · open details"
+  ],
+  "cc.overview.workflow.roleThinker": [
+    "Мыслитель",
+    "Thinker"
+  ],
+  "cc.overview.workflow.roleExecutor": [
+    "Исполнитель",
+    "Executor"
+  ],
+  "cc.overview.workflow.roleDocumentReview": [
+    "Проверка документов",
+    "Document review"
+  ],
+  "cc.overview.workflow.roleStepReview": [
+    "Проверка шага",
+    "Step review"
+  ],
+  "cc.overview.workflow.roleSpecAuthor": [
+    "Автор спецификации",
+    "Specification author"
+  ],
+  "cc.overview.workflow.roleSpecAnalyst": [
+    "Аналитик спецификации",
+    "Specification analyst"
+  ],
+  "cc.overview.workflow.roleSpecEditor": [
+    "Редактор спецификации",
+    "Specification editor"
+  ],
+  "cc.overview.workflow.roleFinalSpec": [
+    "Проверка требований",
+    "Requirements review"
+  ],
+  "cc.overview.workflow.roleFinalFunctional": [
+    "Проверка работы",
+    "Functional review"
+  ],
+  "cc.overview.workflow.roleFinalUi": [
+    "Проверка интерфейса",
+    "UI review"
+  ],
+  "cc.overview.workflow.roleFinalSafety": [
+    "Проверка безопасности",
+    "Security review"
+  ],
+  "cc.overview.workflow.roleFinalPerformance": [
+    "Проверка производительности",
+    "Performance review"
+  ],
+  "cc.overview.workflow.running": [
+    "В работе",
+    "In progress"
+  ],
+  "cc.overview.workflow.waiting": [
+    "Ожидание",
+    "Waiting"
+  ],
+  "cc.overview.workflow.queued": [
+    "В очереди",
+    "Queued"
+  ],
+  "cc.overview.workflow.revising": [
+    "Доработка",
+    "Rework"
+  ],
+  "cc.overview.workflow.discussion": [
+    "Обсуждение",
+    "Discussion"
+  ],
+  "cc.overview.workflow.ideaCheck": [
+    "Проверка замысла",
+    "Idea review"
+  ],
+  "cc.overview.workflow.technical": [
+    "Подготовка решения",
+    "Solution preparation"
+  ],
+  "cc.overview.workflow.planning": [
+    "Подготовка плана",
+    "Plan preparation"
+  ],
+  "cc.overview.workflow.directOrder": [
+    "Прямое поручение",
+    "Direct assignment"
+  ],
+  "cc.overview.workflow.execution": [
+    "Исполнение",
+    "Execution"
+  ],
+  "cc.overview.workflow.scenarioChecks": [
+    "Проверка сценариев",
+    "Scenario checks"
+  ],
+  "cc.overview.workflow.finalChecks": [
+    "Итоговые проверки",
+    "Final checks"
+  ],
+  "cc.overview.workflow.complete": [
+    "Завершено",
+    "Completed"
+  ],
+  "cc.overview.workflow.assignmentMissing": [
+    "Поручение не сохранено в доступном источнике",
+    "Assignment not saved in an available source"
+  ],
+  "cc.overview.workflow.stage": [
+    "Этап: {stage}",
+    "Stage: {stage}"
+  ],
+  "cc.overview.workflow.additionalParts": [
+    "Ещё частей в этом состоянии: {count}",
+    "More parts in this state: {count}"
+  ],
+  "cc.overview.workflow.issue": [
+    "Замечание: {issue}",
+    "Note: {issue}"
+  ],
+  "cc.overview.chat.selectedPart": [
+    "Сохранённые ходы выбранной части. Ответ не заменяет приёмку проекта; полный выданный запрос этим источником не подтверждён.",
+    "Saved turns for the selected part. A response does not establish project acceptance, and the full request as issued is unconfirmed in this source."
+  ],
+  "cc.overview.chat.selectedRun": [
+    "Сохранённые ходы выбранного запуска. Ответ не заменяет приёмку проекта; полный выданный запрос этим источником не подтверждён.",
+    "Saved turns for the selected run. A response does not establish project acceptance, and the full request as issued is unconfirmed in this source."
+  ],
+  "cc.overview.brief.actionPreset": [
+    "{action} · {preset}",
+    "{action} · {preset}"
+  ],
+  "cc.overview.brief.stateRole": [
+    "{state} · {role}",
+    "{state} · {role}"
+  ],
+  "cc.overview.brief.actionKind": [
+    "{action} · {kind}",
+    "{action} · {kind}"
+  ],
+  "cc.overview.workflow.stateRole": [
+    "{state} · {role}",
+    "{state} · {role}"
+  ],
+  "cc.overview.chat.role.advisor": [
+    "Ассистент",
+    "Advisor"
+  ],
+  "cc.overview.chat.role.thinker": [
+    "Проработка",
+    "Development"
+  ],
+  "cc.overview.chat.role.documentChecker": [
+    "Проверка документов",
+    "Document review"
+  ],
+  "cc.overview.chat.role.executor": [
+    "Исполнитель",
+    "Executor"
+  ],
+  "cc.overview.chat.role.stepVerifier": [
+    "Проверка шага",
+    "Step review"
+  ],
+  "cc.overview.chat.role.finalSpec": [
+    "Итог: соответствие заданию",
+    "Final review: assignment alignment"
+  ],
+  "cc.overview.chat.role.finalFunctional": [
+    "Итог: функциональность",
+    "Final review: functionality"
+  ],
+  "cc.overview.chat.role.finalUiQuality": [
+    "Итог: интерфейс",
+    "Final review: interface"
+  ],
+  "cc.overview.chat.role.finalSafety": [
+    "Итог: безопасность",
+    "Final review: safety"
+  ],
+  "cc.overview.chat.role.finalPerformance": [
+    "Итог: производительность",
+    "Final review: performance"
+  ],
+  "cc.overview.chat.role.supervisor": [
+    "Наблюдение за выполнением",
+    "Execution oversight"
+  ],
+  "cc.overview.chat.role.mapBuilder": [
+    "Карта проекта",
+    "Project map"
+  ],
+  "cc.overview.chat.role.specAuthor": [
+    "Автор спецификации",
+    "Specification author"
+  ],
+  "cc.overview.chat.role.specAnalyzer": [
+    "Аналитик спецификации",
+    "Specification analyst"
+  ],
+  "cc.overview.chat.role.specEditor": [
+    "Редактор спецификации",
+    "Specification editor"
+  ],
+  "cc.overview.brief.testingState.DISCUSSION": [
+    "Обсуждение",
+    "Discussion"
+  ],
+  "cc.overview.brief.testingState.PROBING": [
+    "Выполнение проб",
+    "Running probes"
+  ],
+  "cc.overview.brief.testingState.RESULTS_READY": [
+    "Результаты проб готовы",
+    "Probe results ready"
+  ],
+  "cc.overview.brief.testingState.ANALYZING": [
+    "Анализ",
+    "Analysis"
+  ],
+  "cc.overview.brief.testingState.ANALYZED": [
+    "Анализ сохранён",
+    "Analysis saved"
+  ],
+  "cc.overview.brief.testingState.CHANGING": [
+    "Подготовка изменений",
+    "Preparing changes"
+  ],
+  "cc.overview.brief.testingState.CHANGES_READY": [
+    "Изменения готовы",
+    "Changes ready"
+  ],
+  "cc.overview.brief.testingState.PROBES_RUNNING": [
+    "Выполнение проб",
+    "Running probes"
+  ],
+  "cc.overview.brief.testingState.ANALYSIS_RUNNING": [
+    "Анализ",
+    "Analysis"
+  ],
+  "cc.overview.brief.testingState.CHANGES_RUNNING": [
+    "Подготовка изменений",
+    "Preparing changes"
+  ],
+  "cc.overview.brief.testingState.PARTIAL": [
+    "Неполный результат",
+    "Partial result"
+  ],
+  "cc.overview.brief.testingState.BLOCKED": [
+    "Заблокировано",
+    "Blocked"
+  ],
+  "cc.overview.brief.testingState.observations": [
+    "Наблюдения",
+    "Observations"
+  ],
+  "cc.overview.brief.testingState.datasetFile": [
+    "Файл набора данных",
+    "Dataset file"
+  ],
+  "cc.overview.brief.testingState.observed": [
+    "Наблюдено",
+    "Observed"
+  ],
+  "cc.overview.brief.testingState.failed": [
+    "Ошибка наблюдения",
+    "Observation error"
+  ],
+  "cc.overview.brief.testingState.skipped": [
+    "Пропущено",
+    "Skipped"
+  ],
+  "cc.overview.brief.testingState.unknown": [
+    "Неизвестно",
+    "Unknown"
+  ],
+  "cc.overview.brief.testingState.READY": [
+    "Готова",
+    "Ready"
+  ],
+  "cc.overview.brief.testingState.NOT_PREPARED": [
+    "Не подготовлена",
+    "Not prepared"
+  ],
+  "cc.overview.brief.testingState.COMPLETED": [
+    "Завершено",
+    "Completed"
+  ],
+  "cc.overview.brief.testingState.FAILED": [
+    "Ошибка",
+    "Error"
+  ],
+  "cc.overview.brief.testingState.STOPPED": [
+    "Остановлено",
+    "Stopped"
+  ],
+  "cc.overview.brief.testingState.PAUSED": [
+    "На паузе",
+    "Paused"
+  ],
+  "cc.overview.brief.testingState.PREPARING": [
+    "Подготовка",
+    "Preparing"
+  ],
+  "cc.overview.brief.testingState.RUNNING": [
+    "Выполняется",
+    "Running"
+  ],
+  "cc.overview.brief.testingState.fast": [
+    "Быстрый",
+    "Fast"
+  ],
+  "cc.overview.brief.testingState.balanced": [
+    "Сбалансированный",
+    "Balanced"
+  ],
+  "cc.overview.brief.testingState.deep": [
+    "Подробный",
+    "Detailed"
+  ],
+  "cc.overview.brief.testingState.custom": [
+    "Свой",
+    "Custom"
+  ],
+  "cc.overview.brief.testingState.on-demand": [
+    "По запросу",
+    "On demand"
+  ],
+  "cc.overview.brief.testingState.after-series": [
+    "После серии",
+    "After the series"
+  ],
+  "cc.overview.chat.ideaOutcome.NEEDS_WORK": [
+    "Требует доработки",
+    "Needs revision"
+  ],
+  "cc.overview.chat.ideaOutcome.READY_TO_TRANSITION": [
+    "Сохранено: готов к переходу",
+    "Saved: ready to proceed"
+  ],
+  "cc.overview.chat.ideaOutcome.TECHNICAL_READY": [
+    "Техническая часть подготовлена",
+    "Technical section prepared"
+  ],
+  "cc.overview.chat.ideaOutcome.BLOCKED": [
+    "Заблокирован",
+    "Blocked"
+  ],
+  "cc.overview.workflow.itemReplies": [
+    "Ответы этой части",
+    "Replies for this part"
+  ],
+  "cc.overview.brief.staleActivity": [
+    "Сохранённая история · активность не обновлена",
+    "Saved history · activity hasn’t been refreshed"
+  ],
+  "cc.overview.brief.nativeActivityConfirmed": [
+    "Подтверждённая native-активность",
+    "Activity confirmed by the tool"
+  ],
+  "cc.overview.brief.notRunningNow": [
+    "Сейчас не выполняется",
+    "Not running now"
+  ],
+  "cc.overview.brief.activityUnconfirmed": [
+    "Активность не подтверждена",
+    "Activity not confirmed"
+  ],
+  "cc.overview.brief.titleRecorded": [
+    "Название сохранено {date}",
+    "Title saved {date}"
+  ],
+  "cc.channel.allRoles": [
+    "Все роли",
+    "All roles"
+  ],
+  "cc.channel.planReviewer": [
+    "Проверяющий плана",
+    "Plan reviewer"
+  ],
+  "cc.channel.cleanupDiscussion": [
+    "Обсуждение с ассистентом",
+    "Discussion with the assistant"
+  ],
+  "cc.channel.cleanupAdvisor": [
+    "Ассистент",
+    "Assistant"
+  ],
+  "cc.channel.cleanupAnalyzer": [
+    "Аналитик",
+    "Analyst"
+  ],
+  "cc.channel.cleanupSafetyReviewer": [
+    "Проверка безопасности",
+    "Safety review"
+  ],
+  "cc.channel.cleanupExecutionSpecifier": [
+    "Автор задания",
+    "Task author"
+  ],
+  "cc.channel.cleanupVerificationPlanner": [
+    "Планировщик проверок",
+    "Verification planner"
+  ],
+  "cc.channel.cleanupExecutor": [
+    "Исполнитель",
+    "Executor"
+  ],
+  "cc.channel.cleanupBatchVerifier": [
+    "Проверка порции",
+    "Batch review"
+  ],
+  "cc.channel.cleanupFinalVerifier": [
+    "Итоговый проверяющий",
+    "Final reviewer"
+  ],
+  "cc.channel.cleanupReconciler": [
+    "Сверка восстановления",
+    "Recovery reconciliation"
+  ],
+  "cc.channel.discussion": [
+    "Обсуждение операции",
+    "Operation discussion"
+  ],
+  "cc.channel.loggingAdvisor": [
+    "Ассистент логирования",
+    "Logging assistant"
+  ],
+  "cc.channel.loggingAnalyzer": [
+    "Аналитик логирования",
+    "Logging analyst"
+  ],
+  "cc.channel.loggingPlanReviewer": [
+    "Проверяющий план",
+    "Plan reviewer"
+  ],
+  "cc.channel.loggingVerifier": [
+    "Проверяющий внедрение",
+    "Implementation reviewer"
+  ],
+  "cc.channel.checkAdvisor": [
+    "Ассистент проверки",
+    "Check assistant"
+  ],
+  "cc.channel.fixAnalysis": [
+    "Анализ исправлений",
+    "Fix analysis"
+  ],
+  "cc.channel.fixPlan": [
+    "План исправлений",
+    "Fix plan"
+  ],
+  "cc.channel.roleMessageHistory": [
+    "Журнал сообщений ролей",
+    "Role message history"
+  ],
+  "cc.channel.savedRoleReplies": [
+    "Сохранённые ответы ролей",
+    "Saved role replies"
+  ],
+  "cc.channel.execution": [
+    "Выполнение",
+    "Execution"
+  ],
+  "cc.channel.materialsEditor": [
+    "Редактор материалов",
+    "Materials editor"
+  ],
+  "cc.channel.materialsReview": [
+    "Проверка материалов",
+    "Materials review"
+  ],
+  "cc.channel.implementationReview": [
+    "Проверка внедрения",
+    "Implementation review"
+  ],
+  "cc.channel.layout": [
+    "Компоновка",
+    "Layout"
+  ],
+  "cc.channel.loadNext": [
+    "Загрузить следующую страницу",
+    "Load next page"
+  ],
+  "cc.channel.idea.FOUNDATION": [
+    "Основание",
+    "Basis"
+  ],
+  "cc.channel.idea.IDEA": [
+    "Идея",
+    "Idea"
+  ],
+  "cc.channel.idea.TECHNICAL": [
+    "Техническая проработка",
+    "Technical development"
+  ],
+  "cc.channel.idea.SUMMARY_2_2": [
+    "Итог идеи",
+    "Idea summary"
+  ],
+  "cc.channel.idea.PLAN_CHAIN": [
+    "Подготовка плана",
+    "Plan preparation"
+  ],
+  "cc.channel.ideaScope": [
+    "{stage} · область {number}",
+    "{stage} · scope {number}"
+  ]
+}

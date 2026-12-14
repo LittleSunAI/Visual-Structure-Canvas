@@ -1,0 +1,338 @@
+{
+  "schemaVersion": 1,
+  "entries": {
+    "workflow.new": {
+      "label": [
+        "New task"
+      ],
+      "text": [
+        "Opens creation of a new implementation task. Specify the assignment and work settings. Opening this tab does not start implementation."
+      ],
+      "sourceHash": "5654d7bacaa8d319c8d9c7fea0abd552038a83d714e7f586aaa2d788c17103f7"
+    },
+    "workflow.tasks": {
+      "label": [
+        "Tasks"
+      ],
+      "text": [
+        "Shows implementation tasks for the current project. Search and filters help find a record. Selecting a task opens its details without creating a new run."
+      ],
+      "sourceHash": "03a0f0703e88bd5a5adf5269a1584f448139a3ffa34fe56401398c2b8eda74b1"
+    },
+    "workflow.selected-settings": {
+      "label": [
+        "Selected task settings"
+      ],
+      "text": [
+        "Expands the selected task’s settings. Check that you are editing this task rather than the project defaults. Viewing settings does not rewrite the conditions of work already started."
+      ],
+      "sourceHash": "f562306afdfca3e5400b9eb6689fc6d6c276467cce7f7eaaa7de8bd96307789c"
+    },
+    "workflow.context": {
+      "label": [
+        "Settings being edited"
+      ],
+      "text": [
+        "Shows whose settings you are editing. Task settings belong to the selected task, while project settings provide defaults for new tasks. Existing tasks do not receive new values automatically."
+      ],
+      "sourceHash": "af13abecee00cbc14b893d83069dcd1f56f9288d0147b775ca5e4fd1295dd262"
+    },
+    "workflow.profile": {
+      "label": [
+        "Profile"
+      ],
+      "text": [
+        "Applies a preset set of implementation settings. After choosing it, check the related fields, especially the plan, execution and reviews. Adjust individual settings to refine the preset."
+      ],
+      "sourceHash": "74def966433eee5129ae3a3a246e9809c9b7ba6e981ec03d48f33336dfda36c5"
+    },
+    "workflow.source": {
+      "label": [
+        "Source"
+      ],
+      "text": [
+        "Determines where the implementation assignment comes from. Discussion and documents use the Thinker, while a direct assignment goes to the Executor without preparing TECH and PLAN. This choice does not determine where settings are saved."
+      ],
+      "sourceHash": "3612dd3542745234d906350a313661079a05b33e849b17fac248461907c79998"
+    },
+    "workflow.participation": {
+      "label": [
+        "Participation in work"
+      ],
+      "text": [
+        "Determines the user’s involvement in decisions throughout the work. “User” leaves significant decisions to you. “Decide together” lets AI handle obvious choices while discussing important ones. “AI leads” lets AI lead decisions and clarify significant unknowns. “Autonomous” permits independent progress until a result or a real obstacle."
+      ],
+      "sourceHash": "e413c2cbe295b81b939b1083a12d1f9d9b6c0315d088ea86f0b7fa83eb8a66f8"
+    },
+    "workflow.plan": {
+      "label": [
+        "Implementation plan"
+      ],
+      "text": [
+        "Determines whether to use an implementation plan. You can prepare a new plan, use an accepted plan from the documents, or work without a plan. Without a plan, implementation is performed as a whole."
+      ],
+      "sourceHash": "0af4b055c3998ee8b11e89e8197b05897e5c6c1098ff01ef557d5a535f2a970f"
+    },
+    "workflow.execution": {
+      "label": [
+        "Execution"
+      ],
+      "text": [
+        "Chooses whether to execute the plan as a whole or step by step. Stepwise execution is available when an implementation plan is used. This choice controls implementation, not the scope of final reviews."
+      ],
+      "sourceHash": "b87cd6ebbd7f1f78f00928a0cbd9a43872ed8cb5a56eb3ce5e6b3e6a80849bfd"
+    },
+    "workflow.detail": {
+      "label": [
+        "New plan detail"
+      ],
+      "text": [
+        "Sets the detail level of a new implementation plan. Standard and detailed preparation are available. This setting does not apply to an accepted plan or work without a plan."
+      ],
+      "sourceHash": "8227ad4d22d1658a2f8587f23bbb846a815fe7f1849b371d76f936f6571d6780"
+    },
+    "workflow.specs": {
+      "label": [
+        "Cross-specification consistency check"
+      ],
+      "text": [
+        "Enables an additional search for contradictions between specifications for different parts of the plan. Applies to stepwise implementation with multiple specifications. Turning it off does not cancel preparation of individual specifications or review of the results."
+      ],
+      "sourceHash": "ae579ff2da6049361a26b8e0a12520f627a4392a252e3ca14b023a4d5bf3d0df"
+    },
+    "workflow.after-step": {
+      "label": [
+        "Reviews after steps"
+      ],
+      "text": [
+        "Enables a result review after each implementation step. Applies when there is an implementation plan and stepwise execution is selected. Final reviews of the completed result are enabled separately."
+      ],
+      "sourceHash": "98d908c8d6300bbafc7909ac26e25ea500129a3071c7799d07bc8b533bcbea0e"
+    },
+    "workflow.final": {
+      "label": [
+        "Final reviews"
+      ],
+      "text": [
+        "Enables final review of the result after implementation. Choose the scope, behavior and review types below. This setting does not enable reviews after each step."
+      ],
+      "sourceHash": "52a0c7d55d777c9f1155e913dbde39e8da0efe416e0a09b952d7b4687b5a7934"
+    },
+    "workflow.coverage": {
+      "label": [
+        "Review scope"
+      ],
+      "text": [
+        "Determines how to divide final reviews of the completed result. As a whole means one assignment for each selected review type; by plan parts means assignments for the results of implementation plan groups. Without an implementation plan, only review as a whole is available."
+      ],
+      "sourceHash": "ec72c3cad607957f48e95b3b8b77a7e9317d3c5e7ae2c3ba52f2987e6cdef25d"
+    },
+    "workflow.behavior": {
+      "label": [
+        "Review behavior"
+      ],
+      "text": [
+        "Determines what to do with findings. “Review and fix immediately” permits the reviewer to make corrections within its permissions. “Review and pass on findings” sends the result to the Thinker through the standard project workflow. Change documents, corrections and repeated reviews follow the conditions of that workflow."
+      ],
+      "sourceHash": "76f91ccdfdb6c252a979c28833912ce0b1c32994bcc8ae8caac6c3f28fd6c7d2"
+    },
+    "workflow.sweeps": {
+      "label": [
+        "Maximum review passes"
+      ],
+      "text": [
+        "Limits the number of final review passes with result correction. The allowed value is from one to ten. This is neither an individual worker’s attempt count nor the task’s time limit."
+      ],
+      "sourceHash": "060c729f7871137a7df4023c72e58b1ec1e7041de24cf481430c24ee08bb257c"
+    },
+    "workflow.manual": {
+      "label": [
+        "User review"
+      ],
+      "text": [
+        "Determines whether user reviews become separate assignments. When such items exist, their cards let you mark a pass, skip or finding. This is separate from the user’s overall participation in discussing the work."
+      ],
+      "sourceHash": "75af90e36067589adc5cb5970cd6adfe6cdaf906d6b11b3f965dd3d92f33d758"
+    },
+    "workflow.screenshots": {
+      "label": [
+        "Screenshots"
+      ],
+      "text": [
+        "Determines whether screenshots are needed to review the result. They may be disabled, taken as needed or required. Additional screenshot requirements are specified separately."
+      ],
+      "sourceHash": "da1e48982cee8b8b4ee2885c094a7551c8a2c0adfe86e73c34687c380fc0bec8"
+    },
+    "workflow.direction-conformity": {
+      "label": [
+        "Conformity"
+      ],
+      "text": [
+        "Compares the result with the assignment and accepted requirements. This is one aspect of final review of the completed result. Selecting it does not replace execution and review of individual steps."
+      ],
+      "sourceHash": "758ee0dfd10f1e75207b6bc78d3e55c1ab8b21a29744d2c5880e0374e69ad759"
+    },
+    "workflow.direction-interface": {
+      "label": [
+        "Interface"
+      ],
+      "text": [
+        "Reviews the appearance and use of the interface within the assignment’s scope. This is one aspect of final review of the completed result. Selecting it does not replace execution and review of individual steps."
+      ],
+      "sourceHash": "3e6d8ec0f7ef30143a452a915d91d678a8b4bb1dabcb72be633891a342887794"
+    },
+    "workflow.direction-security": {
+      "label": [
+        "Security"
+      ],
+      "text": [
+        "Reviews affected security requirements and possible vulnerabilities. This is one aspect of final review of the completed result. Selecting it does not replace execution and review of individual steps."
+      ],
+      "sourceHash": "93b0448de5cab062a209d0a55928518b94695899fd97b45db14537377b8de2b4"
+    },
+    "workflow.direction-performance": {
+      "label": [
+        "Performance"
+      ],
+      "text": [
+        "Reviews affected requirements for speed and resource consumption. This is one aspect of final review of the completed result. Selecting it does not replace execution and review of individual steps."
+      ],
+      "sourceHash": "7429edccbfe2b59331671c9bbb7e00118750629b2ec496e7228ece7a4b70e8bf"
+    },
+    "workflow.direction-viability": {
+      "label": [
+        "Functionality"
+      ],
+      "text": [
+        "Checks that the result can work under the intended conditions. This review type is mandatory when final reviews are enabled. It cannot be deselected separately."
+      ],
+      "sourceHash": "15840a50a06f726df62242d17d4b7eb5e290dc57c41d1965a24301d52c96c21c"
+    },
+    "workflow.models": {
+      "label": [
+        "Models and access"
+      ],
+      "text": [
+        "Opens model and access settings for implementation workers. Select the model and reasoning level in the corresponding role’s row. Access permissions and user participation have separate settings."
+      ],
+      "sourceHash": "21256bbebd209da0d7a0145bbbb5333d4d1460946c3bb98d97c9146061f98d9b"
+    },
+    "workflow.instructions": {
+      "label": [
+        "Instructions"
+      ],
+      "text": [
+        "Opens additional instructions for the work and individual roles. Specify requirements in the field for the role they concern. These instructions supplement the standard instructions without changing access permissions."
+      ],
+      "sourceHash": "c325740f7db9f032c23a41ce089426c4f05eae6d7fb655b7bdcf441e53cbb2b3"
+    },
+    "workflow.transfer": {
+      "label": [
+        "Send to Thinker"
+      ],
+      "text": [
+        "Sends the prepared assignment through the selected workflow. Check the text, materials and current task before sending. An unavailable button requires its conditions to be met, rather than repeated clicks."
+      ],
+      "sourceHash": "68ffa1da7f909cb1c9700736d2bf0377e8b18988f0535419621cd2a3b859b0b5"
+    },
+    "workflow.work": {
+      "label": [
+        "Work"
+      ],
+      "text": [
+        "Shows the selected implementation task’s state. It brings together the current stage, pending actions and result information. The list of all tasks is in the left panel."
+      ],
+      "sourceHash": "9932eff72b159a4128e41e3595a2c9313e70a70a4944b72d63925ecf2b21575d"
+    },
+    "workflow.documents": {
+      "label": [
+        "Documents"
+      ],
+      "text": [
+        "Shows documents for the selected task and their owners. Open a document to check its content and accepted version. Documents from another task are not substituted for missing material."
+      ],
+      "sourceHash": "43eeaf5c50e5c24074a645831beb148e2f2fcc6093f8c2422cc008047c33c4cf"
+    },
+    "workflow.chats": {
+      "label": [
+        "Chats"
+      ],
+      "text": [
+        "Switches the selected task’s internal conversation. Channels belong to different participants and work stages. Selecting a channel does not create a new implementation task."
+      ],
+      "sourceHash": "9fde09d748f660d57580800cbfd22c9b0e17aad7b97b5dbfb982229de2813936"
+    },
+    "workflow.history": {
+      "label": [
+        "History"
+      ],
+      "text": [
+        "Shows the history of the selected owner and its work. Check the stage and record time when examining a result. An old record does not mean the same action is happening now."
+      ],
+      "sourceHash": "56f60d6b8cdc6819ed76d6b8364d270c54411be349ac06e9b65e103bbe29fa9e"
+    },
+    "workflow.accept": {
+      "label": [
+        "User review: passed"
+      ],
+      "text": [
+        "Marks a specific user review as passed. First perform the action on the card and check the result. The mark applies to this card, not all reviews in the task."
+      ],
+      "sourceHash": "538ecda64cb9f13b559f747c1400d116b538c7d8b3ed4e9f3e6670d63ee18cab"
+    },
+    "workflow.skip": {
+      "label": [
+        "Skip user review"
+      ],
+      "text": [
+        "Skips a specific user review card. Check that omitting this review is acceptable for your task. Skipping is not equivalent to passing."
+      ],
+      "sourceHash": "5c7394c6c481bbb39292c1fb7c2fe5ba9e7c57b3e60f7190d1552002e4f603d0"
+    },
+    "workflow.title": {
+      "label": [
+        "Task name"
+      ],
+      "text": [
+        "Sets the name of a new implementation task. This name makes it easier to find in the list. The assignment itself and attached materials are entered in their own fields."
+      ],
+      "sourceHash": "86161ef27073cd7a1e7386e0295d0c4bca0a792ddfebbf5f20b5331f99197d87"
+    },
+    "workflow.attachment": {
+      "label": [
+        "Assignment materials"
+      ],
+      "text": [
+        "Attaches materials to the implementation assignment. Check the documents and their versions before sending. An attachment does not become an accepted plan simply because a file was added."
+      ],
+      "sourceHash": "546a64e5c439bf984b0fe7991f62ad8a87afaa5e3f905fdab95b0db20a2d9cc9"
+    },
+    "workflow.remove-attachment": {
+      "label": [
+        "Remove attachment"
+      ],
+      "text": [
+        "Removes the selected attachment from the current assignment. Check which material you are excluding from the handoff. This does not delete the original project document."
+      ],
+      "sourceHash": "6d2b41565ee9eef95ce45a77856dbf16bfa4893ea71e20f8597dd7fbb8d6a31c"
+    },
+    "workflow.screenshot-instructions": {
+      "label": [
+        "Screenshot requirements"
+      ],
+      "text": [
+        "Specifies which interface states screenshots should show. Describe the relevant screens and review conditions. A requirement does not mean the screenshots have already been taken."
+      ],
+      "sourceHash": "bc677efbaaaadaea9af89d61a35a676ba971d0921e9a439166e8e55da2ec9dda"
+    },
+    "workflow.surface": {
+      "label": [
+        "Documents on the implementation canvas"
+      ],
+      "text": [
+        "Shows materials and documents for the selected implementation task. Choose the document’s source and name in the canvas’s top bar. Reading a document does not start its implementation."
+      ],
+      "sourceHash": "3ebf8207b85e50637cb9c8f66459fc664530649f7f68afd44ea38910c40b2e76"
+    }
+  }
+}

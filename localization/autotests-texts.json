@@ -1,0 +1,202 @@
+{
+ "autotests.kind.all": [
+  "Все типы",
+  "All types"
+ ],
+ "autotests.kind.unit": [
+  "Unit",
+  "Unit"
+ ],
+ "autotests.kind.integration": [
+  "Интеграционные",
+  "Integration"
+ ],
+ "autotests.kind.ui": [
+  "UI",
+  "UI"
+ ],
+ "autotests.kind.smoke": [
+  "Smoke",
+  "Smoke"
+ ],
+ "autotests.kind.real": [
+  "Real",
+  "Real"
+ ],
+ "autotests.set": [
+  "Набор",
+  "Test set"
+ ],
+ "autotests.filter.quick": [
+  " Быстрые",
+  " Quick"
+ ],
+ "autotests.filter.failed": [
+  " Только упавшие",
+  " Failed only"
+ ],
+ "autotests.filter.excludeSlow": [
+  " Без долгих",
+  " Exclude slow"
+ ],
+ "autotests.filter.excludeUi": [
+  " Без UI",
+  " Exclude UI"
+ ],
+ "autotests.filter.excludeReal": [
+  " Без real",
+  " Exclude real"
+ ],
+ "autotests.runSummary": [
+  "попадёт в запуск",
+  "included in the run"
+ ],
+ "autotests.runSelected": [
+  "Запустить выбранное",
+  "Run selected"
+ ],
+ "autotests.runSet": [
+  "Запустить набор",
+  "Run set"
+ ],
+ "autotests.clear": [
+  "Снять отметки",
+  "Clear selection"
+ ],
+ "autotests.refresh": [
+  "Обновить каталог",
+  "Refresh catalog"
+ ],
+ "autotests.settingsAction": [
+  "Настройки",
+  "Settings"
+ ],
+ "autotests.settings": [
+  "Настройки автотестов",
+  "Automated test settings"
+ ],
+ "autotests.setting.quickSeconds": [
+  "Быстрый, до секунд",
+  "Quick, up to seconds"
+ ],
+ "autotests.setting.slowSeconds": [
+  "Долгий, от секунд",
+  "Slow, from seconds"
+ ],
+ "autotests.setting.historyLimit": [
+  "История запусков",
+  "Run history"
+ ],
+ "autotests.modelsInstructions": [
+  "Модели и инструкции",
+  "Models and instructions"
+ ],
+ "autotests.role.author": [
+  "Ассистент",
+  "Assistant"
+ ],
+ "autotests.role.diagnostician": [
+  "Диагност",
+  "Diagnostician"
+ ],
+ "autotests.role.reviewer": [
+  "Проверяющий",
+  "Reviewer"
+ ],
+ "autotests.modelForRole": [
+  "Модель {role}",
+  "Model for {role}"
+ ],
+ "autotests.additionalInstructions": [
+  "Дополнительные пожелания для этой роли",
+  "Additional guidance for this role"
+ ],
+ "autotests.search": [
+  "Найти файл или проверку…",
+  "Find a file or test…"
+ ],
+ "autotests.compact": [
+  "Компактно",
+  "Compact"
+ ],
+ "autotests.detailed": [
+  "Подробно",
+  "Detailed"
+ ],
+ "autotests.select": [
+  "Отметить",
+  "Select"
+ ],
+ "autotests.catalog": [
+  "Каталог",
+  "Catalog"
+ ],
+ "autotests.none": [
+  "Тесты не найдены",
+  "No tests found"
+ ],
+ "autotests.emptyHelp": [
+  "Добавьте проверки в управляемую папку {folder} или попросите Ассистента снизу.",
+  "Add tests to the managed {folder} folder or ask the Assistant below."
+ ],
+ "autotests.status.QUEUED": [
+  "В очереди",
+  "Queued"
+ ],
+ "autotests.status.RUNNING": [
+  "Выполняется",
+  "Running"
+ ],
+ "autotests.status.PAUSED": [
+  "Пауза",
+  "Paused"
+ ],
+ "autotests.status.COMPLETED": [
+  "Завершено",
+  "Completed"
+ ],
+ "autotests.status.CANCELED": [
+  "Остановлено",
+  "Stopped"
+ ],
+ "autotests.status.ERROR": [
+  "Ошибка",
+  "Error"
+ ],
+ "autotests.status.INTERRUPTED": [
+  "Прервано",
+  "Interrupted"
+ ],
+ "autotests.outcome.PASSED": [
+  "Пройден",
+  "Passed"
+ ],
+ "autotests.outcome.FAILED": [
+  "Упал",
+  "Failed"
+ ],
+ "autotests.outcome.ERROR": [
+  "Ошибка",
+  "Error"
+ ],
+ "autotests.outcome.CANCELED": [
+  "Остановлен",
+  "Stopped"
+ ],
+ "autotests.outcome.SKIPPED": [
+  "Пропущен",
+  "Skipped"
+ ],
+ "autotests.outcome.TODO": [
+  "TODO",
+  "TODO"
+ ],
+ "autotests.notRun": [
+  "Не запускался",
+  "Not run"
+ ],
+ "autotests.staleOutcome": [
+  "{outcome} · устарел",
+  "{outcome} · stale"
+ ]
+}

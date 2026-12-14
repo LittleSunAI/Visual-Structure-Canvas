@@ -1,0 +1,35 @@
+{
+  "schemaVersion": "InstructionTranslations.v1",
+  "entries": {
+    "project-platform.code-map-description-file.v1": {
+      "sourceVersion": "code-map-description.v1",
+      "sourceHash": "sha256:89ec71b9b0129d8b2362fce031c3f591bfb84f29a1e6cba48cbc0c553c151322",
+      "translations": {
+        "en": {
+          "revision": 1,
+          "body": "Analyze exactly one project file for the code map. Use only the supplied read-only context. Do not call tools, read other files, list directories, or change anything.\n\nProject root: {{root}}\n\nFile: {{path}}\n\nLanguage: {{language}}; size: {{size}} bytes.\n\nReturn only valid JSON in the exact shape below, without Markdown:\n\nUse russianName as the existing JSON field for the short localized title. Keep all field names, IDs, paths and enum values unchanged.\n\n{\"folders\":[],\"files\":[{\"path\":\"exact/project/relative/path\",\"officialName\":\"exact file name\",\"englishName\":\"short English name\",\"russianName\":\"short English title\",\"description\":\"3–4 concise English sentences about purpose and behavior\",\"responsibilities\":[\"up to five responsibilities in English\"],\"role\":\"short role in English\"}]}\n\nReturn only this file. Do not list every function. Summarize the module as a whole.\n\nSTRUCTURAL OUTLINE:\n{{outline}}\n\nRELATED FILE SUMMARIES:\n{{related}}\n\nFILE CONTENT{{truncation}}:\n{{content}}"
+        }
+      }
+    },
+    "project-platform.code-map-description-folder.v1": {
+      "sourceVersion": "code-map-description.v1",
+      "sourceHash": "sha256:03bba80895e2b91c1e557c8f0df84bed6ab4c866f0db7833a08d65036379c110",
+      "translations": {
+        "en": {
+          "revision": 1,
+          "body": "Describe exactly one project folder for the code map. Use only the supplied read-only context. Do not call tools, read files, list directories, or change anything.\n\nProject root: {{root}}\n\nFolder path: {{path}}\n\nExact folder name: {{name}}\n\nThe direct children below were already analyzed. Build the folder description using only these compact summaries.\n\nReturn only valid JSON in the exact shape below, without Markdown:\n\nUse russianName as the existing JSON field for the short localized title. Keep all field names, IDs, paths and enum values unchanged.\n\n{\"folders\":[{\"path\":\"exact/project/relative/folder/path or empty string for project root\",\"officialName\":\"exact folder name\",\"englishName\":\"short English name\",\"russianName\":\"short English title\",\"description\":\"3–4 concise English sentences about purpose and contents\",\"responsibilities\":[\"up to five responsibilities in English\"],\"role\":\"short role in English\"}],\"files\":[]}\n\nReturn only the folder {{exactPath}}.\n\nDIRECT CHILDREN ({{count}}{{truncation}}):\n{{children}}"
+        }
+      }
+    },
+    "project-platform.code-map-description-code.v1": {
+      "sourceVersion": "code-map-description.v1",
+      "sourceHash": "sha256:3ef2545a122c3f6d50091889216549acd829154a9a66e0e317e493bd0bf28b52",
+      "translations": {
+        "en": {
+          "revision": 1,
+          "body": "Analyze one source file for the code map. Use only the supplied read-only context. Do not call tools, read other files, list directories, or change anything.\n\nProject root: {{root}}\n\nFile: {{path}}\n\nLanguage: {{language}}; size: {{size}} bytes.\n\nExplain the file and every listed symbol in concise, plain English. Classify its purpose.\n\nAllowed roleType values: ui, business, data, network, model, configuration, test, infrastructure, utility, unknown.\n\nUse unknown with low confidence when the purpose is ambiguous. Never invent missing behavior.\n\nReturn only valid JSON in the exact shape below, without Markdown:\n\nUse russianName as the existing JSON field for the short localized title. Keep all field names, IDs, paths and enum values unchanged.\n\n{\"file\":{\"path\":\"exact path\",\"officialName\":\"exact file name\",\"russianName\":\"short English title\",\"description\":\"1–3 concise English sentences\",\"roleType\":\"allowed value\",\"confidence\":\"high|medium|low\"},\"symbols\":[{\"id\":\"exact listed id\",\"officialName\":\"exact symbol name\",\"russianName\":\"short English title\",\"description\":\"one concise English sentence\",\"roleType\":\"allowed value\",\"confidence\":\"high|medium|low\"}]}\n\nReturn each listed symbol exactly once and preserve its ID.\n\nSYMBOLS TO CLASSIFY ({{count}}):\n{{symbols}}\n\nFILE CONTENT{{truncation}}:\n{{content}}"
+        }
+      }
+    }
+  }
+}

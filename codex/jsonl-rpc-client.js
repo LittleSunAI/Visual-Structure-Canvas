@@ -1,6 +1,6 @@
 const {EventEmitter} = require("events");
 const readline = require("readline");
-const {userError} = require("./errors");
+const {userError, isAuthenticationRequiredMessage} = require("./errors");
 
 class JsonlRpcClient extends EventEmitter {
   constructor(input, output, {defaultTimeoutMs}) {
@@ -16,7 +16,7 @@ class JsonlRpcClient extends EventEmitter {
   }
 
   send(message) {
-    if (this.closed || !this.output.writable) throw userError("process_stopped", "Codex не запущен.", "Attempted to write to a closed App Server stream.");
+    if (this.closed || !this.output.writable) throw Object.assign(userError("process_stopped", "Codex не запущен.", "Attempted to write to a closed App Server stream."),{rpcNotSent:true});
     this.output.write(`${JSON.stringify(message)}\n`);
   }
 
@@ -33,7 +33,7 @@ class JsonlRpcClient extends EventEmitter {
     return new Promise((resolve, reject) => {
       const timer = setTimeout(() => {
         this.pending.delete(id);
-        reject(userError("rpc_timeout", "Codex не ответил вовремя. Повторите проверку.", `Timed out waiting for ${method}.`));
+        reject(userError("rpc_timeout", "Codex не ответил вовремя. Повторите действие.", `Timed out waiting for ${method}.`));
       }, timeoutMs);
       this.pending.set(id, {resolve, reject, timer, method});
       try {
@@ -68,7 +68,12 @@ class JsonlRpcClient extends EventEmitter {
       clearTimeout(pending.timer);
       this.pending.delete(message.id);
       if (message.error) {
-        pending.reject(userError("rpc_error", "Codex не смог выполнить запрос.", `${pending.method}: ${message.error.message || "Unknown RPC error"}`));
+        const rpcMessage = message.error.message || "Unknown RPC error";
+        const error=isAuthenticationRequiredMessage(rpcMessage)
+          ? userError("authentication_required", "Войдите через ChatGPT, чтобы продолжить работу с Codex.", `${pending.method}: ${rpcMessage}`)
+          : userError("rpc_error", "Codex не смог выполнить запрос.", `${pending.method}: ${rpcMessage}`);
+        error.rpcRequestRejected=[-32600,-32601,-32602].includes(message.error.code)||error.code==="authentication_required";
+        pending.reject(error);
       } else {
         pending.resolve(message.result);
       }

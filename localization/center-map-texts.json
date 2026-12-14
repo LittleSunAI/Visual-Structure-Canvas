@@ -1,0 +1,762 @@
+{
+  "cc.map.structureAuthor": [
+    "Автор структуры",
+    "Structure author"
+  ],
+  "cc.map.structureReviewer": [
+    "Проверяющий структуры",
+    "Structure reviewer"
+  ],
+  "cc.map.matchingWithCode": [
+    "Сопоставление с кодом",
+    "Matching with code"
+  ],
+  "cc.map.sectionAuthor": [
+    "Автор разделов",
+    "Section author"
+  ],
+  "cc.map.sectionReviewer": [
+    "Проверяющий разделов",
+    "Section reviewer"
+  ],
+  "cc.map.documentAuthor": [
+    "Автор документа",
+    "Document author"
+  ],
+  "cc.map.technicalAuditor": [
+    "Технический аудитор",
+    "Technical auditor"
+  ],
+  "cc.map.editorialAuditor": [
+    "Редакторский аудитор",
+    "Editorial auditor"
+  ],
+  "cc.map.author": [
+    "Автор",
+    "Author"
+  ],
+  "cc.map.reviewer": [
+    "Проверяющий",
+    "Reviewer"
+  ],
+  "cc.map.inProgress": [
+    "Выполняется",
+    "In progress"
+  ],
+  "cc.map.paused": [
+    "На паузе",
+    "Paused"
+  ],
+  "cc.map.waiting": [
+    "Ожидание",
+    "Waiting"
+  ],
+  "cc.map.stopped": [
+    "Остановлена",
+    "Stopped"
+  ],
+  "cc.map.recoveryNeeded": [
+    "Нужно восстановление",
+    "Recovery needed"
+  ],
+  "cc.map.error": [
+    "Ошибка",
+    "Error"
+  ],
+  "cc.map.completed": [
+    "Завершена",
+    "Completed"
+  ],
+  "cc.map.savedUpToDate": [
+    "Сохранено: актуальна",
+    "Saved: up to date"
+  ],
+  "cc.map.savedWithNotes": [
+    "Сохранено с замечаниями",
+    "Saved with notes"
+  ],
+  "cc.map.missingPartsChecked": [
+    "Проверены недостающие части",
+    "Missing parts checked"
+  ],
+  "cc.map.preparing": [
+    "Подготовка",
+    "Preparing"
+  ],
+  "cc.map.finalizing": [
+    "Завершение",
+    "Finalizing"
+  ],
+  "cc.map.structure": [
+    "Структура",
+    "Structure"
+  ],
+  "cc.map.structureReview": [
+    "Проверка структуры",
+    "Structure review"
+  ],
+  "cc.map.sections": [
+    "Разделы",
+    "Sections"
+  ],
+  "cc.map.sectionReview": [
+    "Проверка разделов",
+    "Section review"
+  ],
+  "cc.map.technicalReview": [
+    "Техническая проверка",
+    "Technical review"
+  ],
+  "cc.map.editorialReview": [
+    "Редакторская проверка",
+    "Editorial review"
+  ],
+  "cc.map.pending": [
+    "Ожидает",
+    "Waiting"
+  ],
+  "cc.map.queued": [
+    "В очереди",
+    "Queued"
+  ],
+  "cc.map.callCompleted": [
+    "Завершено",
+    "Completed"
+  ],
+  "cc.map.callStarted": [
+    "Вызов начат",
+    "Call started"
+  ],
+  "cc.map.refreshTheEntireMap": [
+    "Обновить всю карту",
+    "Refresh the entire map"
+  ],
+  "cc.map.addMissingItems": [
+    "Добавить недостающее",
+    "Add missing items"
+  ],
+  "cc.map.rebuild": [
+    "Построить заново",
+    "Rebuild"
+  ],
+  "cc.map.refreshSelected": [
+    "Обновить выбранное",
+    "Refresh selected"
+  ],
+  "cc.map.quick": [
+    "Быстро",
+    "Quick"
+  ],
+  "cc.map.thorough": [
+    "Глубоко",
+    "Thorough"
+  ],
+  "cc.map.matchingWithTheExistingMap": [
+    "Сопоставление с существующей картой",
+    "Matching with the existing map"
+  ],
+  "cc.map.capsuleAuthor": [
+    "Автор капсулы",
+    "Capsule author"
+  ],
+  "cc.map.roleNotRecorded": [
+    "Роль не записана",
+    "Role not recorded"
+  ],
+  "cc.map.sessionCreated": [
+    "Сессия создана",
+    "Session created"
+  ],
+  "cc.map.readingSourceFiles": [
+    "Чтение исходников",
+    "Reading source files"
+  ],
+  "cc.map.preparingStructure": [
+    "Подготовка структуры",
+    "Preparing structure"
+  ],
+  "cc.map.structurePrepared": [
+    "Структура подготовлена",
+    "Structure prepared"
+  ],
+  "cc.map.mapping": [
+    "Сопоставление",
+    "Mapping"
+  ],
+  "cc.map.planPrepared": [
+    "План подготовлен",
+    "Plan prepared"
+  ],
+  "cc.map.preparingPublication": [
+    "Подготовка публикации",
+    "Preparing publication"
+  ],
+  "cc.map.readyToPublish": [
+    "Готово к публикации",
+    "Ready to publish"
+  ],
+  "cc.map.publishing": [
+    "Публикация",
+    "Publishing"
+  ],
+  "cc.map.published": [
+    "Опубликовано",
+    "Published"
+  ],
+  "cc.map.publicationCheck": [
+    "Сверка публикации",
+    "Publication check"
+  ],
+  "cc.map.sourceSnapshotReady": [
+    "Снимок исходников готов",
+    "Source snapshot ready"
+  ],
+  "cc.map.capsulesSelected": [
+    "Выбраны капсулы",
+    "Capsules selected"
+  ],
+  "cc.map.sectionPlanReady": [
+    "План разделов готов",
+    "Section plan ready"
+  ],
+  "cc.map.documentPrepared": [
+    "Документ подготовлен",
+    "Document prepared"
+  ],
+  "cc.map.turnInterrupted": [
+    "Ход прерван",
+    "Turn interrupted"
+  ],
+  "cc.map.operationRejectedByTheSystem": [
+    "Операция отклонена системой",
+    "Operation rejected by the system"
+  ],
+  "cc.map.noIssuesInTheResponse": [
+    "В ответе замечаний нет",
+    "No issues in the response"
+  ],
+  "cc.map.correctionsRequestedInTheResponse": [
+    "В ответе нужны исправления",
+    "Corrections requested in the response"
+  ],
+  "cc.map.theResponseRecordsABlock": [
+    "В ответе записана блокировка",
+    "The response records a block"
+  ],
+  "cc.map.theResponseNeedsCorrection": [
+    "Ответ требует исправления",
+    "The response needs correction"
+  ],
+  "cc.map.responseSaved": [
+    "Ответ сохранён",
+    "Response saved"
+  ],
+  "cc.map.waitingToBeSent": [
+    "Ожидает отправки",
+    "Waiting to be sent"
+  ],
+  "cc.map.turnSent": [
+    "Ход отправлен; завершение не записано",
+    "Turn sent; completion not recorded"
+  ],
+  "cc.map.turnNotYetConfirmed": [
+    "Ход ещё не подтверждён",
+    "Turn not yet confirmed"
+  ],
+  "cc.map.savedError": [
+    "Сохранённая ошибка",
+    "Saved error"
+  ],
+  "cc.map.errorSavedWithoutATextExplanation": [
+    "Ошибка сохранена без текстового пояснения.",
+    "Error saved without a text explanation."
+  ],
+  "cc.map.savedStage": [
+    "Сохранённый этап",
+    "Saved stage"
+  ],
+  "cc.map.codeRetryAndFullErrorRecord": [
+    "Код, повтор и полная запись ошибки",
+    "Code, retry, and full error record"
+  ],
+  "cc.map.mostRecentSavedRejection": [
+    "Последний сохранённый отказ",
+    "Most recent saved rejection"
+  ],
+  "cc.map.when": [
+    "Когда",
+    "When"
+  ],
+  "cc.map.stage": [
+    "Этап",
+    "Stage"
+  ],
+  "cc.map.role": [
+    "Роль",
+    "Role"
+  ],
+  "cc.map.operation": [
+    "Операция",
+    "Operation"
+  ],
+  "cc.map.fileRename": [
+    "Переименование файла",
+    "File rename"
+  ],
+  "cc.map.fileOpen": [
+    "Открытие файла",
+    "File open"
+  ],
+  "cc.map.fileWrite": [
+    "Запись файла",
+    "File write"
+  ],
+  "cc.map.fileLinkCreation": [
+    "Создание ссылки на файл",
+    "File link creation"
+  ],
+  "cc.map.folderCreation": [
+    "Создание папки",
+    "Folder creation"
+  ],
+  "cc.map.fileDeletion": [
+    "Удаление файла",
+    "File deletion"
+  ],
+  "cc.map.messageAndExactFileOperation": [
+    "Сообщение и точная файловая операция",
+    "Message and exact file operation"
+  ],
+  "cc.map.fullTextUnavailable": [
+    "Полный текст отсутствует.",
+    "Full text unavailable."
+  ],
+  "cc.map.fullSavedResponseText": [
+    "Полный сохранённый текст ответа",
+    "Full saved response text"
+  ],
+  "cc.map.structuredResponseNotFullyParsedSavedTextInDetails": [
+    "Структурированный ответ не разобран полностью; сохранённый текст в подробностях.",
+    "Structured response not fully parsed; saved text in details."
+  ],
+  "cc.map.responseFormatNotRecognizedSavedTextInDetails": [
+    "Формат ответа не распознан; сохранённый текст в подробностях.",
+    "Response format not recognized; saved text in details."
+  ],
+  "cc.map.first100ItemsShownFullResponseInDetails": [
+    "Показаны первые 100 пунктов; полный ответ в подробностях.",
+    "First 100 items shown; full response in details."
+  ],
+  "cc.map.linksInTheProposedStructure": [
+    "Связи в предложенной структуре",
+    "Links in the proposed structure"
+  ],
+  "cc.map.first100SectionsShownFullResponseInDetails": [
+    "Показаны первые 100 разделов; полный ответ в подробностях.",
+    "First 100 sections shown; full response in details."
+  ],
+  "cc.map.savedDecision": [
+    "Сохранённое решение",
+    "Saved decision"
+  ],
+  "cc.map.noIssuesInThisResponse": [
+    "Без замечаний в этом ответе",
+    "No issues in this response"
+  ],
+  "cc.map.correctionsRequired": [
+    "Требуются исправления",
+    "Corrections required"
+  ],
+  "cc.map.theDecisionAppliesToThisReviewerResponseItDoesNotReplaceFullAcceptanceOfTheMap": [
+    "Решение относится к этому ответу проверяющего. Оно не заменяет полную приёмку карты.",
+    "The decision applies to this reviewer response. It does not replace full acceptance of the map."
+  ],
+  "cc.map.displayableFieldsWereNotRecognizedTheExactResponseIsInTheDetails": [
+    "Читаемые поля формата не распознаны; точный ответ в подробностях.",
+    "Displayable fields were not recognized. The exact response is in the details."
+  ],
+  "cc.map.theSavedListIsEmptyThisIsNotAcceptanceOfTheMap": [
+    "Сохранённый список пуст. Это не приёмка карты.",
+    "The saved list is empty. This is not acceptance of the map."
+  ],
+  "cc.map.outputIssue": [
+    "Замечание к выходу",
+    "Output issue"
+  ],
+  "cc.map.response": [
+    "Ответ",
+    "Response"
+  ],
+  "cc.map.openSavedResponse": [
+    "Открыть сохранённый ответ",
+    "Open saved response"
+  ],
+  "cc.map.savedResponse": [
+    "Сохранённый ответ",
+    "Saved response"
+  ],
+  "cc.map.previousSavedResponse": [
+    "Предыдущий сохранённый ответ",
+    "Previous saved response"
+  ],
+  "cc.map.noResponseWasSavedInThisRecordThisIsNotAnEmptyCompletedResponse": [
+    "Ответ в этой записи не сохранён. Это не пустой завершённый ответ.",
+    "No response was saved in this record. This is not an empty, completed response."
+  ],
+  "cc.map.thisSourceDoesNotConfirmTheFullPromptOrTheProviderSActualModel": [
+    "Полный запрос и фактическая модель провайдера этим источником не подтверждены.",
+    "This source does not confirm the full prompt or the provider’s actual model."
+  ],
+  "cc.map.exactCallRoleThreadTurnAndSavedAssignments": [
+    "Точный вызов, роль, thread/turn и сохранённые назначения",
+    "Exact call, role, thread/turn, and saved assignments"
+  ],
+  "cc.map.previouslyCompletedTurns": [
+    "Ранее завершённых ходов",
+    "Previously completed turns"
+  ],
+  "cc.map.thereAreNoSavedRoleCallsInThisSectionReadingThisDoesNotLaunchAModel": [
+    "В этой части нет сохранённых вызовов ролей. Чтение не запускает модель.",
+    "There are no saved role calls in this section. Reading this does not launch a model."
+  ],
+  "cc.map.settings": [
+    "Условия",
+    "Conditions"
+  ],
+  "cc.map.settingsAria": [
+    "Условия Карты внедрения",
+    "Implementation Map conditions"
+  ],
+  "cc.map.issuedSessionSettings": [
+    "Выданная сессия",
+    "Issued session settings"
+  ],
+  "cc.map.futureSessions": [
+    "Будущие сессии",
+    "Future sessions"
+  ],
+  "cc.map.resourcesAndPauses": [
+    "Ресурсы и паузы",
+    "Resources and pauses"
+  ],
+  "cc.map.configureMap": [
+    "Настроить родную Карту внедрения",
+    "Configure Implementation Map"
+  ],
+  "cc.map.openMap": [
+    "Открыть родную Карту внедрения",
+    "Open Implementation Map"
+  ],
+  "cc.map.configure": [
+    "Настроить",
+    "Configure"
+  ],
+  "cc.map.open": [
+    "Открыть",
+    "Open"
+  ],
+  "cc.map.implementationMapConditionsUnavailableTheNativeSourceReturnedNoConfirmedData": [
+    "Условия Карты внедрения недоступны: native-источник не вернул подтверждённые данные.",
+    "Implementation Map conditions unavailable: the native source returned no confirmed data."
+  ],
+  "cc.map.savedInformation": [
+    "Сохранённые сведения",
+    "Saved information"
+  ],
+  "cc.map.model": [
+    "Модель",
+    "Model"
+  ],
+  "cc.map.theOldRecordContainsAModelDesignationTheFullInstructionsAndTheProviderSActualConfigurationAreUnconfi": [
+    "Старая запись содержит обозначение модели. Полные инструкции и фактический профиль провайдера не подтверждены.",
+    "The old record contains a model designation. The full instructions and the provider’s actual configuration are unconfirmed."
+  ],
+  "cc.map.originalModelAndVersionRecord": [
+    "Исходная запись модели и версии",
+    "Original model and version record"
+  ],
+  "cc.map.theSettingsForThisSourceWereNotSavedConditionsForANewMapDoNotReplaceTheHistoricalSession": [
+    "Настройки этого источника не сохранены. Условия новой карты не подменяют историческую сессию.",
+    "The settings for this source were not saved. Conditions for a new map do not replace the historical session."
+  ],
+  "cc.map.savedConditionsForTheSelectedSessionTheAssignedModelDoesNotConfirmWhichModelWasUsedForASpecificCall": [
+    "Сохранённые условия выбранной сессии. Назначенная модель не подтверждает фактическую модель конкретного вызова.",
+    "Saved conditions for the selected session. The assigned model does not confirm which model was used for a specific call."
+  ],
+  "cc.map.currentNativeDefaultsTheUserSettingsFileIsAbsentAndIsNotCreatedByReadingThis": [
+    "Текущие родные значения по умолчанию. Файл пользовательских настроек отсутствует и чтением не создаётся.",
+    "Current native defaults. The user settings file is absent and is not created by reading this."
+  ],
+  "cc.map.currentProjectSettingsForUpcomingSessions": [
+    "Текущие параметры проекта для следующих сессий.",
+    "Current project settings for upcoming sessions."
+  ],
+  "cc.map.buildOrder": [
+    "Порядок построения",
+    "Build order"
+  ],
+  "cc.map.futureSettingsVersion": [
+    "Версия будущих настроек",
+    "Future settings version"
+  ],
+  "cc.map.depth": [
+    "Глубина",
+    "Depth"
+  ],
+  "cc.map.attemptsPrefix": [
+    "Попытки · ",
+    "Attempts · "
+  ],
+  "cc.map.allSpecified": [
+    "Все предусмотренные",
+    "All specified"
+  ],
+  "cc.map.assignedRoles": [
+    "Назначенные роли",
+    "Assigned roles"
+  ],
+  "cc.map.thisFormDoesNotStoreSeparateRoleInstructionsTheActualCallIsCheckedAgainstTheSavedResponseAndNativeRe": [
+    "Отдельная инструкция роли не хранится в этой форме. Фактический вызов проверяется по сохранённому ответу и native-квитанции.",
+    "This form does not store separate role instructions. The actual call is checked against the saved response and native receipt."
+  ],
+  "cc.map.roleProfilesAreNotSaved": [
+    "Профили ролей не сохранены.",
+    "Role profiles are not saved."
+  ],
+  "cc.map.theResultWasNotSavedCompletingAnIndividualResponseDoesNotReplaceAcceptanceOfTheMap": [
+    "Результат не сохранён. Завершение отдельного ответа не заменяет приёмку карты.",
+    "The result was not saved. Completing an individual response does not replace acceptance of the map."
+  ],
+  "cc.map.created": [
+    "Создано",
+    "Created"
+  ],
+  "cc.map.updated": [
+    "Обновлено",
+    "Updated"
+  ],
+  "cc.map.deleted": [
+    "Удалено",
+    "Deleted"
+  ],
+  "cc.map.unchanged": [
+    "Без изменений",
+    "Unchanged"
+  ],
+  "cc.map.requiresAttention": [
+    "Требует внимания",
+    "Requires attention"
+  ],
+  "cc.map.savedState": [
+    "Сохранённое состояние",
+    "Saved state"
+  ],
+  "cc.map.noChangesWereNeeded": [
+    "Изменения не требовались",
+    "No changes were needed"
+  ],
+  "cc.map.successfulFinalCheckRecorded": [
+    "Записана успешная итоговая проверка",
+    "Successful final check recorded"
+  ],
+  "cc.map.theReceiptAppliesToTheSavedItemAndVersionThisViewDidNotCheckTheCurrentSourceFilesFullIndependentAcce": [
+    "Квитанция относится к сохранённому предмету и версии. Нынешние исходники этим просмотром не проверены; полная независимая приёмка не подтверждена.",
+    "The receipt applies to the saved item and version. This view did not check the current source files; full independent acceptance is unconfirmed."
+  ],
+  "cc.map.exactPublicationReceiptDigestAndRoleCalls": [
+    "Точная квитанция публикации, digest и вызовы ролей",
+    "Exact publication receipt, digest, and role calls"
+  ],
+  "cc.map.projectVersion": [
+    "Версия проекта",
+    "Project version"
+  ],
+  "cc.map.mapSemanticRevision": [
+    "Версия смысла карты",
+    "Map semantic revision"
+  ],
+  "cc.map.historicalMapSession": [
+    "Историческая сессия карты",
+    "Historical map session"
+  ],
+  "cc.map.implementationMapSession": [
+    "Сессия Карты внедрения",
+    "Implementation Map session"
+  ],
+  "cc.map.command": [
+    "Команда",
+    "Command"
+  ],
+  "cc.map.status": [
+    "Состояние",
+    "Status"
+  ],
+  "cc.map.selectedCapsuleCount": [
+    "Выбрано капсул",
+    "Capsules selected"
+  ],
+  "cc.map.started": [
+    "Начата",
+    "Started"
+  ],
+  "cc.map.lastRecordedEvent": [
+    "Последний факт",
+    "Last recorded event"
+  ],
+  "cc.map.capsule": [
+    "Капсула",
+    "Capsule"
+  ],
+  "cc.map.currentRole": [
+    "Текущая роль",
+    "Current role"
+  ],
+  "cc.map.completedCount": [
+    "Закончено",
+    "Completed"
+  ],
+  "cc.map.total": [
+    "Всего",
+    "Total"
+  ],
+  "cc.map.savedResult": [
+    "Сохранённый результат",
+    "Saved result"
+  ],
+  "cc.map.mapBuildingProgress": [
+    "Ход построения",
+    "Map building progress"
+  ],
+  "cc.map.attempt": [
+    "Попытка",
+    "Attempt"
+  ],
+  "cc.map.codePreviousMapAndThreadBindings": [
+    "Привязка к коду, предыдущей карте и потокам",
+    "Code, previous map and thread bindings"
+  ],
+  "cc.map.savedChecksAndPublication": [
+    "Сохранённые проверки и публикация",
+    "Saved checks and publication"
+  ],
+  "cc.map.savedReviewerResponses": [
+    "Сохранённые ответы проверяющих",
+    "Saved reviewer responses"
+  ],
+  "cc.map.publishedCapsules": [
+    "Опубликованные капсулы",
+    "Published capsules"
+  ],
+  "cc.map.document": [
+    "Документ",
+    "Document"
+  ],
+  "cc.map.technicalDescription": [
+    "Техническое описание",
+    "Technical description"
+  ],
+  "cc.map.size": [
+    "Размер",
+    "Size"
+  ],
+  "cc.map.bytes": [
+    " байт",
+    " bytes"
+  ],
+  "cc.map.openDocument": [
+    "Открыть документ",
+    "Open document"
+  ],
+  "cc.map.thisPublicationContainsNoCapsules": [
+    "В этой публикации нет капсул.",
+    "This publication contains no capsules."
+  ],
+  "cc.map.publicationForThisSessionIsUnconfirmed": [
+    "Публикация для этой сессии не подтверждена.",
+    "Publication for this session is unconfirmed."
+  ],
+  "cc.map.showingThePublicationFromTheReceiptForTheSelectedSessionThisViewDoesNotVerifyTheCurrentSourceFilesOr": [
+    "Показана публикация по квитанции выбранной сессии. Нынешние исходники и полнота входного снимка этим просмотром не проверены.",
+    "Showing the publication from the receipt for the selected session. This view does not verify the current source files or whether the input snapshot is complete."
+  ],
+  "cc.map.originalSelectionAndExactPublicationLink": [
+    "Исходный отбор и точная привязка публикации",
+    "Original selection and exact publication link"
+  ],
+  "cc.map.savedMapPublication": [
+    "Сохранённая публикация карты",
+    "Saved map publication"
+  ],
+  "cc.map.publishingTheMapAndChangingSourceFilesAreSeparateActionsThisSourceDoesNotConfirmACompleteDiffOfTheSo": [
+    "Публикация карты и изменения исходных файлов — разные действия. Полный diff исходников этим источником не подтверждён.",
+    "Publishing the map and changing source files are separate actions. This source does not confirm a complete diff of the source files."
+  ],
+  "cc.map.noGeneralErrorWasRecordedThisDoesNotConfirmThatTheMapSucceeded": [
+    "Общая ошибка не записана. Это не подтверждение успешной карты.",
+    "No general error was recorded. This does not confirm that the map succeeded."
+  ],
+  "cc.map.savedSessionCheckpointsThisIsNotAFullTimelineThisSourceDoesNotRecordWhenIndividualRoleCallsOccurred": [
+    "Сохранённые точки сессии. Это не полная хронология: время отдельных вызовов ролей этим источником не записано.",
+    "Saved session checkpoints. This is not a full timeline: this source does not record when individual role calls occurred."
+  ],
+  "cc.map.sessionStart": [
+    "Начало сессии",
+    "Session start"
+  ],
+  "cc.map.latestSavedState": [
+    "Последнее сохранённое состояние",
+    "Latest saved state"
+  ],
+  "cc.map.savedRejection": [
+    "Сохранённый отказ",
+    "Saved rejection"
+  ],
+  "cc.map.savedEvent": [
+    "Сохранённый факт",
+    "Saved event"
+  ],
+  "cc.map.reason": [
+    "Причина",
+    "Reason"
+  ],
+  "cc.map.outcomeOfTheSelectedSession": [
+    "Итог выбранной сессии",
+    "Outcome of the selected session"
+  ],
+  "cc.map.previousSavedRejection": [
+    "Предыдущий сохранённый отказ",
+    "Previous saved rejection"
+  ],
+  "cc.map.savedCumulativeCountersForTheOldSession": [
+    "Сохранённые суммарные счётчики старой сессии",
+    "Saved cumulative counters for the old session"
+  ],
+  "cc.map.input": [
+    "Вход",
+    "Input"
+  ],
+  "cc.map.output": [
+    "Выход",
+    "Output"
+  ],
+  "cc.map.calls": [
+    "Вызовов",
+    "Calls"
+  ],
+  "cc.map.usageWasNotSaved": [
+    "Расход не сохранён.",
+    "Usage was not saved."
+  ],
+  "cc.map.usageLimit": [
+    "Эти суммы не являются доказанным per-turn расходом. Неизвестные полные итоги и стоимость не считаются нулём.",
+    "These totals are not proof of per-turn usage. Unknown full totals and costs are not treated as zero."
+  ],
+  "cc.map.attempts": [
+    "Попытки · {stage}",
+    "Attempts · {stage}"
+  ],
+  "cc.map.byteSize": [
+    "{count} байт",
+    "{count} bytes"
+  ]
+}

@@ -1,0 +1,122 @@
+{
+ "im.group.summary": [
+  "Итог",
+  "Summary"
+ ],
+ "im.group.progress": [
+  "Ход выполнения",
+  "Progress"
+ ],
+ "im.group.overview": [
+  "Обзор",
+  "Overview"
+ ],
+ "im.group.structure": [
+  "Структура и связи",
+  "Structure and relationships"
+ ],
+ "im.group.evidence": [
+  "Основания в коде",
+  "Code evidence"
+ ],
+ "im.detail.overview.0": [
+  "Назначение",
+  "Purpose"
+ ],
+ "im.detail.overview.1": [
+  "Поведение",
+  "Behavior"
+ ],
+ "im.detail.structure.0": [
+  "Границы",
+  "Boundaries"
+ ],
+ "im.detail.structure.1": [
+  "Состав",
+  "Composition"
+ ],
+ "im.detail.structure.2": [
+  "Связи",
+  "Relationships"
+ ],
+ "im.detail.evidence.0": [
+  "Основания",
+  "Evidence"
+ ],
+ "im.chats": [
+  "Чаты участников",
+  "Participant chats"
+ ],
+ "im.chatAccessible": [
+  "Чат участника создания капсул",
+  "Capsule creation participant chat"
+ ],
+ "im.openRefresh": [
+  "Открыть / обновить",
+  "Open / refresh"
+ ],
+ "im.chatTruncated": [
+  "Показаны последние сообщения; длинные тексты сокращены.",
+  "The latest messages are shown; long texts have been shortened."
+ ],
+ "im.chatTask": [
+  "Задание: ",
+  "Task: "
+ ],
+ "im.chatResponse": [
+  "Ответ: ",
+  "Response: "
+ ],
+ "im.chatHint": [
+  "Нажмите «Открыть / обновить», чтобы прочитать чат.",
+  "Click Open / refresh to read the chat."
+ ],
+ "im.chatSelectedHint": [
+  "Нажмите «Открыть / обновить», чтобы прочитать выбранный чат.",
+  "Click Open / refresh to read the selected chat."
+ ],
+ "im.lastFailed": [
+  "Последняя попытка завершилась ошибкой",
+  "The last attempt failed"
+ ],
+ "im.statusDate": [
+  "{status} · {date}",
+  "{status} · {date}"
+ ],
+ "im.mapStatus": [
+  "Карта: {status}",
+  "Map: {status}"
+ ],
+ "im.resultFailed": [
+  "Не удалось загрузить результат.",
+  "Could not load the result."
+ ],
+ "im.stateFailed": [
+  "Не удалось загрузить состояние карты.",
+  "Could not load the map state."
+ ],
+ "im.loading": [
+  "Загрузка…",
+  "Loading…"
+ ],
+ "im.contextOutline": [
+  "Оглавление документа",
+  "Document outline"
+ ],
+ "im.showDetails": [
+  "Показать сведения",
+  "Show details"
+ ],
+ "im.view": [
+  "Вид",
+  "View"
+ ],
+ "im.fitVisible": [
+  "Уместить видимые капсулы в окне",
+  "Fit visible capsules in window"
+ ],
+ "im.myIdeas": [
+  "Мои идеи",
+  "My ideas"
+ ]
+}

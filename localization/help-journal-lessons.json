@@ -1,0 +1,34 @@
+{
+ "help.locale.lesson.tour.journal.source.title": [
+  "Источник и запись событий",
+  "Source and event recording"
+ ],
+ "help.locale.lesson.tour.journal.source.text": [
+  "Выберите журнал Canvas или продукта проекта. Для Canvas отдельно настраиваются включение, подробность и запись в файл. Источник определяет доступные события и команды.",
+  "Choose the Canvas journal or the project’s product journal. For Canvas, enabling, detail level and file recording are configured separately. The source determines available events and commands."
+ ],
+ "help.locale.lesson.tour.journal.filters.title": [
+  "Поиск и фильтры",
+  "Search and filters"
+ ],
+ "help.locale.lesson.tour.journal.filters.text": [
+  "Поиск и фильтры помогают прочитать нужные записи. Они не удаляют события и не меняют настройки сбора. Подробный вид событий продукта показывает доступные значения.",
+  "Search and filters help you read the required entries. They do not delete events or change collection settings. The detailed product event view shows available values."
+ ],
+ "help.locale.lesson.tour.journal.actions.title": [
+  "Обновление и экспорт",
+  "Refresh and export"
+ ],
+ "help.locale.lesson.tour.journal.actions.text": [
+  "Обновление загружает список, а экспорт сохраняет записи отдельным файлом. Тест записи и очистка памяти сеанса являются самостоятельными действиями. Обучение их не выполняет.",
+  "Refresh loads the list, while export saves entries in a separate file. Test recording and clearing session memory are independent actions. The tutorial does not perform them."
+ ],
+ "help.locale.lesson.tour.journal.diagnostics.title": [
+  "Диагностика",
+  "Diagnostics"
+ ],
+ "help.locale.lesson.tour.journal.diagnostics.text": [
+  "В этой области выбираются диагностические проверки. Запуск выполняется отдельной командой. Ход и результат появляются в диагностическом блоке и журнале.",
+  "Select diagnostic checks in this area. Start them with a separate command. Progress and results appear in the diagnostics block and journal."
+ ]
+}

@@ -1,0 +1,248 @@
+{
+  "schemaVersion": 1,
+  "entries": {
+    "ideas.mine": {
+      "sourceHash": "837fd0cb8bdcb73df042225487e67c4a98d7891663db12b6928f01297d29f2b3",
+      "label": [
+        "My ideas"
+      ],
+      "text": [
+        "Opens the space for your ideas and materials. You can add and edit ordinary capsules here. This space is separate from the project’s implementation map."
+      ]
+    },
+    "ideas.realization": {
+      "sourceHash": "b25ee964a4eca59d85f38ab21f7d50271c0af83ec741aa63ed135b4790effe5f",
+      "label": [
+        "Implementation map"
+      ],
+      "text": [
+        "Opens the selected project’s implementation map. It shows the system capsules and documents linked to the project. Switching here does not start a task in Implementation."
+      ]
+    },
+    "ideas.custom": {
+      "sourceHash": "7136d303461cfeed6249af57ffc838dd88602dab7763da1d88df356fe23aa5aa",
+      "label": [
+        "New element"
+      ],
+      "text": [
+        "Opens setup for a new canvas element. Enter its content and confirm creation in the form. The new element is not considered created until you confirm."
+      ]
+    },
+    "ideas.text": {
+      "sourceHash": "a95356724fec7bc3599eaa005b4984d5b13083a2f47741984f853feed349c29e",
+      "label": [
+        "Text card"
+      ],
+      "text": [
+        "Opens the text card form. Use it for a note you want to see directly on the canvas. Creation is confirmed in the card form."
+      ]
+    },
+    "ideas.file": {
+      "sourceHash": "61bbb3ffeefdea08308ee43463b163cf51ee199a785f015af9d4afea4cf08834",
+      "label": [
+        "File capsule"
+      ],
+      "text": [
+        "Opens the form for a capsule containing files. Select the files and check attachment settings before saving. Reading an attachment and editing the capsule itself are separate actions."
+      ]
+    },
+    "ideas.image": {
+      "sourceHash": "d6594a284d79a02831ae046ba4b6c96409be313f038fc0727e2bd76a278d17a5",
+      "label": [
+        "Image"
+      ],
+      "text": [
+        "Opens the form for adding an image to the canvas. Select the image and configure the card in the standard form. Hovering over this button alone does not add anything."
+      ]
+    },
+    "ideas.music": {
+      "sourceHash": "90f558b30bb05d30a6dac35ed52e23f3497f31a7e3e2c7d84d9efd90c6c18056",
+      "label": [
+        "Music"
+      ],
+      "text": [
+        "Opens the form for adding a music card. Specify the material to play in the form. The card remains an element of the current project."
+      ]
+    },
+    "ideas.link": {
+      "sourceHash": "3c4f7ab3f2e9d9e73ba0465f8b03a3dbbc727828ea5fb9c7eb4a672f65f7247a",
+      "label": [
+        "Link"
+      ],
+      "text": [
+        "Opens the form for adding a link card. Enter the address and caption in the standard form. A link and importing content from its address are separate actions."
+      ]
+    },
+    "ideas.group": {
+      "sourceHash": "0a2b8c301c87245be544372542df9cc848797ebbe77b3ff89820999bc102cd25",
+      "label": [
+        "Group"
+      ],
+      "text": [
+        "Opens settings for an element group. A group helps bring related capsules together on the canvas. Group settings do not replace the contents of its documents."
+      ]
+    },
+    "ideas.templates": {
+      "sourceHash": "d3df975123d4f6538e1d7bd229318ae79fffaff9a4def9690a7180c22637aaaa",
+      "label": [
+        "My templates"
+      ],
+      "text": [
+        "Shows saved capsule templates. Selecting a template adds a copy to the current canvas. Editing that copy afterward does not mean editing the original template."
+      ]
+    },
+    "ideas.edit": {
+      "sourceHash": "cc31a58c9d721b47aa63f199dccdc8016b08c6d5bae46014c2dcd4cdbe6ebf8e",
+      "label": [
+        "Edit capsule"
+      ],
+      "text": [
+        "Opens the selected capsule’s editor. Available fields depend on its type. Changes are accepted with the form’s standard save command."
+      ]
+    },
+    "ideas.read": {
+      "sourceHash": "c2196a667a1b9e97e33d45780309cfcfa4d00014b2858dcac47ac50c0ce61e1e",
+      "label": [
+        "Read document"
+      ],
+      "text": [
+        "Opens an available document from this capsule. Content is shown for the selected object and document. Reading does not create a new version of the material."
+      ]
+    },
+    "ideas.copy": {
+      "sourceHash": "846d72bc44ad4f5dae85a4c1b36a30b645f4598b3616ffbdad51586869bbbc24",
+      "label": [
+        "Create copy"
+      ],
+      "text": [
+        "Creates a copy of the selected ordinary capsule. The copy becomes an independent canvas element. Implementation system capsules cannot be copied with this command."
+      ]
+    },
+    "ideas.delete": {
+      "sourceHash": "3de99a8c6a85a4978ceeb0b2a12a911b052288493b9c6d75ffaf43bdedf375a9",
+      "label": [
+        "Delete capsule"
+      ],
+      "text": [
+        "Invokes the standard deletion of the selected capsule. Check the object in the confirmation before deleting it. Available recovery depends on the standard trash and the capsule’s state."
+      ]
+    },
+    "ideas.save-template": {
+      "sourceHash": "b5b29e331a2639702fd5953dea61cd1e9790599e5d3c829e51f3f37a2d38a87e",
+      "label": [
+        "Save to my templates"
+      ],
+      "text": [
+        "Saves a suitable capsule as a reusable template. The command is available only for supported capsule types. Adding a template to the canvas creates a separate copy."
+      ]
+    },
+    "ideas.arrange": {
+      "sourceHash": "8c0a0e5dcd2425ee34ad31410657b26ec5cd80f51edb03f11b9f1c84e022192a",
+      "label": [
+        "Arrange elements"
+      ],
+      "text": [
+        "Applies the standard arrangement of canvas elements. Use it to organize capsule positions. This command does not edit document text."
+      ]
+    },
+    "realization.document": {
+      "sourceHash": "9571595c9ecbf8fbaf87a1046738fdb3705353a4ea26d2391bff71f65fab2a54",
+      "label": [
+        "Capsule document"
+      ],
+      "text": [
+        "Opens the current document of the selected implementation capsule. The material belongs to that capsule and the selected project. This reads the document rather than starting its implementation."
+      ]
+    },
+    "realization.outline": {
+      "sourceHash": "f3401b207eccd6b4c06fdc3ea3b053ed543f9da1ce3dc73211af7c0ed3485f45",
+      "label": [
+        "Outline"
+      ],
+      "text": [
+        "Shows the outline of the implementation capsule’s document. Select a heading to jump to its location. If no document is available, the outline is not replaced with unrelated material."
+      ]
+    },
+    "realization.details": {
+      "sourceHash": "71d17313d737b169c9dd1dec78b0cea4be014879472ec4e50ed5a685a424ddc2",
+      "label": [
+        "Capsule details"
+      ],
+      "text": [
+        "Shows information about the selected implementation capsule. Check its links and available documents in the right panel. Selecting another capsule changes the information but does not create a task."
+      ]
+    },
+    "realization.include": {
+      "sourceHash": "b1d2f3876a5aaee8b50ea0be92c2a66fb4c23e8ae7291e7ad5947d3712a4f496",
+      "label": [
+        "Include in update"
+      ],
+      "text": [
+        "Includes this capsule in the selected update set or removes it from that set. Selecting the set and starting the update are separate actions. Check the entire selected set before starting."
+      ]
+    },
+    "realization.search": {
+      "sourceHash": "2a45d7f2576972657c4e09abbd08c0d78a268893caf3d0c9dcc2283fb5481343",
+      "label": [
+        "Search"
+      ],
+      "text": [
+        "Opens search in the implementation map. Select a result to see the corresponding capsule and its information. Search does not change implementation documents."
+      ]
+    },
+    "realization.update": {
+      "sourceHash": "43819f87a7e654fb1ad42d7a883064aaf5cd59c4bcd2a38c1e4e324518077563",
+      "label": [
+        "Update mode"
+      ],
+      "text": [
+        "Defines how the implementation map is updated from source files. The selected mode is applied by the standard update command. Viewing this setting does not change project files."
+      ]
+    },
+    "realization.scope": {
+      "sourceHash": "262c94c0cb635fa729579896a5eb0052aae25bb8c9af5f7ba51f9b80a07725e6",
+      "label": [
+        "Update scope"
+      ],
+      "text": [
+        "Limits the area of the implementation map to update. Check the scope before starting so that the intended project area is updated. This setting is not the scope of final implementation checks."
+      ]
+    },
+    "ideas.search": {
+      "sourceHash": "7512b165964c49d46b142245c7eef35cc6b3ec3ebd8bdee587821fba8960543c",
+      "label": [
+        "Search capsules"
+      ],
+      "text": [
+        "Searches capsules in the active idea map space. Results appear in the right panel and help you navigate to a found element. Adding elements is handled separately in the left panel."
+      ]
+    },
+    "ideas.surface": {
+      "sourceHash": "db64a11927c49c0a1e3a78355448dbf54a63e470f2eb71de2ccc841f3b714b95",
+      "label": [
+        "My ideas canvas"
+      ],
+      "text": [
+        "Your capsules, materials and groups are arranged on the canvas. You can move elements and view their connections here. The selected element determines the information in the right panel."
+      ]
+    },
+    "realization.surface": {
+      "sourceHash": "8ccd9a2f4e671124497d2d971cd4c957f4af9350ff179eeba862a9f0679999c7",
+      "label": [
+        "Implementation canvas"
+      ],
+      "text": [
+        "This canvas shows the current project’s implementation. System capsules are linked to documents and retain their restrictions. It is separate from ordinary capsules in My ideas."
+      ]
+    },
+    "ideas.details-panel": {
+      "sourceHash": "093301a9ebe24851d4b71480efe23576c9f791e070a5dfc83858b10622866713",
+      "label": [
+        "Capsule details"
+      ],
+      "text": [
+        "Opens information about the selected ordinary capsule. You can read its description and see available settings and files here. Capsule search is in a separate right-panel tab."
+      ]
+    }
+  }
+}

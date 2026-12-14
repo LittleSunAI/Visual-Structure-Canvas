@@ -1,0 +1,158 @@
+{
+ "capsule.trashTitle": [
+  "Корзина Canvas",
+  "Canvas trash"
+ ],
+ "capsule.trashRetention": [
+  "Капсула и все её документы хранятся вместе 30 дней.",
+  "The capsule and all its documents are kept together for 30 days."
+ ],
+ "capsule.closeTrash": [
+  "Закрыть корзину",
+  "Close trash"
+ ],
+ "capsule.trashEmpty": [
+  "Корзина капсул пуста.",
+  "The capsule trash is empty."
+ ],
+ "capsule.trashLoading": [
+  "Загрузка…",
+  "Loading…"
+ ],
+ "capsule.trashOpenFailed": [
+  "Не удалось открыть корзину.",
+  "Could not open the trash."
+ ],
+ "capsule.trashChangedFailed": [
+  "Не удалось изменить корзину: {message}",
+  "Could not update the trash: {message}"
+ ],
+ "capsule.trashRestored": [
+  "Капсула и документы восстановлены",
+  "Capsule and documents restored"
+ ],
+ "capsule.trashDeleted": [
+  "Капсула и документы удалены окончательно",
+  "Capsule and documents permanently deleted"
+ ],
+ "capsule.trashEntry": [
+  "Удалена {date} · осталось {days} дн.",
+  "Deleted {date} · {days} days remaining"
+ ],
+ "capsule.restore": [
+  "Восстановить",
+  "Restore"
+ ],
+ "capsule.deletePermanently": [
+  "Удалить навсегда",
+  "Delete permanently"
+ ],
+ "capsule.fallbackTitle": [
+  "Капсула",
+  "Capsule"
+ ],
+ "capsule.deleteDocumentTitle": [
+  "Удалить документ?",
+  "Delete document?"
+ ],
+ "capsule.deleteDocumentText": [
+  "«{name}» будет удалён из этой капсулы.",
+  "“{name}” will be deleted from this capsule."
+ ],
+ "capsule.deleteDocumentRetention": [
+  "Остальные документы и сама капсула останутся на месте.",
+  "The other documents and the capsule itself will remain."
+ ],
+ "capsule.delete": [
+  "Удалить",
+  "Delete"
+ ],
+ "capsule.moveToTrash": [
+  "В корзину",
+  "Move to trash"
+ ],
+ "capsule.confirmTitle.permanentSingle": [
+  "Удалить капсулу навсегда?",
+  "Permanently delete capsule?"
+ ],
+ "capsule.confirmTitle.permanentMultiple": [
+  "Удалить капсулы навсегда?",
+  "Permanently delete capsules?"
+ ],
+ "capsule.confirmTitle.trashSingle": [
+  "Переместить капсулу в корзину?",
+  "Move capsule to trash?"
+ ],
+ "capsule.confirmTitle.trashMultiple": [
+  "Переместить капсулы в корзину?",
+  "Move capsules to trash?"
+ ],
+ "capsule.confirmText.permanentSingle": [
+  "«{name}» и все принадлежащие ей документы будут удалены безвозвратно.",
+  "“{name}” and all its documents will be permanently deleted."
+ ],
+ "capsule.confirmText.permanentMultiple": [
+  "Капсулы ({count}) и все принадлежащие им документы будут удалены безвозвратно.",
+  "The capsules ({count}) and all their documents will be permanently deleted."
+ ],
+ "capsule.confirmText.trashSingle": [
+  "«{name}» и все принадлежащие ей документы будут перемещены вместе.",
+  "“{name}” and all its documents will be moved together."
+ ],
+ "capsule.confirmText.trashMultiple": [
+  "Капсулы ({count}) и все принадлежащие им документы будут перемещены вместе.",
+  "The capsules ({count}) and all their documents will be moved together."
+ ],
+ "capsule.retention.saved": [
+  "В течение 30 дней капсулу и её документы можно восстановить из корзины Canvas.",
+  "The capsule and its documents can be restored from the Canvas trash for 30 days."
+ ],
+ "capsule.retention.permanent": [
+  "Это действие нельзя отменить.",
+  "This action cannot be undone."
+ ],
+ "capsule.retention.unsaved": [
+  "Несохранённое полотно не имеет корзины; удаление из него нельзя отменить.",
+  "An unsaved canvas has no trash; deleting from it cannot be undone."
+ ],
+ "capsule.validation.name": [
+  "Введите название",
+  "Enter a name"
+ ],
+ "capsule.validation.url": [
+  "Укажите ссылку, начинающуюся с http:// или https://",
+  "Enter a link starting with http:// or https://"
+ ],
+ "capsule.validation.image": [
+  "Выберите изображение.",
+  "Choose an image."
+ ],
+ "capsule.validation.audio": [
+  "Выберите аудиофайл.",
+  "Choose an audio file."
+ ],
+ "capsule.validation.json": [
+  "Не удалось прочитать JSON: проверьте запятые, кавычки и скобки.",
+  "Could not read JSON: check commas, quotes and brackets."
+ ],
+ "capsule.validation.jsonFile": [
+  "Не удалось прочитать файл JSON. Проверьте его структуру.",
+  "Could not read the JSON file. Check its structure."
+ ],
+ "capsule.jsonLoaded": [
+  "JSON загружен в капсулу",
+  "JSON loaded into capsule"
+ ],
+ "capsule.jsonLoadedFile": [
+  "JSON загружен с компьютера",
+  "JSON loaded from computer"
+ ],
+ "capsule.cardUpdated": [
+  "Карточка обновлена",
+  "Card updated"
+ ],
+ "capsule.cardAdded": [
+  "Карточка добавлена",
+  "Card added"
+ ]
+}

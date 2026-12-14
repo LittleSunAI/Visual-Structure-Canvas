@@ -1,0 +1,558 @@
+{
+ "cc.yes": [
+  "Да",
+  "Yes"
+ ],
+ "cc.no": [
+  "Нет",
+  "No"
+ ],
+ "cc.noRecord": [
+  "Не записано",
+  "Not recorded"
+ ],
+ "cc.noEntries": [
+  "Нет записей",
+  "No records"
+ ],
+ "cc.deepStructure": [
+  "Глубокая структура доступна в сохранённом документе.",
+  "The deeper structure is available in the saved document."
+ ],
+ "cc.scope.pause.all": [
+  "Пауза программы",
+  "Pause application"
+ ],
+ "cc.scope.pause.project": [
+  "Пауза проекта",
+  "Pause project"
+ ],
+ "cc.scope.resume.all": [
+  "Продолжить программу",
+  "Resume application"
+ ],
+ "cc.scope.resume.project": [
+  "Продолжить проект",
+  "Resume project"
+ ],
+ "cc.scope.stop.all": [
+  "Стоп программы",
+  "Stop application"
+ ],
+ "cc.scope.stop.project": [
+  "Стоп проекта",
+  "Stop project"
+ ],
+ "cc.scope.retry": [
+  "Подтвердить остановку",
+  "Confirm stop"
+ ],
+ "cc.scope.unconfirmed": [
+  "Остановка не подтверждена",
+  "Stop unconfirmed"
+ ],
+ "cc.scope.unavailable": [
+  "Управление недоступно",
+  "Controls unavailable"
+ ],
+ "cc.scope.checking": [
+  "Проверяю управление…",
+  "Checking controls…"
+ ],
+ "cc.scope.help": [
+  "Управляет выдачей новых заданий. Ручные паузы других уровней сохраняются; остановка выполняющихся работ подтверждается отдельно.",
+  "Controls new assignment issuance. Manual pauses at other levels remain; stopping running work is confirmed separately."
+ ],
+ "cc.scope.stopHelp": [
+  "Проверить полный охват остановки и запросить подтверждение",
+  "Check full stop coverage and request confirmation"
+ ],
+ "cc.scope.retryHelp": [
+  "Проверить и довести до конца исходный запрос остановки. Ручные паузы сохраняются.",
+  "Check and complete the original stop request. Manual pauses remain."
+ ],
+ "cc.scope.unconfirmedHelp": [
+  "Исходная остановка требует подтверждения в своей области. Новая остановка и продолжение пока недоступны.",
+  "The original stop requires confirmation in its own scope. A new stop and resume are currently unavailable."
+ ],
+ "cc.owner.auxiliary": [
+  "Служебные операции",
+  "Service operations"
+ ],
+ "cc.owner.ordinary-chat": [
+  "Обычный чат",
+  "Ordinary chat"
+ ],
+ "cc.owner.smart-memory": [
+  "Умная память",
+  "Smart Memory"
+ ],
+ "cc.owner.project-workflow": [
+  "Внедрение",
+  "Implementation"
+ ],
+ "cc.owner.idea-architect": [
+  "Проработка идеи",
+  "Idea development"
+ ],
+ "cc.owner.project-check": [
+  "Проверка проекта",
+  "Project review"
+ ],
+ "cc.owner.project-autotests": [
+  "Автотесты",
+  "Automated tests"
+ ],
+ "cc.owner.experimental-testing": [
+  "Тестирование",
+  "Testing"
+ ],
+ "cc.owner.project-cleanup": [
+  "Очистка проекта",
+  "Project cleanup"
+ ],
+ "cc.owner.project-logging": [
+  "Журналирование",
+  "Logging"
+ ],
+ "cc.owner.project-content": [
+  "Контент",
+  "Content"
+ ],
+ "cc.owner.ui-design": [
+  "UI-дизайн",
+  "UI design"
+ ],
+ "cc.owner.code-map": [
+  "Карта кода",
+  "Code map"
+ ],
+ "cc.owner.implementation-map": [
+  "Карта внедрения",
+  "Implementation map"
+ ],
+ "cc.tab.overview": [
+  "Обзор",
+  "Overview"
+ ],
+ "cc.tab.work": [
+  "Ход работы",
+  "Work progress"
+ ],
+ "cc.tab.chats": [
+  "Чаты",
+  "Chats"
+ ],
+ "cc.tab.changes": [
+  "Изменения",
+  "Changes"
+ ],
+ "cc.tab.checks": [
+  "Проверки",
+  "Checks"
+ ],
+ "cc.tab.materials": [
+  "Материалы",
+  "Materials"
+ ],
+ "cc.tab.errors": [
+  "Ошибки",
+  "Errors"
+ ],
+ "cc.tab.events": [
+  "События",
+  "Events"
+ ],
+ "cc.tab.result": [
+  "Результат",
+  "Result"
+ ],
+ "cc.tab.statistics": [
+  "Статистика",
+  "Statistics"
+ ],
+ "cc.tab.settings": [
+  "Настройки",
+  "Settings"
+ ],
+ "cc.tab.queue": [
+  "Очередь",
+  "Queue"
+ ],
+ "cc.tab.attention": [
+  "Внимание",
+  "Attention"
+ ],
+ "cc.tab.history": [
+  "История",
+  "History"
+ ],
+ "cc.title": [
+  "Центр управления",
+  "Control Center"
+ ],
+ "cc.subtitle": [
+  "Все инструменты и история",
+  "All tools and history"
+ ],
+ "cc.allProjects": [
+  "Все проекты",
+  "All projects"
+ ],
+ "cc.projectsAria": [
+  "Проекты",
+  "Projects"
+ ],
+ "cc.filterTasks": [
+  "Фильтр задач",
+  "Task filter"
+ ],
+ "cc.loadedTabTitle": [
+  "{name} среди загруженных записей",
+  "{name} among loaded records"
+ ],
+ "cc.search": [
+  "Поиск среди загруженных задач",
+  "Search loaded tasks"
+ ],
+ "cc.searchScope": [
+  "Где искать",
+  "Search scope"
+ ],
+ "cc.searchScopeHelp": [
+  "Применяется только кнопкой Найти; поиск среди загруженных родных сведений",
+  "Applied only by Find; searches loaded native information"
+ ],
+ "cc.currentList": [
+  "Текущий список",
+  "Current list"
+ ],
+ "cc.find": [
+  "Найти",
+  "Find"
+ ],
+ "cc.toolAria": [
+  "Инструмент",
+  "Tool"
+ ],
+ "cc.allTools": [
+  "Все инструменты",
+  "All tools"
+ ],
+ "cc.activeOnly": [
+  "Только активные",
+  "Active only"
+ ],
+ "cc.activeOnlyHelp": [
+  "Фильтр активности применяется в Обзоре; выбор сохраняется",
+  "Activity filtering applies in Overview; the choice is retained"
+ ],
+ "cc.binding": [
+  "Точная привязка",
+  "Exact binding"
+ ],
+ "cc.details": [
+  "Сведения",
+  "Details"
+ ],
+ "cc.refresh": [
+  "Обновить",
+  "Refresh"
+ ],
+ "cc.close": [
+  "Закрыть Центр управления",
+  "Close Control Center"
+ ],
+ "cc.closeTitle": [
+  "Закрыть Центр управления (Esc)",
+  "Close Control Center (Esc)"
+ ],
+ "cc.back": [
+  "Назад",
+  "Back"
+ ],
+ "cc.backTitle": [
+  "Назад к обзору",
+  "Back to overview"
+ ],
+ "cc.openTool": [
+  "Открыть инструмент",
+  "Open tool"
+ ],
+ "cc.openToolTitle": [
+  "Открыть текущий родной инструмент для этой задачи. История запусков остаётся в Центре.",
+  "Open this task’s current native tool. Run history remains in the center."
+ ],
+ "cc.taskAria": [
+  "Подробная задача",
+  "Task details"
+ ],
+ "cc.tabsPrevious": [
+  "Прокрутить вкладки влево",
+  "Scroll tabs left"
+ ],
+ "cc.tabsNext": [
+  "Прокрутить вкладки вправо",
+  "Scroll tabs right"
+ ],
+ "cc.groupToggle": [
+  "Свернуть или раскрыть группу проекта",
+  "Collapse or expand project group"
+ ],
+ "cc.listCount": [
+  "В списке: {count}",
+  "Listed: {count}"
+ ],
+ "cc.projectHistoryTitle": [
+  "История проекта; старые записи загружаются страницами выбранного инструмента",
+  "Project history; older records load in pages for the selected tool"
+ ],
+ "cc.noFilteredTasks": [
+  "В загруженной части нет задач по этому фильтру.",
+  "No tasks match this filter in the loaded portion."
+ ],
+ "cc.noProjects": [
+  "В каталоге пока нет доступных проектов.",
+  "No projects are available in the catalog yet."
+ ],
+ "cc.loadingProjects": [
+  "Загружаю список проектов…",
+  "Loading project list…"
+ ],
+ "cc.loadingSection": [
+  "Читаю выбранный раздел…",
+  "Reading selected section…"
+ ],
+ "cc.historyKind": [
+  "Раздел истории",
+  "History section"
+ ],
+ "cc.historyKind.all": [
+  "Завершённые",
+  "Completed"
+ ],
+ "cc.historyKind.archive": [
+  "Архив",
+  "Archive"
+ ],
+ "cc.historyKind.trash": [
+  "Корзина",
+  "Trash"
+ ],
+ "cc.queueMode.accepted": [
+  "Принято в очередь",
+  "Accepted into queue"
+ ],
+ "cc.queueMode.drafts": [
+  "Черновики",
+  "Drafts"
+ ],
+ "cc.queueMode.acceptedHelp": [
+  "Принятые штатной очередью задания",
+  "Assignments accepted by the standard queue"
+ ],
+ "cc.queueMode.draftsHelp": [
+  "Только явно сохранённые родные черновики; это не задания очереди",
+  "Explicitly saved native drafts only; these are not queue assignments"
+ ],
+ "cc.status.SUCCEEDED": [
+  "Завершено",
+  "Completed"
+ ],
+ "cc.status.CANCELED": [
+  "Отменено",
+  "Cancelled"
+ ],
+ "cc.status.UNKNOWN": [
+  "Не подтверждено",
+  "Unconfirmed"
+ ],
+ "cc.status.running": [
+  "Выполняется",
+  "Running"
+ ],
+ "cc.status.RUNNING": [
+  "Выполняется",
+  "Running"
+ ],
+ "cc.status.completed": [
+  "Завершено",
+  "Completed"
+ ],
+ "cc.status.COMPLETED": [
+  "Завершено",
+  "Completed"
+ ],
+ "cc.status.complete": [
+  "Завершено",
+  "Completed"
+ ],
+ "cc.status.paused": [
+  "На паузе",
+  "Paused"
+ ],
+ "cc.status.PAUSED": [
+  "На паузе",
+  "Paused"
+ ],
+ "cc.status.stopped": [
+  "Остановлено",
+  "Stopped"
+ ],
+ "cc.status.STOPPED": [
+  "Остановлено",
+  "Stopped"
+ ],
+ "cc.status.error": [
+  "Ошибка",
+  "Error"
+ ],
+ "cc.status.ERROR": [
+  "Ошибка",
+  "Error"
+ ],
+ "cc.status.FAILED": [
+  "Ошибка",
+  "Error"
+ ],
+ "cc.status.idle": [
+  "Нет активной работы",
+  "No active work"
+ ],
+ "cc.status.unconfirmed": [
+  "Не подтверждено",
+  "Unconfirmed"
+ ],
+ "cc.status.pausing": [
+  "Останавливается…",
+  "Stopping…"
+ ],
+ "cc.status.waiting-user": [
+  "Нужно решение",
+  "Decision needed"
+ ],
+ "cc.status.queued-resource": [
+  "Ждёт ресурса",
+  "Waiting for resource"
+ ],
+ "cc.status.queued-capacity": [
+  "Ждёт доступа",
+  "Waiting for access"
+ ],
+ "cc.status.WAITING": [
+  "Ожидание",
+  "Waiting"
+ ],
+ "cc.status.QUEUED": [
+  "В очереди",
+  "Queued"
+ ],
+ "cc.status.DONE": [
+  "Завершено",
+  "Completed"
+ ],
+ "cc.status.REVISING": [
+  "Исправляется",
+  "Being corrected"
+ ],
+ "cc.status.CANCELLED": [
+  "Отменено",
+  "Cancelled"
+ ],
+ "cc.status.PASS": [
+  "Пройдено",
+  "Passed"
+ ],
+ "cc.status.pass": [
+  "Пройдено",
+  "Passed"
+ ],
+ "cc.status.REVISE": [
+  "Нужны исправления",
+  "Corrections needed"
+ ],
+ "cc.status.revise": [
+  "Нужны исправления",
+  "Corrections needed"
+ ],
+ "cc.status.PENDING": [
+  "Ожидает",
+  "Pending"
+ ],
+ "cc.status.STALE": [
+  "Устарело",
+  "Outdated"
+ ],
+ "cc.status.stale": [
+  "Устарело",
+  "Outdated"
+ ],
+ "cc.status.unknown": [
+  "Неизвестно",
+  "Unknown"
+ ],
+ "cc.status.unverified": [
+  "Не проверено",
+  "Not verified"
+ ],
+ "cc.status.TERMINAL": [
+  "Завершённый запуск",
+  "Finished run"
+ ],
+ "cc.status.EXECUTION": [
+  "Выполнение",
+  "Execution"
+ ],
+ "cc.status.PLAN": [
+  "Подготовка плана",
+  "Plan preparation"
+ ],
+ "cc.status.TECH": [
+  "Подготовка задания",
+  "Assignment preparation"
+ ],
+ "cc.status.FINAL_CHECKS": [
+  "Итоговые проверки",
+  "Final checks"
+ ],
+ "cc.status.VERIFICATION_PLAN_CHECKS": [
+  "Проверка по программе",
+  "Program-based verification"
+ ],
+ "cc.status.SOURCE_IDEA_CHECK": [
+  "Проверка исходного поручения",
+  "Original assignment review"
+ ],
+ "cc.status.CAPACITY": [
+  "Ожидание доступа",
+  "Waiting for access"
+ ],
+ "cc.status.RESOURCE": [
+  "Ожидание ресурса",
+  "Waiting for resource"
+ ],
+ "cc.status.INTERRUPTED": [
+  "Прервано",
+  "Interrupted"
+ ],
+ "cc.status.FUNCTIONAL": [
+  "Функциональность",
+  "Functionality"
+ ],
+ "cc.status.UI_QUALITY": [
+  "Качество интерфейса",
+  "Interface quality"
+ ],
+ "cc.status.SPEC": [
+  "Соответствие заданию",
+  "Assignment conformity"
+ ],
+ "cc.status.SAFETY": [
+  "Безопасность",
+  "Security"
+ ],
+ "cc.status.PERFORMANCE": [
+  "Производительность",
+  "Performance"
+ ]
+}

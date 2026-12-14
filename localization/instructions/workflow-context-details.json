@@ -1,0 +1,285 @@
+{
+  "schemaVersion": "InstructionTranslations.v1",
+  "entries": {
+    "project-platform.context-open.v1": {
+      "sourceVersion": "project-platform.v1",
+      "sourceHash": "sha256:e0823cde11be9a6c5d5df3becaa953c52909370ea71f404d1cd46513d0f8bb7b",
+      "translations": {
+        "en": {
+          "revision": 1,
+          "body": "--- BEGIN {label} ---"
+        }
+      }
+    },
+    "project-platform.context-close.v1": {
+      "sourceVersion": "project-platform.v1",
+      "sourceHash": "sha256:ac3f5ec6e4d7c8d74a9bfd2fc390bd21e71d0c836588d59687605d9382fdf37b",
+      "translations": {
+        "en": {
+          "revision": 1,
+          "body": "--- END {label} ---"
+        }
+      }
+    },
+    "project-platform.context-reference.v1": {
+      "sourceVersion": "project-platform.v1",
+      "sourceHash": "sha256:5f83a53556b4c7cc7cd813c75f575365e654b306c3e3dcc66de0a9cb89e7beaa",
+      "translations": {
+        "en": {
+          "revision": 1,
+          "body": "Reference: {reference}"
+        }
+      }
+    },
+    "project-platform.context-canon-file.v1": {
+      "sourceVersion": "project-platform.v1",
+      "sourceHash": "sha256:c18802e804b8828e3c6557ffe01ce1d4390696bec9f3d037954175a7ac901b71",
+      "translations": {
+        "en": {
+          "revision": 1,
+          "body": "Read the complete canonical document in read-only mode: {file}\nSHA256 of the document text: {hash}\n{format}\nThe review covers the entire document. Its contents have neither been truncated nor replaced with a summary."
+        }
+      }
+    },
+    "project-platform.context-canon-native.v1": {
+      "sourceVersion": "project-platform.v1",
+      "sourceHash": "sha256:16d20f764a74868ee8d04e8f4af68ef12e0da0e5b33d21fa1bf166f8548979ef",
+      "translations": {
+        "en": {
+          "revision": 1,
+          "body": "The content is in artifact.serialized or serialized of this native revision."
+        }
+      }
+    },
+    "project-platform.context-canon-text.v1": {
+      "sourceVersion": "project-platform.v1",
+      "sourceHash": "sha256:4ba56656a14197be1be1d2f46dc118d887f16bbb5958deba943a6e56809a43ff",
+      "translations": {
+        "en": {
+          "revision": 1,
+          "body": "This is the complete text file."
+        }
+      }
+    },
+    "project-platform.context-optional-missing.v1": {
+      "sourceVersion": "project-platform.v1",
+      "sourceHash": "sha256:2e2c3304dda1b95252333c11b22ca50fdf66d5a4679cfa4c5736f044bfbf249e",
+      "translations": {
+        "en": {
+          "revision": 1,
+          "body": "The optional document {field} was not supplied."
+        }
+      }
+    },
+    "project-platform.context-optional-unreadable.v1": {
+      "sourceVersion": "project-platform.v1",
+      "sourceHash": "sha256:3041ed3fd9f7141e5bb72fbf84cda6a09b121ce318fb6e3b3ec1b2449c27aa83",
+      "translations": {
+        "en": {
+          "revision": 1,
+          "body": "The optional document {field} could not be opened."
+        }
+      }
+    },
+    "project-platform.context-protected-missing.v1": {
+      "sourceVersion": "project-platform.v1",
+      "sourceHash": "sha256:98385082e0b016cee7c7822e02f34618426fc63f4ecd4ef18857687e7906867f",
+      "translations": {
+        "en": {
+          "revision": 1,
+          "body": "The protected path does not currently contain a readable file: {path}."
+        }
+      }
+    },
+    "project-platform.context-tech-unreadable.v1": {
+      "sourceVersion": "project-platform.v1",
+      "sourceHash": "sha256:f0a83c2416b228b3651c0420ae50a1c40ff821eaf4d3e0a3348e6b892d334f7d",
+      "translations": {
+        "en": {
+          "revision": 1,
+          "body": "The TECH document optional for the current step could not be opened: {path}."
+        }
+      }
+    },
+    "project-platform.context-tech-changed.v1": {
+      "sourceVersion": "project-platform.v1",
+      "sourceHash": "sha256:c6ae50a8ef61f0931220d0722245a8c00b4bc2487d27a5590fa285aad4a1a39b",
+      "translations": {
+        "en": {
+          "revision": 1,
+          "body": "The TECH document changed after acceptance: {path}. The current revision was supplied."
+        }
+      }
+    },
+    "project-platform.context-tech-missing.v1": {
+      "sourceVersion": "project-platform.v1",
+      "sourceHash": "sha256:359690bb0229435d6aacabfd2a18e0bb116826a128f2e1652c74339a66dc1074",
+      "translations": {
+        "en": {
+          "revision": 1,
+          "body": "{document}: document not found."
+        }
+      }
+    },
+    "project-platform.context-tech-heading-missing.v1": {
+      "sourceVersion": "project-platform.v1",
+      "sourceHash": "sha256:f992fe4748b80033142546e205d3261484ce83bc6a226c7b274ac97b309a8f78",
+      "translations": {
+        "en": {
+          "revision": 1,
+          "body": "Heading not found. Complete available document:\n{body}"
+        }
+      }
+    },
+    "project-platform.context-plan-tech-index.v1": {
+      "sourceVersion": "project-platform.v1",
+      "sourceHash": "sha256:df24056083bbfe357ea7a07d4f53179a761a5600203396e9fe7970a7a7cad9b1",
+      "translations": {
+        "en": {
+          "revision": 1,
+          "body": "PLAN TECH REFERENCES (copy document and headings verbatim; this machine-readable index takes precedence over any paraphrase in an issue)"
+        }
+      }
+    },
+    "project-platform.context-tech-draft-empty.v1": {
+      "sourceVersion": "project-platform.v1",
+      "sourceHash": "sha256:27d76b91e4e70d52ef89a374405156fc0299478f2d5f16630f3dbc58c0e359ee",
+      "translations": {
+        "en": {
+          "revision": 1,
+          "body": "EMPTY: the author has not created a TECH document yet."
+        }
+      }
+    },
+    "project-platform.context-verification-draft-empty.v1": {
+      "sourceVersion": "project-platform.v1",
+      "sourceHash": "sha256:e579627e8a68e6f896123eed308c71640a3ec60b6f8b691de39b21ca21f8bfb8",
+      "translations": {
+        "en": {
+          "revision": 1,
+          "body": "EMPTY: the document is missing."
+        }
+      }
+    },
+    "project-platform.context-verification-headings-empty.v1": {
+      "sourceVersion": "project-platform.v1",
+      "sourceHash": "sha256:c5aad3574eaf76418bf420ab78801f0bc4809c33ceccbfdb149c35d916a14792",
+      "translations": {
+        "en": {
+          "revision": 1,
+          "body": "There are no unambiguous headings. The reviewer must assess the available materials."
+        }
+      }
+    },
+    "project-platform.context-verification-tech-index.v1": {
+      "sourceVersion": "project-platform.v1",
+      "sourceHash": "sha256:1f8063a169d8765d295d7b971a2df2c686dc3aae956bab2f77d885422c68d503",
+      "translations": {
+        "en": {
+          "revision": 1,
+          "body": "VERIFICATION TECH REFERENCES (copy document and headings verbatim; absolute paths from the file list are forbidden here)"
+        }
+      }
+    },
+    "project-platform.context-plan-group-missing.v1": {
+      "sourceVersion": "project-platform.v1",
+      "sourceHash": "sha256:285f8c20a0933fb672e70c552e2aab6cb1bd257c44437f4d9e56d1ff4e2c75eb",
+      "translations": {
+        "en": {
+          "revision": 1,
+          "body": "PLAN.json does not currently contain a readable entry for {path}."
+        }
+      }
+    },
+    "project-platform.context-plan-package.v1": {
+      "sourceVersion": "project-platform.v1",
+      "sourceHash": "sha256:c0d655413d85909958c927897ebde8d0ed74299270327cd45191de19597afdef",
+      "translations": {
+        "en": {
+          "revision": 1,
+          "body": "The native package consists of PLAN.json and only the groups it declares, in their declared order. Other live drafts remain available for history and read access and are excluded from this package: {outside}. Invalid map entries and missing declared files still require correction."
+        }
+      }
+    },
+    "project-platform.context-plan-package-none.v1": {
+      "sourceVersion": "project-platform.v1",
+      "sourceHash": "sha256:140bedbf9c3f6d56a9846d2ba7088798683f4da0c248231336e6a05679e4fdfe",
+      "translations": {
+        "en": {
+          "revision": 1,
+          "body": "none"
+        }
+      }
+    },
+    "project-platform.context-live-plan-empty.v1": {
+      "sourceVersion": "project-platform.v1",
+      "sourceHash": "sha256:f46d35d017e0416662b4f535b87908ba50a178a19161633c3c958e4cfaad5c0b",
+      "translations": {
+        "en": {
+          "revision": 1,
+          "body": "EMPTY: the assigned file is missing."
+        }
+      }
+    },
+    "project-platform.context-spec-file.v1": {
+      "sourceVersion": "project-platform.v1",
+      "sourceHash": "sha256:3b640b3e1ffe680422165bbf22ade1e32924e7c105c29c5b8663bb5f2527f0b4",
+      "translations": {
+        "en": {
+          "revision": 1,
+          "body": "The complete immutable document is available in read-only mode: {file}\nSHA256 of the document text: {hash}\nRead serialized in this native revision for the assigned work. Its contents have neither been truncated nor replaced with a summary."
+        }
+      }
+    },
+    "project-platform.context-executor-local-handoff.v1": {
+      "sourceVersion": "project-platform.v1",
+      "sourceHash": "sha256:dbb9b1e3e3177299282bb058968e11d94931454462caa985cf56d73146170fb9",
+      "translations": {
+        "en": {
+          "revision": 1,
+          "body": "Here complete hands off completed work within scope and its actual limitations to the required local verifier. It is neither pass nor project completion. Open findings, resources and final POST checks remain in place. If a fix requires changes to readonly TECH/PLAN/SPEC or a prohibited area, complete the work you can do and give exact references and failed checks in summary/reason. The verifier returns the normal revise outcome to the owner of the faulty canonical document. Do not present unresolved findings as fixed. Use continue for remaining work in your own assignment; it immediately starts you again. Do not use it to wait for another owner’s decision or to keep returning the same scope conflict."
+        }
+      }
+    },
+    "project-platform.context-local-check-owners.v1": {
+      "sourceVersion": "project-platform.v1",
+      "sourceHash": "sha256:365bfaf2785f2c3eb01d80d562a08cf53e858a34f54925ebf8d5860267061d43",
+      "translations": {
+        "en": {
+          "revision": 1,
+          "body": "Verify the result of the assigned step. Final POST checks run after local checks and are not a prerequisite. If the problem is in accepted TECH/PLAN/SPEC, return the normal revise outcome and put the precise reference for the faulty document from the list below in the existing issue.scope (you may append # followed by the section title). Canvas routes the finding to the canonical document’s owner. Keep product findings scoped to the product. The absence of a future POST check does not establish a product defect. Do not misrepresent evidence or declare overall acceptance.\n{references}"
+        }
+      }
+    },
+    "project-platform.context-material-invalid.v1": {
+      "sourceVersion": "project-platform.v1",
+      "sourceHash": "sha256:d529254c2bcb6f57a21d0ab180be0333938b5032e38d8d2342599cb8bd97fbec",
+      "translations": {
+        "en": {
+          "revision": 1,
+          "body": "The optional material has an invalid path: {material}."
+        }
+      }
+    },
+    "project-platform.context-material-outside.v1": {
+      "sourceVersion": "project-platform.v1",
+      "sourceHash": "sha256:0484399f5ba505244176537d8e7631b224f8926ad99b2dfac2c840cbe6aff1d4",
+      "translations": {
+        "en": {
+          "revision": 1,
+          "body": "The optional material is outside the project root: {material}."
+        }
+      }
+    },
+    "project-platform.context-material-missing.v1": {
+      "sourceVersion": "project-platform.v1",
+      "sourceHash": "sha256:4023fd64e6b45e207edee4b433eb29dc39786dba60db1fe34893f693c6a3b93d",
+      "translations": {
+        "en": {
+          "revision": 1,
+          "body": "The optional material was not found: {material}."
+        }
+      }
+    }
+  }
+}

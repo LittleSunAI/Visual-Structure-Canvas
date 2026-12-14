@@ -1,0 +1,758 @@
+{
+ "codex.error.ADMISSION_CLOSED.266ab44a8746": [
+  "Выполнение сейчас приостановлено.",
+  "Execution is currently paused."
+ ],
+ "codex.error.app_server_stopped.ab3b472658f6": [
+  "Codex App Server не запущен.",
+  "Codex App Server is not running."
+ ],
+ "codex.error.app_server_stopped.cbf8c98892ef": [
+  "Связь с Codex прервалась. Canvas восстановит этот чат автоматически.",
+  "The connection to Codex was interrupted. Canvas will restore this chat automatically."
+ ],
+ "codex.error.app_server_stopped.e49f0646ad61": [
+  "Codex App Server остановлен.",
+  "Codex App Server stopped."
+ ],
+ "codex.error.application_closing.e2c7ce4897f1": [
+  "Canvas закрывается.",
+  "Canvas is closing."
+ ],
+ "codex.error.application_closing.eca6e76d3196": [
+  "Приложение закрывается.",
+  "The application is closing."
+ ],
+ "codex.error.approval_missing.831a831f3779": [
+  "Запрос разрешения уже неактуален.",
+  "This approval request is no longer valid."
+ ],
+ "codex.error.attachment_limit.01b40b2e4470": [
+  "Превышено количество вложений.",
+  "The attachment limit has been exceeded."
+ ],
+ "codex.error.attachment_limit.8b63cac0301c": [
+  "Превышен лимит вложений.",
+  "The attachment limit has been exceeded."
+ ],
+ "codex.error.attachment_too_large.9076f5e99044": [
+  "Файл слишком большой.",
+  "The file is too large."
+ ],
+ "codex.error.attachment_total_too_large.ecead0b16798": [
+  "Превышен общий размер вложений.",
+  "The total size of the attachments exceeds the limit."
+ ],
+ "codex.error.authentication_cancelled.87dbbf71fc2f": [
+  "Вход через ChatGPT не завершён.",
+  "ChatGPT sign-in was not completed."
+ ],
+ "codex.error.authentication_required.82537df74284": [
+  "Войдите через ChatGPT, чтобы продолжить работу с Codex.",
+  "Sign in through ChatGPT to continue working with Codex."
+ ],
+ "codex.error.authentication_required.8551439b9c12": [
+  "Войдите через ChatGPT, чтобы отправлять сообщения Codex.",
+  "Sign in through ChatGPT to send messages to Codex."
+ ],
+ "codex.error.browser_not_open.efed37d381e8": [
+  "Не удалось открыть браузер для входа через ChatGPT.",
+  "Couldn't open a browser for ChatGPT sign-in."
+ ],
+ "codex.error.canvas_context_ref_missing.47927cfbec95": [
+  "Не удалось определить ссылку контекста.",
+  "Couldn't determine the context reference."
+ ],
+ "codex.error.canvas_context_too_large.cdf12c70c3e9": [
+  "Выбранный контекст слишком большой для одного сообщения. Уменьшите выбор капсул.",
+  "The selected context is too large for a single message. Reduce the capsule selection."
+ ],
+ "codex.error.chat_busy.9774858d444e": [
+  "Дождитесь завершения ответа или остановите его перед включением Умной памяти.",
+  "Wait for the response to finish or stop it before enabling Smart Memory."
+ ],
+ "codex.error.chat_busy.b1b9d81ff34e": [
+  "Ответ ещё выполняется. Сообщение будет принято через очередь Idea Architect.",
+  "The response is still in progress. The message will be accepted through the Idea Architect queue."
+ ],
+ "codex.error.chat_busy.f5e628abea42": [
+  "Ответ ещё выполняется. Сообщение будет принято через очередь.",
+  "The response is still in progress. The message will be accepted through the queue."
+ ],
+ "codex.error.command_not_found.62741ac04f47": [
+  "Не удалось запустить Codex.",
+  "Couldn't start Codex."
+ ],
+ "codex.error.composer_not_empty.01a5ed243d21": [
+  "Сначала отправьте или уберите текущие вложения редактора.",
+  "Send or remove the current composer attachments first."
+ ],
+ "codex.error.COMPOSER_OWNER_CHANGED.a5e8c9383fa4": [
+  "Разговор изменился. Прикрепите материал заново в нужном чате.",
+  "The conversation changed. Attach the material again in the intended chat."
+ ],
+ "codex.error.configured_model_unavailable": [
+  "Выбранная модель сейчас недоступна.",
+  "The selected model is unavailable."
+ ],
+ "codex.error.configured_reasoning_unavailable.b05d034ef140": [
+  "Выбранная глубина рассуждения сейчас недоступна для модели.",
+  "The selected reasoning level is currently unavailable for this model."
+ ],
+ "codex.error.content_task_mismatch.b7ed5fa8e5b8": [
+  "Материал принадлежит другой задаче.",
+  "The content belongs to a different task."
+ ],
+ "codex.error.content_turn_unavailable.11a155188639": [
+  "Обнаружение недоступно для этого хода.",
+  "Discovery is unavailable for this turn."
+ ],
+ "codex.error.context_compaction_timeout.cce5dedcc7a0": [
+  "Не удалось вовремя освободить контекст рабочего чата.",
+  "Couldn't free up the work chat context in time."
+ ],
+ "codex.error.conversation_target_changed.4300e795d665": [
+  "Сообщение принадлежит другой проработке или этапу.",
+  "This message belongs to another idea development session or stage."
+ ],
+ "codex.error.conversation_target_changed.9b05fbd52354": [
+  "Открыт другой чат. Повторите действие в нужном разговоре.",
+  "A different chat is open. Repeat the action in the correct conversation."
+ ],
+ "codex.error.conversation_target_changed.bf58ba13c0aa": [
+  "Проработка или её этап изменились. Повторите действие в открытой проработке.",
+  "The idea development session or its stage has changed. Repeat the action in the open session."
+ ],
+ "codex.error.conversation_target_changed.c63ea2be3e32": [
+  "Сейчас открыта проработка идеи. Обычный чат не изменён.",
+  "An idea development session is open. The ordinary chat has not been changed."
+ ],
+ "codex.error.conversation_target_changed.fb91db0bccc6": [
+  "Сообщение принадлежит другому чату.",
+  "This message belongs to another chat."
+ ],
+ "codex.error.conversation_target_mismatch.38424fe145d1": [
+  "Это действие относится к чату, а не к управляемой задаче.",
+  "This action applies to a chat, not to a managed task."
+ ],
+ "codex.error.conversation_target_missing.f608b0381012": [
+  "Открытый разговор изменился. Повторите действие в нужном чате.",
+  "The open conversation has changed. Repeat the action in the correct chat."
+ ],
+ "codex.error.DISPATCH_GUARD_ASYNC.181ea217a9ff": [
+  "Проверка допуска должна завершиться перед отправкой без отложенного результата.",
+  "The eligibility check must complete before sending and must not return a deferred result."
+ ],
+ "codex.error.DISPATCH_GUARD_ASYNC.53d506d1070f": [
+  "Проверка допуска не может быть отложенной.",
+  "The eligibility check cannot be deferred."
+ ],
+ "codex.error.document_extraction_failed.75427e2ef5b6": [
+  "Не удалось извлечь текст из документа. Вложение не будет отправлено.",
+  "Could not extract text from the document. The attachment will not be sent."
+ ],
+ "codex.error.draft_chat.831d6d105277": [
+  "Сначала отправьте первое сообщение в новом чате.",
+  "Send the first message in the new chat first."
+ ],
+ "codex.error.empty_follow_up.1bea8b5ebaa1": [
+  "Введите текст или добавьте изображение, которое нужно дослать Codex.",
+  "Enter text or add an image to send to Codex as a follow-up."
+ ],
+ "codex.error.empty_follow_up.1ca16d4da46a": [
+  "Досылаемое сообщение пусто.",
+  "The follow-up message is empty."
+ ],
+ "codex.error.empty_idea_architect_message.951c8f78eb30": [
+  "Введите сообщение для разработки идеи.",
+  "Enter a message for idea development."
+ ],
+ "codex.error.empty_idea_architect_message.c4fd610bc8c7": [
+  "Введите сообщение или добавьте вложение.",
+  "Enter a message or add an attachment."
+ ],
+ "codex.error.empty_message.2783a8b8b618": [
+  "Введите сообщение, выберите капсулу или добавьте вложение.",
+  "Enter a message, select a capsule, or add an attachment."
+ ],
+ "codex.error.empty_message.affd39f1db7b": [
+  "Сообщение очереди не может быть пустым.",
+  "A queued message cannot be empty."
+ ],
+ "codex.error.empty_task.76638e075698": [
+  "У задачи нет текста для Codex.",
+  "The task has no text for Codex."
+ ],
+ "codex.error.follow_up_attachments.b58acdb33bfd": [
+  "В текущий ответ можно дослать текст или изображение. Документы останутся для следующего хода.",
+  "You can send text or an image as a follow-up to the current response. Documents will remain for the next turn."
+ ],
+ "codex.error.follow_up_attachments.da1ce9f7c764": [
+  "Документы нельзя частично дослать в активный ход.",
+  "Documents cannot be partially added to an active turn as a follow-up."
+ ],
+ "codex.error.follow_up_failed.194a3f0e9bf7": [
+  "Не удалось дослать сообщение в активный ответ.",
+  "Could not send the follow-up message to the active response."
+ ],
+ "codex.error.full_access_confirmation.d1bbbbef825d": [
+  "Полный доступ требует отдельного подтверждения.",
+  "Full access requires separate confirmation."
+ ],
+ "codex.error.idea_architect_access_invalid.d65373568680": [
+  "Неизвестный режим доступа Idea Architect.",
+  "Unknown Idea Architect access mode."
+ ],
+ "codex.error.idea_architect_dispatch_unavailable.901df6155281": [
+  "Канал отправки Idea Architect недоступен.",
+  "The Idea Architect dispatch channel is unavailable."
+ ],
+ "codex.error.idea_architect_model_unavailable.192588827e89": [
+  "Выбранная модель плана недоступна.",
+  "The selected plan model is unavailable."
+ ],
+ "codex.error.idea_architect_model_unavailable.3adbdd5a28ee": [
+  "Сохранённая модель или усилие native операции недоступны.",
+  "The saved model or reasoning effort for the native operation is unavailable."
+ ],
+ "codex.error.idea_architect_model_unavailable.de589567cc7f": [
+  "Сохранённая модель или усилие native проработки недоступны.",
+  "The saved model or reasoning effort for native idea development is unavailable."
+ ],
+ "codex.error.idea_architect_model_unavailable.fc3b3d6e46fc": [
+  "Для Idea Architect нет доступной модели.",
+  "No model is available for Idea Architect."
+ ],
+ "codex.error.idea_architect_not_open.a3f811193339": [
+  "Сначала откройте рабочую фазу Idea Architect.",
+  "Open the Idea Architect work phase first."
+ ],
+ "codex.error.idea_architect_not_open.f1e710be76d0": [
+  "Сначала откройте рабочее пространство Idea Architect.",
+  "Open the Idea Architect workspace first."
+ ],
+ "codex.error.idea_architect_operation_busy.0ebc85af88d9": [
+  "Дождитесь завершения проверки или перехода этой идеи.",
+  "Wait for this idea’s review or transition to finish."
+ ],
+ "codex.error.idea_architect_operation_busy.23e6de8d30e1": [
+  "Для этой идеи уже выполняется системная операция.",
+  "A system operation is already running for this idea."
+ ],
+ "codex.error.idea_architect_operation_busy.5ca54866b049": [
+  "Для этой идеи выполняется подготовка плана.",
+  "A plan is being prepared for this idea."
+ ],
+ "codex.error.idea_architect_operation_thread_collision.d880a1c6c2b5": [
+  "Служебная операция не может использовать текущий чат. Повторите операцию — будет создан отдельный поток.",
+  "The system operation can’t use the current chat. Retry the operation to create a separate thread."
+ ],
+ "codex.error.idea_architect_operation_thread_collision.f8d794245255": [
+  "Нельзя удалить служебный поток: этот поток сейчас используется видимым чатом.",
+  "The system thread can’t be deleted: it’s currently being used by the visible chat."
+ ],
+ "codex.error.idea_architect_operation_thread_missing.9134a163cf17": [
+  "Служебный поток Idea Architect не создан.",
+  "The Idea Architect system thread hasn’t been created."
+ ],
+ "codex.error.idea_architect_outbox_busy.14a7371c8b80": [
+  "Сначала дождитесь завершения рабочих сообщений этой фазы или остановите и разберите её очередь.",
+  "Wait for this phase’s work messages to finish, or stop and review its queue first."
+ ],
+ "codex.error.idea_architect_project_mismatch.f2de8d10a67c": [
+  "Эта проработка принадлежит другому проекту.",
+  "This idea development belongs to another project."
+ ],
+ "codex.error.idea_architect_queue_target_changed.452dbf5f2018": [
+  "Очередь принадлежит другой фазе Idea Architect.",
+  "The queue belongs to another Idea Architect phase."
+ ],
+ "codex.error.idea_architect_queue_target_changed.522b86d2a9a0": [
+  "Открытая фаза изменилась. Повторите сообщение в нужной фазе.",
+  "The open phase has changed. Resend the message in the intended phase."
+ ],
+ "codex.error.idea_architect_scope_required.32862de7867a": [
+  "Idea Architect не получил корень проекта или рабочую транзакцию.",
+  "The project root or work transaction is missing for Idea Architect."
+ ],
+ "codex.error.idea_architect_thread_mismatch.e6ad1be4d767": [
+  "Нельзя сжать контекст другой стадии Idea Architect.",
+  "You can’t compress the context of another Idea Architect phase."
+ ],
+ "codex.error.idea_architect_transaction_in_product.05c8e9b80fe6": [
+  "Рабочая транзакция Idea Architect не может находиться внутри продукта.",
+  "The Idea Architect work transaction can’t be inside the product."
+ ],
+ "codex.error.idea_architect_turn_cancelled.e08b864c49d5": [
+  "Запуск Idea Architect остановлен.",
+  "The Idea Architect run was stopped."
+ ],
+ "codex.error.image_not_supported": [
+  "Выбранная модель не поддерживает изображения.",
+  "The selected model does not support images."
+ ],
+ "codex.error.implementation_context_invalid.67b1b8c3337b": [
+  "Canvas не смог подготовить контекст реализации.",
+  "Canvas couldn’t prepare the implementation context."
+ ],
+ "codex.error.implementation_contract_changed.ded26aa76a7c": [
+  "Проверенный документ изменился. Создайте пакет повторно после проверки.",
+  "The verified document has changed. Recreate the package after verification."
+ ],
+ "codex.error.implementation_contract_missing.a5abf6db66c0": [
+  "Главный документ проверенного пакета недоступен.",
+  "The main document of the verified package is unavailable."
+ ],
+ "codex.error.instruction_project_root_required.3985c7a3241a": [
+  "Внутренний исполнитель не получил явный корень своего проекта.",
+  "The internal executor didn’t receive an explicit root for its project."
+ ],
+ "codex.error.instruction_project_root_required.9330c2347f4a": [
+  "Управляемый чат не получил явный корень своего проекта.",
+  "The managed chat didn’t receive an explicit root for its project."
+ ],
+ "codex.error.instruction_project_root_required.f82a0d2d79c0": [
+  "Служебная роль не получила явный корень своего проекта.",
+  "The system role didn’t receive an explicit root for its project."
+ ],
+ "codex.error.instruction_scope_conflict.520fffb7b4f8": [
+  "Профиль инструкций рабочего хода противоречит устаревшему флагу замены.",
+  "The work-turn instruction profile conflicts with the legacy replacement flag."
+ ],
+ "codex.error.instruction_scope_conflict.f66f7b556378": [
+  "Профиль инструкций рабочего чата противоречит устаревшему флагу замены.",
+  "The work-chat instruction profile conflicts with the legacy replacement flag."
+ ],
+ "codex.error.invalid_approval.618bce6155f6": [
+  "Неизвестное решение для запроса доступа.",
+  "Unknown decision for the access request."
+ ],
+ "codex.error.invalid_codex_working_directory.39d758404a6b": [
+  "Рабочая папка Codex должна находиться внутри выбранного проекта или в доверенном хранилище Canvas.",
+  "The Codex working directory must be inside the selected project or Canvas’s trusted storage."
+ ],
+ "codex.error.invalid_content_discovery_profile.e452814c401b": [
+  "Не удалось закрепить анализ содержимого.",
+  "Could not bind the content analysis."
+ ],
+ "codex.error.invalid_json.3d1a200710e7": [
+  "Codex вернул некорректный ответ.",
+  "Codex returned an invalid response."
+ ],
+ "codex.error.invalid_project_context_commit.d6d11c04d38b": [
+  "Не удалось безопасно переключить проект.",
+  "Could not switch projects safely."
+ ],
+ "codex.error.invalid_project_path.11583fea856e": [
+  "Не удалось определить рабочую папку проекта.",
+  "Could not determine the project’s working folder."
+ ],
+ "codex.error.invalid_project_working_root.a49c7ad21bdb": [
+  "Рабочая папка должна находиться внутри выбранного проекта.",
+  "The working folder must be inside the selected project."
+ ],
+ "codex.error.invalid_scoped_read_profile.5935cb7032f5": [
+  "Не удалось закрепить источник чтения.",
+  "Could not bind the read source."
+ ],
+ "codex.error.invalid_scoped_read_profile.d63bf0f406d9": [
+  "Не удалось закрепить доступ только к подготовленной копии проекта.",
+  "Could not restrict access to the prepared project copy only."
+ ],
+ "codex.error.invalid_task_working_directory.886122b3023e": [
+  "Рабочая папка задачи должна находиться внутри выбранного проекта.",
+  "The task’s working folder must be inside the selected project."
+ ],
+ "codex.error.invalid_workflow_artifact_root.6e3d64320659": [
+  "Артефакт workflow должен находиться внутри хранилища Canvas.",
+  "The workflow artifact must be inside Canvas storage."
+ ],
+ "codex.error.invalid_workflow_mode.7074d4276660": [
+  "У рабочего чата не задан корректный режим.",
+  "The working chat has no valid mode set."
+ ],
+ "codex.error.invalid_workflow_mode.d80becc492cb": [
+  "У рабочего хода не задан корректный режим.",
+  "The work turn has no valid mode set."
+ ],
+ "codex.error.invalid_workflow_turn.4a1e35b30411": [
+  "У рабочего хода нет текста или контекста.",
+  "The work turn has no text or context."
+ ],
+ "codex.error.login_unsupported.83c71913d3eb": [
+  "Вход через ChatGPT недоступен в этой версии Codex.",
+  "ChatGPT sign-in is unavailable in this version of Codex."
+ ],
+ "codex.error.managed_context_not_terminal.bded13299259": [
+  "Не подтверждено безопасное завершение предыдущего контекста.",
+  "Safe termination of the previous context has not been confirmed."
+ ],
+ "codex.error.managed_permission_cwd_mismatch.217a1f19c721": [
+  "Codex запустил рабочую роль в другой папке. Ход остановлен до изменения файлов.",
+  "Codex started the work role in a different folder. The turn was stopped before any files were changed."
+ ],
+ "codex.error.managed_permission_cwd_mismatch.5e8076649884": [
+  "Codex не подтвердил рабочую папку роли.",
+  "Codex did not confirm the role’s working folder."
+ ],
+ "codex.error.managed_permission_profile_missing.5f0ec3e15bf6": [
+  "Codex не применил границы доступа этой рабочей роли. Ход остановлен до изменения файлов.",
+  "Codex did not apply this work role’s access boundaries. The turn was stopped before any files were changed."
+ ],
+ "codex.error.managed_permission_roots_mismatch.0ff1a74489e5": [
+  "Codex применил другие рабочие папки. Ход остановлен до изменения файлов.",
+  "Codex applied different working folders. The turn was stopped before any files were changed."
+ ],
+ "codex.error.managed_permission_roots_mismatch.fd02a6d8169f": [
+  "Codex не подтвердил рабочие папки роли.",
+  "Codex did not confirm the role’s working folders."
+ ],
+ "codex.error.managed_recovery_identity_required.0227bb993c3a": [
+  "Принадлежность текущего чата недоступна.",
+  "The current chat’s ownership is unavailable."
+ ],
+ "codex.error.managed_recovery_identity_required.04ce6d8dc26a": [
+  "Текущий ход требует точного владельца.",
+  "The current turn requires an exact owner."
+ ],
+ "codex.error.managed_recovery_identity_required.0607f163edb2": [
+  "Для просмотра Внедрения требуется точный native владелец.",
+  "Viewing Implementation requires an exact native owner."
+ ],
+ "codex.error.managed_recovery_identity_required.6ac09a6b1b57": [
+  "Не задан точный владелец предыдущего контекста.",
+  "No exact owner is set for the previous context."
+ ],
+ "codex.error.managed_recovery_identity_required.85bfeb3456f2": [
+  "Для восстановления требуется точная принадлежность чата.",
+  "Recovery requires exact chat ownership."
+ ],
+ "codex.error.managed_recovery_identity_required.d1e6829c8ad5": [
+  "Поиск требует точного владельца, чата и хода аналитика.",
+  "Search requires an exact owner, chat, and analyst turn."
+ ],
+ "codex.error.material_missing.1de137d5830a": [
+  "Материал чата не найден или уже исключён.",
+  "The chat material was not found or has already been excluded."
+ ],
+ "codex.error.material_missing.ab96e1e2b2dc": [
+  "Материал чата не найден.",
+  "The chat material was not found."
+ ],
+ "codex.error.material_mutation_locked.fb6191a7ef5c": [
+  "Дождитесь завершения ответа: во время генерации материалы доступны только для просмотра.",
+  "Wait for the response to finish. Materials are read-only while a response is being generated."
+ ],
+ "codex.error.NATIVE_MAILBOX_UNCONFIRMED.937d33bb2309": [
+  "Native чат изменился во время чтения границы.",
+  "The native chat changed while the boundary was being read."
+ ],
+ "codex.error.NATIVE_MAILBOX_UNCONFIRMED.9fedbd0b97eb": [
+  "Чат ещё не подтвердил свободную native границу.",
+  "The chat has not yet confirmed that the native boundary is free."
+ ],
+ "codex.error.NATIVE_MAILBOX_UNCONFIRMED.d9c75ae615c4": [
+  "Рабочий чат ещё не подтвердил native границу.",
+  "The working chat has not yet confirmed the native boundary."
+ ],
+ "codex.error.NATIVE_MAILBOX_UNCONFIRMED.e101586fd7a9": [
+  "Сообщение ожидает границу своего рабочего хода.",
+  "The message is waiting for the boundary of its work turn."
+ ],
+ "codex.error.NATIVE_MAILBOX_UNCONFIRMED.e72dc3bfbac1": [
+  "Рабочий чат изменился или ожидает подтверждения остановки.",
+  "The working chat has changed or is awaiting confirmation that it has stopped."
+ ],
+ "codex.error.NATIVE_MAILBOX_UNCONFIRMED.f2417c24b0ff": [
+  "Сообщению требуется точный native владелец.",
+  "The message requires an exact native owner."
+ ],
+ "codex.error.NATIVE_STOP_UNCONFIRMED.000224b5183e": [
+  "Не подтверждён native владелец операции.",
+  "The native owner of the operation has not been confirmed."
+ ],
+ "codex.error.NATIVE_STOP_UNCONFIRMED.379f9d00a795": [
+  "Не подтверждён адрес фонового диалога.",
+  "The address of the background conversation has not been confirmed."
+ ],
+ "codex.error.NATIVE_STOP_UNCONFIRMED.5a99958e10ce": [
+  "Не подтверждён native владелец стадии.",
+  "The native owner of the phase has not been confirmed."
+ ],
+ "codex.error.NATIVE_STOP_UNCONFIRMED.9b6ff86d8302": [
+  "Предыдущий ход операции не подтверждён.",
+  "The previous operation turn has not been confirmed."
+ ],
+ "codex.error.NATIVE_STOP_UNCONFIRMED.bb6543be16ed": [
+  "Контекст проработки изменился до отправки.",
+  "The development context changed before submission."
+ ],
+ "codex.error.no_active_turn.0f1807f66239": [
+  "Активный ответ уже завершился. Сообщение останется следующим в очереди.",
+  "The active response has already finished. Your message will remain next in the queue."
+ ],
+ "codex.error.no_active_turn.1a73a964e509": [
+  "Активный фазовый ход уже завершился. Сообщение останется следующим в очереди.",
+  "The active phase turn has already finished. Your message will remain next in the queue."
+ ],
+ "codex.error.no_active_turn.3dc3ce34eebc": [
+  "Активный ответ уже завершился. Отправьте сообщение обычным способом.",
+  "The active response has already finished. Send your message in the usual way."
+ ],
+ "codex.error.not_installed.4fde8d4501fa": [
+  "Не найден Codex Desktop. Откройте или обновите приложение ChatGPT Desktop и повторите проверку.",
+  "Codex Desktop was not found. Open or update the ChatGPT Desktop app, then try the check again."
+ ],
+ "codex.error.ordinary_agent_instructions_missing.5f4144fd56bc": [
+  "Codex не загрузил правила обычного агента. Чат не был запущен с неполными инструкциями.",
+  "Codex did not load the ordinary agent instructions. The chat was not started with incomplete instructions."
+ ],
+ "codex.error.ordinary_queue_unavailable.5a032d635533": [
+  "Этот рабочий чат сейчас принадлежит управляемому ходу.",
+  "This working chat is currently owned by a managed turn."
+ ],
+ "codex.error.ordinary_queue_unavailable.6303f21a2c9a": [
+  "Очередь доступна только в обычном чате.",
+  "The queue is available only in an ordinary chat."
+ ],
+ "codex.error.ordinary_queue_unavailable.994f22348738": [
+  "Очередь обычного чата останется на паузе, пока текущая managed-задача не завершится.",
+  "The ordinary chat queue will remain paused until the current managed task is complete."
+ ],
+ "codex.error.ordinary_submission_context_changed.e68116a06a15": [
+  "Чат изменился во время отправки. Повторите сообщение в нужном чате.",
+  "The chat changed while the message was being sent. Send the message again in the intended chat."
+ ],
+ "codex.error.ordinary_submission_not_started.10055a804a80": [
+  "Сообщение не было запущено. Повторите отправку.",
+  "The message was not started. Try sending it again."
+ ],
+ "codex.error.outbox_attempt_invalid.7d312beb3ea3": [
+  "Не удалось подтвердить номер попытки отправки.",
+  "Could not confirm the send attempt number."
+ ],
+ "codex.error.outbox_control_pending.ba29aae8527b": [
+  "Дождитесь подтверждения управления этой очередью.",
+  "Wait for confirmation of this queue control action."
+ ],
+ "codex.error.process_exited.25f896fd9f0a": [
+  "Codex завершился раньше времени.",
+  "Codex exited unexpectedly."
+ ],
+ "codex.error.process_start_timeout.63c84af66962": [
+  "Codex долго запускается. Повторите проверку.",
+  "Codex is taking a long time to start. Try the check again."
+ ],
+ "codex.error.process_stopped.9ea137533688": [
+  "Codex не запущен.",
+  "Codex is not running."
+ ],
+ "codex.error.process_stopped.fe4531af0f4b": [
+  "Codex остановлен.",
+  "Codex has stopped."
+ ],
+ "codex.error.project_required.a78fca029828": [
+  "Сначала откройте проект для выбранного режима доступа.",
+  "Open a project for the selected access mode first."
+ ],
+ "codex.error.project_unavailable.05d91d641e67": [
+  "Папка открытого проекта недоступна для чтения.",
+  "The open project folder is not available for reading."
+ ],
+ "codex.error.queue_delivery_failed.b42fa8226c1f": [
+  "Не удалось отправить сообщение из очереди Idea Architect.",
+  "Couldn’t send the message from the Idea Architect queue."
+ ],
+ "codex.error.queue_delivery_failed.b4a4bf6de597": [
+  "Не удалось отправить сообщение из очереди.",
+  "Couldn’t send the message from the queue."
+ ],
+ "codex.error.queue_edit_active.89cb647963f9": [
+  "Сначала сохраните или отмените редактирование сообщения очереди.",
+  "Save or cancel editing the queued message first."
+ ],
+ "codex.error.queue_thread_missing.f440cc7a49a2": [
+  "Дождитесь запуска первого ответа.",
+  "Wait for the first response to start."
+ ],
+ "codex.error.queued_context_cannot_steer.22af46a62cfd": [
+  "Дослать в текущий ответ можно текст или изображение. Документы и контекст Canvas отправляются отдельным следующим ходом.",
+  "You can add text or an image to the current response. Documents and Canvas context are sent in a separate next turn."
+ ],
+ "codex.error.queued_message_delivering.12df192b428c": [
+  "Сообщение уже досылается.",
+  "The follow-up message is already being sent."
+ ],
+ "codex.error.queued_message_delivering.72903151a533": [
+  "Сообщение уже отправляется. Дождитесь результата или остановите ответ.",
+  "The message is already being sent. Wait for the result or stop the response."
+ ],
+ "codex.error.queued_message_delivering.8895972579e4": [
+  "Сообщение уже отправляется и больше не редактируется.",
+  "The message is already being sent and can no longer be edited."
+ ],
+ "codex.error.queued_message_delivering.b9430829c6b4": [
+  "Контекст сообщения уже отправляется. Дождитесь результата или остановите ответ.",
+  "The message context is already being sent. Wait for the result or stop the response."
+ ],
+ "codex.error.queued_message_delivering.dde1e6c522f0": [
+  "Сообщение уже отправляется.",
+  "The message is already being sent."
+ ],
+ "codex.error.queued_message_delivering.ee5d3d863de1": [
+  "Сообщение уже отправляется: вложения изменить нельзя.",
+  "The message is already being sent; attachments can’t be changed."
+ ],
+ "codex.error.queued_message_missing.3f6cc092eb9f": [
+  "Сообщение уже отсутствует в очереди.",
+  "The message is no longer in the queue."
+ ],
+ "codex.error.queued_thread_changed.77a199181123": [
+  "Чат изменился до отправки сообщения из очереди.",
+  "The chat changed before the queued message was sent."
+ ],
+ "codex.error.queued_thread_missing.cc17f11905d3": [
+  "Чат очереди больше не доступен.",
+  "The chat associated with the queue is no longer available."
+ ],
+ "codex.error.rpc_error.cabc494891ab": [
+  "Codex не смог выполнить запрос.",
+  "Codex couldn’t complete the request."
+ ],
+ "codex.error.rpc_restarting.dfb63b18962d": [
+  "Codex переподключается.",
+  "Codex is reconnecting."
+ ],
+ "codex.error.rpc_timeout": [
+  "Codex не ответил вовремя. Повторите действие.",
+  "Codex did not respond in time. Try the action again."
+ ],
+ "codex.error.server_overloaded": [
+  "Выбранная модель сейчас перегружена. Выберите другую модель и повторите запрос.",
+  "The selected model is at capacity. Choose another model and try again."
+ ],
+ "codex.error.snapshot_not_read.691ddc43aac3": [
+  "Автор не прочитал исходники подготовленной копии.",
+  "The author hasn’t read the source files in the prepared copy."
+ ],
+ "codex.error.snapshot_scope_required.ca95ad088089": [
+  "Сборка снимка не получила корень проекта или временную папку.",
+  "The project root or temporary folder is missing for snapshot creation."
+ ],
+ "codex.error.snapshot_staging_unsafe.58281db94c01": [
+  "Временная папка снимка пересекается с исходным проектом.",
+  "The snapshot’s temporary folder overlaps with the source project."
+ ],
+ "codex.error.snapshot_task_mismatch.3291f1716d92": [
+  "Источник принадлежит другой задаче.",
+  "The source belongs to a different task."
+ ],
+ "codex.error.snapshot_turn_unavailable.78ec2fca5324": [
+  "Чтение недоступно для этого хода.",
+  "Reading isn’t available for this turn."
+ ],
+ "codex.error.test_failed.f5122dfbefd3": [
+  "Тестовый запрос к Codex завершился ошибкой.",
+  "The test request to Codex failed."
+ ],
+ "codex.error.test_timeout.5c2cab5d52cb": [
+  "Тестовый запрос к Codex завершился по тайм-ауту.",
+  "The test request to Codex timed out."
+ ],
+ "codex.error.thread_not_found.65ff81f2cbc0": [
+  "Чат не найден.",
+  "Chat not found."
+ ],
+ "codex.error.thread_start_invalid": [
+  "Не удалось создать новый чат.",
+  "Could not create a new chat."
+ ],
+ "codex.error.turn_failed": [
+  "Ответ Codex завершился ошибкой.",
+  "Codex encountered an error while replying."
+ ],
+ "codex.error.turn_interrupted.0816e0c3ae13": [
+  "Рабочий ход был прерван до подтверждения запуска.",
+  "The work turn was interrupted before its start was confirmed."
+ ],
+ "codex.error.turn_interrupted.566a3c528854": [
+  "Ответ Codex остановлен.",
+  "Codex's response was stopped."
+ ],
+ "codex.error.turn_protocol_error.8a1382cc4faa": [
+  "Не удалось подтвердить завершение ответа Codex.",
+  "Could not confirm that Codex's response had finished."
+ ],
+ "codex.error.turn_protocol_error.f101ab6a8692": [
+  "Не удалось подтвердить запуск ответа Codex.",
+  "Could not confirm that Codex's response had started."
+ ],
+ "codex.error.turn_stop_unconfirmed.b686edc1d5b3": [
+  "Остановка ответа не подтверждена сервером. Очередь сохранена на паузе; подключение можно повторить.",
+  "The server didn't confirm that the response had stopped. The queue remains paused; you can retry the connection."
+ ],
+ "codex.error.turn_timeout": [
+  "Codex не завершил ответ вовремя.",
+  "Codex did not finish its reply in time."
+ ],
+ "codex.error.ui_context_too_large.c81a98f736cb": [
+  "Поручение UI-дизайна осталось слишком большим для одного хода. Нужны адресные материалы текущего экрана.",
+  "The UI design task is still too large for a single turn. Targeted materials from the current screen are needed."
+ ],
+ "codex.error.unexpected_error": [
+  "Не удалось проверить подключение к Codex.",
+  "Could not check the connection to Codex."
+ ],
+ "codex.error.unsupported_attachment.0e02b56272eb": [
+  "Поддерживаются только обычные файлы, без ссылок.",
+  "Only regular files are supported, not links."
+ ],
+ "codex.error.unsupported_attachment.22e89eabf06e": [
+  "Файл не поддерживается.",
+  "This file isn't supported."
+ ],
+ "codex.error.unsupported_attachment.daeb45396a3b": [
+  "Буфер обмена не содержит поддерживаемого изображения.",
+  "The clipboard doesn't contain a supported image."
+ ],
+ "codex.error.usage_limit_exceeded": [
+  "Лимит текущего Codex-аккаунта исчерпан.",
+  "The current Codex account has reached its usage limit."
+ ],
+ "codex.error.version_check_failed.dffdebb185bf": [
+  "Не удалось определить версию Codex.",
+  "Could not determine the Codex version."
+ ],
+ "codex.error.workflow_thread_busy.ad15636823be": [
+  "Рабочий чат уже выполняет другой ход.",
+  "The work chat is already running another turn."
+ ],
+ "codex.error.workflow_thread_busy.b77a682b34ba": [
+  "Рабочий чат ещё выполняет ход.",
+  "The work chat is still running a turn."
+ ],
+ "codex.error.attachment_project_mismatch.db6e1eae25d5": [
+  "Вложение {name} принадлежит другому проекту.",
+  "Attachment {name} belongs to another project."
+ ],
+ "codex.error.attachment_missing.036bf4ebbc33": [
+  "Прикреплённый файл недоступен: {name}.",
+  "The attached file is unavailable: {name}."
+ ],
+ "codex.error.unsupported_attachment.036bf4ebbc33": [
+  "Прикреплённый файл недоступен: {name}.",
+  "The attached file is unavailable: {name}."
+ ],
+ "codex.error.canvas_context_too_large.26f163b3b498": [
+  "Выбрано слишком много капсул: {count}. Максимум: {maximum}.",
+  "Too many capsules selected: {count}. Maximum: {maximum}."
+ ],
+ "codex.error.unsupported_version.496187a0529b": [
+  "Нужна версия Codex не ниже {minimumVersion}.",
+  "Codex version {minimumVersion} or later is required."
+ ],
+ "codex.error.material_mutation_locked.a4fa60365ed3": [
+  "Дождитесь завершения активного исполнения Умной памяти.",
+  "Wait for the active Smart Memory execution to finish."
+ ]
+}

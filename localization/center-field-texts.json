@@ -1,0 +1,1114 @@
+{
+  "cc.field.title": [
+    "Название",
+    "Title"
+  ],
+  "cc.field.intent": [
+    "Исходное поручение",
+    "Original assignment"
+  ],
+  "cc.field.text": [
+    "Текст",
+    "Text"
+  ],
+  "cc.field.instruction": [
+    "Поручение целиком",
+    "Full assignment"
+  ],
+  "cc.field.expectedResult": [
+    "Ожидаемый итог",
+    "Expected outcome"
+  ],
+  "cc.field.scope": [
+    "Область",
+    "Scope"
+  ],
+  "cc.field.status": [
+    "Состояние",
+    "State"
+  ],
+  "cc.field.phase": [
+    "Этап",
+    "Stage"
+  ],
+  "cc.field.stage": [
+    "Этап",
+    "Stage"
+  ],
+  "cc.field.reason": [
+    "Причина",
+    "Reason"
+  ],
+  "cc.field.reasonCode": [
+    "Причина",
+    "Reason"
+  ],
+  "cc.field.error": [
+    "Ошибка",
+    "Error"
+  ],
+  "cc.field.errorCode": [
+    "Код ошибки",
+    "Error code"
+  ],
+  "cc.field.errorDetail": [
+    "Подробности ошибки",
+    "Error details"
+  ],
+  "cc.field.createdAt": [
+    "Создано",
+    "Created"
+  ],
+  "cc.field.updatedAt": [
+    "Обновлено",
+    "Updated"
+  ],
+  "cc.field.startedAt": [
+    "Начало",
+    "Start"
+  ],
+  "cc.field.completedAt": [
+    "Завершено",
+    "Completed"
+  ],
+  "cc.field.finishedAt": [
+    "Окончание",
+    "Finish"
+  ],
+  "cc.field.runId": [
+    "Запуск",
+    "Run"
+  ],
+  "cc.field.taskId": [
+    "Поручение",
+    "Assignment"
+  ],
+  "cc.field.projectId": [
+    "Проект",
+    "Project"
+  ],
+  "cc.field.nativeProjectId": [
+    "Исходный проект",
+    "Source project"
+  ],
+  "cc.field.ownerId": [
+    "Инструмент / задача",
+    "Tool / task"
+  ],
+  "cc.field.ownerType": [
+    "Инструмент",
+    "Tool"
+  ],
+  "cc.field.task": [
+    "Поручение",
+    "Assignment"
+  ],
+  "cc.field.run": [
+    "Выбранный запуск",
+    "Selected run"
+  ],
+  "cc.field.request": [
+    "Запрос",
+    "Request"
+  ],
+  "cc.field.documents": [
+    "Документы",
+    "Documents"
+  ],
+  "cc.field.input": [
+    "Принятое основание",
+    "Accepted basis"
+  ],
+  "cc.field.plan": [
+    "План",
+    "Plan"
+  ],
+  "cc.field.planSteps": [
+    "Шаги плана",
+    "Plan steps"
+  ],
+  "cc.field.planBinding": [
+    "Основание плана",
+    "Plan basis"
+  ],
+  "cc.field.planRevision": [
+    "Версия плана",
+    "Plan revision"
+  ],
+  "cc.field.planApplicability": [
+    "Применимость плана",
+    "Plan applicability"
+  ],
+  "cc.field.planContractSnapshot": [
+    "Сохранённый план",
+    "Saved plan"
+  ],
+  "cc.field.specificationSet": [
+    "Комплект спецификаций",
+    "Specification set"
+  ],
+  "cc.field.items": [
+    "Записи",
+    "Records"
+  ],
+  "cc.field.jobs": [
+    "Задания ролей",
+    "Role assignments"
+  ],
+  "cc.field.role": [
+    "Роль",
+    "Role"
+  ],
+  "cc.field.kind": [
+    "Тип",
+    "Type"
+  ],
+  "cc.field.objective": [
+    "Назначение",
+    "Purpose"
+  ],
+  "cc.field.expectedOutcome": [
+    "Ожидаемый результат",
+    "Expected result"
+  ],
+  "cc.field.activeWorkItemIds": [
+    "Активные части",
+    "Active parts"
+  ],
+  "cc.field.currentIssueIds": [
+    "Замечания",
+    "Findings"
+  ],
+  "cc.field.activePart": [
+    "Текущая часть",
+    "Current part"
+  ],
+  "cc.field.partSnapshot": [
+    "Поручение текущей части",
+    "Current part assignment"
+  ],
+  "cc.field.completedParts": [
+    "Выполненные части",
+    "Completed parts"
+  ],
+  "cc.field.documentRefs": [
+    "Принятые документы",
+    "Accepted documents"
+  ],
+  "cc.field.executionParent": [
+    "Родительский цикл",
+    "Parent cycle"
+  ],
+  "cc.field.implementation": [
+    "Внедрение",
+    "Implementation"
+  ],
+  "cc.field.implementationHandoffs": [
+    "Передачи во внедрение",
+    "Implementation handoffs"
+  ],
+  "cc.field.handoffs": [
+    "Передачи",
+    "Handoffs"
+  ],
+  "cc.field.questions": [
+    "Вопросы",
+    "Questions"
+  ],
+  "cc.field.pendingQuestion": [
+    "Ожидаемый ответ",
+    "Awaiting answer"
+  ],
+  "cc.field.pendingHumanChecks": [
+    "Проверки пользователя",
+    "User checks"
+  ],
+  "cc.field.activeHumanCheck": [
+    "Текущая проверка пользователя",
+    "Current user check"
+  ],
+  "cc.field.humanCheckResults": [
+    "Результаты приёмки",
+    "Acceptance results"
+  ],
+  "cc.field.userAcceptance": [
+    "Приёмка пользователем",
+    "User acceptance"
+  ],
+  "cc.field.checks": [
+    "Проверки",
+    "Checks"
+  ],
+  "cc.field.finalChecks": [
+    "Итоговые проверки",
+    "Final checks"
+  ],
+  "cc.field.finalTests": [
+    "Итоговые проверки",
+    "Final checks"
+  ],
+  "cc.field.verificationPlan": [
+    "Программа проверок",
+    "Verification program"
+  ],
+  "cc.field.verificationPlanRef": [
+    "Принятая программа проверок",
+    "Accepted verification program"
+  ],
+  "cc.field.verificationPlanApplicability": [
+    "Применимость программы",
+    "Program applicability"
+  ],
+  "cc.field.nativeChecks": [
+    "Сохранённые проверки",
+    "Saved checks"
+  ],
+  "cc.field.reviewJobs": [
+    "Проверки UI",
+    "UI reviews"
+  ],
+  "cc.field.criteria": [
+    "Критерии",
+    "Criteria"
+  ],
+  "cc.field.reviewPolicy": [
+    "Порядок проверки",
+    "Review procedure"
+  ],
+  "cc.field.issues": [
+    "Замечания",
+    "Findings"
+  ],
+  "cc.field.problem": [
+    "Проблема",
+    "Problem"
+  ],
+  "cc.field.expected": [
+    "Ожидается",
+    "Expected"
+  ],
+  "cc.field.evidence": [
+    "Подтверждение",
+    "Evidence"
+  ],
+  "cc.field.evidenceRef": [
+    "Подтверждающий документ",
+    "Supporting document"
+  ],
+  "cc.field.subject": [
+    "К чему относятся сведения",
+    "Information relates to"
+  ],
+  "cc.field.candidate": [
+    "Проверяемая версия",
+    "Version under review"
+  ],
+  "cc.field.candidateRef": [
+    "Проверяемая версия",
+    "Version under review"
+  ],
+  "cc.field.baselineRef": [
+    "Исходная версия",
+    "Original version"
+  ],
+  "cc.field.projectBaseline": [
+    "Исходная версия проекта",
+    "Original project version"
+  ],
+  "cc.field.executionBasis": [
+    "Основание выполнения",
+    "Execution basis"
+  ],
+  "cc.field.gateState": [
+    "Контрольная проверка",
+    "Control check"
+  ],
+  "cc.field.fixState": [
+    "Исправления",
+    "Corrections"
+  ],
+  "cc.field.currentSourceVerified": [
+    "Текущие исходники проверены",
+    "Current sources verified"
+  ],
+  "cc.field.result": [
+    "Результат",
+    "Result"
+  ],
+  "cc.field.summary": [
+    "Итог",
+    "Summary"
+  ],
+  "cc.field.outcome": [
+    "Исход",
+    "Outcome"
+  ],
+  "cc.field.currentAssembly": [
+    "Выбранный вариант",
+    "Selected variant"
+  ],
+  "cc.field.demonstrations": [
+    "Демонстрации",
+    "Demonstrations"
+  ],
+  "cc.field.independentPostAvailable": [
+    "Независимая итоговая проверка доступна",
+    "Independent final check available"
+  ],
+  "cc.field.independentPostSource": [
+    "Источник итоговой проверки",
+    "Final check source"
+  ],
+  "cc.field.sources": [
+    "Исходные материалы",
+    "Source materials"
+  ],
+  "cc.field.materials": [
+    "Материалы",
+    "Materials"
+  ],
+  "cc.field.workingPreviews": [
+    "Варианты интерфейса",
+    "Interface variants"
+  ],
+  "cc.field.themes": [
+    "Темы",
+    "Themes"
+  ],
+  "cc.field.screens": [
+    "Экраны",
+    "Screens"
+  ],
+  "cc.field.reference": [
+    "Ссылка на сохранённую версию",
+    "Saved version reference"
+  ],
+  "cc.field.documentRef": [
+    "Документ",
+    "Document"
+  ],
+  "cc.field.relativePath": [
+    "Путь в проекте",
+    "Project path"
+  ],
+  "cc.field.path": [
+    "Файл",
+    "File"
+  ],
+  "cc.field.name": [
+    "Название",
+    "Name"
+  ],
+  "cc.field.content": [
+    "Содержимое",
+    "Content"
+  ],
+  "cc.field.body": [
+    "Содержимое",
+    "Content"
+  ],
+  "cc.field.serialized": [
+    "Сохранённое содержимое",
+    "Saved content"
+  ],
+  "cc.field.bodyHash": [
+    "SHA256 содержимого",
+    "Content SHA256"
+  ],
+  "cc.field.hash": [
+    "SHA256",
+    "SHA256"
+  ],
+  "cc.field.revision": [
+    "Версия",
+    "Revision"
+  ],
+  "cc.field.version": [
+    "Версия",
+    "Version"
+  ],
+  "cc.field.sourceRevision": [
+    "Версия источника",
+    "Source revision"
+  ],
+  "cc.field.source": [
+    "Источник",
+    "Source"
+  ],
+  "cc.field.sourceCoverage": [
+    "Полнота источников",
+    "Source completeness"
+  ],
+  "cc.field.coverage": [
+    "Полнота",
+    "Completeness"
+  ],
+  "cc.field.complete": [
+    "Полные данные",
+    "Complete data"
+  ],
+  "cc.field.available": [
+    "Доступно",
+    "Available"
+  ],
+  "cc.field.required": [
+    "Требуется",
+    "Required"
+  ],
+  "cc.field.hold": [
+    "Локальная пауза",
+    "Local pause"
+  ],
+  "cc.field.pauseRequested": [
+    "Пауза запрошена",
+    "Pause requested"
+  ],
+  "cc.field.interruptRequested": [
+    "Остановка выполняется",
+    "Stopping in progress"
+  ],
+  "cc.field.pendingStops": [
+    "Ожидаемые остановки",
+    "Pending stops"
+  ],
+  "cc.field.recovery": [
+    "Восстановление",
+    "Recovery"
+  ],
+  "cc.field.recoveryState": [
+    "Состояние восстановления",
+    "Recovery state"
+  ],
+  "cc.field.recoveryWarning": [
+    "Предупреждение восстановления",
+    "Recovery warning"
+  ],
+  "cc.field.incident": [
+    "Сбой",
+    "Failure"
+  ],
+  "cc.field.activeIncident": [
+    "Сбой",
+    "Failure"
+  ],
+  "cc.field.retry": [
+    "Повторная попытка",
+    "Retry"
+  ],
+  "cc.field.attempt": [
+    "Попытка",
+    "Attempt"
+  ],
+  "cc.field.attemptNo": [
+    "Попытка",
+    "Attempt"
+  ],
+  "cc.field.nextAt": [
+    "Следующая попытка",
+    "Next attempt"
+  ],
+  "cc.field.consecutiveFailures": [
+    "Ошибок подряд",
+    "Consecutive errors"
+  ],
+  "cc.field.coordination": [
+    "Ожидание и координация",
+    "Waiting and coordination"
+  ],
+  "cc.field.pendingTransition": [
+    "Незавершённый переход",
+    "Unfinished transition"
+  ],
+  "cc.field.savedRunFailure": [
+    "Сохранённая ошибка запуска",
+    "Saved run error"
+  ],
+  "cc.field.transitionJournal": [
+    "Журнал переходов",
+    "Transition journal"
+  ],
+  "cc.field.workflowJournal": [
+    "Журнал работы",
+    "Activity journal"
+  ],
+  "cc.field.timeline": [
+    "События",
+    "Events"
+  ],
+  "cc.field.receipts": [
+    "Квитанции",
+    "Receipts"
+  ],
+  "cc.field.event": [
+    "Событие",
+    "Event"
+  ],
+  "cc.field.type": [
+    "Тип",
+    "Type"
+  ],
+  "cc.field.at": [
+    "Время",
+    "Time"
+  ],
+  "cc.field.message": [
+    "Сообщение",
+    "Message"
+  ],
+  "cc.field.description": [
+    "Описание",
+    "Description"
+  ],
+  "cc.field.action": [
+    "Действие",
+    "Action"
+  ],
+  "cc.field.channel": [
+    "Канал",
+    "Channel"
+  ],
+  "cc.field.channels": [
+    "Каналы",
+    "Channels"
+  ],
+  "cc.field.threadId": [
+    "Чат",
+    "Chat"
+  ],
+  "cc.field.turnId": [
+    "Ход",
+    "Turn"
+  ],
+  "cc.field.response": [
+    "Ответ",
+    "Response"
+  ],
+  "cc.field.rawResponse": [
+    "Исходный ответ",
+    "Original response"
+  ],
+  "cc.field.structuredOutput": [
+    "Результат хода",
+    "Turn result"
+  ],
+  "cc.field.activities": [
+    "Действия",
+    "Actions"
+  ],
+  "cc.field.messages": [
+    "Сообщения",
+    "Messages"
+  ],
+  "cc.field.author": [
+    "Автор",
+    "Author"
+  ],
+  "cc.field.fileEffects": [
+    "Подтверждённые изменения",
+    "Confirmed changes"
+  ],
+  "cc.field.executionLedger": [
+    "Квитанции выполнения",
+    "Execution receipts"
+  ],
+  "cc.field.changedFiles": [
+    "Изменённые файлы",
+    "Changed files"
+  ],
+  "cc.field.completeMutationInventory": [
+    "Перечень изменений полный",
+    "Change inventory complete"
+  ],
+  "cc.field.historical": [
+    "Сохранённые условия выполнения",
+    "Saved execution conditions"
+  ],
+  "cc.field.future": [
+    "Настройки для будущих запусков",
+    "Settings for future runs"
+  ],
+  "cc.field.configuredSettings": [
+    "Выданные условия",
+    "Issued conditions"
+  ],
+  "cc.field.settingsSnapshot": [
+    "Снимок настроек",
+    "Settings snapshot"
+  ],
+  "cc.field.settings": [
+    "Настройки",
+    "Settings"
+  ],
+  "cc.field.policy": [
+    "Условия выполнения",
+    "Execution conditions"
+  ],
+  "cc.field.modelProfile": [
+    "Назначенная модель",
+    "Assigned model"
+  ],
+  "cc.field.actualModelProfile": [
+    "Модель по квитанции",
+    "Model from receipt"
+  ],
+  "cc.field.modelId": [
+    "Модель",
+    "Model"
+  ],
+  "cc.field.requestedModelId": [
+    "Назначенная модель",
+    "Assigned model"
+  ],
+  "cc.field.actualModelId": [
+    "Фактическая модель",
+    "Actual model"
+  ],
+  "cc.field.reasoningEffort": [
+    "Усилие",
+    "Reasoning effort"
+  ],
+  "cc.field.providerModelConfirmed": [
+    "Модель подтверждена сервисом",
+    "Model confirmed by service"
+  ],
+  "cc.field.projectRoleProfiles": [
+    "Модели ролей",
+    "Role models"
+  ],
+  "cc.field.roleModels": [
+    "Модели ролей",
+    "Role models"
+  ],
+  "cc.field.roleInstructions": [
+    "Инструкции ролей",
+    "Role instructions"
+  ],
+  "cc.field.preparationInstructions": [
+    "Инструкции подготовки",
+    "Preparation instructions"
+  ],
+  "cc.field.executionInstructions": [
+    "Инструкции выполнения",
+    "Execution instructions"
+  ],
+  "cc.field.verificationInstructions": [
+    "Инструкция проверки",
+    "Verification instructions"
+  ],
+  "cc.field.prompts": [
+    "Инструкции",
+    "Instructions"
+  ],
+  "cc.field.promptVersions": [
+    "Версии инструкций",
+    "Instruction versions"
+  ],
+  "cc.field.instructionDelivery": [
+    "Доставка инструкций",
+    "Instruction delivery"
+  ],
+  "cc.field.accessMode": [
+    "Доступ",
+    "Access"
+  ],
+  "cc.field.helperAgents": [
+    "Участие агентов",
+    "Agent participation"
+  ],
+  "cc.field.usePlan": [
+    "Использовать план",
+    "Use plan"
+  ],
+  "cc.field.planSource": [
+    "Источник плана",
+    "Plan source"
+  ],
+  "cc.field.planningMode": [
+    "Подготовка плана",
+    "Plan preparation"
+  ],
+  "cc.field.executionMode": [
+    "Режим выполнения",
+    "Execution mode"
+  ],
+  "cc.field.implementationMode": [
+    "Режим внедрения",
+    "Implementation mode"
+  ],
+  "cc.field.stepCheckEnabled": [
+    "Проверять каждый шаг",
+    "Check each step"
+  ],
+  "cc.field.verificationPlanEnabled": [
+    "Программа проверок включена",
+    "Verification program enabled"
+  ],
+  "cc.field.useVerificationPlan": [
+    "Использовать программу проверок",
+    "Use verification program"
+  ],
+  "cc.field.enabledChecks": [
+    "Выбранные проверки",
+    "Selected checks"
+  ],
+  "cc.field.enabledFinalChecks": [
+    "Итоговые направления",
+    "Final review types"
+  ],
+  "cc.field.maxCheckSweeps": [
+    "Предел проверочных проходов",
+    "Review pass limit"
+  ],
+  "cc.field.screenshotMode": [
+    "Снимки интерфейса",
+    "Interface screenshots"
+  ],
+  "cc.field.usage": [
+    "Расход по сохранённым замерам",
+    "Usage from saved measurements"
+  ],
+  "cc.field.known": [
+    "Известная часть",
+    "Known portion"
+  ],
+  "cc.field.totals": [
+    "Полный итог",
+    "Complete total"
+  ],
+  "cc.field.turns": [
+    "Ходы",
+    "Turns"
+  ],
+  "cc.field.inputTokens": [
+    "Входные токены",
+    "Input tokens"
+  ],
+  "cc.field.outputTokens": [
+    "Выходные токены",
+    "Output tokens"
+  ],
+  "cc.field.cachedInputTokens": [
+    "Кеш — часть входа",
+    "Cache — part of input"
+  ],
+  "cc.field.reasoningOutputTokens": [
+    "Рассуждения — часть выхода",
+    "Reasoning — part of output"
+  ],
+  "cc.field.totalTokens": [
+    "Всего токенов",
+    "Total tokens"
+  ],
+  "cc.field.spendTotal": [
+    "Подтверждённые расходы",
+    "Confirmed costs"
+  ],
+  "cc.field.fieldCoverage": [
+    "Полнота замеров",
+    "Measurement completeness"
+  ],
+  "cc.field.account": [
+    "Общие ограничения аккаунта",
+    "Shared account limits"
+  ],
+  "cc.field.operationId": [
+    "Операция",
+    "Operation"
+  ],
+  "cc.field.workItemId": [
+    "Часть работы",
+    "Work part"
+  ],
+  "cc.field.jobId": [
+    "Задание",
+    "Task"
+  ],
+  "cc.field.grantRef": [
+    "Разрешённая область",
+    "Authorized scope"
+  ],
+  "cc.field.pinned": [
+    "Зафиксированные версии",
+    "Pinned versions"
+  ],
+  "cc.field.dependsOn": [
+    "Зависимости",
+    "Dependencies"
+  ],
+  "cc.field.protect": [
+    "Защищённые пути",
+    "Protected paths"
+  ],
+  "cc.field.requirements": [
+    "Требования",
+    "Requirements"
+  ],
+  "cc.field.foundation": [
+    "Принятое основание",
+    "Accepted basis"
+  ],
+  "cc.field.acceptedInputSet": [
+    "Принятые входы",
+    "Accepted inputs"
+  ],
+  "cc.field.documentManifests": [
+    "Описи документов",
+    "Document inventories"
+  ],
+  "cc.field.lightweightFlow": [
+    "Сохранённый маршрут",
+    "Saved route"
+  ],
+  "cc.field.recordStatus": [
+    "Состояние записи",
+    "Record state"
+  ],
+  "cc.field.runIds": [
+    "История запусков",
+    "Run history"
+  ],
+  "cc.field.selectedRunId": [
+    "Текущий запуск",
+    "Current run"
+  ],
+  "cc.field.currentTaskGeneration": [
+    "Поколение поручения",
+    "Assignment generation"
+  ],
+  "cc.field.transferRevision": [
+    "Версия передачи",
+    "Handoff revision"
+  ],
+  "cc.field.settingsRevision": [
+    "Версия настроек",
+    "Settings revision"
+  ],
+  "cc.field.mode": [
+    "Режим",
+    "Mode"
+  ],
+  "cc.field.count": [
+    "Количество",
+    "Count"
+  ],
+  "cc.field.total": [
+    "Всего",
+    "Total"
+  ],
+  "cc.field.hasMore": [
+    "Есть продолжение",
+    "More available"
+  ],
+  "cc.field.fullLifecycleHistory": [
+    "Полная история сохранена",
+    "Complete history saved"
+  ],
+  "cc.field.fullTaskTranscriptAvailable": [
+    "Полная переписка доступна",
+    "Full conversation available"
+  ],
+  "cc.field.fullHistoryIncluded": [
+    "Полная история включена",
+    "Complete history included"
+  ],
+  "cc.field.exitCode": [
+    "Код завершения",
+    "Exit code"
+  ],
+  "cc.field.durationMs": [
+    "Длительность, мс",
+    "Duration, ms"
+  ],
+  "cc.field.user": [
+    "Пользователь",
+    "User"
+  ],
+  "cc.field.assistant": [
+    "Ассистент",
+    "Assistant"
+  ],
+  "cc.field.system": [
+    "Система",
+    "System"
+  ],
+  "cc.field.tool": [
+    "Инструмент",
+    "Tool"
+  ],
+  "cc.field.repair-planner": [
+    "Автор исправлений",
+    "Correction author"
+  ],
+  "cc.field.repair-plan-reviewer": [
+    "Проверяющий исправления",
+    "Correction reviewer"
+  ],
+  "cc.field.repair-executor": [
+    "Исполнитель исправлений",
+    "Correction executor"
+  ],
+  "cc.field.conditions": [
+    "Выданные условия",
+    "Issued conditions"
+  ],
+  "cc.field.settingsSource": [
+    "Источник условий",
+    "Conditions source"
+  ],
+  "cc.field.configuredModel": [
+    "Назначенная модель",
+    "Assigned model"
+  ],
+  "cc.field.actualTurn": [
+    "Подтверждение конкретного хода",
+    "Specific turn confirmation"
+  ],
+  "cc.field.flowSettings": [
+    "Режим сохранённого запуска",
+    "Saved run mode"
+  ],
+  "cc.field.issuance": [
+    "Выдача",
+    "Issuance"
+  ],
+  "cc.field.executor": [
+    "Исполнитель",
+    "Executor"
+  ],
+  "cc.field.final-auditor": [
+    "Итоговый аудитор",
+    "Final auditor"
+  ],
+  "cc.field.plan-author": [
+    "Автор плана",
+    "Plan author"
+  ],
+  "cc.field.plan-reviewer": [
+    "Проверяющий план",
+    "Plan reviewer"
+  ],
+  "cc.field.step-executor": [
+    "Исполнитель шага",
+    "Step executor"
+  ],
+  "cc.field.step-verifier": [
+    "Проверяющий шаг",
+    "Step verifier"
+  ],
+  "cc.field.generation": [
+    "Поколение выдачи",
+    "Issuance generation"
+  ],
+  "cc.field.verificationParticipation": [
+    "Участие пользователя",
+    "User participation"
+  ],
+  "cc.field.agentMode": [
+    "Режим агентов",
+    "Agent mode"
+  ],
+  "cc.field.analysisInstructions": [
+    "Инструкция анализа",
+    "Analysis instructions"
+  ],
+  "cc.field.implementationInstructions": [
+    "Инструкция внедрения",
+    "Implementation instructions"
+  ],
+  "cc.field.preset": [
+    "Профиль",
+    "Profile"
+  ],
+  "cc.field.planDecompositionMode": [
+    "Разбиение плана",
+    "Plan division"
+  ],
+  "cc.field.verificationLevel": [
+    "Глубина проверки",
+    "Verification depth"
+  ],
+  "cc.field.stepVerificationLevel": [
+    "Глубина проверки шага",
+    "Step verification depth"
+  ],
+  "cc.field.plannerChecksEnabled": [
+    "Проверка плана",
+    "Plan review"
+  ],
+  "cc.field.finalVerificationMode": [
+    "Итоговый режим проверки",
+    "Final verification mode"
+  ],
+  "cc.field.maxCorrectionCycles": [
+    "Предел циклов исправлений",
+    "Correction cycle limit"
+  ],
+  "cc.field.visualVerificationMode": [
+    "Проверка интерфейса",
+    "Interface review"
+  ],
+  "cc.field.independentStepReview": [
+    "Независимая проверка шага",
+    "Independent step review"
+  ],
+  "cc.field.applyProjectRulesToSmartMemory": [
+    "Правила проекта для задачи",
+    "Project rules for task"
+  ],
+  "cc.field.analysisPlan": [
+    "Анализ и план",
+    "Analysis and plan"
+  ],
+  "cc.field.execution": [
+    "Выполнение",
+    "Execution"
+  ],
+  "cc.field.verification": [
+    "Проверка",
+    "Verification"
+  ],
+  "cc.field.stepCheckProfile": [
+    "Проверка шага",
+    "Step verification"
+  ],
+  "cc.field.privatePrompt": [
+    "Инструкция",
+    "Instructions"
+  ],
+  "cc.field.pauses": [
+    "Локальные паузы",
+    "Local pauses"
+  ],
+  "cc.field.advisor": [
+    "Ассистент",
+    "Assistant"
+  ],
+  "cc.field.analyst": [
+    "Аналитик",
+    "Analyst"
+  ],
+  "cc.field.layout": [
+    "Компоновщик",
+    "Layout designer"
+  ],
+  "cc.field.designer": [
+    "Дизайнер",
+    "Designer"
+  ],
+  "cc.field.reviewer": [
+    "Проверяющий",
+    "Reviewer"
+  ],
+  "cc.field.editor": [
+    "Редактор материалов",
+    "Material editor"
+  ],
+  "cc.field.material-reviewer": [
+    "Проверка материалов",
+    "Material review"
+  ],
+  "cc.field.implementation-reviewer": [
+    "Проверка внедрения",
+    "Implementation review"
+  ]
+}

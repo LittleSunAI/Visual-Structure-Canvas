@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "version": "2026-09-05.independent-active-technical.1",
+  "source": "ДОКУМЕНТЫ/01_SYSTEMS/IDEA_ARCHITECT",
+  "adaptation": "Unified IDEA, direct checked IDEA to TECHNICAL transition, independent standard/detailed JSON PlanWorkspace roles, strict write sets and reviewer pass/revise loops.",
+  "files": [
+    "foundation-start.system.md",
+    "phase-1.system.md",
+    "notes-policy.system.md",
+    "phase-2.system.md",
+    "phase-1-readiness.system.md",
+    "phase-idea-to-technical.transition.system.md",
+    "transition-readiness.system.md",
+    "phase-2-readiness.system.md",
+    "plan-standard-author.system.md",
+    "plan-standard-reviewer.system.md",
+    "plan-detailed-author.system.md",
+    "plan-detailed-reviewer.system.md",
+    "working-stage-readiness.system.md",
+    "runtime-modes.system.md",
+    "runtime-autonomy-common.system.md",
+    "runtime-autonomy-user-leads.system.md",
+    "runtime-autonomy-collaborative.system.md",
+    "runtime-autonomy-ai-leads.system.md",
+    "runtime-autonomy-autonomous.system.md"
+  ]
+}

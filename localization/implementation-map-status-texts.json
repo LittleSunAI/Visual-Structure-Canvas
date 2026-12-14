@@ -1,0 +1,202 @@
+{
+  "im.savedInstructionsUnavailable": [
+    "Не удалось прочитать сохранённые инструкции этого запуска.",
+    "Could not read the saved instructions for this run."
+  ],
+  "im.stage.starting": [
+    "Подготовка",
+    "Preparing"
+  ],
+  "im.stage.snapshot-ready": [
+    "Подготовлена копия проекта",
+    "Project copy prepared"
+  ],
+  "im.stage.outline-review": [
+    "Проверка состава",
+    "Structure review"
+  ],
+  "im.stage.outline-ready": [
+    "Состав подготовлен",
+    "Structure prepared"
+  ],
+  "im.stage.targets-ready": [
+    "Выбраны капсулы",
+    "Capsules selected"
+  ],
+  "im.stage.chapter-review": [
+    "Проверка плана глав",
+    "Chapter plan review"
+  ],
+  "im.stage.chapters-ready": [
+    "План глав подготовлен",
+    "Chapter plan prepared"
+  ],
+  "im.stage.technical-review": [
+    "Техническая проверка",
+    "Technical review"
+  ],
+  "im.stage.editorial-review": [
+    "Редакторская проверка",
+    "Editorial review"
+  ],
+  "im.stage.document-ready": [
+    "Документ подготовлен",
+    "Document prepared"
+  ],
+  "im.stage.complete": [
+    "Завершено",
+    "Completed"
+  ],
+  "im.codeWork": [
+    "Работа по коду",
+    "Code-based work"
+  ],
+  "im.capsuleAuthor": [
+    "Автор капсулы",
+    "Capsule author"
+  ],
+  "im.attempt": [
+    "Проверка {count}",
+    "Review {count}"
+  ],
+  "im.runningStage": [
+    "Выполняется: {stage}",
+    "Running: {stage}"
+  ],
+  "im.running": [
+    "Выполняется",
+    "Running"
+  ],
+  "im.waitAccount": [
+    "Ожидает доступного аккаунта Codex",
+    "Waiting for an available Codex account"
+  ],
+  "im.waitConnection": [
+    "Ожидает подключения Codex",
+    "Waiting for Codex connection"
+  ],
+  "im.paused": [
+    "На паузе",
+    "Paused"
+  ],
+  "im.stopped": [
+    "Остановлено",
+    "Stopped"
+  ],
+  "im.recoveryPrevious": [
+    "Требуется восстановление прежнего запуска",
+    "Previous run requires recovery"
+  ],
+  "im.recoveryRequired": [
+    "Требуется восстановление",
+    "Recovery required"
+  ],
+  "im.recovery": [
+    "Восстановление",
+    "Recovery"
+  ],
+  "im.failure": [
+    "Ошибка: {error}",
+    "Error: {error}"
+  ],
+  "im.error": [
+    "Ошибка",
+    "Error"
+  ],
+  "im.cancelled": [
+    "Отменено",
+    "Cancelled"
+  ],
+  "im.unconfirmed": [
+    "Актуальность не подтверждена",
+    "Up-to-date status not confirmed"
+  ],
+  "im.selectedUpdated": [
+    "Выбранные капсулы обновлены",
+    "Selected capsules updated"
+  ],
+  "im.missingChecked": [
+    "Недостающее проверено",
+    "Missing items checked"
+  ],
+  "im.mapUpdated": [
+    "Карта обновлена",
+    "Map updated"
+  ],
+  "im.attention": [
+    "Требует внимания",
+    "Needs attention"
+  ],
+  "im.missingUnconfirmed": [
+    "Недостающее проверено, полная актуальность не подтверждена",
+    "Missing items checked; the whole map is not confirmed up to date"
+  ],
+  "im.checkedAt": [
+    "Проверена на {date}",
+    "Checked on {date}"
+  ],
+  "im.neverUpdated": [
+    "Не обновлялась",
+    "Not updated"
+  ],
+  "im.unknownState": [
+    "Состояние неизвестно",
+    "State unknown"
+  ],
+  "im.needModel": [
+    "Подключите Codex с доступной моделью",
+    "Connect Codex with an available model"
+  ],
+  "im.waitUpdate": [
+    "Дождитесь завершения текущего обновления",
+    "Wait for the current update to finish"
+  ],
+  "im.replaceDraft": [
+    "Начать новое обновление вместо продолжения прежнего черновика",
+    "Start a new update instead of resuming the previous draft"
+  ],
+  "im.stageLine": [
+    "Этап: {stage}",
+    "Stage: {stage}"
+  ],
+  "im.countReceipt": [
+    "Создано: {created} · Обновлено: {updated} · Без изменений: {unchanged} · Удалено: {removed}",
+    "Created: {created} · Updated: {updated} · Unchanged: {unchanged} · Removed: {removed}"
+  ],
+  "im.outcome.created": [
+    "Создано",
+    "Created"
+  ],
+  "im.outcome.updated": [
+    "Обновлено",
+    "Updated"
+  ],
+  "im.outcome.removed": [
+    "Удалено",
+    "Removed"
+  ],
+  "im.outcome.unchanged": [
+    "Без изменений",
+    "Unchanged"
+  ],
+  "im.outcome.attention": [
+    "Требует внимания",
+    "Needs attention"
+  ],
+  "im.status.CURRENT": [
+    "Проверена",
+    "Checked"
+  ],
+  "im.status.CURRENT_WITH_ATTENTION": [
+    "Требует внимания",
+    "Needs attention"
+  ],
+  "im.status.MISSING_CHECKED_NOT_FULLY_VERIFIED": [
+    "Недостающее проверено, полная актуальность не подтверждена",
+    "Missing items checked; the whole map is not confirmed up to date"
+  ],
+  "im.status.NOT_CONFIRMED": [
+    "Актуальность не подтверждена",
+    "Up-to-date status not confirmed"
+  ]
+}

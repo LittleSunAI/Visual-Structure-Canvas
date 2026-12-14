@@ -1,0 +1,134 @@
+{
+ "connections.keyPlaceholder": [
+  "Ключ сохранён и зашифрован — вставьте новый для замены",
+  "Key saved and encrypted — paste a new one to replace it"
+ ],
+ "connections.openaiKey": [
+  "API-ключ OpenAI",
+  "OpenAI API key"
+ ],
+ "connections.openrouterKey": [
+  "API-ключ OpenRouter",
+  "OpenRouter API key"
+ ],
+ "connections.openaiHelp": [
+  "Официальный ключ OpenAI. Открытое значение не сохраняется в интерфейсе и не показывается после сохранения.",
+  "An official OpenAI key. The plaintext value is not retained in the interface or displayed after saving."
+ ],
+ "connections.openrouterHelp": [
+  "Существующий ключ OpenRouter хранится в том же защищённом хранилище.",
+  "The existing OpenRouter key is kept in the same protected store."
+ ],
+ "connections.analysisTitle": [
+  "Анализ кода для карты «Реализация»",
+  "Code analysis for the Implementation map"
+ ],
+ "connections.analysisModel": [
+  "Модель для анализа кода",
+  "Code analysis model"
+ ],
+ "connections.keySaved": [
+  "Ключ сохранён",
+  "Key saved"
+ ],
+ "connections.disconnected": [
+  "Не подключено",
+  "Not connected"
+ ],
+ "connections.replace": [
+  "Заменить",
+  "Replace"
+ ],
+ "connections.selectProject": [
+  "Выберите проект, чтобы управлять разрешением.",
+  "Select a project to manage permission."
+ ],
+ "connections.approvalSaved": [
+  "Проект: {project}. Модель: {model}. Разрешение сохранено.",
+  "Project: {project}. Model: {model}. Permission saved."
+ ],
+ "connections.approvalMissing": [
+  "Проект: {project}. Модель: {model}. Разрешение не предоставлено.",
+  "Project: {project}. Model: {model}. Permission not granted."
+ ],
+ "connections.noCompatible": [
+  "Проект: {project}. Нет совместимых моделей в каталоге.",
+  "Project: {project}. No compatible models in the catalog."
+ ],
+ "connections.projectChanged": [
+  "Выбранный проект изменился. Откройте настройки заново.",
+  "The selected project changed. Reopen settings."
+ ],
+ "connections.catalogFailed": [
+  "Не удалось загрузить каталог моделей.",
+  "Could not load the model catalog."
+ ],
+ "connections.loadFailed": [
+  "Не удалось загрузить подключения.",
+  "Could not load connections."
+ ],
+ "connections.insertKey": [
+  "Вставьте API-ключ {provider}.",
+  "Paste the {provider} API key."
+ ],
+ "connections.savingKey": [
+  "Сохраняю ключ {provider}…",
+  "Saving {provider} key…"
+ ],
+ "connections.savedKey": [
+  "API-ключ {provider} сохранён и будет загружаться при каждом запуске.",
+  "The {provider} API key is saved and will be loaded on every startup."
+ ],
+ "connections.saveKeyFailed": [
+  "Не удалось сохранить ключ {provider}.",
+  "Could not save the {provider} key."
+ ],
+ "connections.deleteConfirm": [
+  "Удалить сохранённый API-ключ {provider}?",
+  "Delete the saved {provider} API key?"
+ ],
+ "connections.deletingKey": [
+  "Удаляю ключ {provider}…",
+  "Deleting {provider} key…"
+ ],
+ "connections.deletedKey": [
+  "API-ключ {provider} удалён.",
+  "The {provider} API key has been deleted."
+ ],
+ "connections.deleteKeyFailed": [
+  "Не удалось удалить ключ {provider}.",
+  "Could not delete the {provider} key."
+ ],
+ "connections.saveBusy": [
+  "Сохранение API-ключа уже выполняется.",
+  "An API key is already being saved."
+ ],
+ "connections.approvalFailed": [
+  "Не удалось сохранить разрешение для проекта.",
+  "Could not save project permission."
+ ],
+ "connections.saved": [
+  "Подключения и разрешение проекта сохранены.",
+  "Connections and project permission saved."
+ ],
+ "connections.saveFailed": [
+  "Не удалось сохранить API-ключ.",
+  "Could not save the API key."
+ ],
+ "connections.draftsCleared": [
+  "Введённые, но не сохранённые значения очищены.",
+  "Entered values that were not saved have been cleared."
+ ],
+ "connections.intro": [
+  "Вставьте API-ключ и нажмите «Сохранить». Он зашифруется средствами Windows, запомнится и будет доступен приложению после каждого запуска.",
+  "Paste an API key and click “Save”. It will be encrypted using Windows facilities, stored and available to the application after every startup."
+ ],
+ "connections.allowProjectModel": [
+  "Разрешить для выбранного проекта и модели",
+  "Allow for the selected project and model"
+ ],
+ "connections.codeDisclosure": [
+  "При запуске обновления фрагменты кода проекта будут отправляться выбранной модели через сохранённое подключение. Разрешение сохраняется кнопкой «Сохранить».",
+  "When an update starts, fragments of the project’s code will be sent to the selected model through the saved connection. Click “Save” to save this permission."
+ ]
+}

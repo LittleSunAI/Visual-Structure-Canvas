@@ -1,104 +1,68 @@
 # Visual Structure Canvas
 
-[English](README.md) | [Русский](README-RU.md)
+**English** · [Русский](README.ru.md)
 
-**Version 0.5 · Active development · Windows desktop application**
+[![An idea becomes a map, a plan, code and a checked result](assets/help/about-journey-v1.png)](assets/help/about-journey-v1.png)
 
-> The application interface is currently available in Russian only.
+**A visual workspace for building software with Codex.** Put your ideas on a map, turn a conversation into a plan, and explore what the code actually does.
 
-Visual Structure Canvas is a desktop workspace for exploring and explaining complex software projects. It turns folders, source code, ideas, AI-assisted work, and execution history into navigable visual maps instead of leaving them scattered across unrelated tools.
+[**Download for Windows x64**](https://github.com/LittleSunAI/Visual-Structure-Canvas/releases/download/v0.5.0-preview.20261214/Visual-Structure-Canvas-0.5.0-20261214-Windows-x64.zip) · [Release notes and SHA-256](https://github.com/LittleSunAI/Visual-Structure-Canvas/releases/tag/v0.5.0-preview.20261214) · [Run from source](#run-from-source)
 
-The application combines a visual idea canvas, project and code maps, project-wide search, Codex chat, smart-memory workflows, and an auditable task center in one environment.
+**0.5.0 preview** · Windows x64 · English by default · Русский · By **LittleSunAI**
 
-## What it can do
+I built Canvas with Codex because I wanted to see an entire project while working on one small part of it. One of the features I designed inside Canvas is its own implementation map.
 
-- Build idea maps from capsules, links, drawing areas, media, and reusable templates.
-- Visualize project folders and files, open several folder areas on the same canvas, and move items with drag and drop.
-- Explore source code through project structure, file contents, call relationships, dependencies, impact paths, and cycle-oriented views.
-- Search decoded names and descriptions and show matching folders or files on the main canvas.
-- Open supported files inside the application and inspect their source or launch them in an external program.
-- Work with Codex through an integrated chat with project context, attachments, model selection, reasoning settings, and access controls.
-- Use Smart Memory to turn a broad request into a staged plan with specialized model routes, checks, execution records, and recovery data.
-- Inspect tasks in the Task Center: the task itself, plan, AI stages, checks, models, memory, history, and final result.
-- Customize the interface with multiple themes, scale settings, text and card sizing, motion preferences, and an interactive guided tour.
-- Protect ongoing work with autosave, an action journal, emergency drafts, recovery prompts, and a preflight review for AI-assisted file descriptions.
+## From a campfire to a working scene
 
-## Requirements
+Imagine a traveler sitting down by a campfire. What changes if you offer to help her? When should the music change? How will you remember that choice when the player returns?
 
-For the full source version, install:
+[![Moonlight idea map showing nine connected cards and the conversation choices](docs/media/ideas-en.png)](docs/media/ideas-en.png)
 
-- **Windows 10 or Windows 11, x64**.
-- **Node.js 24** with npm. Version 24 is the version used for release verification.
-- **.NET 8 SDK** for building the Roslyn-based C# project analyzer.
-- **Python 3.11 or newer** for Python analysis and system-template preparation.
-- **Codex CLI 0.145.0-alpha.0 or newer**, or a compatible ChatGPT/Codex extension for Visual Studio Code that contains `codex.exe`.
-- A signed-in Codex account and internet access for features that send requests to an AI model.
+**Start with a map.** Place the encounter, dialogue, music and consequences next to each other. Connect the cards, attach references, and open an idea for a closer discussion. Keep the original thought, your notes and the decisions you make along the way.
 
-The main application can open without Codex, but AI chat, descriptions, Smart Memory, and AI-driven tasks remain unavailable until Codex is connected. Language analyzers also require their respective runtimes.
+**Build with Codex.** Decide how much guidance to give. Develop a technical plan, break the work into steps, and choose which checks to run. You can also give a direct task. The voice assistant supports spoken questions and instructions when speech services are configured.
 
-No API keys, tokens, personal authorization data, project indexes, or user projects are included in this repository.
+**Read the project from the other direction.** Open an existing folder and scan its source. Follow files, calls and dependencies in the code map. Ask Codex to describe how features work on a separate implementation map, leaving your original ideas intact.
 
-## Quick start
+[![The code map for the same sample project](docs/media/code-en.png)](docs/media/code-en.png)
 
-1. Clone or download the repository.
-2. Install the requirements listed above.
-3. Run **`Запустить приложение.cmd`**.
+Both screenshots show the Windows app with a small example called *Moonlight*. The sample was created for these captures. The download starts with an empty workspace. No live AI session was used for the screenshots.
 
-On the first launch, the script installs the exact npm dependencies from `package-lock.json`, builds the C# analyzer when .NET is available, and starts the Electron application.
+## More ways to work
 
-Manual launch:
+| When you want to… | Open |
+| --- | --- |
+| Compare ways to solve the same problem on a working copy | Testing |
+| Explore alternative layouts or prepare text and images | UI design and Content |
+| Inspect changes, record events and run repeatable checks | Project review, Logging and Automated tests |
+| Find tasks waiting for a decision across projects | Control Center |
 
-```powershell
-npm ci
-dotnet build tools/code-map-roslyn/CodeMapRoslyn.csproj -c Release --nologo
-npm start
-```
+## First launch
 
-If PowerShell blocks `npm.ps1`, run the npm commands as `npm.cmd`, for example:
+1. Extract the entire [Windows ZIP](https://github.com/LittleSunAI/Visual-Structure-Canvas/releases/download/v0.5.0-preview.20261214/Visual-Structure-Canvas-0.5.0-20261214-Windows-x64.zip) into a new writable folder. Keep the folders next to the executable.
+2. Run **Visual Structure Canvas.exe**. Open a project folder using **File**. Start with a copy or a version-controlled project.
+3. To change languages, open **⚙ Settings → Interface**, choose English or Русский, and save. Canvas remembers your choice. Voice settings are separate.
+4. For AI features, install and sign in to a compatible Codex CLI. Canvas needs access to Codex and an internet connection for model requests. Local maps can be explored without an AI session.
+
+[![Language selection in Settings](docs/media/settings-en.png)](docs/media/settings-en.png)
+
+**Before you start a task.** Check the selected project and file access. AI requests can send project content to a model and count towards your usage. Approved tasks can change files. Review changes and keep a backup. The portable app stores its data and preferences beside the executable. Keep those folders private when sharing the app.
+
+## Run from source
+
+Use Windows x64 and Node.js 24. From the repository root:
 
 ```powershell
-npm.cmd ci
+npm.cmd ci --ignore-scripts
+node node_modules/electron/install.js
+npm.cmd test
 npm.cmd start
 ```
 
-## Codex connection
+For the C# analyzer and file cleanup helper, install the .NET 8 SDK and run `npm.cmd run build:helpers`. Python analysis requires Python 3. Use the Windows ZIP for the bundled speech runtime, Russian wake model and Whisper executable. Some speech modes require separate models or services. Source launches use a separate workspace under `%LOCALAPPDATA%\LittleSunAI\CanvasSource` by default.
 
-Install and sign in to Codex before using AI features. Visual Structure Canvas looks for a compatible `codex.exe` in the system `PATH` and in supported Visual Studio Code extension locations. Authentication remains in the user's Codex environment and is never stored in the repository.
+## Preview status and license
 
-After launching the application, use the Codex status and access controls in the lower chat panel. Smart Memory can be enabled separately and can route different work stages through different model and reasoning presets.
+Development is ongoing. The public checks cover storage and language preferences. The portable preview was checked with a sample project, a source scan and language switches across restarts. Live Codex tasks and microphone input were outside that smoke test.
 
-## Tests
-
-Install dependencies and run the main automated suite:
-
-```powershell
-npm ci
-npm test
-```
-
-`npm test` first builds the C# analyzer and then runs the core unit and integration suite for project services, code maps, Codex communication, Smart Memory, Task Center projections, safety, recovery, and interface state. Additional Electron, integration, real-request, stress, and performance scenarios are listed in `package.json`.
-
-Real-request tests may consume model usage and should only be started intentionally in an authenticated test environment.
-
-## Build a Windows release
-
-Run **`Собрать стабильную версию.cmd`** or:
-
-```powershell
-npm ci
-npm run release:stable
-```
-
-The generated release is placed in `releases/<release-id>/win-unpacked/`. The `releases/stable-release.json` file points to the current stable build. Generated releases are intentionally excluded from Git; publish the resulting executable or archive through GitHub Releases.
-
-## Local and generated data
-
-The repository excludes dependencies, builds, test evidence, project indexes, logs, caches, local settings, secrets, and user-specific workspaces. These files are generated locally or belong to a particular computer or project. Source templates required by Smart Memory are included in `system-template` and `system-template-codex`.
-
-## Project status
-
-Version **0.5.0** is a pre-release development version. The application is functional and tested on Windows, but interfaces, storage formats, and workflows may still change before version 1.0. The current interface language is Russian.
-
-## License
-
-This project is licensed under the [PolyForm Noncommercial License 1.0.0](LICENSE.md). Noncommercial use is permitted under its terms. Commercial use requires separate permission from the copyright holder.
+Independent project by LittleSunAI. [PolyForm Noncommercial 1.0.0](LICENSE.md) · [Third-party notices](THIRD_PARTY.md)

@@ -1,0 +1,319 @@
+{
+  "codex.error.canvasSaveCancelled": ["Сохранение карты перед отправкой в чат отменено.","Saving the map before sending to chat was cancelled."],
+  "codex.composer.conversationChanged": ["Открыт другой разговор. Сообщение осталось в поле ввода и не было отправлено.","A different conversation is open. Your unsent message remains in the composer."],
+  "codex.composer.ideaRestoring": ["Проработка идеи ещё восстанавливается. Сообщение осталось в поле ввода.","The idea workspace is still reopening. Your message remains in the composer."],
+  "codex.composer.ideaChannelUnavailable": ["Канал проработки идеи недоступен.","The Idea Development chat is unavailable."],
+  "codex.composer.managedPreparing": ["Подготавливаю новый чат Умной памяти…","Preparing a new Smart Memory chat…"],
+  "codex.composer.managedPreparingRetry": ["Новый чат Умной памяти ещё создаётся. Сообщение сохранено — повторите отправку после завершения подготовки.","The new Smart Memory chat is still opening. Your message was kept. Send it again when the chat is ready."],
+  "codex.composer.managedAddressChangedPreparing": ["Выбранная задача изменилась во время подготовки отправки. Сообщение сохранено и не было отправлено.","The selected task changed while the message was being prepared. Your unsent message was kept."],
+  "codex.composer.managedAddressChangedRecovering": ["Выбранная задача изменилась во время восстановления. Сообщение сохранено и не было отправлено.","The selected task changed during reconnection. Your unsent message was kept."],
+  "codex.composer.managedReconnecting": ["Восстанавливаю соединение с выбранной задачей…","Reconnecting to the selected task…"],
+  "codex.composer.managedReconnectFailed": ["Не удалось восстановить защищённое соединение с задачей. Сообщение сохранено — повторите отправку.","Could not restore the secure connection to the task. Your message was kept. Try sending it again."],
+  "codex.composer.codexChannelUnavailable": ["Канал отправки Codex недоступен.","The Codex chat is unavailable."],
+  "codex.composer.sendFailed": ["Не удалось отправить сообщение.","Could not send the message."],
+  "codex.composer.queueSaveFailed": ["Не удалось сохранить сообщение очереди.","Could not save the queued message."],
+  "chat.commandOutcome.noMatches": ["Поиск завершён — совпадений не найдено.","Search completed with no matches."],
+  "chat.commandOutcome.invalidPath": ["Поиск не выполнен: неверно указан путь или маска файла.","Search failed: the path or file pattern is invalid."],
+  "chat.commandOutcome.invalidRegex": ["Поиск не выполнен: некорректное регулярное выражение.","Search failed: the regular expression is invalid."],
+  "chat.commandOutcome.accessDenied": ["Операция не выполнена: недостаточно прав доступа.","Operation failed: insufficient permissions."],
+  "chat.commandOutcome.fileLocked": ["Операция не выполнена: файл занят другим процессом.","Operation failed: another process is using the file."],
+  "chat.commandOutcome.commandMissing": ["Операция не выполнена: требуемая команда или файл не найдены.","Operation failed: the required command or file was not found."],
+  "chat.commandOutcome.fileMissing": ["Чтение не выполнено: файл не найден.","Could not read the file because it was not found."],
+  "chat.commandOutcome.notGitRepository": ["Проверка Git не выполнена: текущая папка не является Git-репозиторием.","Git check failed: the current folder is not a Git repository."],
+  "chat.commandOutcome.noTests": ["По указанному фильтру тесты не найдены.","No tests match the specified filter."],
+  "chat.commandOutcome.testFailed": ["Тесты обнаружили ошибки.","Tests reported failures."],
+  "chat.commandOutcome.restoreFailed": ["Сборка не выполнена: не удалось восстановить зависимости.","Build failed: dependencies could not be restored."],
+  "chat.commandOutcome.sdkMissing": ["Сборка не выполнена: требуемый SDK не найден.","Build failed: the required SDK was not found."],
+  "chat.commandOutcome.buildFailed": ["Сборка завершилась с ошибками.","Build completed with errors."],
+  "chat.commandOutcome.testTimeout": ["Тесты остановлены по тайм-ауту.","Tests stopped after reaching the time limit."],
+  "chat.commandOutcome.operationTimeout": ["Операция остановлена по тайм-ауту.","The operation stopped after reaching the time limit."],
+  "chat.commandOutcome.declined": ["Операция не выполнена: не получено необходимое разрешение.","Operation could not run without the required approval."],
+  "chat.commandOutcome.interrupted": ["Операция прервана.","The operation was interrupted."],
+  "chat.commandOutcome.commandFailed": ["Команда не выполнена.","The command failed."],
+  "chat.commandOutcome.testFailureCount": ["Тесты обнаружили ошибки: {count}.","Test failures: {count}."],
+  "chat.commandOutcome.commandExitCode": ["Команда не выполнена (код {code}).","The command failed (exit code {code})."],
+ "codex.dismissNotice": [
+  "Закрыть уведомление",
+  "Dismiss notification"
+ ],
+ "codex.error.usage_limit_exceeded": [
+  "Лимит текущего Codex-аккаунта исчерпан.",
+  "The current Codex account has reached its usage limit."
+ ],
+ "codex.error.server_overloaded": [
+  "Выбранная модель сейчас перегружена. Выберите другую модель и повторите запрос.",
+  "The selected model is at capacity. Choose another model and try again."
+ ],
+ "codex.error.turn_failed": [
+  "Ответ Codex завершился ошибкой.",
+  "Codex encountered an error while replying."
+ ],
+ "codex.error.turn_timeout": [
+  "Codex не завершил ответ вовремя.",
+  "Codex did not finish its reply in time."
+ ],
+ "codex.error.rpc_timeout": [
+  "Codex не ответил вовремя. Повторите действие.",
+  "Codex did not respond in time. Try the action again."
+ ],
+ "codex.error.configured_model_unavailable": [
+  "Выбранная модель сейчас недоступна.",
+  "The selected model is unavailable."
+ ],
+ "codex.error.image_not_supported": [
+  "Выбранная модель не поддерживает изображения.",
+  "The selected model does not support images."
+ ],
+ "codex.error.thread_start_invalid": [
+  "Не удалось создать новый чат.",
+  "Could not create a new chat."
+ ],
+ "codex.error.unexpected_error": [
+  "Не удалось проверить подключение к Codex.",
+  "Could not check the connection to Codex."
+ ],
+ "codex.quotaCompact": [
+  "{value} ▾",
+  "{value} ▾"
+ ],
+ "codex.quotaTitle": [
+  "{value}",
+  "{value}"
+ ],
+ "codex.model": [
+  "Модель Codex",
+  "Codex model"
+ ],
+ "codex.reasoning": [
+  "Уровень reasoning",
+  "Reasoning level"
+ ],
+ "codex.commentary": [
+  "Комментарии хода",
+  "Turn commentary"
+ ],
+ "codex.commentaryValue": [
+  "Комментарии хода: {value}",
+  "Turn commentary: {value}"
+ ],
+ "codex.commentary.none": [
+  "Выкл.",
+  "Off"
+ ],
+ "codex.commentary.concise": [
+  "Краткие",
+  "Concise"
+ ],
+ "codex.commentary.detailed": [
+  "Подробные",
+  "Detailed"
+ ],
+ "codex.modelsLoading": [
+  "Загрузка моделей…",
+  "Loading models…"
+ ],
+ "codex.modelsUnavailable": [
+  "Модели недоступны",
+  "Models unavailable"
+ ],
+ "codex.default": [
+  "По умолчанию",
+  "Default"
+ ],
+ "codex.accessTitle": [
+  "Права Codex к проекту",
+  "Codex project permissions"
+ ],
+ "codex.access.none": [
+  "🛡 Без доступа",
+  "🛡 No access"
+ ],
+ "codex.access.readOnly": [
+  "🛡 Только чтение",
+  "🛡 Read only"
+ ],
+ "codex.access.workspaceWrite": [
+  "🛡 Проект: чтение и запись",
+  "🛡 Project: read and write"
+ ],
+ "codex.access.fullAccess": [
+  "⚠ Полный доступ",
+  "⚠ Full access"
+ ],
+ "codex.ideaAccessFull": [
+  "Idea Architect имеет полный доступ",
+  "Idea Architect has full access"
+ ],
+ "codex.ideaAccessPartial": [
+  "Idea Architect читает подключённый проект и записывает документы текущей стадии",
+  "Idea Architect reads the connected project and writes documents for the current stage"
+ ],
+ "codex.title": [
+  "{title}",
+  "{title}"
+ ],
+ "codex.status": [
+  "{value}",
+  "{value}"
+ ],
+ "codex.phase.disconnected": [
+  "не подключён",
+  "disconnected"
+ ],
+ "codex.phase.connecting": [
+  "подключение",
+  "connecting"
+ ],
+ "codex.phase.ready": [
+  "готов",
+  "ready"
+ ],
+ "codex.phase.sending": [
+  "отправка",
+  "sending"
+ ],
+ "codex.phase.generating": [
+  "генерация ответа",
+  "generating response"
+ ],
+ "codex.phase.stopped": [
+  "остановлено",
+  "stopped"
+ ],
+ "codex.phase.error": [
+  "ошибка",
+  "error"
+ ],
+ "codex.preparingStatus": [
+  "подготовка",
+  "preparing"
+ ],
+ "codex.newChat": [
+  "Новый чат",
+  "New chat"
+ ],
+ "codex.sendPreparing": [
+  "Готовлю…",
+  "Preparing…"
+ ],
+ "codex.saveQueued": [
+  "Сохранить",
+  "Save"
+ ],
+ "codex.enqueue": [
+  "В очередь",
+  "Queue"
+ ],
+ "codex.steer": [
+  "Дослать",
+  "Send follow-up"
+ ],
+ "codex.sendPreparingHelp": [
+  "Проверяем сообщение и сохраняем проект",
+  "Checking the message and saving the project"
+ ],
+ "codex.saveQueuedHelp": [
+  "Обновить это сообщение на прежнем месте в очереди",
+  "Update this message in its original queue position"
+ ],
+ "codex.enqueueHelp": [
+  "Добавить отдельное сообщение в очередь",
+  "Add a separate message to the queue"
+ ],
+ "codex.sendHelp": [
+  "Отправить сообщение",
+  "Send message"
+ ],
+ "codex.stopWaiting": [
+  "Ожидание подтверждения остановки от Codex",
+  "Waiting for Codex to confirm the stop"
+ ],
+ "codex.stop": [
+  "Остановить ответ",
+  "Stop response"
+ ],
+ "codex.placeholder.foundation": [
+  "Чат станет доступен после старта Фазы 1",
+  "Chat will be available after Phase 1 starts"
+ ],
+ "codex.placeholder.restoring": [
+  "Восстанавливаю проработку…",
+  "Restoring idea development…"
+ ],
+ "codex.placeholder.memory": [
+  "Подготавливаю новый чат Умной памяти…",
+  "Preparing a new Smart Memory chat…"
+ ],
+ "codex.placeholder.taskActive": [
+  "Выбранная задача выполняется — дождитесь паузы",
+  "The selected task is running — wait for a pause"
+ ],
+ "codex.placeholder.task": [
+  "Сообщение для задачи: {title}",
+  "Message for task: {title}"
+ ],
+ "codex.technicalPackage": [
+  "технический пакет",
+  "technical package"
+ ],
+ "codex.placeholder.queue": [
+  "Следующее сообщение в очередь…",
+  "Next message to queue…"
+ ],
+ "codex.placeholder.followUp": [
+  "Уточните выполняемый запрос…",
+  "Clarify the current request…"
+ ],
+ "codex.placeholder.default": [
+  "Напишите сообщение Codex…",
+  "Write a message to Codex…"
+ ],
+ "codex.placeholder.continueTransition": [
+  "Нажмите «Продолжить переход» на полотне",
+  "Click “Continue transition” on the canvas"
+ ],
+ "codex.placeholder.transition": [
+  "Технический диалог запускается…",
+  "Starting the technical discussion…"
+ ],
+ "codex.emptyFoundation": [
+  "Фаза 0 · чат откроется после старта\nСоберите основание идеи на полотне и нажмите «Начать разработку идеи».",
+  "Phase 0 · chat opens after launch\nPrepare the idea foundation on the canvas and click “Start developing the idea”."
+ ],
+ "codex.empty": [
+  "Новый чат\nНачните новый разговор с Codex",
+  "New chat\nStart a new conversation with Codex"
+ ],
+ "codex.role.FOUNDATION": [
+  "Основание",
+  "Foundation"
+ ],
+ "codex.role.IDEA": [
+  "Идея",
+  "Idea"
+ ],
+ "codex.role.TECHNICAL": [
+  "Техническая проработка",
+  "Technical development"
+ ],
+ "codex.role.PLAN_STANDARD": [
+  "План",
+  "Plan"
+ ],
+ "codex.role.PLAN_DETAILED": [
+  "Подробный план",
+  "Detailed plan"
+ ],
+ "codex.role.default": [
+  "Проработка идей",
+  "Idea development"
+ ],
+ "codex.codeStats": [
+  "Файлы {files} · +{additions} −{deletions}",
+  "Files {files} · +{additions} −{deletions}"
+ ],
+ "codex.codeStatsHelp": [
+  "Правки из отчёта текущего диалога Codex. Отсутствие отчёта не означает отсутствие изменений проекта.",
+  "Edits reported in the current Codex conversation. No report does not mean the project has no changes."
+ ]
+}

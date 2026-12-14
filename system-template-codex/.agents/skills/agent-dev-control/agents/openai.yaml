@@ -1,4 +1,0 @@
-interface:
-  display_name: "Управление workflow"
-  short_description: "Уровни, status, stop, retry и change"
-  default_prompt: "Используй $agent-dev-control и покажи статус проекта."

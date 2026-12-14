@@ -1,0 +1,374 @@
+{
+  "schemaVersion": 1,
+  "entries": {
+    "advisor.chat": {
+      "label": [
+        "Chat"
+      ],
+      "text": [
+        "Returns to the assistant conversation. It opens the previously selected Assistant, Analyst or Executor conversation. Materials and assignments are available in separate sections."
+      ],
+      "sourceHash": "628295d0430f65a2b178e2aa436f93061f7cb983f51e1ad5a6692528c1a0baf5"
+    },
+    "advisor.materials": {
+      "label": [
+        "Materials"
+      ],
+      "text": [
+        "Shows materials available in the assistant’s context. Check which project and conversation each material belongs to. A material’s presence does not grant permission to change its source file."
+      ],
+      "sourceHash": "6d4a59c51fb6a71940eba66b267a840191fe35f7a25b04cc4a3394866ee742c8"
+    },
+    "advisor.assignments": {
+      "label": [
+        "Assignments"
+      ],
+      "text": [
+        "Shows saved assignments and their state. Distinguish a prepared assignment from a running task here. An ordinary conversation question should not create an implementation task by itself."
+      ],
+      "sourceHash": "d504c6b04a0d409d3880e1a8f92487c73b3644dcfaef537235eea28f20b9e16f"
+    },
+    "advisor.questions": {
+      "label": [
+        "Questions"
+      ],
+      "text": [
+        "Opens questions that need your decision. An answer belongs to a specific question and its owner. Viewing the list does not close questions automatically."
+      ],
+      "sourceHash": "99e120125eaa11c7a1c28973ebb6ecdaa53aa8608bd0a481cd5fad3f6e12b773"
+    },
+    "advisor.memory": {
+      "label": [
+        "Memory and agreements"
+      ],
+      "text": [
+        "Shows the assistant’s saved information and agreements. Check the content before editing a record. Conversation memory does not replace project documents or task state."
+      ],
+      "sourceHash": "4aeb75525b2a74b645d30387ab6815d888703b93f36fee6ad32a3f7fb768b668"
+    },
+    "advisor.pause": {
+      "label": [
+        "Voice conversation state"
+      ],
+      "text": [
+        "Shows the selected voice mode’s state and controls activation. Sleep and power-off serve different purposes. Closing the assistant workspace does not itself turn the assistant off."
+      ],
+      "sourceHash": "d1849efc232e9e28d14ae4080ca4676cf61e2e1c4c719d7e7e65728d381a7243"
+    },
+    "advisor.overlay": {
+      "label": [
+        "Overlay"
+      ],
+      "text": [
+        "Shows a separate compact assistant status panel. It helps you see listening and sleep states over other windows. Closing the overlay does not turn the assistant off."
+      ],
+      "sourceHash": "70c8f80c6ebfeeb1d3b5f9b87650855e13406496c80344de2f82c62e660c89a7"
+    },
+    "advisor.voice-settings": {
+      "label": [
+        "Voice settings"
+      ],
+      "text": [
+        "Opens wake, recognition and speech playback settings. These are different parts of voice conversation, tested separately. Change the relevant service’s parameters and save them with the standard command."
+      ],
+      "sourceHash": "4864a8df5afa9f4a2ace9cb5df7cd890b218de00b6d1526c0767172b09470488"
+    },
+    "advisor.wake-engine": {
+      "label": [
+        "Wake phrase recognizer"
+      ],
+      "text": [
+        "Selects the service that listens for the assistant’s wake phrase. Vosk recognizes speech, while OpenWakeWord uses a wake model. A custom OpenWakeWord phrase requires preparing and saving a model."
+      ],
+      "sourceHash": "43db2c8bb66f67c79f3a839b438512d10ae295404bf6faca576de9f94dbe22f3"
+    },
+    "advisor.wake-name": {
+      "label": [
+        "Wake phrase"
+      ],
+      "text": [
+        "Sets the phrase that should wake the assistant. Vosk uses a phrase; OpenWakeWord uses the corresponding prepared model. Changing text alone does not train a new OpenWakeWord model."
+      ],
+      "sourceHash": "e2b1b74a3378e2c7704d3b708e67df067cec78311f16f40cd066bf2f22dc2cb9"
+    },
+    "advisor.wake-train": {
+      "label": [
+        "Record custom wake phrase"
+      ],
+      "text": [
+        "Records five samples of a custom OpenWakeWord phrase. Say the same phrase separately, with pauses between repetitions, and watch the counter. After successful preparation, select the saved model."
+      ],
+      "sourceHash": "12a428640f0cfc0487db9a4a219d5da406e31fa6ea784f61cade165a2db6c246"
+    },
+    "advisor.tts": {
+      "label": [
+        "Speak responses"
+      ],
+      "text": [
+        "Enables spoken playback of assistant responses. Select available services and voices in settings. Response text and its speech queue are handled separately."
+      ],
+      "sourceHash": "56bdefc6d271aa5013b17a74e39b8898193f60661e4971b426f2fa1d67733a5c"
+    },
+    "advisor.voice": {
+      "label": [
+        "Playback voice"
+      ],
+      "text": [
+        "Selects a voice in the current speech service. Available voices depend on the installed service and models. A sample helps assess the sound before ordinary conversation."
+      ],
+      "sourceHash": "bf769a4bdd78a824f3affd19d3f7469c68795758b59566a66119848103a72b27"
+    },
+    "advisor.voice-sample": {
+      "label": [
+        "Test voice"
+      ],
+      "text": [
+        "Prepares and plays a short sample of the selected voice. The first run may require loading the voice model. Testing does not send a conversation message."
+      ],
+      "sourceHash": "3d2b2dce242c554c7dca5cf992f13f724abc8be855517d2577cf3e233a2c1533"
+    },
+    "advisor.file-scope": {
+      "label": [
+        "Files for reading"
+      ],
+      "text": [
+        "Determines where the assistant may read materials through Canvas tools. Open projects and separately authorized folders have their own context. Read permission does not grant write permission."
+      ],
+      "sourceHash": "abea1064e546c2ec86902f1d7be32ff5d74316feae4a79de683bb72084b9532b"
+    },
+    "advisor.dnd": {
+      "label": [
+        "Do not disturb"
+      ],
+      "text": [
+        "Suppresses the supported automatic assistant interruptions. You can still address it yourself. Task states and pending questions continue to be saved."
+      ],
+      "sourceHash": "98ab34eb449b24b9b4167d3de6d0beb56fcd9a74d0f70d72f71100486b662b96"
+    },
+    "advisor.notifications": {
+      "label": [
+        "Automatic notifications"
+      ],
+      "text": [
+        "Allows messages about selected work events. Individual event types have their own settings. A completion notification does not start a task again."
+      ],
+      "sourceHash": "6656fbc3649bd6769cfc72915b76828e5efc2ac5eb2c7d2c45cb7d0bd2b2254d"
+    },
+    "advisor.new-conversation": {
+      "label": [
+        "New conversation"
+      ],
+      "text": [
+        "Starts a separate personal conversation with the assistant. Saved agreements and project tasks remain in place. A new conversation does not delete a project."
+      ],
+      "sourceHash": "d8bcc5d0180ddccec36acc782cf42174a1890f5a0a5a4c5f1a3b5712752e1b40"
+    },
+    "advisor.role": {
+      "label": [
+        "Assistant, Analyst and Executor"
+      ],
+      "text": [
+        "Selects the personal conversation role. The Assistant converses and links context; other roles perform their intended functions. Check the active role before sending a message."
+      ],
+      "sourceHash": "eff572008d1cf8e80085b269a6cb523e4368af86290dca9713a3c0a2067eb3dd"
+    },
+    "advisor.search": {
+      "label": [
+        "Search history"
+      ],
+      "text": [
+        "Searches messages in the assistant’s available history. Refine the query for long conversations. Searching does not send a new message to the model."
+      ],
+      "sourceHash": "b60f45f0a94cea60d79b8d4556687eb7a240b123f724fa3f01c7135cf4c9cd23"
+    },
+    "advisor.model": {
+      "label": [
+        "Assistant model"
+      ],
+      "text": [
+        "Selects the personal assistant’s model. Project worker models are configured in their respective tools. Check model availability for the selected connection."
+      ],
+      "sourceHash": "7bdfe1d28b75327381d6121c937cbef5459c9c646e7cfc02197412135b5f0207"
+    },
+    "advisor.reasoning": {
+      "label": [
+        "Assistant reasoning"
+      ],
+      "text": [
+        "Sets the personal assistant model’s reasoning level. Available values depend on the selected model. This parameter does not expand project access."
+      ],
+      "sourceHash": "ac6bd96cd47e2e8dafd789b7fc4a36385784ab6ceea232b86c76cf10a691ee88"
+    },
+    "advisor.analyst-model": {
+      "label": [
+        "Analyst model"
+      ],
+      "text": [
+        "Selects the personal Analyst’s model. It is used for the intended analytical conversation. This choice is separate from the model used for ordinary assistant responses."
+      ],
+      "sourceHash": "0cfe2705373aebb05b5089afac3de008dd610cb06e38bd18f9907606f3d3fbed"
+    },
+    "advisor.analyst-reasoning": {
+      "label": [
+        "Analyst reasoning"
+      ],
+      "text": [
+        "Sets the personal Analyst model’s reasoning level. Check the selected model’s capabilities. This is not a shared level for all Canvas tools."
+      ],
+      "sourceHash": "7519bb97e046f91282c623e608dd4bdd35c287ec282e7835efa00e80d3b8bf05"
+    },
+    "advisor.profile": {
+      "label": [
+        "Assistant access profile"
+      ],
+      "text": [
+        "Selects permissions for direct actions by the conversational assistant. Reading and permitted writing have different restrictions. Standard tool tasks use their own work settings."
+      ],
+      "sourceHash": "0fd0dadbe6fee3bec57fe8e9fc126b35932cacda77b5a52c6195eb366cf0ee91"
+    },
+    "advisor.folder": {
+      "label": [
+        "Authorized folder"
+      ],
+      "text": [
+        "Adds an explicitly authorized folder for the assistant’s supported work. Check the path before confirming. Opening a project does not grant unlimited computer access."
+      ],
+      "sourceHash": "11c73ecfbee25bce12d8b59aeec3cdc750586706fb656c874c5cd6698eca98fb"
+    },
+    "advisor.idle": {
+      "label": [
+        "Sleep timeout"
+      ],
+      "text": [
+        "Sets the idle time before voice conversation goes to sleep. The countdown relates to the last speech activity according to the selected mode. Sleep is not the same as turning the assistant off."
+      ],
+      "sourceHash": "98f61094ab635261dece80f73ae232977a795180f5b97f1d354ca0f49642d490"
+    },
+    "advisor.silence": {
+      "label": [
+        "Pause within utterance"
+      ],
+      "text": [
+        "Sets the pause that ends a speech segment. A shorter value finishes a phrase faster but may split long speech. Test the result using your normal speaking style."
+      ],
+      "sourceHash": "d3de3c9c434eebf1b458d8a636d5595b32e5055218f2c9c7f99a26b8cc68d0e1"
+    },
+    "advisor.ready": {
+      "label": [
+        "Readiness confirmation"
+      ],
+      "text": [
+        "Controls confirmation that listening is ready. It helps you know when to speak. This is a short state signal, not an answer to a question."
+      ],
+      "sourceHash": "60636fb84b64027137ce79f99506c10453ab8fc2c6712e04cd753025731b716a"
+    },
+    "advisor.wake-test": {
+      "label": [
+        "Test wake phrase"
+      ],
+      "text": [
+        "Starts testing the selected wake phrase. Say it after the test starts and check the recognition result. Testing does not replace training a custom OpenWakeWord model."
+      ],
+      "sourceHash": "d80e902f20e8bb3229a2be1ca1ea109316d6186a11074d36cb00f7721cfef18d"
+    },
+    "advisor.wake-model": {
+      "label": [
+        "Wake model"
+      ],
+      "text": [
+        "Selects a prepared OpenWakeWord model. Its name and phrase should match what you say. Arbitrary text in place of a model does not create a new detector."
+      ],
+      "sourceHash": "c68e397827cb84d9c028bbddee78e3ca8e2a2ca707105aff421133eaf214aac7"
+    },
+    "advisor.tts-provider": {
+      "label": [
+        "Speech service"
+      ],
+      "text": [
+        "Selects the speech synthesis service for responses. Each service has its own voices and installation requirements. Test a voice sample after selecting it."
+      ],
+      "sourceHash": "3e2c954ecd473b2d01421a05dad1fbc54a801621f838b81095873d613cb2b2a2"
+    },
+    "advisor.tts-install": {
+      "label": [
+        "Install voice model"
+      ],
+      "text": [
+        "Starts the supported installation of the selected voice model. Wait for download and preparation to finish. Installing a model does not send a chat message."
+      ],
+      "sourceHash": "f7611bc565f448cae9c95a2cc0a7df511f5a94104c31dc2156c6563437e29806"
+    },
+    "advisor.tts-stop": {
+      "label": [
+        "Stop sample"
+      ],
+      "text": [
+        "Stops the voice test sample. This controls the voice test in settings. It does not cancel a project task."
+      ],
+      "sourceHash": "12abb8344b92a5684fe02a6747648c82e0153ed6f7f4d019eab8a51b77a0289e"
+    },
+    "advisor.volume": {
+      "label": [
+        "Volume"
+      ],
+      "text": [
+        "Changes assistant speech volume. Adjust it using the test sample. This is not microphone gain or wake phrase sensitivity."
+      ],
+      "sourceHash": "d7c11dfe9c8c6f5b37ab9e7ca7e308b5e23981ac0ea22f71b91a8251974e42e4"
+    },
+    "advisor.notify-detail": {
+      "label": [
+        "Notification detail"
+      ],
+      "text": [
+        "Determines the amount of automatic work information. Individual event types have their own checkboxes. Notification detail does not change the actual task status."
+      ],
+      "sourceHash": "17b401301657a3d26c7ba4fc29958ea568e75669925545f5d26965e47f151f44"
+    },
+    "advisor.error-policy": {
+      "label": [
+        "Error investigation"
+      ],
+      "text": [
+        "Determines whether to investigate a detected error. Supported choices are not investigating, asking or passing it to the Analyst. Investigation does not grant permission to fix the project."
+      ],
+      "sourceHash": "951de92d96b18bc2bd584c451297ec8bfbc3956b34bbb11707d1d8dd9ec6a534"
+    },
+    "advisor.retention": {
+      "label": [
+        "History retention"
+      ],
+      "text": [
+        "Selects how long personal history is retained. Check the policy before saving. Project tasks and questions have their own lifecycle."
+      ],
+      "sourceHash": "500f3a0b30d4d74254e1a1f928673e05e7ecd806069886bb820551b731d9d1b3"
+    },
+    "advisor.save-voice": {
+      "label": [
+        "Save voice settings"
+      ],
+      "text": [
+        "Saves the selected voice conversation settings. Finish test recording or model preparation before saving. If an error occurs, check save state rather than repeating the command without checking."
+      ],
+      "sourceHash": "b6d707e89ca67935aca10c2c84b92e2d7d9fdeb9f5eee38539c49e4f6a05992b"
+    },
+    "advisor.cancel-voice": {
+      "label": [
+        "Cancel voice settings"
+      ],
+      "text": [
+        "Closes the form according to standard cancellation rules. Unsaved parameters should not be considered applied. A ready wake model saved separately remains an independent material."
+      ],
+      "sourceHash": "4c5f59dcd9c42783706d08d710a74174e74a85fd6aeb23f228f725bca468d0bc"
+    },
+    "advisor.close": {
+      "label": [
+        "Close assistant window"
+      ],
+      "text": [
+        "Closes the personal assistant window. Its state and background tasks are managed by separate commands. Use assistant state controls to explicitly turn it off."
+      ],
+      "sourceHash": "21e54e69fe60c580e5fd7cfd3d54255342e37c66a5809af3e9ea4312bfa406ac"
+    }
+  }
+}

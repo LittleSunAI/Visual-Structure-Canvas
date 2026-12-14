@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Control Center Section v3",
+  "type": "object",
+  "required": ["schemaVersion", "projectId", "epoch", "projectionRevision", "freshness"],
+  "properties": {
+    "schemaVersion": {"const": 3},
+    "projectId": {"type": "string"},
+    "projectRoot": {"type": "string"},
+    "epoch": {"type": "integer", "minimum": 1},
+    "projectionRevision": {"type": ["integer", "string"]},
+    "generatedAt": {"type": "string", "format": "date-time"},
+    "freshness": {"enum": ["live", "stale", "degraded", "unavailable"]},
+    "warnings": {"type": "array"}
+  },
+  "additionalProperties": true
+}

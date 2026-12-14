@@ -1,0 +1,26 @@
+.content-document-frame .content-viewer-card,.content-document-panel{position:relative}
+.content-document-tools{display:flex;gap:4px;align-items:center;padding:4px 8px;border-bottom:1px solid var(--line);font-size:11px}
+.content-document-tools button{padding:3px 6px;white-space:nowrap}
+.content-document-panel>header{padding:9px 10px;border-bottom:1px solid var(--line);font-weight:650}
+.content-document-list-tools{display:flex;gap:4px;padding:6px}
+.content-document-list-tools input{width:0;flex:1;min-width:0}
+.content-document-instructions{overflow:auto;min-height:0;padding:6px;flex:1}
+.content-document-instruction{display:block;width:100%;text-align:left;padding:6px;border-bottom:1px solid var(--line);margin-bottom:3px;overflow-wrap:anywhere}
+.content-document-instruction strong,.content-document-instruction span{display:block;font-size:11px;font-weight:400}
+.content-document-instruction span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.content-document-instruction.is-card{padding:10px;border:1px solid var(--line);border-radius:8px;margin-bottom:7px}
+.content-document-instruction.is-card span{white-space:normal;max-height:100px;overflow:auto}
+.content-document-panel.is-right{overflow-y:auto}
+.content-document-editor{padding:10px;display:flex;flex-direction:column;gap:7px;border-bottom:1px solid var(--line);flex:none}
+.content-document-editor h3{font-size:12px;margin:0}
+.content-document-target{font-size:11px;margin:0;max-height:75px;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere;color:var(--muted)}
+.content-document-editor textarea{min-height:88px;width:100%;box-sizing:border-box;resize:vertical}
+.content-document-editor select{width:100%;font-size:11px}
+.content-document-editor>div{display:flex;gap:4px;flex-wrap:wrap}
+.content-document-editor button{font-size:11px;padding:4px 6px}
+.content-document-status{padding:8px;margin:0;font-size:11px;white-space:pre-wrap;overflow-wrap:anywhere}
+.content-document-resize{position:absolute;top:0;bottom:0;width:7px;cursor:ew-resize;z-index:5;touch-action:none}
+.content-document-resize.is-document-left,.content-document-resize.is-left-panel{left:0}
+.content-document-resize.is-document-right,.content-document-resize.is-right-panel{right:0}
+.content-document-resize:hover{background:color-mix(in srgb,var(--accent) 35%,transparent)}
+::highlight(content-planned-fragments){background:#d9b83666;color:inherit}

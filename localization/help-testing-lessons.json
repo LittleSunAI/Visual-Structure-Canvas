@@ -1,0 +1,26 @@
+{
+ "help.locale.lesson.tour.testing.setup.title": [
+  "Подготовка эксперимента",
+  "Experiment preparation"
+ ],
+ "help.locale.lesson.tour.testing.setup.text": [
+  "Эксперименты организуются в задачи и группы. В настройках четыре отдельных поля моделей и один общий уровень рассуждения. Перед подготовкой проверьте материалы и момент анализа.",
+  "Experiments are organized into tasks and groups. Settings have four separate model fields and one shared reasoning level. Check materials and analysis timing before preparation."
+ ],
+ "help.locale.lesson.tour.testing.run.title": [
+  "Работа и анализ",
+  "Work and analysis"
+ ],
+ "help.locale.lesson.tour.testing.run.text": [
+  "Подготовка, выполнение и анализ — разные действия. Наблюдения и метрики относятся к конкретным запускам. Смена представления не повторяет серию.",
+  "Preparation, execution and analysis are separate actions. Observations and metrics belong to specific runs. Switching views does not repeat the series."
+ ],
+ "help.locale.lesson.tour.testing.compare.title": [
+  "Варианты и файлы",
+  "Variants and files"
+ ],
+ "help.locale.lesson.tour.testing.compare.text": [
+  "Сначала сравните результаты вариантов, затем подготовьте нужные файлы к применению. Применение требует отдельного подтверждения. Для незавершённой операции есть штатные средства восстановления.",
+  "First compare variant results, then prepare the required files for application. Applying them requires a separate confirmation. Standard recovery tools are available for an unfinished operation."
+ ]
+}

@@ -1,0 +1,114 @@
+{
+ "testing.status.IDLE": [
+  "Готов к обсуждению",
+  "Ready to discuss"
+ ],
+ "testing.status.NOT_PREPARED": [
+  "Не создан",
+  "Not created"
+ ],
+ "testing.status.PREPARING": [
+  "Подготовка",
+  "Preparing"
+ ],
+ "testing.status.READY": [
+  "Готов",
+  "Ready"
+ ],
+ "testing.status.FAILED": [
+  "Ошибка",
+  "Error"
+ ],
+ "testing.status.STOPPED": [
+  "Остановлено",
+  "Stopped"
+ ],
+ "testing.status.DISCUSSION": [
+  "Обсуждение",
+  "Discussion"
+ ],
+ "testing.status.ADVISOR_RUNNING": [
+  "Ассистент думает",
+  "Assistant is thinking"
+ ],
+ "testing.status.PROBES_RUNNING": [
+  "Проба выполняется",
+  "Trial in progress"
+ ],
+ "testing.status.ANALYSIS_RUNNING": [
+  "Анализ выполняется",
+  "Analysis in progress"
+ ],
+ "testing.status.CHANGES_RUNNING": [
+  "Исполнитель меняет полигон",
+  "Executor is changing the sandbox"
+ ],
+ "testing.status.VARIANT_LOADING": [
+  "Загрузка варианта",
+  "Loading variant"
+ ],
+ "testing.status.PROMOTION_PREPARING": [
+  "Подготовка применения",
+  "Preparing application"
+ ],
+ "testing.status.PROMOTION_APPLYING": [
+  "Применение",
+  "Applying"
+ ],
+ "testing.status.PROMOTION_REVERTING": [
+  "Отмена применения",
+  "Reverting application"
+ ],
+ "testing.status.PROMOTION_RECOVERING": [
+  "Восстановление файлов",
+  "Restoring files"
+ ],
+ "testing.status.READY_TO_APPLY": [
+  "Готов к применению",
+  "Ready to apply"
+ ],
+ "testing.status.NEEDS_ADAPTATION": [
+  "Нужна адаптация",
+  "Adaptation needed"
+ ],
+ "testing.status.NEEDS_REFRESH": [
+  "Нужно обновить",
+  "Refresh needed"
+ ],
+ "testing.status.APPLIED": [
+  "Применено",
+  "Applied"
+ ],
+ "testing.status.REVERTED": [
+  "Отменено",
+  "Reverted"
+ ],
+ "testing.status.RECOVERY_REQUIRED": [
+  "Нужно восстановление",
+  "Recovery needed"
+ ],
+ "testing.status.RESULTS_READY": [
+  "Есть результат",
+  "Result available"
+ ],
+ "testing.status.NEEDS_ATTENTION": [
+  "Нужно внимание",
+  "Needs attention"
+ ],
+ "testing.status.RUNNING": [
+  "Выполняется",
+  "Running"
+ ],
+ "testing.status.COMPLETED": [
+  "Готово",
+  "Done"
+ ],
+ "testing.status.PARTIAL": [
+  "Частично",
+  "Partial"
+ ],
+ "testing.status.BLOCKED": [
+  "Заблокировано",
+  "Blocked"
+ ]
+}

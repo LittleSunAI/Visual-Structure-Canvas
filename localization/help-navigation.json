@@ -1,0 +1,293 @@
+{
+  "schemaVersion": 1,
+  "entries": {
+    "shell.project": {
+      "sourceHash": "49c70116ebf0d707c8ecc537b74175f9a01228e4c3613e622507ce8462ea137a",
+      "label": [
+        "Open project"
+      ],
+      "text": [
+        "Switches to this open project. The canvas, documents and tasks are shown for the selected project. Closing its tab and deleting the project are separate actions."
+      ]
+    },
+    "shell.assistant-state": {
+      "sourceHash": "453d5bf3805b4392eee99d046a2e5da61774a5291dcd81c00b6c5a1a61a48847",
+      "label": [
+        "Assistant state"
+      ],
+      "text": [
+        "Shows the current state of voice interaction with the assistant. Sleep, active listening and off are different states. Recording and speech playback use the voice services selected in settings."
+      ]
+    },
+    "shell.file": {
+      "sourceHash": "fdced9a2ad5776be10f5fb14074e617ff724edce0c9a00c475ac5dd66daec0de",
+      "label": [
+        "File"
+      ],
+      "text": [
+        "Opens commands for working with the project and its files. Choose the appropriate command to open, save or transfer project data. Opening the menu alone does not import or change anything."
+      ]
+    },
+    "shell.open": {
+      "sourceHash": "4b5e0602109b4a665c665dab54f1a553e6099ecdc43fd8c0791dcbafa67ae8ad",
+      "label": [
+        "Open project"
+      ],
+      "text": [
+        "Opens the existing project chooser. Select the required project file in the standard open dialog. This action does not create a new copy of the project under a different name."
+      ]
+    },
+    "shell.export": {
+      "sourceHash": "77e06069023c726f881f7d8f17e4ef5405796690236d82bee0b5157a46708283",
+      "label": [
+        "Export project"
+      ],
+      "text": [
+        "Creates a complete copy of the project and its documents in another folder. Choose the destination in the dialog that opens. This is a separate command from JSON export."
+      ]
+    },
+    "shell.import": {
+      "sourceHash": "84eead20f3325d214c6f0168cb50b101afb1c58fa65310ee15dd34c150e5150c",
+      "label": [
+        "Import JSON"
+      ],
+      "text": [
+        "Loads data from the selected JSON file using the standard import process. Before confirming, check which project is open and which file is selected. Opening the File menu alone does not perform an import."
+      ]
+    },
+    "shell.tool-ideas": {
+      "sourceHash": "9c20b54e92d76f1409391e01971ff438151616490ebc9688add0fddd307b61af",
+      "label": [
+        "Idea map"
+      ],
+      "text": [
+        "Arrange ideas and materials on a freeform canvas. The tool has separate My ideas and Implementation map spaces. Switching spaces does not launch the implementation tool."
+      ]
+    },
+    "shell.tool-code": {
+      "sourceHash": "319a04a1e9947a5e6bfc3f0bcc62e4a97994e4651c3c16f1883f19084a3bcfd2",
+      "label": [
+        "Code map"
+      ],
+      "text": [
+        "Shows the selected project’s code structure. Use the map to find files, relationships and element descriptions. Navigating the map alone does not change source files."
+      ]
+    },
+    "shell.tool-architect": {
+      "sourceHash": "b38ffa5e84cb236903bb88c109cc6f9fc64f52fea4f06f7734b466ba9e58ac6a",
+      "label": [
+        "Idea development"
+      ],
+      "text": [
+        "Helps develop an idea through a sequence of documents and stages. Select an existing idea or start a new one, then work with its materials. Developing documents and launching implementation remain separate actions."
+      ]
+    },
+    "shell.tool-workflow": {
+      "sourceHash": "0731228d0dc39de398116b61ef1e6647537bd7297cff06a367d354a4b27d168a",
+      "label": [
+        "Implementation"
+      ],
+      "text": [
+        "Opens tasks for implementing changes in the project. Select the task and work settings on the left; details of the selected task appear on the right. Implementation starts with an explicit command, not when the tool is opened."
+      ]
+    },
+    "shell.tool-checks": {
+      "sourceHash": "29a836857cabba36302ea134195219fbff28a21ff6c81f39c5a46d7666eebd23",
+      "label": [
+        "Project review"
+      ],
+      "text": [
+        "Opens a standalone review of the project’s state. Set the scope, reviewers and working method before starting. Project review is separate from checks within an implementation task."
+      ]
+    },
+    "shell.tool-testing": {
+      "sourceHash": "9676f1f2644d901f17189bb08fa354cc9dcb9ecf0fd14a02cadd1f24325774a0",
+      "label": [
+        "Testing"
+      ],
+      "text": [
+        "Helps prepare and compare series of experiments. The task stores materials, observations and analysis results. Selecting the best variant and applying its files require separate actions."
+      ]
+    },
+    "shell.tool-cleanup": {
+      "sourceHash": "66f5935884fb2b99c79f5a989aa100535db8a4a2f588507d9997bf963788ee63",
+      "label": [
+        "Cleanup"
+      ],
+      "text": [
+        "Helps find and examine unnecessary project content. Settings define the search scope, categories and conditions for changes. Opening the tool does not delete files."
+      ]
+    },
+    "shell.tool-logging": {
+      "sourceHash": "9943c31a1dd578330776eacf86f88c1d03f2208b6da4741e41d7da2e5dcad936",
+      "label": [
+        "Logging"
+      ],
+      "text": [
+        "Helps configure and view project logging. It distinguishes preparation of code changes from the active event collection profile. Check which of these you are changing."
+      ]
+    },
+    "shell.tool-content": {
+      "sourceHash": "6e86372aa4105f4da2e0687ac00ac1e2c1aa2634d4a71c281d2987f9a325e75b",
+      "label": [
+        "Content"
+      ],
+      "text": [
+        "Helps collect materials and prepare content for the project. For the selected task, you can refine requirements, run preparation and evaluate the result. Preparing material and applying changes use separate commands."
+      ]
+    },
+    "shell.tool-design": {
+      "sourceHash": "04ad271cfa8db4c3b05f7c2df06d08beb9e7bd4fea324ffe24cbcb95756ef63c",
+      "label": [
+        "UI design"
+      ],
+      "text": [
+        "Helps discuss and compare interface variants. Materials are linked to specific screens and their parts. The accepted design is handed off to the standard implementation process with a separate command."
+      ]
+    },
+    "shell.tool-autotests": {
+      "sourceHash": "b744f0cc905c194882d5b4f345b652f5335cdbac89dd861c77645eae1d939249",
+      "label": [
+        "Automated tests"
+      ],
+      "text": [
+        "Opens the list of automated tests and their runs. Select tests and filters, then run the required set. Conversation with the test assistant and execution of the tests are controlled separately."
+      ]
+    },
+    "shell.chat-bottom": {
+      "sourceHash": "f56d8309a80f16e42aa13e0b9ca72d8dc19a32c1facf568b1c3625330243c6f9",
+      "label": [
+        "Chat below"
+      ],
+      "text": [
+        "Places the conversation panel below the canvas. This leaves more width for documents. Changing the layout does not create a new conversation."
+      ]
+    },
+    "shell.chat-left": {
+      "sourceHash": "6476659da63cf7fd843604ea1da2c17ae47aac19535fbb4d8d48d1e5cdfa6905",
+      "label": [
+        "Chat at side"
+      ],
+      "text": [
+        "Moves the conversation panel to the side. Use this layout when canvas height matters more. The current conversation keeps its owner."
+      ]
+    },
+    "shell.zoom-out": {
+      "sourceHash": "ef545824777cc8712b298c975c88161ab8b7abcccac93537209cd3f229f859c2",
+      "label": [
+        "Zoom out"
+      ],
+      "text": [
+        "Reduces the current canvas zoom. More elements fit on screen. Capsule and file contents remain unchanged."
+      ]
+    },
+    "shell.zoom-in": {
+      "sourceHash": "b632b66fc76ae1654fd168d1b1dd5cd77e612b8e62845dcadfb49bf001cd51b6",
+      "label": [
+        "Zoom in"
+      ],
+      "text": [
+        "Increases the current canvas zoom. This helps you inspect small elements. Canvas zoom and the text size in interface settings are adjusted separately."
+      ]
+    },
+    "shell.fit": {
+      "sourceHash": "3db9a5f0dc08bbddfda151eed7f5becb1e9db3c0be0172062520ba7c8d08db9b",
+      "label": [
+        "Fit content"
+      ],
+      "text": [
+        "Adjusts the position and zoom to fit the current canvas content. The displayed area depends on the active tool and its visible objects. This command does not combine maps from different projects."
+      ]
+    },
+    "help.about": {
+      "sourceHash": "057eb67b1f44a2da7b53e7ce24d10332092ce1504981adba2b8194ffcbc37036",
+      "label": [
+        "About"
+      ],
+      "text": [
+        "Explains what Canvas is for and how its tools work together. This is an overview of the main workflows. Open the tutorial for a step-by-step introduction to the controls."
+      ]
+    },
+    "help.learning": {
+      "sourceHash": "e2b14ba7281f5bcd74559ee878d79bfbb2898c06fa777beec57c3b80983272c7",
+      "label": [
+        "Tutorial"
+      ],
+      "text": [
+        "Presents the actual interface in meaningful groups. You can explore the whole application, the current screen or a single topic. The tutorial does not start work tasks or change their settings."
+      ]
+    },
+    "help.encyclopedia": {
+      "sourceHash": "3a8405871a37b9af960545bb8528aab509032394a08a7b75af6cae19bad7bd40",
+      "label": [
+        "Encyclopedia"
+      ],
+      "text": [
+        "Opens articles about Canvas features and settings. Search helps find a topic by its name or a familiar term. Articles can be read without starting a step-by-step tutorial."
+      ]
+    },
+    "help.all": {
+      "sourceHash": "6ae9c37d3132cc7361a8ff9830c82a6a9ca49951f16629b1c878cb90cbe48c02",
+      "label": [
+        "Whole application"
+      ],
+      "text": [
+        "Starts an introduction to the top panels and all tools in order. Shared elements are explained once. Work commands are not executed during the presentation."
+      ]
+    },
+    "help.screen": {
+      "sourceHash": "508c266c448af5203e07e019ebf518609f938987e5250327f85a22deb18fe840",
+      "label": [
+        "Current screen"
+      ],
+      "text": [
+        "Opens the tutorial for the active tool or window. Presentation targets belong to the current project and selected object. Elements that are absent under the current conditions receive an explanation instead of an arrow pointing at empty space."
+      ]
+    },
+    "help.continue": {
+      "sourceHash": "2ac57aafa45479773c78badc0264348cbf414091603b6abeb4c4a1a51a670992",
+      "label": [
+        "Continue tutorial"
+      ],
+      "text": [
+        "Returns to the saved position on the selected route. Progress for the whole application and individual topics is stored separately. A changed or unavailable step must not be replaced with an unrelated button."
+      ]
+    },
+    "help.next": {
+      "sourceHash": "bb62dee1661449728254b97627367082173839ebb77aa0b5dcc9e456eaf13ce2",
+      "label": [
+        "Next"
+      ],
+      "text": [
+        "Shows the next step of the selected topic. Moving forward changes only the tutorial presentation. It does not press the work button being explained."
+      ]
+    },
+    "help.back": {
+      "sourceHash": "29d9c6adefcd6ebf9becd270a32c117488bb04365771266e4b663fe80a76b6a1",
+      "label": [
+        "Back"
+      ],
+      "text": [
+        "Returns to the previous tutorial step. You can read the explanation again and inspect the element. Project work actions are not undone."
+      ]
+    },
+    "help.close": {
+      "sourceHash": "ad6f07049881df43413473500e849891cb8c083aa43524fed94acab49c206673",
+      "label": [
+        "Close help"
+      ],
+      "text": [
+        "Closes the help window or current tutorial presentation. Focus returns to an available entry point. Background tasks and the assistant continue their work."
+      ]
+    },
+    "help.search": {
+      "sourceHash": "0434f8917989f2c517865b9749c52813ddccad6d4879c33f531c55e20704a892",
+      "label": [
+        "Search encyclopedia"
+      ],
+      "text": [
+        "Searches articles by title, text and related words. For example, implementation plans and checks after steps can be found as separate topics. Search does not switch the working project."
+      ]
+    }
+  }
+}

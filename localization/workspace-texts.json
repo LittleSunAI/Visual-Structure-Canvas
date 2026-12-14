@@ -1,0 +1,206 @@
+{
+ "workspace.draft.beforeCodeMapFailed": [
+  "Не удалось сохранить карту идей перед открытием карты кода.",
+  "The Idea map could not be saved before opening the Code map."
+ ],
+ "workspace.draft.codeMapSavePending": [
+  "Карта кода открыта, но сохранение капсул ещё не завершилось. Черновик остаётся в рабочей сессии.",
+  "The Code map is open. Capsule saving is still pending, and the draft remains in the current session."
+ ],
+ "workspace.draft.checkMapSavePending": [
+  "Карта открыта, но сохранение карты идей не завершилось. Рабочие данные сохранены в текущей сессии.",
+  "The map is open. The Idea map save is still pending, and the working data remains in the current session."
+ ],
+ "workspace.draft.conflictSnapshotSaved": [
+  "Карта кода открыта. Черновик карты идей сохранён отдельно: основной проект изменился в фоне.",
+  "The Code map is open. The project changed in the background, so the Idea map draft was saved separately."
+ ],
+ "workspace.draft.unsavedIdeaMap": [
+  "Идейная карта пока только в памяти. Сохраните проект, чтобы записать JSON на диск.",
+  "The Idea map is currently in memory. Save the project to write its JSON file to disk."
+ ],
+ "workspace.recovery.mainFilePending": [
+  "Рабочая версия восстановлена, но основной файл проекта пока не обновлён: {detail}",
+  "The working version was recovered. The main project file has yet to update: {detail}"
+ ],
+ "workspace.heading": [
+  "Рабочее пространство",
+  "Workspace"
+ ],
+ "workspace.projects": [
+  "Проекты",
+  "Projects"
+ ],
+ "workspace.intro": [
+  "До пяти проектов могут оставаться открытыми и выполнять независимую работу.",
+  "Up to five projects can remain open and work independently."
+ ],
+ "workspace.openProject": [
+  "Открыть проект",
+  "Open project"
+ ],
+ "workspace.noProject": [
+  "Проект не выбран",
+  "No project selected"
+ ],
+ "workspace.noProjectHelp": [
+  "Текущий проект не выбран",
+  "No current project selected"
+ ],
+ "workspace.selected": [
+  "Выбран: {name}",
+  "Selected: {name}"
+ ],
+ "workspace.current": [
+  "Текущий проект: {name}",
+  "Current project: {name}"
+ ],
+ "workspace.closeNamed": [
+  "Закрыть {name}",
+  "Close {name}"
+ ],
+ "workspace.cancelCloseNamed": [
+  "Отменить закрытие {name}",
+  "Cancel closing {name}"
+ ],
+ "workspace.projectTitle": [
+  "{name} · {status}",
+  "{name} · {status}"
+ ],
+ "workspace.closing": [
+  "Закрывается — место ещё занято",
+  "Closing — slot still occupied"
+ ],
+ "workspace.opening": [
+  "Открывается",
+  "Opening"
+ ],
+ "workspace.opened": [
+  "Открыт",
+  "Open"
+ ],
+ "workspace.empty": [
+  "Проектов пока нет",
+  "No projects yet"
+ ],
+ "workspace.emptyHelp": [
+  "Откройте папку проекта, чтобы добавить её в рабочее пространство.",
+  "Open a project folder to add it to the workspace."
+ ],
+ "workspace.locationHidden": [
+  "Расположение скрыто",
+  "Location hidden"
+ ],
+ "workspace.unavailable": [
+  "Недоступен: {reason}",
+  "Unavailable: {reason}"
+ ],
+ "workspace.inCatalog": [
+  "В каталоге",
+  "In catalog"
+ ],
+ "workspace.goTo": [
+  "Перейти",
+  "Go to"
+ ],
+ "workspace.open": [
+  "Открыть",
+  "Open"
+ ],
+ "workspace.cancelClose": [
+  "Отменить закрытие",
+  "Cancel closing"
+ ],
+ "workspace.closeTab": [
+  "Закрыть вкладку",
+  "Close tab"
+ ],
+ "workspace.relocate": [
+  "Выбрать новое расположение",
+  "Choose a new location"
+ ],
+ "workspace.removeFromList": [
+  "Убрать из списка",
+  "Remove from list"
+ ],
+ "workspace.capacity": [
+  "Ёмкость {used}/{total} · свободно {available}",
+  "Capacity {used}/{total} · available {available}"
+ ],
+ "workspace.allProjects": [
+  "Все проекты",
+  "All projects"
+ ],
+ "workspace.error.saveTabs": [
+  "Положение вкладок не сохранено: {detail}",
+  "The tab layout could not be saved: {detail}"
+ ],
+ "workspace.error.switchProject": [
+  "Не удалось переключить проект: {detail}",
+  "Could not switch projects: {detail}"
+ ],
+ "workspace.error.currentDraftSave": [
+  "Не удалось сохранить черновик текущего проекта.",
+  "The current project's draft could not be saved."
+ ],
+ "workspace.error.draftSave": [
+  "Не удалось сохранить черновик проекта.",
+  "The project's draft could not be saved."
+ ],
+ "workspace.error.openCenter": [
+  "Не удалось открыть Центр: {detail}",
+  "Could not open the Control Center: {detail}"
+ ],
+ "workspace.error.openSection": [
+  "Не удалось открыть раздел: {detail}",
+  "Could not open the section: {detail}"
+ ],
+ "workspace.error.closeProject": [
+  "Не удалось закрыть проект: {detail}",
+  "Could not close the project: {detail}"
+ ],
+ "workspace.error.cancelClose": [
+  "Не удалось отменить закрытие: {detail}",
+  "Could not cancel closing the project: {detail}"
+ ],
+ "workspace.error.relocateProject": [
+  "Не удалось перепривязать проект: {detail}",
+  "Could not link the project to its new location: {detail}"
+ ],
+ "workspace.error.removeReference": [
+  "Не удалось убрать ссылку: {detail}",
+  "Could not remove the project from the list: {detail}"
+ ],
+ "workspace.error.changeOperation": [
+  "Не удалось изменить процесс: {detail}",
+  "Could not change the operation: {detail}"
+ ],
+ "workspace.error.openOperation": [
+  "Не удалось перейти к процессу: {detail}",
+  "Could not open the operation: {detail}"
+ ],
+ "workspace.error.openTool": [
+  "Не удалось открыть инструмент: {detail}",
+  "Could not open the tool: {detail}"
+ ],
+ "workspace.error.restoreWorkspace": [
+  "Не удалось восстановить рабочее пространство: {detail}",
+  "Could not restore the workspace: {detail}"
+ ],
+ "workspace.error.restoreTask": [
+  "Не удалось восстановить задачу: {detail}",
+  "Could not restore the task: {detail}"
+ ],
+ "workspace.error.openLinkedProject": [
+  "Не удалось открыть подключённый проект: {detail}",
+  "Could not open the connected project: {detail}"
+ ],
+ "workspace.projectRemainsOpen": [
+  "Проект остаётся открытым: {detail}",
+  "The project remains open: {detail}"
+ ],
+ "workspace.waitingForSafeStop": [
+  "ожидается безопасная остановка",
+  "waiting for work to stop safely"
+ ]
+}

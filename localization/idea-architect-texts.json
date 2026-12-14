@@ -1,0 +1,755 @@
+{
+  "idea.creation.saveCancelled": ["Сохранение карты отменено. Проработка не создана.","Saving the map was cancelled. The idea workspace was not created."],
+ "idea.navigation.loadingTitle": ["Проработка идеи", "Idea Development"],
+ "idea.navigation.opening": ["Открываем проработку идеи…", "Opening the idea…"],
+ "idea.navigation.openingSubject": ["Открываем проработку «{title}»…", "Opening the idea for “{title}”…"],
+ "idea.navigation.openingLast": ["Открываем последнюю проработку…", "Opening the last idea…"],
+ "idea.navigation.loadingStage": ["Загружаем текущую стадию и документы…", "Loading the current stage and its documents…"],
+ "idea.navigation.notLoaded": ["Данные идеи пока не загрузились. Можно перейти в другой раздел.", "The idea could not load. You can switch to another section."],
+ "idea.navigation.retry": ["Повторить загрузку", "Try loading again"],
+ "idea.navigation.chooserTitle": ["Идеи для объекта", "Ideas for this item"],
+ "idea.navigation.chooserDescription": ["Продолжите существующую идею или создайте независимое основание для капсулы.", "Continue an existing idea or start a separate foundation for this capsule."],
+ "idea.navigation.archived": ["В архиве · восстановить", "Archived · restore"],
+ "idea.navigation.search": ["Поиск в идее", "Search this idea"],
+ "idea.navigation.searchDescription": ["Заголовки и текст документов", "Titles and document text"],
+ "idea.library.results.one": ["{count} результат", "{count} result"],
+ "idea.library.results.few": ["{count} результата", "{count} results"],
+ "idea.library.results.many": ["{count} результатов", "{count} results"],
+ "idea.library.deletePending": ["Остановка идеи ещё подтверждается. Повторите удаление позже.", "Canvas is still confirming that work on this idea has stopped. Try deleting it again later."],
+ "idea.library.deleted": ["Идея удалена", "Idea deleted"],
+ "idea.workspace.newTitle": ["Новая идея", "New idea"],
+ "idea.workspace.defaultTitle": ["Идея · {title}", "Idea · {title}"],
+ "idea.workspace.defaultSubject": ["капсула", "capsule"],
+ "idea.library.unstartedSubject": [
+  "Для «{title}» ещё нет активной проработки.",
+  "There is no active development for “{title}” yet."
+ ],
+ "idea.library.selectedObject": [
+  "выбранного объекта",
+  "the selected object"
+ ],
+ "idea.library.chooseExisting": [
+  "Выберите существующую проработку слева или вернитесь на карту и выберите капсулу либо группу.",
+  "Choose an idea on the left, or return to the map and select a capsule or group."
+ ],
+ "idea.library.startNew": [
+  "+ Новая идея",
+  "+ New idea"
+ ],
+ "idea.value": [
+  "{value}",
+  "{value}"
+ ],
+ "idea.library.summary": [
+  "{type} · {title} · {mode}",
+  "{type} · {title} · {mode}"
+ ],
+ "idea.library.type.group": [
+  "Группа",
+  "Group"
+ ],
+ "idea.library.type.capsule": [
+  "Капсула",
+  "Capsule"
+ ],
+ "idea.library.mark.group": [
+  "Г",
+  "G"
+ ],
+ "idea.library.mark.capsule": [
+  "К",
+  "C"
+ ],
+ "idea.library.untitled": [
+  "Без названия",
+  "Untitled"
+ ],
+ "idea.library.autonomy.USER_LEADS": [
+  "Пользователь ведёт",
+  "User leads"
+ ],
+ "idea.library.autonomy.COLLABORATIVE": [
+  "Совместно",
+  "Together"
+ ],
+ "idea.library.autonomy.AI_LEADS": [
+  "AI ведёт",
+  "AI leads"
+ ],
+ "idea.library.autonomy.AUTONOMOUS": [
+  "Автономно",
+  "Autonomously"
+ ],
+ "idea.library.status.archived": [
+  "В архиве",
+  "Archived"
+ ],
+ "idea.library.status.foundation": [
+  "Фаза 0",
+  "Phase 0"
+ ],
+ "idea.library.status.technical": [
+  "Технически готово",
+  "Technically ready"
+ ],
+ "idea.library.status.idea": [
+  "Идея готова",
+  "Idea ready"
+ ],
+ "idea.library.status.working": [
+  "В работе",
+  "In progress"
+ ],
+ "idea.library.stale": [
+  "Источник изменён",
+  "Source changed"
+ ],
+ "idea.library.progress": [
+  "Прогресс стадий",
+  "Stage progress"
+ ],
+ "idea.library.currentStage": [
+  "Текущая стадия",
+  "Current stage"
+ ],
+ "idea.library.mode": [
+  "Режим",
+  "Mode"
+ ],
+ "idea.library.created": [
+  "Создано",
+  "Created"
+ ],
+ "idea.library.matched": [
+  "Найдено в документах",
+  "Found in documents"
+ ],
+ "idea.library.deleteHelp": [
+  "Удалить эту идею и её документы",
+  "Delete this idea and its documents"
+ ],
+ "idea.library.restore": [
+  "Восстановить",
+  "Restore"
+ ],
+ "idea.library.open": [
+  "Открыть",
+  "Open"
+ ],
+ "idea.library.archive": [
+  "В архив",
+  "Archive"
+ ],
+ "idea.library.deleteConfirm": [
+  "Удалить идею «{title}» и её документы? Файлов: {count}. Опубликованные пакеты и переданные задачи сохранятся.",
+  "Delete idea “{title}” and its documents? Files: {count}. Published packages and transferred tasks will be preserved."
+ ],
+ "idea.search.title": [
+  "Поиск по идее",
+  "Search the idea"
+ ],
+ "idea.search.current": [
+  "Документы текущей проработки",
+  "Current development documents"
+ ],
+ "idea.search.found": [
+  "Найдено: {count}",
+  "Found: {count}"
+ ],
+ "idea.search.placeholder": [
+  "Поиск по заголовкам и тексту",
+  "Search headings and text"
+ ],
+ "idea.search.selectMode": [
+  "Выбрать режим поиска",
+  "Choose search mode"
+ ],
+ "idea.search.modeHelp": [
+  "Режим поиска: {mode}",
+  "Search mode: {mode}"
+ ],
+ "idea.search.mode.all": [
+  "Всё",
+  "All"
+ ],
+ "idea.search.mode.heading": [
+  "Только заголовки",
+  "Headings only"
+ ],
+ "idea.search.mode.text": [
+  "Только текст",
+  "Text only"
+ ],
+ "idea.search.empty": [
+  "Ничего не найдено.",
+  "Nothing found."
+ ],
+ "idea.search.prompt": [
+  "Введите фразу, чтобы искать по доступным документам идеи.",
+  "Enter a phrase to search the available idea documents."
+ ],
+ "idea.search.headingPrefix": [
+  "Заголовок · ",
+  "Heading · "
+ ],
+ "idea.search.resultHelp": [
+  "{stage} · {title}",
+  "{stage} · {title}"
+ ],
+ "idea.stage.FOUNDATION": [
+  "Основание идеи",
+  "Idea foundation"
+ ],
+ "idea.stage.IDEA": [
+  "Идея",
+  "Idea"
+ ],
+ "idea.stage.TECHNICAL": [
+  "Техническая проработка",
+  "Technical development"
+ ],
+ "idea.stage.select": [
+  "Этап проработки",
+  "Development stage"
+ ],
+ "idea.stage.readiness.check": [
+  "Проверить этап",
+  "Check stage"
+ ],
+ "idea.stage.readiness.resume": [
+  "Продолжить проверку",
+  "Continue the check"
+ ],
+ "idea.stage.readiness.running": [
+  "Проверка выполняется…",
+  "Checking…"
+ ],
+ "idea.stage.readiness.saving": [
+  "Сохраняю проверку…",
+  "Saving the check…"
+ ],
+ "idea.stage.readiness.stop": [
+  "Остановить",
+  "Stop"
+ ],
+ "idea.stage.readiness.cancel": [
+  "Отменить",
+  "Cancel"
+ ],
+ "idea.sheet.source": [
+  "Источник · только чтение",
+  "Source · read only"
+ ],
+ "idea.sheet.primary": [
+  "Главный лист",
+  "Main sheet"
+ ],
+ "idea.sheet.secondary": [
+  "Вспомогательный лист",
+  "Supporting sheet"
+ ],
+ "idea.sheet.slot": [
+  "Документ в этой области",
+  "Document in this area"
+ ],
+ "idea.sheet.toggleTitle": [
+  "Свернуть или развернуть",
+  "Collapse or expand"
+ ],
+ "idea.sheet.toggle": [
+  "Свернуть или развернуть документ",
+  "Collapse or expand document"
+ ],
+ "idea.sheet.outline": [
+  "Оглавление документа",
+  "Document outline"
+ ],
+ "idea.sheet.compare": [
+  "Сравнить",
+  "Compare"
+ ],
+ "idea.sheet.current": [
+  "текущая",
+  "current"
+ ],
+ "idea.sheet.waiting": [
+  "Версия загружается…",
+  "Loading version…"
+ ],
+ "idea.sheet.empty": [
+  "Документ появится после работы с AI на этой стадии.",
+  "The document will appear after AI work on this stage."
+ ],
+ "idea.sheet.currentRevision": [
+  "Текущая · rev {revision}",
+  "Current · rev {revision}"
+ ],
+ "idea.sheet.comparedRevision": [
+  "Сравнение · rev {revision}",
+  "Comparison · rev {revision}"
+ ],
+ "idea.sheet.title.contract": [
+  "Продуктовый контракт",
+  "Product contract"
+ ],
+ "idea.sheet.title.decisions": [
+  "Решения",
+  "Decisions"
+ ],
+ "idea.sheet.title.notes": [
+  "Блокнот-заметки",
+  "Notes"
+ ],
+ "idea.sheet.title.alternatives": [
+  "Варианты решения",
+  "Solution options"
+ ],
+ "idea.sheet.title.context": [
+  "Контекст проекта",
+  "Project context"
+ ],
+ "idea.sheet.title.risks": [
+  "Опасные места и пробелы",
+  "Risks and gaps"
+ ],
+ "idea.sheet.title.verification": [
+  "Проверка решения",
+  "Solution verification"
+ ],
+ "idea.sheet.title.design": [
+  "Технический проект",
+  "Technical design"
+ ],
+ "idea.toolbar.documents": [
+  "Документы",
+  "Documents"
+ ],
+ "idea.toolbar.plans": [
+  "Планы внедрения",
+  "Implementation plans"
+ ],
+ "idea.toolbar.plan.standard": [
+  "Обычный план",
+  "Standard plan"
+ ],
+ "idea.toolbar.plan.detailed": [
+  "Подробный план",
+  "Detailed plan"
+ ],
+ "idea.toolbar.plan.variant": [
+  "{plan} · вариант {number}",
+  "{plan} · option {number}"
+ ],
+ "idea.toolbar.outline": [
+  "Оглавление этапа",
+  "Stage outline"
+ ],
+ "idea.toolbar.reading": [
+  "Чтение",
+  "Reading"
+ ],
+ "idea.toolbar.more": [
+  "Другие действия",
+  "More actions"
+ ],
+ "idea.toolbar.actions": [
+  "Управление проработкой",
+  "Development controls"
+ ],
+ "idea.reading.controls": [
+  "Чтение и поиск по документам",
+  "Document reading and search"
+ ],
+ "idea.reading.brightness": [
+  "Яркость текста",
+  "Text brightness"
+ ],
+ "idea.reading.font": [
+  "Размер текста",
+  "Text size"
+ ],
+ "idea.reading.dim": [
+  "Приглушить текст",
+  "Dim text"
+ ],
+ "idea.reading.brighten": [
+  "Сделать текст ярче",
+  "Brighten text"
+ ],
+ "idea.reading.decrease": [
+  "Уменьшить текст",
+  "Decrease text size"
+ ],
+ "idea.reading.increase": [
+  "Увеличить текст",
+  "Increase text size"
+ ],
+ "idea.reading.dimValue": [
+  "Приглушить текст · сейчас {value}%",
+  "Dim text · currently {value}%"
+ ],
+ "idea.reading.brightenValue": [
+  "Сделать текст ярче · сейчас {value}%",
+  "Brighten text · currently {value}%"
+ ],
+ "idea.reading.decreaseValue": [
+  "Уменьшить текст · сейчас {value} px",
+  "Decrease text size · currently {value} px"
+ ],
+ "idea.reading.increaseValue": [
+  "Увеличить текст · сейчас {value} px",
+  "Increase text size · currently {value} px"
+ ],
+ "idea.reading.find": [
+  "Найти в документах",
+  "Find in documents"
+ ],
+ "idea.reading.findName": [
+  "Поиск по тексту документов",
+  "Search document text"
+ ],
+ "idea.reading.scope": [
+  "Область поиска",
+  "Search scope"
+ ],
+ "idea.reading.current": [
+  "Лист",
+  "Sheet"
+ ],
+ "idea.reading.all": [
+  "Все",
+  "All"
+ ],
+ "idea.reading.previous": [
+  "Предыдущее совпадение",
+  "Previous match"
+ ],
+ "idea.reading.next": [
+  "Следующее совпадение",
+  "Next match"
+ ],
+ "idea.reading.results": [
+  "Показать найденное по листам",
+  "Show matches by sheet"
+ ],
+ "idea.reading.clear": [
+  "Очистить поиск",
+  "Clear search"
+ ],
+ "idea.reading.document": [
+  "Документ",
+  "Document"
+ ],
+ "idea.reading.jump": [
+  "Перейти к совпадению в листе {title}",
+  "Go to match in sheet {title}"
+ ],
+ "idea.stage.state": [
+  "{state}{revision}",
+  "{state}{revision}"
+ ],
+ "idea.state.completed": [
+  "Завершено",
+  "Completed"
+ ],
+ "idea.state.starting": [
+  "Запускается",
+  "Starting"
+ ],
+ "idea.state.preparation": [
+  "Подготовка",
+  "Preparation"
+ ],
+ "idea.state.technicalReady": [
+  "Технический документ готов",
+  "Technical document ready"
+ ],
+ "idea.state.ready": [
+  "Готово к следующему шагу",
+  "Ready for the next step"
+ ],
+ "idea.state.needsWork": [
+  "Нужна доработка",
+  "Needs more work"
+ ],
+ "idea.state.open": [
+  "Открытая стадия",
+  "Open stage"
+ ],
+ "idea.state.unopened": [
+  "Не открыто",
+  "Not opened"
+ ],
+ "idea.state.unavailable": [
+  "Недоступно",
+  "Unavailable"
+ ],
+ "idea.info.stage": [
+  "Этап",
+  "Stage"
+ ],
+ "idea.info.source": [
+  "Источник",
+  "Source"
+ ],
+ "idea.info.mode": [
+  "Режим",
+  "Mode"
+ ],
+ "idea.info.autonomy.AI_LEADS": [
+  "ИИ ведёт",
+  "AI leads"
+ ],
+ "idea.info.documents": [
+  "Документы этапа",
+  "Stage documents"
+ ],
+ "idea.info.choose": [
+  "Выберите проработку идеи слева.",
+  "Select an idea development on the left."
+ ],
+ "idea.foundation.title": [
+  "Основание идеи",
+  "Idea foundation"
+ ],
+ "idea.foundation.intro": [
+  "Добавьте любой набор источников — или запустите разработку только по капсуле.",
+  "Add source materials, or develop the idea using just the capsule."
+ ],
+ "idea.foundation.drop": [
+  "Перетащите файлы, изображения и ZIP сюда",
+  "Drop files, images and ZIP archives here"
+ ],
+ "idea.foundation.limits": [
+  "До 12 файлов · 20 МиБ каждый · 60 МиБ всего",
+  "Up to 12 files · 20 MiB each · 60 MiB total"
+ ],
+ "idea.foundation.choose": [
+  "Выбрать материалы",
+  "Choose materials"
+ ],
+ "idea.foundation.intent": [
+  "Что вы хотите изменить или создать?",
+  "What do you want to change or create?"
+ ],
+ "idea.foundation.placeholder": [
+  "Необязательно. Опишите цель, пожелания или важную развилку…",
+  "Optional. Describe the goal, requests or an important decision…"
+ ],
+ "idea.foundation.autosave": [
+  "Сохраняется автоматически · до 32 КиБ UTF-8",
+  "Saved automatically · up to 32 KiB UTF-8"
+ ],
+ "idea.foundation.implementation": [
+  "Учитывать текущую реализацию",
+  "Consider the current implementation"
+ ],
+ "idea.foundation.implementationHelp": [
+  "AI посмотрит только релевантные части подключённого проекта; права не изменятся.",
+  "AI will inspect only relevant parts of the connected project; permissions remain unchanged."
+ ],
+ "idea.foundation.launch": [
+  "Начать разработку идеи",
+  "Start developing the idea"
+ ],
+ "idea.foundation.starting": [
+  "Запускаю Фазу 1…",
+  "Starting Phase 1…"
+ ],
+ "idea.foundation.stop": [
+  "Остановить запуск",
+  "Stop launch"
+ ],
+ "idea.foundation.stopping": [
+  "Останавливаю…",
+  "Stopping…"
+ ],
+ "idea.foundation.note": [
+  "Один стартовый AI-ход создаст первое понимание и направление Фазы 1.",
+  "One initial AI turn will establish the first understanding and direction for Phase 1."
+ ],
+ "idea.foundation.remove": [
+  "Убрать материал",
+  "Remove material"
+ ],
+ "idea.library.title": [
+  "Проработки идей",
+  "Idea development"
+ ],
+ "idea.library.search": [
+  "Поиск по идеям и документам…",
+  "Search ideas and documents…"
+ ],
+ "idea.library.filter.all": [
+  "Все",
+  "All"
+ ],
+ "idea.library.filter.in_progress": [
+  "В работе",
+  "In progress"
+ ],
+ "idea.library.filter.complete": [
+  "Готовые",
+  "Ready"
+ ],
+ "idea.library.filter.archived": [
+  "Архив",
+  "Archive"
+ ],
+ "idea.library.source": [
+  "Тип источника",
+  "Source type"
+ ],
+ "idea.library.subject.all": [
+  "Все объекты",
+  "All objects"
+ ],
+ "idea.library.subject.CAPSULE": [
+  "Капсулы",
+  "Capsules"
+ ],
+ "idea.library.subject.GROUP": [
+  "Группы",
+  "Groups"
+ ],
+ "idea.library.groups": [
+  "Групповые идеи",
+  "Group ideas"
+ ],
+ "idea.library.missing": [
+  "Капсула отсутствует",
+  "Capsule missing"
+ ],
+ "idea.library.empty": [
+  "Идей пока нет",
+  "No ideas yet"
+ ],
+ "idea.library.new": [
+  "＋ Новая идея",
+  "＋ New idea"
+ ],
+ "idea.library.noResults": [
+  "Ничего не найдено",
+  "Nothing found"
+ ],
+ "idea.library.changeSearch": [
+  "Измените поиск или фильтр.",
+  "Change the search or filter."
+ ],
+ "idea.create.title": [
+  "Новая проработка",
+  "New development"
+ ],
+ "idea.create.source": [
+  "Исходная капсула",
+  "Source capsule"
+ ],
+ "idea.create.select": [
+  "Выберите капсулу",
+  "Select a capsule"
+ ],
+ "idea.create.action": [
+  "Создать проработку",
+  "Create development"
+ ],
+ "idea.chat.mode": [
+  "Режим работы",
+  "Work mode"
+ ],
+ "idea.chat.modeHelp": [
+  "Режим работы: кто принимает существенные решения",
+  "Work mode: who makes important decisions"
+ ],
+ "idea.chat.controlStage": [
+  "Контрольная стадия",
+  "Review stage"
+ ],
+ "idea.chat.autonomy.USER_LEADS": [
+  "Вы ведёте",
+  "You lead"
+ ],
+ "idea.chat.autonomy.COLLABORATIVE": [
+  "Совместно",
+  "Together"
+ ],
+ "idea.chat.autonomy.AI_LEADS": [
+  "AI ведёт",
+  "AI leads"
+ ],
+ "idea.chat.autonomy.AUTONOMOUS": [
+  "Автономно",
+  "Autonomously"
+ ],
+ "idea.chat.accessHelp": [
+  "Права модели в Idea Architect",
+  "Model permissions in Idea Architect"
+ ],
+ "idea.chat.access": [
+  "Доступ в Idea Architect",
+  "Access in Idea Architect"
+ ],
+ "idea.chat.access.partial": [
+  "Частичный",
+  "Partial"
+ ],
+ "idea.chat.access.fullAccess": [
+  "Полный доступ",
+  "Full access"
+ ],
+ "idea.chat.modeValue": [
+  "Режим работы: {value}",
+  "Work mode: {value}"
+ ],
+ "idea.chat.accessValue": [
+  "Доступ: {value}",
+  "Access: {value}"
+ ],
+ "idea.transition.continue": [
+  "Продолжить переход",
+  "Continue transition"
+ ],
+ "idea.transition.running": [
+  "Переход выполняется…",
+  "Transition in progress…"
+ ],
+ "idea.transition.restart": [
+  "Начать заново",
+  "Start over"
+ ],
+ "idea.transition.cancel": [
+  "Отменить переход",
+  "Cancel transition"
+ ],
+ "idea.transition.step.TRANSFORM": [
+  "Подготавливается техническая основа",
+  "Preparing the technical foundation"
+ ],
+ "idea.transition.step.AUDIT": [
+  "Проверяется полнота перехода",
+  "Checking that the transition is complete"
+ ],
+ "idea.transition.step.CORRECTION": [
+  "Исправляются замечания проверки",
+  "Addressing review findings"
+ ],
+ "idea.transition.step.PUBLISH": [
+  "Сохраняются документы",
+  "Saving documents"
+ ],
+ "idea.transition.step.chat": [
+  "Запускается технический диалог",
+  "Starting the technical conversation"
+ ],
+ "idea.transition.step.default": [
+  "Выполняется переход",
+  "Transition in progress"
+ ],
+ "idea.transition.system": [
+  "Выполняется системная операция…",
+  "System operation in progress…"
+ ],
+ "idea.chat.confirmAccess": [
+  "Расширенный режим Idea Architect разрешит выполнять команды и использовать сеть без дополнительных подтверждений. Запись останется ограничена документами текущей фазы; код проекта не изменяется.",
+  "Extended Idea Architect mode allows commands and network access without additional confirmation. Writing remains limited to documents of the current phase; project code is not changed."
+ ]
+}

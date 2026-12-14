@@ -1,0 +1,534 @@
+{
+  "checks.observation.role.check-advisor-preparation": [
+    "Ассистент · подготовка",
+    "Assistant · preparation"
+  ],
+  "checks.observation.role.check-advisor-findings-review": [
+    "Ассистент · согласование",
+    "Assistant · review"
+  ],
+  "checks.observation.role.checker": [
+    "Проверяющий",
+    "Reviewer"
+  ],
+  "checks.observation.role.finding-grouping": [
+    "Группировка находок",
+    "Finding grouping"
+  ],
+  "checks.observation.role.fix-analysis": [
+    "Анализ исправлений",
+    "Correction analysis"
+  ],
+  "checks.observation.role.fix-planning": [
+    "План исправлений",
+    "Correction plan"
+  ],
+  "checks.observation.role.fix-execution": [
+    "Исполнитель",
+    "Executor"
+  ],
+  "checks.observation.role.step-check": [
+    "Контроль шага",
+    "Step review"
+  ],
+  "checks.observation.role.quick-check": [
+    "Быстрый проход",
+    "Quick pass"
+  ],
+  "checks.observation.role.scope-analysis": [
+    "Анализ охвата",
+    "Scope analysis"
+  ],
+  "checks.observation.role.semantic-analysis": [
+    "Смысловые части",
+    "Semantic sections"
+  ],
+  "checks.observation.role.visual-check": [
+    "Визуальная проверка",
+    "Visual review"
+  ],
+  "checks.observation.work.retry": [
+    "Повтор проверки · {title}",
+    "Recheck · {title}"
+  ],
+  "checks.observation.work.fix": [
+    "Исправление · {title}",
+    "Correction · {title}"
+  ],
+  "checks.observation.work.stopped": [
+    "Остановлено на этапе: {phase}",
+    "Stopped at stage: {phase}"
+  ],
+  "checks.observation.state.working": [
+    "В работе",
+    "In progress"
+  ],
+  "checks.observation.state.completed": [
+    "Завершён",
+    "Completed"
+  ],
+  "checks.observation.state.paused": [
+    "Пауза",
+    "Paused"
+  ],
+  "checks.observation.state.stopped": [
+    "Остановлен",
+    "Stopped"
+  ],
+  "checks.observation.state.attention": [
+    "Требует внимания",
+    "Needs attention"
+  ],
+  "checks.observation.state.recovery-required": [
+    "Требует восстановления",
+    "Recovery required"
+  ],
+  "checks.observation.state.unknown": [
+    "Состояние не указано",
+    "State not specified"
+  ],
+  "checks.observation.branch.pending": [
+    "Ожидает",
+    "Waiting"
+  ],
+  "checks.observation.branch.running": [
+    "В работе",
+    "In progress"
+  ],
+  "checks.observation.branch.complete": [
+    "Завершена",
+    "Completed"
+  ],
+  "checks.observation.branch.attention": [
+    "Требует внимания",
+    "Needs attention"
+  ],
+  "checks.observation.branch.waiting-permission": [
+    "Ожидает разрешения",
+    "Waiting for permission"
+  ],
+  "checks.observation.branch.unknown": [
+    "Состояние неизвестно",
+    "Unknown state"
+  ],
+  "checks.observation.branch.passes": [
+    "{state} · {count}/{total} проходов",
+    "{state} · passes: {count}/{total}"
+  ],
+  "checks.observation.branch.reauditing": [
+    "Перепроверяется",
+    "Being rechecked"
+  ],
+  "checks.observation.branch.auditing": [
+    "Проверяется",
+    "Being checked"
+  ],
+  "checks.observation.branch.noResults": [
+    "Нет результатов критериев",
+    "No criterion results"
+  ],
+  "checks.observation.branch.findings": [
+    "Есть находки",
+    "Findings present"
+  ],
+  "checks.observation.branch.checked": [
+    "Проверена",
+    "Checked"
+  ],
+  "checks.observation.branch.criteria": [
+    "{state} · {count}/{total} критериев",
+    "{state} · criteria: {count}/{total}"
+  ],
+  "checks.observation.chooseThread": [
+    "Выберите разговор для просмотра.",
+    "Choose a conversation to view."
+  ],
+  "checks.observation.openCenter": [
+    "Открыть в центре",
+    "Open in Center"
+  ],
+  "checks.observation.refresh": [
+    "Обновить",
+    "Refresh"
+  ],
+  "checks.observation.who.user": [
+    "Вы",
+    "You"
+  ],
+  "checks.observation.who.assistant": [
+    "Ответ",
+    "Reply"
+  ],
+  "checks.observation.who.system": [
+    "Сообщение",
+    "Message"
+  ],
+  "checks.observation.noMessages": [
+    "Сохранённых сообщений пока нет.",
+    "No saved messages yet."
+  ],
+  "checks.observation.historyFilter": [
+    "Тип записей истории",
+    "History entry type"
+  ],
+  "checks.observation.historyEmpty": [
+    "История ещё не загружена или записей пока нет.",
+    "History has not loaded or has no entries yet."
+  ],
+  "checks.observation.earlier": [
+    "Раньше",
+    "Earlier"
+  ],
+  "checks.observation.new": [
+    "новое",
+    "new"
+  ],
+  "checks.observation.newSuffix": [
+    " · новое",
+    " · new"
+  ],
+  "checks.observation.query": [
+    "Поиск проверок",
+    "Search reviews"
+  ],
+  "checks.observation.queryPlaceholder": [
+    "Поиск проверок…",
+    "Search reviews…"
+  ],
+  "checks.observation.filter": [
+    "Состояние проверок",
+    "Review status"
+  ],
+  "checks.observation.category.all": [
+    "Все",
+    "All"
+  ],
+  "checks.observation.category.working": [
+    "В работе",
+    "In progress"
+  ],
+  "checks.observation.category.waiting": [
+    "Ожидают",
+    "Waiting"
+  ],
+  "checks.observation.category.paused": [
+    "На паузе",
+    "Paused"
+  ],
+  "checks.observation.category.attention": [
+    "Внимание",
+    "Attention"
+  ],
+  "checks.observation.category.finished": [
+    "Завершены",
+    "Finished"
+  ],
+  "checks.observation.categoryCount": [
+    "{category} · {count}",
+    "{category} · {count}"
+  ],
+  "checks.observation.chatQuery": [
+    "Поиск разговоров",
+    "Search conversations"
+  ],
+  "checks.observation.chatQueryPlaceholder": [
+    "Поиск разговоров…",
+    "Search conversations…"
+  ],
+  "checks.observation.participant": [
+    "Участник",
+    "Participant"
+  ],
+  "checks.observation.allParticipants": [
+    "Все участники",
+    "All participants"
+  ],
+  "checks.observation.chatFilter": [
+    "Состояние разговоров",
+    "Conversation status"
+  ],
+  "checks.observation.chat.all": [
+    "Все разговоры",
+    "All conversations"
+  ],
+  "checks.observation.chat.new": [
+    "С новым",
+    "With new content"
+  ],
+  "checks.observation.chat.working": [
+    "В работе",
+    "In progress"
+  ],
+  "checks.observation.chat.completed": [
+    "Завершённые",
+    "Completed"
+  ],
+  "checks.observation.noReply": [
+    "Ответ ещё не получен",
+    "No reply received yet"
+  ],
+  "checks.observation.configured": [
+    "Настройка: ",
+    "Configured: "
+  ],
+  "checks.observation.noModel": [
+    "Модель не указана",
+    "Model not specified"
+  ],
+  "checks.observation.noConversations": [
+    "Состоявшиеся разговоры появятся здесь.",
+    "Recorded conversations will appear here."
+  ],
+  "checks.observation.retry": [
+    "Повторить",
+    "Retry"
+  ],
+  "checks.observation.loading": [
+    "Загрузка… Остальные вкладки доступны.",
+    "Loading… Other tabs remain available."
+  ],
+  "checks.observation.centralThread": [
+    "Разговор проверки",
+    "Review conversation"
+  ],
+  "checks.observation.assistant": [
+    "Ассистент",
+    "Assistant"
+  ],
+  "checks.observation.observe": [
+    "Просмотр сохранённого разговора. Работа участника продолжается независимо.",
+    "Viewing a saved conversation. The participant’s work continues independently."
+  ],
+  "checks.observation.loadingThread": [
+    "Загружается разговор…",
+    "Loading conversation…"
+  ],
+  "checks.observation.filterType.all": [
+    "Все записи",
+    "All entries"
+  ],
+  "checks.observation.filterType.message": [
+    "Сообщения",
+    "Messages"
+  ],
+  "checks.observation.filterType.file": [
+    "Файлы",
+    "Files"
+  ],
+  "checks.observation.filterType.check": [
+    "Проверки",
+    "Checks"
+  ],
+  "checks.observation.filterType.error": [
+    "Ошибки",
+    "Errors"
+  ],
+  "checks.observation.filterType.control": [
+    "Управление",
+    "Controls"
+  ],
+  "checks.observation.selectedSettings": [
+    "Настройки выбранной проверки",
+    "Settings for the selected review"
+  ],
+  "checks.observation.rightTabs": [
+    "Правая панель проверки",
+    "Review sidebar"
+  ],
+  "checks.observation.fileCount": [
+    "{count} файлов",
+    "Files: {count}"
+  ],
+  "checks.observation.semanticSections": [
+    "Смысловые части",
+    "Semantic sections"
+  ],
+  "checks.observation.analysisContinues": [
+    "Анализ ещё идёт",
+    "Analysis is still in progress"
+  ],
+  "checks.observation.preparingSections": [
+    "Анализатор готовит части.",
+    "The analyzer is preparing sections."
+  ],
+  "checks.observation.phase.draft": [
+    "Подготовка с Ассистентом",
+    "Preparing with the assistant"
+  ],
+  "checks.observation.phase.reviewing-check-brief": [
+    "Уточнение задания",
+    "Refining the brief"
+  ],
+  "checks.observation.phase.preparing-check": [
+    "Предпроверка материалов",
+    "Material preflight"
+  ],
+  "checks.observation.phase.mapping-scope": [
+    "Построение охвата",
+    "Mapping the scope"
+  ],
+  "checks.observation.phase.analyzing-parts": [
+    "Смысловое разделение",
+    "Semantic breakdown"
+  ],
+  "checks.observation.phase.reviewing-scope": [
+    "Проверка охвата",
+    "Scope review"
+  ],
+  "checks.observation.phase.reviewing-plan": [
+    "Проверка плана",
+    "Plan review"
+  ],
+  "checks.observation.phase.waiting-permission": [
+    "Ожидает разрешения",
+    "Waiting for permission"
+  ],
+  "checks.observation.phase.auditing": [
+    "Проверка",
+    "Review"
+  ],
+  "checks.observation.phase.paused": [
+    "Пауза",
+    "Paused"
+  ],
+  "checks.observation.phase.complete": [
+    "Завершено",
+    "Completed"
+  ],
+  "checks.observation.phase.attention": [
+    "Требует внимания",
+    "Needs attention"
+  ],
+  "checks.observation.phase.stopped": [
+    "Остановлено",
+    "Stopped"
+  ],
+  "checks.observation.phase.reviewing-audit": [
+    "Разбор находок",
+    "Reviewing findings"
+  ],
+  "checks.observation.phase.reviewing-findings": [
+    "Согласование находок",
+    "Approving findings"
+  ],
+  "checks.observation.phase.grouping-fixes": [
+    "Группировка находок",
+    "Grouping findings"
+  ],
+  "checks.observation.phase.deep-fix-analysis": [
+    "Анализ исправлений",
+    "Correction analysis"
+  ],
+  "checks.observation.phase.reviewing-fix-plan": [
+    "План исправлений",
+    "Correction plan"
+  ],
+  "checks.observation.phase.preparing-fix-specifications": [
+    "Подготовка спецификаций",
+    "Preparing specifications"
+  ],
+  "checks.observation.phase.preparing-campaign": [
+    "Подготовка исправлений",
+    "Preparing corrections"
+  ],
+  "checks.observation.phase.fixing": [
+    "Исправление",
+    "Correcting"
+  ],
+  "checks.observation.phase.integration-verify": [
+    "Интеграционная проверка",
+    "Integration review"
+  ],
+  "checks.observation.phase.reauditing": [
+    "Финальная перепроверка",
+    "Final recheck"
+  ],
+  "checks.observation.phase.recovery-required": [
+    "Требуется восстановление",
+    "Recovery required"
+  ],
+  "checks.observation.sessions": [
+    "Проверки проекта",
+    "Project reviews"
+  ],
+  "checks.observation.prepareOther": [
+    "Подготовить другую проверку",
+    "Prepare another review"
+  ],
+  "checks.observation.noSessions": [
+    "Запуски появятся здесь после начала работы.",
+    "Runs will appear here after work starts."
+  ],
+  "checks.observation.attentionSuffix": [
+    " · требуется внимание",
+    " · needs attention"
+  ],
+  "checks.observation.chatDiscuss": [
+    "Обсудите границы, запреты и ожидаемые доказательства до старта.",
+    "Discuss boundaries, restrictions and expected evidence before starting."
+  ],
+  "checks.observation.chatProgress": [
+    "Сообщения появятся по ходу проверки.",
+    "Messages will appear as the review progresses."
+  ],
+  "checks.observation.chatPlaceholder": [
+    "Коротко уточните, что проверять и что не трогать…",
+    "Briefly specify what to check and what to leave untouched…"
+  ],
+  "checks.observation.chatAddendum": [
+    "Добавление к следующему проходу…",
+    "Addendum for the next pass…"
+  ],
+  "checks.observation.chatAttach": [
+    "Прикрепить материалы проверки",
+    "Attach review materials"
+  ],
+  "checks.observation.chatNavigation": [
+    "Проверка проекта",
+    "Project review"
+  ],
+  "checks.observation.chatDraft": [
+    "Подготовка проверки",
+    "Preparing a review"
+  ],
+  "checks.observation.proposalReject": [
+    "Отклонить",
+    "Reject"
+  ],
+  "checks.observation.proposalAccept": [
+    "Принять",
+    "Accept"
+  ],
+  "checks.observation.mode.quick": [
+    "Быстрая",
+    "Quick"
+  ],
+  "checks.observation.mode.semantic": [
+    "По смысловым частям",
+    "By semantic section"
+  ],
+  "checks.observation.mode.structured": [
+    "Пошаговая",
+    "Stepwise"
+  ],
+  "checks.observation.notice.savedMessages": [
+    "История сервера сейчас недоступна. Показаны сохранённые сообщения.",
+    "Server history is unavailable. Showing saved messages."
+  ],
+  "checks.observation.notice.conversations": [
+    "Не удалось загрузить список разговоров.",
+    "Could not load conversations."
+  ],
+  "checks.observation.notice.thread": [
+    "Не удалось загрузить разговор.",
+    "Could not load the conversation."
+  ],
+  "checks.observation.notice.history": [
+    "Не удалось загрузить историю проверки.",
+    "Could not load the review history."
+  ],
+  "checks.observation.notice.timeout": [
+    "Загрузка задержалась. Другие разделы доступны.",
+    "Loading is taking longer than expected. You can still use other sections."
+  ]
+}

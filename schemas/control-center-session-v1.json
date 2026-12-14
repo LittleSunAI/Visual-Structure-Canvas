@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Control Center Session v1",
+  "type": "object",
+  "required": ["centerSessionId", "projectId", "projectRoot", "epoch", "createdAt"],
+  "properties": {
+    "centerSessionId": {"type": "string", "minLength": 1},
+    "projectId": {"type": "string", "minLength": 1},
+    "projectRoot": {"type": "string", "minLength": 1},
+    "epoch": {"type": "integer", "minimum": 1},
+    "createdAt": {"type": "string", "format": "date-time"},
+    "sequence": {"type": "integer", "minimum": 0}
+  },
+  "additionalProperties": true
+}

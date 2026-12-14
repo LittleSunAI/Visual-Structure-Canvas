@@ -1,0 +1,738 @@
+{
+  "checks.review.scopeChanged": [
+    "Выбранная область изменилась",
+    "The selected scope has changed"
+  ],
+  "checks.review.scopeChangedHint": [
+    "Капсулы или группы изменились после создания проверки. Устаревший охват не запускался.",
+    "Capsules or groups have changed since the review was created. The outdated scope was not run."
+  ],
+  "checks.review.acceptSelection": [
+    "Принять актуальный выбор и продолжить",
+    "Accept the current selection and continue"
+  ],
+  "checks.review.confirmScope": [
+    "Подтвердите охват",
+    "Confirm the scope"
+  ],
+  "checks.review.scopeHint": [
+    "Проверяются только отмеченные пути. Неподдерживаемые и нечитаемые области остаются видимыми пробелами.",
+    "Only selected paths are checked. Unsupported and unreadable areas remain visible gaps."
+  ],
+  "checks.review.confirmScopeAction": [
+    "Подтвердить охват",
+    "Confirm scope"
+  ],
+  "checks.review.checkPlan": [
+    "План проверки",
+    "Review plan"
+  ],
+  "checks.review.checkPlanHint": [
+    "Уточните условия и параметры проверки. Недоступный метод останется отмечен; его можно исключить.",
+    "Refine the review conditions and settings. An unavailable method remains marked and may be excluded."
+  ],
+  "checks.review.passCondition": [
+    "Условие прохождения",
+    "Pass condition"
+  ],
+  "checks.review.confirmShownPlan": [
+    "Подтвердить показанный план",
+    "Confirm the displayed plan"
+  ],
+  "checks.review.permission": [
+    "Требуется разрешение",
+    "Permission required"
+  ],
+  "checks.review.fileDeleted": [
+    "Файл будет удалён.",
+    "The file will be deleted."
+  ],
+  "checks.review.preparedContent": [
+    "Подготовленное содержимое файла:",
+    "Prepared file contents:"
+  ],
+  "checks.review.allowShown": [
+    "Разрешить только показанный объём",
+    "Allow only the displayed scope"
+  ],
+  "checks.review.findingsReady": [
+    "Находки готовы к разбору",
+    "Findings are ready for review"
+  ],
+  "checks.review.readonlyUntilPlan": [
+    "Код остаётся только для чтения до подтверждённого плана исправлений.",
+    "Code remains read-only until a correction plan is approved."
+  ],
+  "checks.review.beginAnalysis": [
+    "Начать анализ исправлений",
+    "Start correction analysis"
+  ],
+  "checks.review.noFindings": [
+    "Активных находок нет",
+    "No active findings"
+  ],
+  "checks.review.noFindingsHint": [
+    "Исправление не запускается. Непроверенные, исключённые и неподдерживаемые области остаются видимыми пробелами охвата и не считаются успешной проверкой.",
+    "No corrections are started. Unchecked, excluded and unsupported areas remain visible coverage gaps and do not count as successful checks."
+  ],
+  "checks.review.agreeFindings": [
+    "Согласуйте найденное",
+    "Review the findings"
+  ],
+  "checks.review.agreeFindingsHint": [
+    "Проверка уже завершена. До исправлений можно обсудить группы с Ассистентом или задать решение вручную.",
+    "The review has finished. Before corrections, discuss groups with the assistant or set a decision manually."
+  ],
+  "checks.review.decision": [
+    "Решение",
+    "Decision"
+  ],
+  "checks.review.reason": [
+    "Причина",
+    "Reason"
+  ],
+  "checks.review.split": [
+    "Отделить выбранные",
+    "Separate selected findings"
+  ],
+  "checks.review.saveDecision": [
+    "Сохранить решение",
+    "Save decision"
+  ],
+  "checks.review.merge": [
+    "Объединить отмеченные группы",
+    "Merge selected groups"
+  ],
+  "checks.review.analyzing": [
+    "Анализируем причины",
+    "Analyzing causes"
+  ],
+  "checks.review.analyzingHint": [
+    "Проверка продолжает работу в фоне. Существенные вопросы появятся здесь только если ответ действительно изменит план.",
+    "The review continues in the background. Important questions appear here only when an answer would change the plan."
+  ],
+  "checks.review.planning": [
+    "Формируем общий план",
+    "Building the overall plan"
+  ],
+  "checks.review.planningHint": [
+    "Координатор объединяет принятые решения, зависимости, границы записи и проверки. Работа идёт в фоне.",
+    "The coordinator combines accepted decisions, dependencies, write boundaries and checks. Work continues in the background."
+  ],
+  "checks.review.fixPlan": [
+    "План исправлений",
+    "Correction plan"
+  ],
+  "checks.review.fixPlanHint": [
+    "Проверьте порядок шагов и файлы, которые они могут менять.",
+    "Check the step order and the files each step may change."
+  ],
+  "checks.review.include": [
+    "Включить",
+    "Include"
+  ],
+  "checks.review.order": [
+    "Порядок",
+    "Order"
+  ],
+  "checks.review.name": [
+    "Название",
+    "Title"
+  ],
+  "checks.review.explanation": [
+    "Пояснение",
+    "Explanation"
+  ],
+  "checks.review.writePaths": [
+    "Пути записи",
+    "Write paths"
+  ],
+  "checks.review.returnAnalysis": [
+    "Вернуть в анализ",
+    "Return to analysis"
+  ],
+  "checks.review.confirmPlan": [
+    "Подтвердить план",
+    "Approve plan"
+  ],
+  "checks.review.preparingSpecs": [
+    "Готовим спецификации",
+    "Preparing specifications"
+  ],
+  "checks.review.specsHint": [
+    "Код ещё не изменяется. Для каждого принятого шага автор составляет точное задание, а контролёр проверяет его выполнимость.",
+    "Code is not being changed yet. For each accepted step, the author prepares a precise assignment and the reviewer checks its feasibility."
+  ],
+  "checks.review.complete": [
+    "Готово",
+    "Ready"
+  ],
+  "checks.review.currentAction": [
+    "Текущее действие",
+    "Current action"
+  ],
+  "checks.review.step": [
+    "Шаг",
+    "Step"
+  ],
+  "checks.review.beforeWrite": [
+    "Перед первой записью",
+    "Before the first write"
+  ],
+  "checks.review.baselineHint": [
+    "Baseline охватит всё живое дерево проекта, независимо от охвата аудита.",
+    "The baseline covers the entire live project tree, regardless of the audit scope."
+  ],
+  "checks.review.state": [
+    "Состояние",
+    "State"
+  ],
+  "checks.review.objects": [
+    "Объекты",
+    "Objects"
+  ],
+  "checks.review.files": [
+    "Файлы",
+    "Files"
+  ],
+  "checks.review.uniqueData": [
+    "Уникальные данные",
+    "Unique data"
+  ],
+  "checks.review.requiredSpace": [
+    "Потребуется с резервом",
+    "Required including reserve"
+  ],
+  "checks.review.freeSpace": [
+    "Свободно",
+    "Free"
+  ],
+  "checks.review.baselinePreflight": [
+    "Сначала будет выполнен read-only расчёт объёма и доступного места.",
+    "First, a read-only estimate of the data volume and available space is performed."
+  ],
+  "checks.review.automaticSteps": [
+    "Автоматические шаги исправления",
+    "Automatic correction steps"
+  ],
+  "checks.review.automaticHint": [
+    "Координатор выполняет готовый шаг, проверяет его одним итогом и сам открывает следующий. Ввод служебных полей не требуется.",
+    "The coordinator executes a prepared step, checks it with one final result and opens the next step automatically. No technical fields need to be entered."
+  ],
+  "checks.review.fixesDone": [
+    "Исправления выполнены",
+    "Corrections completed"
+  ],
+  "checks.review.regrantHint": [
+    "Код изменился, поэтому прежнее разрешение больше не действует. Перед полной перепроверкой подтвердите заново только показанные исполняемые методы.",
+    "The code changed, so the previous permission is no longer valid. Before the full recheck, approve only the displayed executable methods again."
+  ],
+  "checks.review.grantFinal": [
+    "Разрешить методы финальной перепроверки",
+    "Allow final recheck methods"
+  ],
+  "checks.review.recheckAll": [
+    "Перепроверить весь охват",
+    "Recheck the entire scope"
+  ],
+  "checks.review.unknownInterrupted": [
+    "Результат прерванного действия неизвестен",
+    "The interrupted action’s result is unknown"
+  ],
+  "checks.review.unknownInterruptedHint": [
+    "Система не повторила действие автоматически. Сначала проверьте состояние проекта; явный повтор снова пройдёт проверки хешей и разрешений.",
+    "The system did not retry the action automatically. Check the project state first; an explicit retry will recheck hashes and permissions."
+  ],
+  "checks.review.recoveryAttention": [
+    "Восстановление требует внимания",
+    "Recovery needs attention"
+  ],
+  "checks.review.recoveryAttentionHint": [
+    "Система сверила дерево и не стала автоматически повторять запись. Кнопка восстановления ниже заново покажет и применит только явное действие.",
+    "The system checked the tree and did not repeat the write automatically. The recovery button below will show the action again and apply only an explicit choice."
+  ],
+  "checks.review.cancelAttention": [
+    "Отмена требует внимания",
+    "Cancellation needs attention"
+  ],
+  "checks.review.cancelAttentionHint": [
+    "Система не удаляет сессию, пока возврат файлов не подтверждён. Повторная явная отмена продолжит с актуальной сверки.",
+    "The system does not delete the session until file restoration is confirmed. Another explicit cancellation resumes from a fresh comparison."
+  ],
+  "checks.review.expandScope": [
+    "Расширение охвата",
+    "Scope expansion"
+  ],
+  "checks.review.expandScopeHint": [
+    "Проход запросил дополнительные пути. Они не добавятся без явного подтверждения; недоступные и изменившиеся файлы подтвердить нельзя.",
+    "The pass requested additional paths. They are not added without explicit approval; unavailable or changed files cannot be approved."
+  ],
+  "checks.review.confirmPaths": [
+    "Подтвердить выбранные пути",
+    "Approve selected paths"
+  ],
+  "checks.review.structuredNeeded": [
+    "Нужна пошаговая кампания",
+    "A stepwise campaign is needed"
+  ],
+  "checks.review.structuredNeededHint": [
+    "Быстрый проход остановлен до записи: обнаружен внешний или высокорисковый эффект. Для него требуются общий план, baseline и отдельное разрешение.",
+    "The quick pass stopped before writing because an external or high-risk effect was detected. It requires an overall plan, a baseline and separate permission."
+  ],
+  "checks.review.specAttention": [
+    "Спецификация требует внимания",
+    "The specification needs attention"
+  ],
+  "checks.review.retryPreparation": [
+    "Повторить подготовку",
+    "Retry preparation"
+  ],
+  "checks.review.decisionNeeded": [
+    "Требуется решение",
+    "A decision is needed"
+  ],
+  "checks.review.keepContextHint": [
+    "Оставшиеся быстрые проходы остановлены; существующий контекст будет сохранён.",
+    "The remaining quick passes are stopped; the existing context is preserved."
+  ],
+  "checks.review.result": [
+    "Итог проверки",
+    "Review result"
+  ],
+  "checks.review.rollbackQuick": [
+    "Откатить быстрый проход",
+    "Roll back the quick pass"
+  ],
+  "checks.review.restoreBaseline": [
+    "Восстановить baseline…",
+    "Restore baseline…"
+  ],
+  "checks.review.export": [
+    "Экспорт отчёта",
+    "Export report"
+  ],
+  "checks.review.deleteEvidence": [
+    "Удалить raw evidence",
+    "Delete raw evidence"
+  ],
+  "checks.review.cancelRollback": [
+    "Отменить с откатом изменений…",
+    "Cancel and roll back changes…"
+  ],
+  "checks.review.noLocalCheck": [
+    "Локальная проверка не задана.",
+    "No local check is defined."
+  ],
+  "checks.review.retryUnconfirmed": [
+    "Повторить неподтверждённые проверки",
+    "Retry unconfirmed checks"
+  ],
+  "checks.review.recoveryGroup": [
+    "История изменений и данные",
+    "Change history and data"
+  ],
+  "checks.review.reasonPlaceholder": [
+    "Обязательна для отклонения или риска",
+    "Required for rejection or accepted risk"
+  ],
+  "checks.review.decisionPlaceholder": [
+    "Выберите вариант или напишите своё решение. Комментарий необязателен",
+    "Choose an option or enter your own decision. A comment is optional"
+  ],
+  "checks.review.startBaseline": [
+    "Создать baseline и начать",
+    "Create baseline and start"
+  ],
+  "checks.review.prepareBaseline": [
+    "Рассчитать baseline заново",
+    "Recalculate baseline"
+  ],
+  "checks.review.baselineReady": [
+    "Проверено",
+    "Verified"
+  ],
+  "checks.review.baselineStale": [
+    "Нужно обновить",
+    "Refresh required"
+  ],
+  "checks.review.quickWriteHint": [
+    "Локальные правки будут записаны через журнал быстрого прохода.",
+    "Local changes will be recorded through the quick-pass journal."
+  ],
+  "checks.review.pinReport": [
+    "Закрепить доказательства",
+    "Pin evidence"
+  ],
+  "checks.review.unpinReport": [
+    "Открепить доказательства",
+    "Unpin evidence"
+  ],
+  "checks.review.transitionStructured": [
+    "Перейти к структурированному исправлению",
+    "Switch to structured corrections"
+  ],
+  "checks.review.finishAnalysis": [
+    "Сформировать план",
+    "Build the plan"
+  ],
+  "checks.review.answerFirst": [
+    "Сначала ответьте на существенные вопросы",
+    "Answer the important questions first"
+  ],
+  "checks.review.operation.delete": [
+    "Удалить",
+    "Delete"
+  ],
+  "checks.review.operation.create": [
+    "Создать",
+    "Create"
+  ],
+  "checks.review.operation.modify": [
+    "Изменить",
+    "Modify"
+  ],
+  "checks.review.methodsLabel": [
+    "Исполняемые методы:",
+    "Executable methods:"
+  ],
+  "checks.review.notSpecified": [
+    "не указаны",
+    "not specified"
+  ],
+  "checks.review.delta.addedCapsules": [
+    "Добавлены капсулы",
+    "Capsules added"
+  ],
+  "checks.review.delta.removedCapsules": [
+    "Удалены капсулы",
+    "Capsules removed"
+  ],
+  "checks.review.delta.changedCapsules": [
+    "Изменены капсулы",
+    "Capsules changed"
+  ],
+  "checks.review.delta.addedGroups": [
+    "Добавлены группы",
+    "Groups added"
+  ],
+  "checks.review.delta.removedGroups": [
+    "Удалены группы",
+    "Groups removed"
+  ],
+  "checks.review.delta.changedGroups": [
+    "Изменены группы",
+    "Groups changed"
+  ],
+  "checks.review.causesAndDecisions": [
+    "Причины и решения",
+    "Causes and decisions"
+  ],
+  "checks.review.groupDecisionNeeded": [
+    "Нужно решение:",
+    "Decision needed:"
+  ],
+  "checks.review.coordinatorDecision": [
+    "Решение координатора",
+    "Coordinator’s decision"
+  ],
+  "checks.review.userDecision": [
+    "Ваше решение",
+    "Your decision"
+  ],
+  "checks.review.decisionAnswers": [
+    "Ответы на существенные вопросы",
+    "Answers to key questions"
+  ],
+  "checks.review.decisionOptional": [
+    "Выберите вариант или напишите своё решение. Комментарий необязателен",
+    "Choose an option or enter your own decision. The comment is optional"
+  ],
+  "checks.review.groupNotice": [
+    "Все находки сохранены. Неотнесённые и неоднозначные оставлены отдельно.",
+    "All findings were saved. Unassigned and ambiguous findings are listed separately."
+  ],
+  "checks.review.groupUnknown": [
+    "Неизвестная ссылка",
+    "Unknown reference"
+  ],
+  "checks.review.groupAmbiguous": [
+    "Ссылка в нескольких группах",
+    "Reference appears in multiple groups"
+  ],
+  "checks.review.groupMissing": [
+    "Группа без списка находок",
+    "Group has no findings list"
+  ],
+  "checks.review.groupUnspecified": [
+    "Неуточнённая ссылка",
+    "Unspecified reference"
+  ],
+  "checks.evidence.unmapped": [
+    "Evidence не сопоставлено",
+    "No evidence linked"
+  ],
+  "checks.evidence.unmappedHint": [
+    "Находка сохранена как {confirmation}; подтверждающего объекта в текущей проекции нет.",
+    "This finding is recorded as {confirmation}. No supporting evidence is available in this view."
+  ],
+  "checks.evidence.current": [
+    "Актуальное evidence",
+    "Current evidence"
+  ],
+  "checks.evidence.stale": [
+    "Evidence устарело или недоступно",
+    "Evidence is outdated or unavailable"
+  ],
+  "checks.evidence.method": [
+    "Метод",
+    "Method"
+  ],
+  "checks.evidence.generation": [
+    "Generation",
+    "Generation"
+  ],
+  "checks.evidence.file": [
+    "Файл",
+    "File"
+  ],
+  "checks.evidence.hash": [
+    "Hash",
+    "Hash"
+  ],
+  "checks.evidence.deleted": [
+    "Удалено: {reason}; hash {hash}",
+    "Removed: {reason} · hash {hash}"
+  ],
+  "checks.evidence.noRaw": [
+    "Raw-содержимое не сохранено в проекции.",
+    "Raw evidence was not saved in this view."
+  ],
+  "checks.evidence.compare": [
+    "Сравнить с текущим файлом",
+    "Compare with current file"
+  ],
+  "checks.evidence.freshUnknown": [
+    "СВЕЖЕСТЬ НЕ ПОДТВЕРЖДЕНА",
+    "FRESHNESS UNCONFIRMED"
+  ],
+  "checks.evidence.freshMatch": [
+    "АКТУАЛЬНО · хеш совпадает",
+    "CURRENT · hash matches"
+  ],
+  "checks.evidence.freshChanged": [
+    "УСТАРЕЛО · хеш изменился",
+    "OUTDATED · hash changed"
+  ],
+  "checks.evidence.comparisonTitle": [
+    "Evidence и текущий файл",
+    "Evidence and current file"
+  ],
+  "checks.evidence.readOnly": [
+    "только чтение",
+    "read only"
+  ],
+  "checks.evidence.close": [
+    "Закрыть",
+    "Close"
+  ],
+  "checks.evidence.savedProof": [
+    "Сохранённое evidence",
+    "Saved evidence"
+  ],
+  "checks.evidence.currentFile": [
+    "Текущий файл",
+    "Current file"
+  ],
+  "checks.evidence.noHash": [
+    "hash недоступен",
+    "hash unavailable"
+  ],
+  "checks.evidence.noPreview": [
+    "Нет текстового preview",
+    "No text preview"
+  ],
+  "checks.methodForm.command.executable": [
+    "Исполняемый файл",
+    "Executable"
+  ],
+  "checks.methodForm.command.arguments": [
+    "Аргументы · по одному на строку, без кавычек",
+    "Arguments · one per line, without quotes"
+  ],
+  "checks.methodForm.command.cwd": [
+    "Рабочая папка",
+    "Working directory"
+  ],
+  "checks.methodForm.command.timeoutMs": [
+    "Ожидание, мс",
+    "Timeout, ms"
+  ],
+  "checks.methodForm.http.url": [
+    "Адрес",
+    "URL"
+  ],
+  "checks.methodForm.http.httpMethod": [
+    "Метод",
+    "Method"
+  ],
+  "checks.methodForm.http.headers": [
+    "Заголовки · Имя: значение",
+    "Headers · name: value"
+  ],
+  "checks.methodForm.http.body": [
+    "Тело запроса",
+    "Request body"
+  ],
+  "checks.methodForm.http.timeoutMs": [
+    "Ожидание, мс",
+    "Timeout, ms"
+  ],
+  "checks.methodForm.visual.htmlPath": [
+    "Локальная HTML-страница",
+    "Local HTML page"
+  ],
+  "checks.methodForm.visual.url": [
+    "Адрес страницы",
+    "Page URL"
+  ],
+  "checks.methodForm.visual.viewports": [
+    "Размеры окон · ширина × высота",
+    "Window sizes · width × height"
+  ],
+  "checks.methodForm.visual.states": [
+    "Состояния · по одному на строку",
+    "States · one per line"
+  ],
+  "checks.methodForm.visual.stateSelectors": [
+    "Селекторы · состояние: селектор",
+    "Selectors · state: selector"
+  ],
+  "checks.methodForm.technicalMethod": [
+    "Технический шаблон метода",
+    "Method template"
+  ],
+  "checks.methodForm.editJson": [
+    "Править JSON вручную",
+    "Edit JSON manually"
+  ],
+  "checks.methodForm.criterion": [
+    "Критерий",
+    "Criterion"
+  ],
+  "checks.methodForm.checkMethod": [
+    "Способ",
+    "Method"
+  ],
+  "checks.methodForm.choice.static-read": [
+    "Чтение кода",
+    "Read source"
+  ],
+  "checks.methodForm.choice.command": [
+    "Команда",
+    "Command"
+  ],
+  "checks.methodForm.choice.http": [
+    "HTTP",
+    "HTTP"
+  ],
+  "checks.methodForm.choice.visual": [
+    "Визуальная проверка",
+    "Visual review"
+  ],
+  "checks.methodForm.successCondition": [
+    "Что считать успешной проверкой",
+    "Pass condition"
+  ],
+  "checks.methodForm.removeCriterion": [
+    "Убрать критерий",
+    "Remove criterion"
+  ],
+  "checks.methodForm.addCriterion": [
+    "Добавить критерий",
+    "Add criterion"
+  ],
+  "checks.methodForm.technicalCriteria": [
+    "Технический шаблон критериев",
+    "Criteria template"
+  ],
+  "checks.methodForm.copy.heading": [
+    "Настраиваемая копия checker",
+    "Custom checker copy"
+  ],
+  "checks.methodForm.copy.description": [
+    "Исходная и уже запущенные сессии останутся неизменными.",
+    "The original checker and existing runs will keep their current settings."
+  ],
+  "checks.methodForm.copy.name": [
+    "{title} · копия",
+    "{title} · copy"
+  ],
+  "checks.methodForm.copy.title": [
+    "Название",
+    "Name"
+  ],
+  "checks.methodForm.copy.details": [
+    "Описание",
+    "Description"
+  ],
+  "checks.methodForm.copy.visualJson": [
+    "Визуальный шаблон (JSON)",
+    "Visual review template (JSON)"
+  ],
+  "checks.methodForm.copy.close": [
+    "Закрыть",
+    "Close"
+  ],
+  "checks.methodForm.copy.cancel": [
+    "Отмена",
+    "Cancel"
+  ],
+  "checks.methodForm.copy.save": [
+    "Сохранить новую версию-копию",
+    "Save checker copy"
+  ],
+  "checks.methodForm.copy.invalidJson": [
+    "Исправьте синтаксис JSON и повторите.",
+    "Fix the JSON syntax and try again."
+  ],
+  "checks.methodForm.copy.criteriaRequired": [
+    "Добавьте хотя бы один критерий.",
+    "Add at least one criterion."
+  ],
+  "checks.methodForm.copy.saveError": [
+    "Не удалось сохранить копию проверяющего.",
+    "Could not save the checker copy."
+  ],
+  "checks.methodForm.criterionRequired": [
+    "Укажите название критерия.",
+    "Enter a criterion name."
+  ],
+  "checks.methodForm.methodRequired": [
+    "Выберите способ проверки.",
+    "Choose a review method."
+  ],
+  "checks.methodForm.nameValueRequired": [
+    "Укажите имя и значение через двоеточие.",
+    "Separate the name and value with a colon."
+  ],
+  "checks.methodForm.duplicateParameter": [
+    "Повторное имя: {name}",
+    "Duplicate name: {name}"
+  ],
+  "checks.methodForm.invalidParameter": [
+    "Недопустимое имя параметра.",
+    "This parameter name is not allowed."
+  ],
+  "checks.methodForm.viewportSize": [
+    "Размер окна: ширина × высота, например 1440 × 900.",
+    "Enter window width × height, for example 1440 × 900."
+  ],
+  "checks.review.stepGapCount": [
+    "Исправления выполнены · не подтверждено: {count}",
+    "Fixes applied · unverified: {count}"
+  ],
+  "checks.review.stepGapUnverified": [
+    "не проверено",
+    "not verified"
+  ]
+}

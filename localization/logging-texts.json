@@ -1,0 +1,768 @@
+{
+ "logging.live.profilePending": ["Сохраняется… {field}: {value}", "Saving {field}: {value}…"],
+ "logging.live.profileRejected": ["Изменение не подтверждено. {field}: {value}", "Change not saved. {field}: {value}."],
+ "logging.live.profileRevisionInvalid": ["Версия профиля недоступна или повреждена. Откройте профиль заново.", "The profile revision is unavailable or invalid. Reopen the profile."],
+ "logging.live.profileRevisionMismatch": ["Профиль или состав установки уже изменились. Обновите сведения перед применением.", "The profile or installed log points changed. Refresh the profile before applying your change."],
+ "logging.live.profileReadChanged": ["Профиль изменился до применения.", "The profile changed before the update could be applied."],
+ "logging.live.profileDetail": ["{detail}", "{detail}"],
+ "logging.live.changedPointRule": ["Запись точки", "Log point rule"],
+ "logging.live.changedCategoryLevel": ["Полнота: {category}", "Detail level for {category}"],
+ "logging.live.changedOn": ["вкл", "on"],
+ "logging.live.changedOff": ["выкл", "off"],
+ "logging.field.preset": [
+  "Шаблон",
+  "Template"
+ ],
+ "logging.field.level": [
+  "Полнота",
+  "Detail level"
+ ],
+ "logging.field.scopeKind": [
+  "Область",
+  "Scope"
+ ],
+ "logging.preset.errors": [
+  "Ошибки",
+  "Errors"
+ ],
+ "logging.preset.behavior": [
+  "Поведение",
+  "Behavior"
+ ],
+ "logging.preset.performance": [
+  "Производительность",
+  "Performance"
+ ],
+ "logging.preset.full": [
+  "Полная диагностика",
+  "Full diagnostics"
+ ],
+ "logging.level.essential": [
+  "Главное",
+  "Essential"
+ ],
+ "logging.level.normal": [
+  "Обычное",
+  "Normal"
+ ],
+ "logging.level.detailed": [
+  "Подробное",
+  "Detailed"
+ ],
+ "logging.level.complete": [
+  "Полное",
+  "Complete"
+ ],
+ "logging.scope.whole-project": [
+  "Весь проект",
+  "Entire project"
+ ],
+ "logging.scope.selected": [
+  "Выбранные пути",
+  "Selected paths"
+ ],
+ "logging.categories": [
+  "Категории ",
+  "Categories "
+ ],
+ "logging.all": [
+  "все",
+  "all"
+ ],
+ "logging.allCategories": [
+  " Все категории",
+  " All categories"
+ ],
+ "logging.category.errors": [
+  "Ошибки",
+  "Errors"
+ ],
+ "logging.category.lifecycle": [
+  "Жизненный цикл",
+  "Lifecycle"
+ ],
+ "logging.category.actions": [
+  "Действия",
+  "Actions"
+ ],
+ "logging.category.data": [
+  "Данные",
+  "Data"
+ ],
+ "logging.category.external": [
+  "Внешние операции",
+  "External operations"
+ ],
+ "logging.category.performance": [
+  "Производительность",
+  "Performance"
+ ],
+ "logging.category.security": [
+  "Доступ и безопасность",
+  "Access and security"
+ ],
+ "logging.category.domain": [
+  "Предметные события",
+  "Domain events"
+ ],
+ "logging.categoryLevel": [
+  "Полнота: {category}",
+  "Detail level: {category}"
+ ],
+ "logging.defaultLevel": [
+  "Как для всех",
+  "Use shared setting"
+ ],
+ "logging.customCategory": [
+  "Своя категория",
+  "Custom category"
+ ],
+ "logging.customPlaceholder": [
+  "Например, боёвка",
+  "For example, combat"
+ ],
+ "logging.toggle.reviewBeforeApply": [
+  " Показать план",
+  " Show plan"
+ ],
+ "logging.toggle.reconcileBeforeStart": [
+  " Сверить все прежние логи",
+  " Reconcile all existing logs"
+ ],
+ "logging.toggle.convertExisting": [
+  " Перевести выбранные прежние логи",
+  " Convert selected existing logs"
+ ],
+ "logging.existingHelp": [
+  "Прежние логи в области установки учитываются всегда. Для перевода выберите записи в каталоге.",
+  "Existing logs in the installation scope are always taken into account. Select catalog entries to convert them."
+ ],
+ "logging.start": [
+  "Добавить логирование",
+  "Add logging"
+ ],
+ "logging.settings": [
+  "Настройки моделей",
+  "Model settings"
+ ],
+ "logging.settingsTitle": [
+  "Технические настройки",
+  "Technical settings"
+ ],
+ "logging.settingsHelp": [
+  "Отдельные модели анализируют код, проверяют план, подтверждают результат и отвечают в чате. Пояснения доступны у каждой роли.",
+  "Separate models analyze code, review the plan, verify results and reply in chat. Each role has an explanation."
+ ],
+ "logging.role.loggingAnalyzer.title": [
+  "Аналитик",
+  "Analyst"
+ ],
+ "logging.role.loggingAnalyzer.description": [
+  "Строит каталог точек",
+  "Builds the logging-point catalog"
+ ],
+ "logging.role.loggingPlanReviewer.title": [
+  "Ревьюер плана",
+  "Plan reviewer"
+ ],
+ "logging.role.loggingPlanReviewer.description": [
+  "Проверяет пересечения и безопасность",
+  "Checks overlaps and safety"
+ ],
+ "logging.role.loggingVerifier.title": [
+  "Проверяющий",
+  "Verifier"
+ ],
+ "logging.role.loggingVerifier.description": [
+  "Сверяет фактический результат",
+  "Verifies the actual result"
+ ],
+ "logging.role.loggingAdvisor.title": [
+  "Ассистент",
+  "Assistant"
+ ],
+ "logging.role.loggingAdvisor.description": [
+  "Объясняет план и результаты",
+  "Explains the plan and results"
+ ],
+ "logging.canvas.projection": [
+  "Проекция",
+  "Projection"
+ ],
+ "logging.canvas.view.files": [
+  "Папки и файлы",
+  "Folders and files"
+ ],
+ "logging.canvas.view.functions": [
+  "Функции и связи",
+  "Functions and links"
+ ],
+ "logging.canvas.view.logs": [
+  "Только точки",
+  "Logging points only"
+ ],
+ "logging.canvas.catalog": [
+  "Каталог",
+  "Catalog"
+ ],
+ "logging.canvas.journal": [
+  "Журнал",
+  "Journal"
+ ],
+ "logging.canvas.allPoints": [
+  "Все точки",
+  "All points"
+ ],
+ "logging.canvas.events.normal": [
+  "Обычно",
+  "Standard"
+ ],
+ "logging.canvas.events.detailed": [
+  "Подробно",
+  "Detailed"
+ ],
+ "logging.canvas.viewMenu": [
+  "Вид",
+  "View"
+ ],
+ "logging.catalog.title": [
+  "Найденные логи · {count}",
+  "Logs found · {count}"
+ ],
+ "logging.catalog.reconcile": [
+  "Сверить сейчас",
+  "Reconcile now"
+ ],
+ "logging.catalog.close": [
+  "Закрыть каталог",
+  "Close catalog"
+ ],
+ "logging.catalog.search": [
+  "Файл, источник, вызов…",
+  "File, source, call…"
+ ],
+ "logging.catalog.filter.all": [
+  "Все",
+  "All"
+ ],
+ "logging.catalog.filter.other": [
+  "Остальные",
+  "Other logs"
+ ],
+ "logging.catalog.filter.issues": [
+  "Требуют внимания",
+  "Need attention"
+ ],
+ "logging.catalog.explanation": [
+  "Сверка обновляет только список. Исходники и сбор не меняются.",
+  "Reconciliation refreshes the list. Source files and event collection stay unchanged."
+ ],
+ "logging.catalog.ownership.project": [
+  "Проект / внешний источник",
+  "Project / external source"
+ ],
+ "logging.catalog.ownership.unknown": [
+  "Не подтверждено",
+  "Unconfirmed"
+ ],
+ "logging.catalog.state.found": [
+  "Найден",
+  "Found"
+ ],
+ "logging.catalog.state.matched": [
+  "На месте",
+  "In place"
+ ],
+ "logging.catalog.state.moved": [
+  "Перенесён",
+  "Moved"
+ ],
+ "logging.catalog.state.changed": [
+  "Изменён",
+  "Changed"
+ ],
+ "logging.catalog.state.missing": [
+  "Не найден",
+  "Missing"
+ ],
+ "logging.catalog.state.uninspected": [
+  "Не проверен",
+  "Unchecked"
+ ],
+ "logging.catalog.state.unregistered": [
+  "Нет в реестре",
+  "Not registered"
+ ],
+ "logging.catalog.state.duplicate": [
+  "Повтор",
+  "Duplicate"
+ ],
+ "logging.catalog.state.ambiguous": [
+  "Неоднозначно",
+  "Ambiguous"
+ ],
+ "logging.catalog.restore": [
+  "Вернуть в список",
+  "Restore to list"
+ ],
+ "logging.catalog.rebind": [
+  "Обновить привязку",
+  "Update link"
+ ],
+ "logging.catalog.convert": [
+  " Перевести",
+  " Convert"
+ ],
+ "logging.catalog.empty": [
+  "Подходящих записей нет. Сверьте проект.",
+  "No matching entries. Reconcile the project."
+ ],
+ "logging.catalog.more": [
+  "Показать ещё 100",
+  "Show 100 more"
+ ],
+ "logging.live.collection": [
+  "Сбор событий",
+  "Event collection"
+ ],
+ "logging.live.on": [
+  "Вкл",
+  "On"
+ ],
+ "logging.live.off": [
+  "Выкл",
+  "Off"
+ ],
+ "logging.live.level": [
+  "Активная полнота",
+  "Active detail level"
+ ],
+ "logging.live.rate": [
+  "На точку в минуту",
+  "Per point per minute"
+ ],
+ "logging.live.categories": [
+  "Категории и полнота",
+  "Categories and detail levels"
+ ],
+ "logging.live.category": [
+  " {category}",
+  " {category}"
+ ],
+ "logging.live.limits": [
+  "Ограничения хранения и записи",
+  "Retention and recording limits"
+ ],
+ "logging.live.limit.queueRecords": [
+  "Записей в очереди",
+  "Queued records"
+ ],
+ "logging.live.limit.recordBytes": [
+  "Байт на запись",
+  "Bytes per record"
+ ],
+ "logging.live.limit.segmentBytes": [
+  "Байт на сегмент",
+  "Bytes per segment"
+ ],
+ "logging.live.limit.totalBytes": [
+  "Всего байт",
+  "Total bytes"
+ ],
+ "logging.live.limit.retentionDays": [
+  "Хранить дней",
+  "Retention in days"
+ ],
+ "logging.live.limit.messageChars": [
+  "Символов сообщения",
+  "Characters per message"
+ ],
+ "logging.live.limit.fields": [
+  "Полей",
+  "Fields"
+ ],
+ "logging.live.limit.depth": [
+  "Глубина",
+  "Depth"
+ ],
+ "logging.live.uninstalled": [
+  "Сбор появится после установки.",
+  "Event collection will be available after installation."
+ ],
+ "logging.live.events": [
+  "Фактические события",
+  "Recorded events"
+ ],
+ "logging.live.eventCounts": [
+  "{records} последних записей · {dropped} потерь, сообщённых runtime",
+  "Recent records: {records} · dropped by the runtime: {dropped}"
+ ],
+ "logging.live.historyLimited": [
+  "Показан ограниченный хвост истории.",
+  "Only the most recent history is shown."
+ ],
+ "logging.live.corrupt": [
+  "Повреждённых строк: {count}",
+  "Corrupt lines: {count}"
+ ],
+ "logging.live.plan": [
+  "План и ограничения",
+  "Plan and constraints"
+ ],
+ "logging.live.files": [
+  "Файлов анализа",
+  "Files for analysis"
+ ],
+ "logging.live.accepted": [
+  "Допущено",
+  "Accepted"
+ ],
+ "logging.live.installed": [
+  "Установлено",
+  "Installed"
+ ],
+ "logging.live.noTurn": [
+  "Модельный ход сейчас не выполняется",
+  "No model turn is running"
+ ],
+ "logging.live.setupHint": [
+  "Настройте новое добавление слева.",
+  "Set up a new addition in the left panel."
+ ],
+ "logging.live.phase.idle": [
+  "Ожидание задания",
+  "Waiting for work"
+ ],
+ "logging.live.phase.reconcile": [
+  "Сверка прежних логов",
+  "Reconcile existing logs"
+ ],
+ "logging.live.phase.inventory": [
+  "Инвентарь",
+  "Inventory"
+ ],
+ "logging.live.phase.catalog": [
+  "Анализ мест",
+  "Analyze logging locations"
+ ],
+ "logging.live.phase.review": [
+  "Контроль плана",
+  "Review plan"
+ ],
+ "logging.live.phase.apply": [
+  "Установка",
+  "Install"
+ ],
+ "logging.live.phase.verify": [
+  "Проверка результата",
+  "Verify result"
+ ],
+ "logging.live.phase.complete": [
+  "Итог",
+  "Result"
+ ],
+ "logging.live.status.ANALYZING": [
+  "Анализ",
+  "Analyzing"
+ ],
+ "logging.live.status.PLANNED": [
+  "План готов",
+  "Plan ready"
+ ],
+ "logging.live.status.REVIEWING": [
+  "Просмотр плана",
+  "Reviewing plan"
+ ],
+ "logging.live.status.APPLYING": [
+  "Внедрение",
+  "Applying changes"
+ ],
+ "logging.live.status.VERIFYING": [
+  "Проверка",
+  "Verifying"
+ ],
+ "logging.live.status.PAUSE_REQUESTED": [
+  "Пауза после шага",
+  "Pause after step"
+ ],
+ "logging.live.status.STOPPING": [
+  "Останавливается",
+  "Stopping"
+ ],
+ "logging.live.status.PAUSED": [
+  "Пауза",
+  "Paused"
+ ],
+ "logging.live.status.STOPPED": [
+  "Остановлено",
+  "Stopped"
+ ],
+ "logging.live.status.COMPLETED": [
+  "Завершено",
+  "Completed"
+ ],
+ "logging.live.status.FAILED": [
+  "Ошибка",
+  "Error"
+ ],
+ "logging.live.status.UNVERIFIED": [
+  "Нужна проверка",
+  "Verification needed"
+ ],
+ "logging.live.status.idle": [
+  "Не запущено",
+  "Not started"
+ ],
+ "logging.marker.point": [
+  "{count} точка",
+  "{count} point"
+ ],
+ "logging.marker.points": [
+  "{count} точки",
+  "{count} points"
+ ],
+ "logging.marker.events": [
+  "{count} событий в текущей выборке",
+  "Events in this selection: {count}"
+ ],
+ "logging.marker.noEvents": [
+  "событий пока нет",
+  "no events yet"
+ ],
+ "logging.marker.noValues": [
+  "событие без значений",
+  "event with no values"
+ ],
+ "logging.point.previousConsole": [
+  "Прежний console",
+  "Existing console call"
+ ],
+ "logging.point.functionEntry": [
+  "Вход в функцию",
+  "Function entry"
+ ],
+ "logging.point.noEvents": [
+  "Событий пока нет",
+  "No events yet"
+ ],
+ "logging.point.noValues": [
+  "Значения не записаны",
+  "No values recorded"
+ ],
+ "logging.point.rule": [
+  "Запись точки",
+  "Record this point"
+ ],
+ "logging.point.rule.all": [
+  "Все вызовы",
+  "All calls"
+ ],
+ "logging.point.rule.changes": [
+  "Только изменения",
+  "Changes only"
+ ],
+ "logging.point.rule.summary": [
+  "Сводить повторы",
+  "Summarize repeats"
+ ],
+ "logging.point.rule.off": [
+  "Выключить",
+  "Off"
+ ],
+ "logging.remove.setCount": [
+  "Это добавление · {count} точек",
+  "Points in this operation: {count}"
+ ],
+ "logging.remove.help": [
+  "Снять только свои вызовы; история событий сохраняется.",
+  "Remove only calls added by this operation. Event history is retained."
+ ],
+ "logging.remove.button": [
+  "Снять добавление",
+  "Remove added points"
+ ],
+ "logging.remove.title": [
+  "Снять добавление?",
+  "Remove the added points?"
+ ],
+ "logging.remove.details": [
+  "Canvas уберёт только управляемые точки этого добавления. История событий останется в журнале. Внешние изменения исходников не будут перезаписаны.",
+  "Canvas will remove only the managed points from this operation. Event history stays in the journal. External changes to source files will be preserved."
+ ],
+ "logging.remove.confirm": [
+  "Снять точки",
+  "Remove points"
+ ],
+ "logging.stopNow": [
+  "Стоп сейчас",
+  "Stop now"
+ ],
+ "logging.verifyAgain": [
+  "Повторить проверку",
+  "Verify again"
+ ],
+ "logging.chat.placeholder": [
+  "Спросить о плане или результате…",
+  "Ask about the plan or the result…"
+ ],
+ "logging.chat.operations": [
+  "Добавление логирования",
+  "Logging operation"
+ ],
+ "logging.chat.noOperation": [
+  "Нет выбранного добавления",
+  "No operation selected"
+ ],
+ "logging.chat.empty": [
+  "Обсудите план, точки или результаты. Анализ и внедрение запускаются кнопкой слева.",
+  "Discuss the plan, logging points or results. Start analysis and implementation from the left panel."
+ ],
+ "logging.chat.filter": [
+  "Фильтр чатов",
+  "Chat filter"
+ ],
+ "logging.chat.filter.all": [
+  "Все чаты",
+  "All chats"
+ ],
+ "logging.chat.filter.new": [
+  "Новое",
+  "Unread"
+ ],
+ "logging.chat.filter.working": [
+  "В работе",
+  "In progress"
+ ],
+ "logging.chat.roleFilter": [
+  "Фильтр ролей",
+  "Role filter"
+ ],
+ "logging.chat.allRoles": [
+  "Все роли",
+  "All roles"
+ ],
+ "logging.chat.unread": [
+  "новое",
+  "unread"
+ ],
+ "logging.chat.noReply": [
+  "Ответ ещё не получен",
+  "No reply yet"
+ ],
+ "logging.chat.noMatches": [
+  "Подходящих ролевых чатов пока нет.",
+  "No role chats match the filters."
+ ],
+ "logging.chat.nativeHistory": [
+  "История настоящего чата",
+  "Live chat history"
+ ],
+ "logging.chat.savedHistory": [
+  "Сохранённые сообщения",
+  "Saved messages"
+ ],
+ "logging.chat.message.user": [
+  "Пользователь",
+  "User"
+ ],
+ "logging.chat.message.assistant": [
+  "Ассистент",
+  "Assistant"
+ ],
+ "logging.chat.message.system": [
+  "Системное",
+  "System"
+ ],
+ "logging.chat.message.default": [
+  "Сообщение",
+  "Message"
+ ],
+ "logging.chat.turn.running": [
+  "Выполняется",
+  "Running"
+ ],
+ "logging.chat.turn.completed": [
+  "Завершён",
+  "Completed"
+ ],
+ "logging.chat.turn.failed": [
+  "Ошибка",
+  "Failed"
+ ],
+ "logging.chat.turn.stopped": [
+  "Остановлен",
+  "Stopped"
+ ],
+ "logging.chat.turn.interrupted": [
+  "Прерван",
+  "Interrupted"
+ ],
+ "logging.chat.turn.paused": [
+  "Пауза",
+  "Paused"
+ ],
+ "logging.history.actions": [
+  "Действия этого запуска",
+  "Actions in this run"
+ ],
+ "logging.history.noActions": [
+  "Файловых действий ещё нет.",
+  "No file actions yet."
+ ],
+ "logging.history.loading": [
+  "История загружается…",
+  "Loading history…"
+ ],
+ "logging.history.settings": [
+  "Настройки запуска",
+  "Run settings"
+ ],
+ "logging.history.action.apply": [
+  "Установка",
+  "Installation"
+ ],
+ "logging.history.action.remove": [
+  "Снятие",
+  "Removal"
+ ],
+ "logging.history.action.legacy-return": [
+  "Возврат",
+  "Restoration"
+ ],
+ "logging.history.action.rebind": [
+  "Обновление привязки",
+  "Update link"
+ ],
+ "logging.history.phase.PREPARED": [
+  "Готово",
+  "Prepared"
+ ],
+ "logging.history.phase.APPLYING": [
+  "Выполняется",
+  "In progress"
+ ],
+ "logging.history.phase.COMMITTED": [
+  "Подтверждено",
+  "Committed"
+ ],
+ "logging.history.phase.ROLLING_BACK": [
+  "Отмена изменений",
+  "Reverting changes"
+ ],
+ "logging.history.phase.ROLLED_BACK": [
+  "Изменения отменены",
+  "Changes reverted"
+ ],
+ "logging.history.file.written": [
+  "записано",
+  "written"
+ ],
+ "logging.history.file.started": [
+  "начата запись",
+  "writing started"
+ ],
+ "logging.history.file.pending": [
+  "не записано",
+  "not written"
+ ]
+}

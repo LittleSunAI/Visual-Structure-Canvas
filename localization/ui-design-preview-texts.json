@@ -1,0 +1,394 @@
+{
+  "design.preview.openFailed": [
+    "Не удалось открыть образец: {detail}",
+    "Could not open the sample: {detail}"
+  ],
+  "design.preview.openCancelled": [
+    "Открытие образца отменено",
+    "Opening the sample was cancelled"
+  ],
+  "design.plan.empty": [
+    "План не задан",
+    "No plan"
+  ],
+  "design.plan.continue": [
+    "Можно продолжать без плана.",
+    "You can continue without a plan."
+  ],
+  "design.plan.count": [
+    "План · {count}",
+    "Plan · {count}"
+  ],
+  "design.plan.accepted": [
+    "Принят",
+    "Accepted"
+  ],
+  "design.plan.unaccepted": [
+    "Текущая версия не принята",
+    "Current version not accepted"
+  ],
+  "design.plan.revision": [
+    "Ревизия: {revision}",
+    "Revision: {revision}"
+  ],
+  "design.plan.approval": [
+    "Принятие: {job}",
+    "Acceptance: {job}"
+  ],
+  "design.plan.depends": [
+    "Зависит от: {screens}",
+    "Depends on: {screens}"
+  ],
+  "design.plan.independent": [
+    "Без зависимостей",
+    "No dependencies"
+  ],
+  "design.plan.go": [
+    "Перейти",
+    "Go to"
+  ],
+  "design.plan.current": [
+    "Текущий",
+    "Current"
+  ],
+  "design.canvas.part": [
+    "Часть",
+    "Part"
+  ],
+  "design.canvas.comment": [
+    "Комментарий",
+    "Comment"
+  ],
+  "design.canvas.wholeShort": [
+    "Общий вид",
+    "Overall view"
+  ],
+  "design.canvas.nativeRun": [
+    "Штатное внедрение",
+    "Implementation run"
+  ],
+  "design.canvas.openImplementation": [
+    "Открыть внедрение",
+    "Open implementation"
+  ],
+  "design.canvas.chatRole": [
+    "Сообщение {role}",
+    "Message for {role}"
+  ],
+  "design.canvas.answerField": [
+    "Ответ на вопрос",
+    "Answer to the question"
+  ],
+  "design.preview.title": [
+    "Предпросмотр сборки",
+    "Assembly preview"
+  ],
+  "design.preview.saved": [
+    "Демонстрация {index}/{total} · {title}",
+    "Demonstration {index}/{total} · {title}"
+  ],
+  "design.preview.libraryEmpty": [
+    "Демонстрация · библиотека пуста",
+    "Demonstration · library is empty"
+  ],
+  "design.preview.allDemos": [
+    "Все демонстрации",
+    "All demonstrations"
+  ],
+  "design.preview.versions": [
+    "Версии демонстраций",
+    "Demonstration versions"
+  ],
+  "design.preview.allVersions": [
+    "Все версии",
+    "All versions"
+  ],
+  "design.preview.previous": [
+    "‹ Версия",
+    "‹ Version"
+  ],
+  "design.preview.next": [
+    "Версия ›",
+    "Version ›"
+  ],
+  "design.preview.openBase": [
+    "Открыть как основу",
+    "Use as base"
+  ],
+  "design.preview.approve": [
+    "Утвердить в библиотеку",
+    "Save approved version"
+  ],
+  "design.preview.theme": [
+    "Тема",
+    "Theme"
+  ],
+  "design.preview.layout": [
+    "Разметка",
+    "Layout guides"
+  ],
+  "design.preview.demoTitle": [
+    "Название демонстрации",
+    "Demonstration title"
+  ],
+  "design.preview.baseTheme": [
+    "Основная",
+    "Base"
+  ],
+  "design.preview.view": [
+    "Вид",
+    "View"
+  ],
+  "design.preview.imageAssembly": [
+    "Сборка изображений",
+    "Image assembly"
+  ],
+  "design.preview.empty": [
+    "Сохранённых сочетаний пока нет.",
+    "No saved combinations yet."
+  ],
+  "design.preview.toChat": [
+    "В чат",
+    "To chat"
+  ],
+  "design.preview.workingCaption": [
+    "Работающий образец · {title}",
+    "Working preview · {title}"
+  ],
+  "design.preview.sceneCaption": [
+    "Сцена · {title}",
+    "Scene · {title}"
+  ],
+  "design.preview.compareCount": [
+    "Сравнение · {count} картинки",
+    "Comparison · {count} images"
+  ],
+  "design.preview.quick": [
+    "Быстрый просмотр",
+    "Quick preview"
+  ],
+  "design.preview.side": [
+    "Рядом",
+    "Side by side"
+  ],
+  "design.preview.slider": [
+    "Через разделитель · две картинки",
+    "With slider · two images"
+  ],
+  "design.preview.divider": [
+    "Граница сравнения",
+    "Comparison divider"
+  ],
+  "design.preview.returnDemo": [
+    "Вернуться к демонстрации",
+    "Return to demonstration"
+  ],
+  "design.preview.returnAssembly": [
+    "Вернуться к сборке",
+    "Return to assembly"
+  ],
+  "design.preview.retry": [
+    "Открыть повторно",
+    "Reopen"
+  ],
+  "design.canvas.toggleVariants": [
+    "Раскрыть или свернуть варианты",
+    "Show or hide variants"
+  ],
+  "design.materialCard.previousPicture": [
+    "Предыдущая картинка",
+    "Previous image"
+  ],
+  "design.materialCard.nextPicture": [
+    "Следующая картинка",
+    "Next image"
+  ],
+  "design.materialCard.quickView": [
+    "Быстро посмотреть картинку",
+    "Quick view of image"
+  ],
+  "design.materialCard.discuss": [
+    "Добавить в текущий чат для обсуждения",
+    "Add to the current chat for discussion"
+  ],
+  "design.materialCard.applyHere": [
+    "Применить в текущий предпросмотр",
+    "Apply to the current preview"
+  ],
+  "design.materialCard.assignFirst": [
+    "Сначала назначьте материал текущему экрану",
+    "Assign the material to the current screen first"
+  ],
+  "design.materialCard.selected": [
+    "Выбрано",
+    "Selected"
+  ],
+  "design.materialCard.compare": [
+    "Добавить для сравнения",
+    "Add to comparison"
+  ],
+  "design.materialCard.compareNamed": [
+    "Сравнить: {title}",
+    "Compare: {title}"
+  ],
+  "design.materialCard.attach": [
+    "Добавить материалы",
+    "Add materials"
+  ],
+  "design.materialCard.currentChat": [
+    "В текущий чат",
+    "To the current chat"
+  ],
+  "design.materialCard.size": [
+    "{extension} · {size} КБ",
+    "{extension} · {size} KB"
+  ],
+  "design.materialCard.inbox": [
+    "Входящие",
+    "Incoming"
+  ],
+  "design.materialCard.derived": [
+    "Доработка прежнего варианта",
+    "Revision of an earlier variant"
+  ],
+  "design.materialCard.original": [
+    "Исходный материал",
+    "Original material"
+  ],
+  "design.preview.maximize": [
+    "Развернуть",
+    "Maximize"
+  ],
+  "design.preview.displayScreen": [
+    "Экран демонстрации",
+    "Demonstration screen"
+  ],
+  "design.preview.assemblyTheme": [
+    "Тема сборки",
+    "Assembly theme"
+  ],
+  "design.preview.noScreen": [
+    "Экран не выбран",
+    "No screen selected"
+  ],
+  "design.preview.previousNamed": [
+    "Предыдущий вариант: {title}",
+    "Previous variant: {title}"
+  ],
+  "design.preview.nextNamed": [
+    "Следующий вариант: {title}",
+    "Next variant: {title}"
+  ],
+  "design.preview.assemblyComment": [
+    "Комментарий к сборке",
+    "Assembly comment"
+  ],
+  "design.preview.assemblyCommentPlaceholder": [
+    "Комментарий к сборке…",
+    "Assembly comment…"
+  ],
+  "design.preview.area": [
+    "Область: {area}",
+    "Area: {area}"
+  ],
+  "design.preview.themeNamed": [
+    "Тема: {theme}",
+    "Theme: {theme}"
+  ],
+  "design.preview.goingBack": [
+    "Возвращение…",
+    "Going back…"
+  ],
+  "design.scene.select": [
+    "Включить сцену: {title}",
+    "Enable scene: {title}"
+  ],
+  "design.scene.open": [
+    "Открыть сцену: {title}",
+    "Open scene: {title}"
+  ],
+  "design.scene.shared": [
+    "Общая",
+    "Shared"
+  ],
+  "design.scene.currentTheme": [
+    "Текущая тема: {theme}",
+    "Current theme: {theme}"
+  ],
+  "design.scene.fromTheme": [
+    "Из темы: {theme}",
+    "From theme: {theme}"
+  ],
+  "design.scene.material": [
+    "Материал",
+    "Material"
+  ],
+  "design.scene.assign": [
+    "Назначьте сцену экрану/части",
+    "Assign the scene to a screen or part"
+  ],
+  "design.scene.changeFailed": [
+    "Не удалось изменить сцену: {error}",
+    "Could not change the scene: {error}"
+  ],
+  "design.scene.area": [
+    "Область: {screen} / {part}",
+    "Area: {screen} / {part}"
+  ],
+  "design.scene.fullScreen": [
+    "Весь экран",
+    "Whole screen"
+  ],
+  "design.scene.unassignedArea": [
+    "Область: Назначьте сцену экрану/части",
+    "Area: assign the scene to a screen or part"
+  ],
+  "design.scene.sharedTheme": [
+    "Тема: Общая",
+    "Theme: Shared"
+  ],
+  "design.sample.noTheme": [
+    "Не указана",
+    "Not specified"
+  ],
+  "design.sample.forScreen": [
+    "Работающие образцы · {count}",
+    "Interactive samples · {count}"
+  ],
+  "design.sample.forTask": [
+    "Работающие образцы задачи · {count}",
+    "Task’s interactive samples · {count}"
+  ],
+  "design.sample.saving": [
+    "Сохранение образца…",
+    "Saving sample…"
+  ],
+  "design.sample.returning": [
+    "Возврат к сборке…",
+    "Returning to the assembly…"
+  ],
+  "design.sample.unavailable": [
+    "Выбранный образец недоступен",
+    "The selected sample is unavailable"
+  ],
+  "design.sample.unavailableTheme": [
+    "Выбранный образец недоступен для этой темы",
+    "The selected sample is unavailable for this theme"
+  ],
+  "design.sample.impact": [
+    "Образец задачи действует на экраны без собственного выбора. Сборка изображений снимет этот выбор для всей задачи.",
+    "The task sample applies to screens with no sample of their own. Switching to image assembly clears this choice for the whole task."
+  ],
+  "design.sample.taskArea": [
+    "Область: Для задачи",
+    "Area: Task"
+  ],
+  "design.sample.taskFallback": [
+    "Для экранов без собственного образца",
+    "For screens with no sample of their own"
+  ],
+  "design.preview.partial": [
+    "Схема и материалы появятся по мере подготовки. Полное заполнение не требуется.",
+    "The layout and materials will appear as they become available. You can preview an incomplete assembly."
+  ]
+}

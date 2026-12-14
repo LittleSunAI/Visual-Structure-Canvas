@@ -1,0 +1,190 @@
+{
+  "settings.summary": [
+    "Интерфейс, оформление, подключения и голос.",
+    "Interface, appearance, connections and voice."
+  ],
+  "settings.localeFallback": [
+    "Сохранён язык {locale}, но его тексты недоступны. Временно показан русский; сохранённый выбор не изменён.",
+    "Language {locale} is saved, but its texts are unavailable. Russian is shown temporarily; the saved choice is unchanged."
+  ],
+  "settings.scaleLabel": [
+    "Размер интерфейса",
+    "Interface size"
+  ],
+  "settings.scaleHelp": [
+    "Меняет размер панелей, кнопок и полей, но не масштаб объектов на полотне.",
+    "Changes the size of panels, buttons and fields, but not the scale of objects on the canvas."
+  ],
+  "settings.textLabel": [
+    "Размер текста",
+    "Text size"
+  ],
+  "settings.textHelp": [
+    "Увеличивает подписи и основной текст без изменения выбранного масштаба карты.",
+    "Enlarges labels and body text without changing the selected map zoom."
+  ],
+  "settings.chatTextLabel": [
+    "Размер текста сообщений чата",
+    "Chat message text size"
+  ],
+  "settings.chatTextHelp": [
+    "Меняет ваши сообщения, обычные ответы и комментарии Codex. Поле ввода и остальные элементы интерфейса не затрагиваются.",
+    "Changes your messages, regular replies and Codex commentary. The input field and other interface elements are unaffected."
+  ],
+  "settings.cardTextLabel": [
+    "Текст в карточках",
+    "Card text"
+  ],
+  "settings.cardTextHelp": [
+    "Вместе с текстом увеличивает ширину, высоту и отступы карточек обеих карт.",
+    "Along with the text, enlarges card width, height and padding on both maps."
+  ],
+  "settings.densityLabel": [
+    "Плотность",
+    "Density"
+  ],
+  "settings.densityHelp": [
+    "Управляет отступами между элементами интерфейса.",
+    "Controls spacing between interface elements."
+  ],
+  "settings.panelLabel": [
+    "Панель Codex",
+    "Codex panel"
+  ],
+  "settings.panelHelp": [
+    "Чат либо остаётся снизу, либо занимает всю высоту левой панели отдельной вкладкой.",
+    "The chat either stays at the bottom or occupies the full left panel height in a separate tab."
+  ],
+  "settings.animationsLabel": [
+    "Плавные анимации",
+    "Smooth animations"
+  ],
+  "settings.animationsHelp": [
+    "Появление окон, подсветка кнопок и плавные переходы.",
+    "Window appearance, button highlighting and smooth transitions."
+  ],
+  "settings.gridLabel": [
+    "Показывать сетку на полотне",
+    "Show canvas grid"
+  ],
+  "settings.gridHelp": [
+    "Отображает фоновую сетку на карте идей и карте кода.",
+    "Shows the background grid on the Idea map and Code map."
+  ],
+  "settings.hoverLabel": [
+    "Подробные подсказки",
+    "Detailed tooltips"
+  ],
+  "settings.hoverHelp": [
+    "Показывать пояснения при наведении на кнопки, подписи и настройки.",
+    "Show explanations when hovering over buttons, labels and settings."
+  ],
+  "settings.small": [
+    "Мелкий",
+    "Small"
+  ],
+  "settings.normalText": [
+    "Обычный — как сейчас",
+    "Normal — as before"
+  ],
+  "settings.large": [
+    "Крупный",
+    "Large"
+  ],
+  "settings.extra": [
+    "Очень крупный",
+    "Extra large"
+  ],
+  "settings.compact": [
+    "Компактно",
+    "Compact"
+  ],
+  "settings.normalDensity": [
+    "Обычно — как сейчас",
+    "Normal — as before"
+  ],
+  "settings.spacious": [
+    "Просторно",
+    "Spacious"
+  ],
+  "settings.panelBottom": [
+    "Снизу — между боковыми панелями",
+    "Bottom — between side panels"
+  ],
+  "settings.panelLeft": [
+    "Слева — отдельной вкладкой",
+    "Left — in a separate tab"
+  ],
+  "settings.previewTitle": [
+    "Пример заголовка интерфейса",
+    "Example interface heading"
+  ],
+  "settings.preview": [
+    "Карточки: {card} · масштаб {scale}% · Codex {position} · {animations} · сетка {grid}.",
+    "Cards: {card} · scale {scale}% · Codex {position} · {animations} · grid {grid}."
+  ],
+  "settings.positionLeft": [
+    "слева",
+    "left"
+  ],
+  "settings.positionBottom": [
+    "снизу",
+    "bottom"
+  ],
+  "settings.animationsOn": [
+    "плавные переходы",
+    "smooth transitions"
+  ],
+  "settings.animationsOff": [
+    "без анимаций",
+    "no animations"
+  ],
+  "settings.gridOn": [
+    "включена",
+    "on"
+  ],
+  "settings.gridOff": [
+    "скрыта",
+    "hidden"
+  ],
+  "settings.defaultsPrepared": [
+    "Исходные значения подготовлены. Нажмите «Сохранить», чтобы применить.",
+    "Default values are prepared. Click “Save” to apply them."
+  ],
+  "settings.resetTitle": [
+    "Вернуть значения, с которыми интерфейс выглядел до добавления настроек",
+    "Restore the values used before interface settings were introduced"
+  ],
+  "settings.closeAccessible": [
+    "Закрыть настройки",
+    "Close settings"
+  ],
+  "settings.tabsAccessible": [
+    "Раздел настроек",
+    "Settings section"
+  ],
+  "settings.themeTitle": [
+    "Оформление программы",
+    "Application appearance"
+  ],
+  "settings.themeHelp": [
+    "Тема меняет всё окно: панели, полотно, карточки, поля, подсветку и служебные окна.",
+    "The theme changes the entire window: panels, canvas, cards, fields, highlights and utility windows."
+  ],
+  "settings.themeChoice": [
+    "Выбор оформления",
+    "Choose appearance"
+  ],
+  "settings.themeCount": [
+    "{count} вариантов",
+    "{count} themes"
+  ],
+  "settings.themeStandard": [
+    "Стандартное",
+    "Default"
+  ],
+  "settings.themeHighContrast": [
+    "Высокая контрастность",
+    "High Contrast"
+  ]
+}

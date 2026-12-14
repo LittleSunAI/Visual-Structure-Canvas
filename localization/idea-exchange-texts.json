@@ -1,0 +1,742 @@
+{
+  "idea.exchange.exchange001": [
+    "Файлы проекта",
+    "Project files"
+  ],
+  "idea.exchange.exchange002": [
+    "<div class=\"ia-export-file-row\"><span class=\"ia-export-file-icon\" aria-hidden=\"true\">{p0}</span><span title=\"{p1}\">{p2}</span><small>{p3}</small><button type=\"button\" data-exchange-snapshot-exclude=\"{p4}\" aria-label=\"Исключить {p5}\" title=\"Исключить из ZIP\">×</button></div>",
+    "<div class=\"ia-export-file-row\"><span class=\"ia-export-file-icon\" aria-hidden=\"true\">{p0}</span><span title=\"{p1}\">{p2}</span><small>{p3}</small><button type=\"button\" data-exchange-snapshot-exclude=\"{p4}\" aria-label=\"Exclude {p5}\" title=\"Exclude from ZIP\">×</button></div>"
+  ],
+  "idea.exchange.exchange003": [
+    "<section class=\"ia-export-file-group ia-export-excluded\"><header><span aria-hidden=\"true\">↶</span><strong>Исключено</strong><small>{p0}</small></header>{p1}</section>",
+    "<section class=\"ia-export-file-group ia-export-excluded\"><header><span aria-hidden=\"true\">↶</span><strong>Excluded</strong><small>{p0}</small></header>{p1}</section>"
+  ],
+  "idea.exchange.exchange004": [
+    "<div class=\"ia-export-file-row\"><span class=\"ia-export-file-icon\" aria-hidden=\"true\">×</span><span title=\"{p0}\">{p1}</span><small></small><button type=\"button\" data-exchange-snapshot-restore=\"{p2}\" aria-label=\"Вернуть {p3}\" title=\"Вернуть в ZIP\">↶</button></div>",
+    "<div class=\"ia-export-file-row\"><span class=\"ia-export-file-icon\" aria-hidden=\"true\">×</span><span title=\"{p0}\">{p1}</span><small></small><button type=\"button\" data-exchange-snapshot-restore=\"{p2}\" aria-label=\"Restore {p3}\" title=\"Restore to ZIP\">↶</button></div>"
+  ],
+  "idea.exchange.exchange005": [
+    "<div class=\"ia-export-selection\"><div class=\"ia-export-selection-head\"><div><b>Состав ZIP</b><small>{p0} файлов · {p1}</small></div><div class=\"ia-export-selection-add\"><button type=\"button\" data-exchange-snapshot-add=\"files\">+ Файлы</button><button type=\"button\" data-exchange-snapshot-add=\"folder\">+ Папка</button></div></div><div class=\"ia-export-file-list\">{p2}{p3}</div><p class=\"ia-exchange-hint\">Крестик исключает файл только из этого ZIP. Исходные файлы проекта не меняются.</p><div class=\"ia-exchange-panel-actions\"><button type=\"button\" data-exchange-details>Подробнее</button><button type=\"button\" class=\"primary\" data-exchange-finalize{p4}>Создать ZIP</button><button type=\"button\" data-exchange-cancel>Отмена</button></div></div>",
+    "<div class=\"ia-export-selection\"><div class=\"ia-export-selection-head\"><div><b>ZIP contents</b><small>{p0} files · {p1}</small></div><div class=\"ia-export-selection-add\"><button type=\"button\" data-exchange-snapshot-add=\"files\">+ Files</button><button type=\"button\" data-exchange-snapshot-add=\"folder\">+ Folder</button></div></div><div class=\"ia-export-file-list\">{p2}{p3}</div><p class=\"ia-exchange-hint\">The × excludes a file from this ZIP only. The original project files are unchanged.</p><div class=\"ia-exchange-panel-actions\"><button type=\"button\" data-exchange-details>More details</button><button type=\"button\" class=\"primary\" data-exchange-finalize{p4}>Create ZIP</button><button type=\"button\" data-exchange-cancel>Cancel</button></div></div>"
+  ],
+  "idea.exchange.exchange006": [
+    "<p class=\"ia-export-selection-empty\">В составе пока нет файлов.</p>",
+    "<p class=\"ia-export-selection-empty\">There are no files yet.</p>"
+  ],
+  "idea.exchange.exchange007": [
+    "Запускаю импорт",
+    "Starting import"
+  ],
+  "idea.exchange.exchange008": [
+    "Запускаю создание ZIP",
+    "Starting ZIP creation"
+  ],
+  "idea.exchange.exchange009": [
+    "Подготавливаю фоновую операцию",
+    "Preparing background operation"
+  ],
+  "idea.exchange.exchange010": [
+    "Готово к созданию",
+    "Ready to create"
+  ],
+  "idea.exchange.exchange011": [
+    "После запуска здесь появится ход выполнения",
+    "Progress will appear here after launch"
+  ],
+  "idea.exchange.exchange012": [
+    "Собираю сведения о проекте",
+    "Gathering project information"
+  ],
+  "idea.exchange.exchange013": [
+    "Подготавливаю файлы для анализа",
+    "Preparing files for analysis"
+  ],
+  "idea.exchange.exchange014": [
+    "Изучаю программу",
+    "Analyzing the app"
+  ],
+  "idea.exchange.exchange015": [
+    "Быстрый анализ выполняется в фоне",
+    "Quick analysis is running in the background"
+  ],
+  "idea.exchange.exchange016": [
+    "Изучаю программу",
+    "Analyzing the app"
+  ],
+  "idea.exchange.exchange017": [
+    "Подробный анализ выполняется в фоне",
+    "Detailed analysis is running in the background"
+  ],
+  "idea.exchange.exchange018": [
+    "Уточняю состав проекта",
+    "Refining the project contents"
+  ],
+  "idea.exchange.exchange019": [
+    "Дополняю снимок программы",
+    "Adding to the app snapshot"
+  ],
+  "idea.exchange.exchange020": [
+    "Проверяю полноту пакета",
+    "Checking package completeness"
+  ],
+  "idea.exchange.exchange021": [
+    "Независимая проверка снимка",
+    "Independent snapshot check"
+  ],
+  "idea.exchange.exchange022": [
+    "Исправляю пакет после проверки",
+    "Fixing the package after review"
+  ],
+  "idea.exchange.exchange023": [
+    "Повторная проверка снимка",
+    "Rechecking the snapshot"
+  ],
+  "idea.exchange.exchange024": [
+    "Анализ проекта завершён",
+    "Project analysis complete"
+  ],
+  "idea.exchange.exchange025": [
+    "Ожидается подтверждение снимка",
+    "Waiting for snapshot confirmation"
+  ],
+  "idea.exchange.exchange026": [
+    "Сохраняю снимок проекта",
+    "Saving project snapshot"
+  ],
+  "idea.exchange.exchange027": [
+    "Копирую проверенные файлы",
+    "Copying verified files"
+  ],
+  "idea.exchange.exchange028": [
+    "Публикую снимок проекта",
+    "Publishing project snapshot"
+  ],
+  "idea.exchange.exchange029": [
+    "Завершаю подготовку",
+    "Finishing preparation"
+  ],
+  "idea.exchange.exchange030": [
+    "Подготавливаю состав ZIP",
+    "Preparing ZIP contents"
+  ],
+  "idea.exchange.exchange031": [
+    "Проверяю документы и снимок программы",
+    "Checking documents and application snapshot"
+  ],
+  "idea.exchange.exchange032": [
+    "ZIP готов к сохранению",
+    "ZIP ready to save"
+  ],
+  "idea.exchange.exchange033": [
+    "Выберите «Сохранить ZIP»",
+    "Select “Save ZIP”"
+  ],
+  "idea.exchange.exchange034": [
+    "Создаю ZIP проекта",
+    "Creating project ZIP"
+  ],
+  "idea.exchange.exchange035": [
+    "Архив собирается в фоне",
+    "Archive is being prepared in the background"
+  ],
+  "idea.exchange.exchange036": [
+    "Безопасно сохраняю файл",
+    "Saving file safely"
+  ],
+  "idea.exchange.exchange037": [
+    "Завершаю запись ZIP",
+    "Finishing ZIP write"
+  ],
+  "idea.exchange.exchange038": [
+    "ZIP проекта создан",
+    "Project ZIP created"
+  ],
+  "idea.exchange.exchange039": [
+    "Файл готов",
+    "File is ready"
+  ],
+  "idea.exchange.exchange040": [
+    "Создание отменено",
+    "Creation canceled"
+  ],
+  "idea.exchange.exchange041": [
+    "Файл не изменён",
+    "File unchanged"
+  ],
+  "idea.exchange.exchange042": [
+    "Не удалось проанализировать проект",
+    "Could not analyze the project"
+  ],
+  "idea.exchange.exchange043": [
+    "Откройте подробности",
+    "Open details"
+  ],
+  "idea.exchange.exchange044": [
+    "Не удалось создать ZIP",
+    "Could not create ZIP"
+  ],
+  "idea.exchange.exchange045": [
+    "Откройте подробности",
+    "Open details"
+  ],
+  "idea.exchange.exchange046": [
+    "Операция не выполнена",
+    "Operation failed"
+  ],
+  "idea.exchange.exchange047": [
+    "Готово",
+    "Done"
+  ],
+  "idea.exchange.exchange048": [
+    "Выполняется в фоне",
+    "Running in the background"
+  ],
+  "idea.exchange.exchange049": [
+    "Статус обновляется автоматически",
+    "Status updates automatically"
+  ],
+  "idea.exchange.exchange050": [
+    "<option value=\"program\"{p0}>Только программа</option>",
+    "<option value=\"program\"{p0}>Program only</option>"
+  ],
+  "idea.exchange.exchange051": [
+    "<option value=\"current\"{p0}>Программа + текущая идея</option>",
+    "<option value=\"current\"{p0}>Program + current idea</option>"
+  ],
+  "idea.exchange.exchange052": [
+    "<option value=\"current\" disabled>Программа + текущая идея — проработки ещё нет</option>",
+    "<option value=\"current\" disabled>Program + current idea — no idea development yet</option>"
+  ],
+  "idea.exchange.exchange053": [
+    "<option value=\"quick\"{p0}>Быстрый анализ</option><option value=\"deep\"{p1}>Подробный анализ</option>",
+    "<option value=\"quick\"{p0}>Quick analysis</option><option value=\"deep\"{p1}>In-depth analysis</option>"
+  ],
+  "idea.exchange.exchange054": [
+    "Архив не прошёл проверку",
+    "Archive validation failed"
+  ],
+  "idea.exchange.exchange055": [
+    "Принято {p0} · отклонено {p1}",
+    "Accepted {p0} · rejected {p1}"
+  ],
+  "idea.exchange.exchange056": [
+    "<button type=\"button\" data-exchange-details>Подробнее</button>",
+    "<button type=\"button\" data-exchange-details>Details</button>"
+  ],
+  "idea.exchange.exchange057": [
+    "<button type=\"button\" data-exchange-new-import>Новый импорт</button>",
+    "<button type=\"button\" data-exchange-new-import>New import</button>"
+  ],
+  "idea.exchange.exchange058": [
+    "<button type=\"button\" class=\"primary\" data-exchange-draft-ai-commit>Принять AI-черновик</button>",
+    "<button type=\"button\" class=\"primary\" data-exchange-draft-ai-commit>Accept AI draft</button>"
+  ],
+  "idea.exchange.exchange059": [
+    "<button type=\"button\" class=\"primary\" data-exchange-draft-commit>Создать новый черновик</button>",
+    "<button type=\"button\" class=\"primary\" data-exchange-draft-commit>Create new draft</button>"
+  ],
+  "idea.exchange.exchange060": [
+    "<button type=\"button\" class=\"primary\" data-exchange-draft-prepare>Восстановить самостоятельно</button><button type=\"button\" data-exchange-draft-ai-prepare>Подготовить AI-черновик</button>",
+    "<button type=\"button\" class=\"primary\" data-exchange-draft-prepare>Restore manually</button><button type=\"button\" data-exchange-draft-ai-prepare>Prepare AI draft</button>"
+  ],
+  "idea.exchange.exchange061": [
+    "<label class=\"ia-exchange-conflict\"><span>{p0}{p1}</span><select data-exchange-conflict=\"{p2}\"><option value=\"\">Выберите решение</option><option value=\"keep_current\">Сохранить текущее</option><option value=\"accept_imported\">Принять импорт</option><option value=\"accept_proposed\">Принять объединённое</option><option value=\"edited\">Отредактировать итог</option></select></label>",
+    "<label class=\"ia-exchange-conflict\"><span>{p0}{p1}</span><select data-exchange-conflict=\"{p2}\"><option value=\"\">Choose a resolution</option><option value=\"keep_current\">Keep current</option><option value=\"accept_imported\">Accept import</option><option value=\"accept_proposed\">Accept merged version</option><option value=\"edited\">Edit final version</option></select></label>"
+  ],
+  "idea.exchange.exchange062": [
+    " · обязательно",
+    " · required"
+  ],
+  "idea.exchange.exchange063": [
+    "Подтвердить полную замену",
+    "Confirm full replacement"
+  ],
+  "idea.exchange.exchange064": [
+    "Применить внедрение через ИИ",
+    "Apply AI implementation"
+  ],
+  "idea.exchange.exchange065": [
+    "<button type=\"button\" class=\"primary\" data-exchange-merge>Подготовить внедрение через ИИ</button>",
+    "<button type=\"button\" class=\"primary\" data-exchange-merge>Prepare AI implementation</button>"
+  ],
+  "idea.exchange.exchange066": [
+    "<button type=\"button\" disabled>Для ИИ-внедрения сначала создайте проработку</button>",
+    "<button type=\"button\" disabled>Develop an idea first to apply changes with AI</button>"
+  ],
+  "idea.exchange.exchange067": [
+    "<button type=\"button\" class=\"primary\" data-exchange-replace>Подготовить полную замену</button>",
+    "<button type=\"button\" class=\"primary\" data-exchange-replace>Prepare full replacement</button>"
+  ],
+  "idea.exchange.exchange068": [
+    "<button type=\"button\" class=\"primary\" data-exchange-import-commit>Создать идею из ZIP</button>",
+    "<button type=\"button\" class=\"primary\" data-exchange-import-commit>Create idea from ZIP</button>"
+  ],
+  "idea.exchange.exchange069": [
+    "<button type=\"button\" disabled>Проверка ZIP…</button><button type=\"button\" data-exchange-cancel>Отмена</button>",
+    "<button type=\"button\" disabled>Checking ZIP…</button><button type=\"button\" data-exchange-cancel>Cancel</button>"
+  ],
+  "idea.exchange.exchange070": [
+    "<button type=\"button\" class=\"primary\" data-exchange-import{p0}>Выбрать ZIP</button>",
+    "<button type=\"button\" class=\"primary\" data-exchange-import{p0}>Choose ZIP</button>"
+  ],
+  "idea.exchange.exchange071": [
+    "<div class=\"ia-exchange-result{p0}\"><div class=\"ia-exchange-result-mark\">ZIP</div><div class=\"ia-exchange-result-copy\"><strong>{p1}</strong><small>{p2} · {p3}</small></div><div class=\"ia-exchange-result-actions\"><button type=\"button\" data-exchange-copy-export=\"{p4}\"{p5} title=\"Скопировать ZIP как файл\">Копировать</button><button type=\"button\" data-exchange-save-copy=\"{p6}\"{p7} title=\"Сохранить ещё одну копию в выбранную папку\">Сохранить копию…</button><button type=\"button\" data-exchange-reveal-export=\"{p8}\"{p9} title=\"Показать ZIP в папке проекта\">Папка</button></div>{p10}</div>",
+    "<div class=\"ia-exchange-result{p0}\"><div class=\"ia-exchange-result-mark\">ZIP</div><div class=\"ia-exchange-result-copy\"><strong>{p1}</strong><small>{p2} · {p3}</small></div><div class=\"ia-exchange-result-actions\"><button type=\"button\" data-exchange-copy-export=\"{p4}\"{p5} title=\"Copy ZIP as a file\">Copy</button><button type=\"button\" data-exchange-save-copy=\"{p6}\"{p7} title=\"Save another copy to the selected folder\">Save another copy…</button><button type=\"button\" data-exchange-reveal-export=\"{p8}\"{p9} title=\"Show ZIP in the project folder\">Folder</button></div>{p10}</div>"
+  ],
+  "idea.exchange.exchange072": [
+    "ZIP проекта",
+    "Project ZIP"
+  ],
+  "idea.exchange.exchange073": [
+    "<small class=\"ia-exchange-result-missing\">Файл был перемещён или удалён</small>",
+    "<small class=\"ia-exchange-result-missing\">The file was moved or deleted</small>"
+  ],
+  "idea.exchange.exchange074": [
+    "<div class=\"ia-exchange-history empty\">Для этой капсулы экспортов ещё нет</div>",
+    "<div class=\"ia-exchange-history empty\">There are no exports for this capsule yet</div>"
+  ],
+  "idea.exchange.exchange075": [
+    "<article class=\"ia-exchange-panel\"><b>{p0}</b><p>Операция выполняется в фоне. Импорт при этом остаётся доступен.</p><div class=\"ia-exchange-panel-actions\"><button type=\"button\" disabled>Выполняется…</button><button type=\"button\" data-exchange-cancel{p1}>Отмена</button></div></article>",
+    "<article class=\"ia-exchange-panel\"><b>{p0}</b><p>The operation is running in the background. Import remains available.</p><div class=\"ia-exchange-panel-actions\"><button type=\"button\" disabled>In progress…</button><button type=\"button\" data-exchange-cancel{p1}>Cancel</button></div></article>"
+  ],
+  "idea.exchange.exchange076": [
+    "Подготавливаю состав ZIP",
+    "Preparing ZIP contents"
+  ],
+  "idea.exchange.exchange077": [
+    "Создаю ZIP проекта",
+    "Creating project ZIP"
+  ],
+  "idea.exchange.exchange078": [
+    "ZIP сохранён в проекте",
+    "ZIP saved in the project"
+  ],
+  "idea.exchange.exchange079": [
+    "Экспорт не завершён",
+    "Export did not complete"
+  ],
+  "idea.exchange.exchange080": [
+    "Создать ZIP проекта",
+    "Create project ZIP"
+  ],
+  "idea.exchange.exchange081": [
+    "Архив уже готов. Его можно скопировать, открыть в папке проекта или сохранить дополнительную копию.",
+    "The archive is ready. You can copy it, open it in the project folder, or save an additional copy."
+  ],
+  "idea.exchange.exchange082": [
+    "Сначала будет показан компактный список файлов. После подтверждения ZIP автоматически сохранится внутри текущего проекта.",
+    "A compact file list will appear first. After confirmation, the ZIP will be saved automatically inside the current project."
+  ],
+  "idea.exchange.exchange083": [
+    "<button type=\"button\" data-exchange-details>Подробнее</button>",
+    "<button type=\"button\" data-exchange-details>More details</button>"
+  ],
+  "idea.exchange.exchange084": [
+    "Повторить",
+    "Retry"
+  ],
+  "idea.exchange.exchange085": [
+    "Подготовить состав ZIP",
+    "Prepare ZIP contents"
+  ],
+  "idea.exchange.exchange086": [
+    "<div class=\"ia-exchange-config\"><label><span>Состав архива</span><select data-exchange-source{p0}>{p1}</select></label><label><span>Анализ программы</span><select data-exchange-snapshot{p2}>{p3}</select></label></div><p class=\"ia-exchange-hint\">{p4}</p>{p5}{p6}{p7}",
+    "<div class=\"ia-exchange-config\"><label><span>Archive contents</span><select data-exchange-source{p0}>{p1}</select></label><label><span>Program analysis</span><select data-exchange-snapshot{p2}>{p3}</select></label></div><p class=\"ia-exchange-hint\">{p4}</p>{p5}{p6}{p7}"
+  ],
+  "idea.exchange.exchange087": [
+    "В ZIP попадут программа и заполненные документы текущей идеи.",
+    "The ZIP will contain the program and the completed documents for the current idea."
+  ],
+  "idea.exchange.exchange088": [
+    "В ZIP попадёт программа, а документы идеи останутся пустыми для новой проработки.",
+    "The ZIP will contain the program, while the idea documents will remain empty for developing a new idea."
+  ],
+  "idea.exchange.exchange089": [
+    "<div class=\"ia-exchange-config single\"><label><span>Как применить ZIP</span><select data-exchange-import-mode{p0}><option value=\"replace\"{p1}>Полностью заменить текущую идею</option><option value=\"ai\"{p2}>Внедрить изменения через ИИ</option></select></label></div><p class=\"ia-exchange-hint\">{p3}</p>{p4}<article class=\"ia-exchange-panel\"><b>Импортировать в эту капсулу</b><p>{p5}</p>{p6}<div>{p7}</div></article>",
+    "<div class=\"ia-exchange-config single\"><label><span>How to apply the ZIP</span><select data-exchange-import-mode{p0}><option value=\"replace\"{p1}>Fully replace the current idea</option><option value=\"ai\"{p2}>Apply changes through AI</option></select></label></div><p class=\"ia-exchange-hint\">{p3}</p>{p4}<article class=\"ia-exchange-panel\"><b>Import into this capsule</b><p>{p5}</p>{p6}<div>{p7}</div></article>"
+  ],
+  "idea.exchange.exchange090": [
+    "ИИ прочитает все документы, согласует их и покажет конфликты до применения.",
+    "AI will read all the documents, reconcile them, and show conflicts before applying the changes."
+  ],
+  "idea.exchange.exchange091": [
+    "Все документы идеи будут заменены одной обратимой ревизией после проверки ZIP.",
+    "All idea documents will be replaced in a single reversible revision after the ZIP is checked."
+  ],
+  "idea.exchange.exchange092": [
+    "Капсула не выбрана",
+    "No capsule selected"
+  ],
+  "idea.exchange.exchange093": [
+    "Экспорт проекта",
+    "Export project"
+  ],
+  "idea.exchange.exchange094": [
+    "Импорт проекта",
+    "Import project"
+  ],
+  "idea.exchange.exchange095": [
+    "Создание ZIP для передачи в ChatGPT",
+    "Creating a ZIP to share with ChatGPT"
+  ],
+  "idea.exchange.exchange096": [
+    "Проверка ZIP и применение к текущей идее",
+    "Checking the ZIP and applying it to the current idea"
+  ],
+  "idea.exchange.exchange097": [
+    "<aside class=\"ia-exchange-zone ia-exchange-drawer\" aria-label=\"{p0}\"><header><span>{p1}</span><div><strong>{p2}</strong><small>{p3} · {p4}</small></div><button type=\"button\" class=\"ia-exchange-close\" data-exchange-close aria-label=\"Закрыть обмен\" title=\"Закрыть\">×</button></header><div class=\"ia-exchange-drawer-body\">{p5}{p6}</div></aside>",
+    "<aside class=\"ia-exchange-zone ia-exchange-drawer\" aria-label=\"{p0}\"><header><span>{p1}</span><div><strong>{p2}</strong><small>{p3} · {p4}</small></div><button type=\"button\" class=\"ia-exchange-close\" data-exchange-close aria-label=\"Close exchange\" title=\"Close\">×</button></header><div class=\"ia-exchange-drawer-body\">{p5}{p6}</div></aside>"
+  ],
+  "idea.exchange.exchange098": [
+    "Текущая капсула",
+    "Current capsule"
+  ],
+  "idea.exchange.exchange099": [
+    "Операция обмена не выполнена",
+    "Exchange operation failed"
+  ],
+  "idea.exchange.exchange100": [
+    "У этой капсулы ещё нет текущей проработки.",
+    "This capsule has no current idea development yet."
+  ],
+  "idea.exchange.exchange101": [
+    "Состав ZIP уже не готов к подтверждению.",
+    "The ZIP contents are no longer ready for confirmation."
+  ],
+  "idea.exchange.exchange102": [
+    "ZIP сохранён в проекте: {p0}",
+    "ZIP saved in the project: {p0}"
+  ],
+  "idea.exchange.exchange103": [
+    "Снимок соответствует текущим файлам проекта",
+    "Snapshot matches the current project files"
+  ],
+  "idea.exchange.exchange104": [
+    "Снимок устарел: файлы проекта изменились",
+    "Snapshot is out of date: project files have changed"
+  ],
+  "idea.exchange.exchange105": [
+    "Снимок удалён из повторного выбора",
+    "Snapshot removed from the selection list"
+  ],
+  "idea.exchange.exchange106": [
+    "Импортирована новая независимая проработка",
+    "New independent idea development imported"
+  ],
+  "idea.exchange.exchange107": [
+    "Создана новая черновая проработка",
+    "New draft idea development created"
+  ],
+  "idea.exchange.exchange108": [
+    "Создан новый AI-восстановленный черновик",
+    "New AI-restored draft created"
+  ],
+  "idea.exchange.exchange109": [
+    "Документы идеи полностью заменены",
+    "Idea documents completely replaced"
+  ],
+  "idea.exchange.exchange110": [
+    "ИИ-внедрение применено ко всем документам",
+    "AI implementation applied to all documents"
+  ],
+  "idea.exchange.exchange111": [
+    "ZIP скопирован в буфер как файл",
+    "ZIP copied to the clipboard as a file"
+  ],
+  "idea.exchange.exchange112": [
+    "Не удалось скопировать ZIP",
+    "Could not copy ZIP"
+  ],
+  "idea.exchange.exchange113": [
+    "Копия ZIP сохранена в выбранную папку",
+    "ZIP copy saved to the selected folder"
+  ],
+  "idea.exchange.exchange114": [
+    "Не удалось сохранить копию ZIP",
+    "Could not save ZIP copy"
+  ],
+  "idea.exchange.exchange115": [
+    "Не удалось открыть папку",
+    "Could not open folder"
+  ],
+  "idea.exchange.exchange116": [
+    "<h2>Итоговый текст конфликтного блока</h2><textarea aria-label=\"Итоговый текст\" rows=\"9\" style=\"width:100%;box-sizing:border-box\"></textarea><div class=\"ia-dialog-actions\"><button type=\"button\" data-cancel>Отмена</button><button type=\"button\" class=\"primary\" data-apply>Применить</button></div>",
+    "<h2>Final text for the conflict block</h2><textarea aria-label=\"Final text\" rows=\"9\" style=\"width:100%;box-sizing:border-box\"></textarea><div class=\"ia-dialog-actions\"><button type=\"button\" data-cancel>Cancel</button><button type=\"button\" class=\"primary\" data-apply>Apply</button></div>"
+  ],
+  "idea.exchange.exchange117": [
+    "Введите итоговый текст",
+    "Enter the final text"
+  ],
+  "idea.exchange.exchange118": [
+    "Источник: {p0}",
+    "Source: {p0}"
+  ],
+  "idea.exchange.exchange119": [
+    "выбранная проработка",
+    "selected idea development"
+  ],
+  "idea.exchange.exchange120": [
+    "чистая заготовка",
+    "clean template"
+  ],
+  "idea.exchange.exchange121": [
+    "Поколение: {p0}",
+    "Generation: {p0}"
+  ],
+  "idea.exchange.exchange122": [
+    "Контекст программы: {p0}",
+    "Program context: {p0}"
+  ],
+  "idea.exchange.exchange123": [
+    "включённый снимок",
+    "snapshot included"
+  ],
+  "idea.exchange.exchange124": [
+    "не включён",
+    "not included"
+  ],
+  "idea.exchange.exchange125": [
+    "Элементов: {p0}",
+    "Items: {p0}"
+  ],
+  "idea.exchange.exchange126": [
+    "Объём: {p0} байт",
+    "Size: {p0} bytes"
+  ],
+  "idea.exchange.exchange127": [
+    "Дополнительных сведений нет.",
+    "No additional information."
+  ],
+  "idea.exchange.exchange128": [
+    "<div class=\"ia-dialog-card\"><h2>Подробности операции</h2><p style=\"white-space:pre-line\">{p0}</p><div class=\"ia-dialog-actions\"><button type=\"button\" class=\"primary\" data-close>Закрыть</button></div></div>",
+    "<div class=\"ia-dialog-card\"><h2>Operation details</h2><p style=\"white-space:pre-line\">{p0}</p><div class=\"ia-dialog-actions\"><button type=\"button\" class=\"primary\" data-close>Close</button></div></div>"
+  ],
+  "idea.exchange.exchange129": [
+    "Подробный",
+    "Detailed"
+  ],
+  "idea.exchange.exchange130": [
+    "Быстрый",
+    "Quick"
+  ],
+  "idea.exchange.exchange131": [
+    "<div class=\"ia-dialog-card\"><h2>Проверить LLM-снимок программы</h2><p>Режим: {p0}<br>Модель: {p1}<br>Файлов: {p2}<br>Объём: {p3} байт<br>Предупреждений: {p4}</p><p>{p5}</p><p>До подтверждения снимок не записан. После записи сохранятся текущая и предыдущая версии каждого режима.</p><div class=\"ia-dialog-actions\"><button type=\"button\" data-cancel>Отмена</button><button type=\"button\" class=\"primary\" data-confirm>Сохранить снимок</button></div></div>",
+    "<div class=\"ia-dialog-card\"><h2>Review the program LLM snapshot</h2><p>Mode: {p0}<br>Model: {p1}<br>Files: {p2}<br>Size: {p3} bytes<br>Warnings: {p4}</p><p>{p5}</p><p>The snapshot has not been written before confirmation. After it is saved, the current and previous versions of each mode will be retained.</p><div class=\"ia-dialog-actions\"><button type=\"button\" data-cancel>Cancel</button><button type=\"button\" class=\"primary\" data-confirm>Save snapshot</button></div></div>"
+  ],
+  "idea.exchange.exchange132": [
+    "выбранная в настройках",
+    "selected in settings"
+  ],
+  "idea.exchange.exchange133": [
+    "LLM завершила сборку и Canvas проверил точность копий.",
+    "The LLM completed the build and Canvas verified the copies' accuracy."
+  ],
+  "idea.exchange.exchange134": [
+    "Подготовить полную замену?",
+    "Prepare a full replacement?"
+  ],
+  "idea.exchange.exchange135": [
+    "Подготовить внедрение через ИИ?",
+    "Prepare AI-assisted implementation?"
+  ],
+  "idea.exchange.exchange136": [
+    "Все пять основных документов текущей идеи будут заменены содержимым ZIP. Перед применением Canvas сохранит предыдущую ревизию для восстановления.",
+    "All five core documents for the current idea will be replaced with the ZIP contents. Before applying, Canvas will save the previous revision for recovery."
+  ],
+  "idea.exchange.exchange137": [
+    "ИИ прочитает текущие и импортированные документы, обновит все пять документов и покажет реальные конфликты до применения.",
+    "AI will read the current and imported documents, update all five documents, and show actual conflicts before application."
+  ],
+  "idea.exchange.exchange138": [
+    "В архиве есть неоднозначно заполненные разделы — они будут импортированы без автоматического повышения стадии.",
+    "The archive contains ambiguously completed sections; they will be imported without automatically advancing the stage."
+  ],
+  "idea.exchange.exchange139": [
+    "Этот архив уже импортировался ранее.",
+    "This archive was imported before."
+  ],
+  "idea.exchange.exchange140": [
+    "<div class=\"ia-dialog-card\"><h2>{p0}</h2><p>{p1}</p>{p2}<div class=\"ia-dialog-actions\"><button type=\"button\" data-cancel>Отмена</button><button type=\"button\" class=\"primary\" data-confirm>Продолжить</button></div></div>",
+    "<div class=\"ia-dialog-card\"><h2>{p0}</h2><p>{p1}</p>{p2}<div class=\"ia-dialog-actions\"><button type=\"button\" data-cancel>Cancel</button><button type=\"button\" class=\"primary\" data-confirm>Continue</button></div></div>"
+  ],
+  "idea.exchange.exchange141": [
+    "Часть обязательных смысловых областей не подтверждена автоматически. Стадия не будет повышена без доказательств.",
+    "Some required areas of meaning were not automatically confirmed. The stage will not advance without evidence."
+  ],
+  "idea.exchange.exchange142": [
+    "Этот точный результат уже импортировался. Будет создана ещё одна независимая проработка.",
+    "This exact result was already imported. Another independent idea development will be created."
+  ],
+  "idea.exchange.exchange143": [
+    "<div class=\"ia-dialog-card\"><h2>Подтвердите импорт</h2>{p0}<div class=\"ia-dialog-actions\"><button type=\"button\" data-cancel>Отмена</button><button type=\"button\" class=\"primary\" data-confirm>Импортировать новой идеей</button></div></div>",
+    "<div class=\"ia-dialog-card\"><h2>Confirm import</h2>{p0}<div class=\"ia-dialog-actions\"><button type=\"button\" data-cancel>Cancel</button><button type=\"button\" class=\"primary\" data-confirm>Import as a new idea</button></div></div>"
+  ],
+  "idea.exchange.exchange144": [
+    "Идея уже переключена.",
+    "The idea has already been switched."
+  ],
+  "idea.exchange.exchange145": [
+    "Идея уже переключена.",
+    "Idea has already been switched."
+  ],
+  "idea.exchange.exchange146": [
+    "Загружаю состояние…",
+    "Loading state…"
+  ],
+  "idea.exchange.exchange147": [
+    "Экспорт проекта",
+    "Export project"
+  ],
+  "idea.exchange.exchange148": [
+    "Импорт проекта",
+    "Import project"
+  ],
+  "idea.exchange.exchange149": [
+    "Закрыть",
+    "Close"
+  ],
+  "idea.exchange.exchange150": [
+    "Загружаю состояние…",
+    "Loading state…"
+  ],
+  "idea.exchange.exchange151": [
+    "Снимок другой капсулы",
+    "Snapshot of another capsule"
+  ],
+  "idea.exchange.exchange152": [
+    " Папка",
+    " Folder"
+  ],
+  "idea.exchange.exchange153": [
+    " Файлы",
+    " Files"
+  ],
+  "idea.exchange.bytes": [
+    "Б",
+    "B"
+  ],
+  "idea.exchange.kilobytes": [
+    "КБ",
+    "KB"
+  ],
+  "idea.exchange.megabytes": [
+    "МБ",
+    "MB"
+  ],
+  "idea.exchange.deleteSnapshot": [
+    "<div class=\"ia-dialog-card\"><h2>Удалить снимок?</h2><p>Ссылок в экспортах: {p0}<br>Ссылок в импортах: {p1}<br>Старые ZIP и импортированные источники не изменятся.</p><div class=\"ia-dialog-actions\"><button type=\"button\" data-cancel>Отмена</button><button type=\"button\" class=\"primary\" data-confirm>Удалить снимок</button></div></div>",
+    "<div class=\"ia-dialog-card\"><h2>Delete snapshot?</h2><p>Export references: {p0}<br>Import references: {p1}<br>Existing ZIP files and imported sources will remain unchanged.</p><div class=\"ia-dialog-actions\"><button type=\"button\" data-cancel>Cancel</button><button type=\"button\" class=\"primary\" data-confirm>Delete snapshot</button></div></div>"
+  ],
+  "idea.exchange.menu001": [
+    "Проверить идею",
+    "Review idea"
+  ],
+  "idea.exchange.menu002": [
+    "финальный продуктовый контракт",
+    "final product contract"
+  ],
+  "idea.exchange.menu003": [
+    "Внедрить проверенную идею",
+    "Implement reviewed idea"
+  ],
+  "idea.exchange.menu004": [
+    "Новая техническая проработка",
+    "New technical design"
+  ],
+  "idea.exchange.menu005": [
+    "Начать техническую проработку",
+    "Start technical design"
+  ],
+  "idea.exchange.menu006": [
+    "из проверенной IDEA.md",
+    "from reviewed IDEA.md"
+  ],
+  "idea.exchange.menu007": [
+    "Проверить техническую проработку",
+    "Review technical design"
+  ],
+  "idea.exchange.menu008": [
+    "итоговый технический контракт",
+    "final technical contract"
+  ],
+  "idea.exchange.menu009": [
+    "Передать во внедрение",
+    "Send for implementation"
+  ],
+  "idea.exchange.menu010": [
+    "принять проверенную технику",
+    "accept reviewed technical design"
+  ],
+  "idea.exchange.menu011": [
+    "Создать подробный план",
+    "Create detailed plan"
+  ],
+  "idea.exchange.menu012": [
+    "Создать обычный план",
+    "Create standard plan"
+  ],
+  "idea.exchange.menu013": [
+    "отдельная ветка",
+    "separate branch"
+  ],
+  "idea.exchange.menu014": [
+    "Внедрить {p0} план",
+    "Implement the {p0} plan"
+  ],
+  "idea.exchange.menu015": [
+    "подробный",
+    "detailed"
+  ],
+  "idea.exchange.menu016": [
+    "обычный",
+    "standard"
+  ],
+  "idea.exchange.menu017": [
+    "{p0} шагов",
+    "Steps: {p0}"
+  ],
+  "idea.exchange.menu018": [
+    "Открыть этап",
+    "Open stage"
+  ],
+  "idea.exchange.menu019": [
+    "Повторить действие?",
+    "Repeat action?"
+  ],
+  "idea.exchange.menu020": [
+    "Да, выполнить",
+    "Yes, run"
+  ],
+  "idea.exchange.menu021": [
+    "Нет",
+    "No"
+  ],
+  "idea.exchange.menu022": [
+    "Копировать текст",
+    "Copy text"
+  ],
+  "idea.exchange.menu023": [
+    "Оглавление документа",
+    "Document outline"
+  ],
+  "idea.exchange.menu024": [
+    "Заголовок",
+    "Heading"
+  ],
+  "idea.exchange.menu025": [
+    "Этапы",
+    "Stages"
+  ],
+  "idea.exchange.menu026": [
+    "Документы этапа",
+    "Stage documents"
+  ],
+  "idea.exchange.menu027": [
+    "Экспорт…",
+    "Export…"
+  ],
+  "idea.exchange.menu028": [
+    "Импорт…",
+    "Import…"
+  ]
+}

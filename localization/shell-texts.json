@@ -1,0 +1,659 @@
+{
+ "shell.files.saveFailed": [
+  "Не удалось сохранить проект: {detail}",
+  "Could not save the project: {detail}"
+ ],
+ "shell.files.projectSaved": [
+  "Проект сохранён · новых ссылок на документы: {links}",
+  "Project saved · new document links: {links}"
+ ],
+ "shell.files.projectSavedMissing": [
+  "Проект сохранён · новых ссылок на документы: {links} · недоступно: {missing}",
+  "Project saved · new document links: {links} · unavailable: {missing}"
+ ],
+ "shell.files.jsonCopied": [
+  "JSON скопирован",
+  "JSON copied"
+ ],
+ "shell.files.jsonDownloaded": [
+  "Полный JSON проекта скачан",
+  "Full project JSON downloaded"
+ ],
+ "shell.files.portableCopy": [
+  "Переносимая копия создана · файлов: {copied}",
+  "Portable copy created · files: {copied}"
+ ],
+ "shell.files.portableCopySkipped": [
+  "Переносимая копия создана · файлов: {copied} · пропущено: {skipped}",
+  "Portable copy created · files: {copied} · skipped: {skipped}"
+ ],
+ "shell.files.exportFailed": [
+  "Не удалось экспортировать проект. Проверьте доступ к выбранной папке.",
+  "Could not export the project. Check access to the selected folder."
+ ],
+ "shell.files.folderExportBrowser": [
+  "Экспорт папки доступен в Chrome или Edge.",
+  "Folder export is available in Chrome or Edge."
+ ],
+ "shell.files.filesExported": [
+  "Экспортировано: {copied} файлов.",
+  "Files exported: {copied}."
+ ],
+ "shell.files.filesExportedMissing": [
+  "Экспортировано: {copied} файлов. Не выбрано заново: {missing}.",
+  "Files exported: {copied}. Files still to select again: {missing}."
+ ],
+ "shell.files.browserExportFailed": [
+  "Не удалось экспортировать проект: проверьте доступ к выбранной папке.",
+  "Could not export the project. Check access to the selected folder."
+ ],
+ "shell.files.bytes": [
+  "{amount} Б",
+  "{amount} B"
+ ],
+ "shell.files.kilobytes": [
+  "{amount} КБ",
+  "{amount} KB"
+ ],
+ "shell.files.megabytes": [
+  "{amount} МБ",
+  "{amount} MB"
+ ],
+ "shell.files.collectDesktop": [
+  "Сбор документов доступен в настольном приложении.",
+  "Document collection is available in the desktop app."
+ ],
+ "shell.files.collectEmpty": [
+  "В выбранной области нет связанных документов.",
+  "There are no linked documents in this scope."
+ ],
+ "shell.files.collectCapsules": [
+  "выбранных капсул",
+  "the selected capsules"
+ ],
+ "shell.files.collectProject": [
+  "всего проекта",
+  "the entire project"
+ ],
+ "shell.files.collectMissing": [
+  "\nНедоступно: {count}. Сбор не начнётся, пока ссылки не будут исправлены.",
+  "\nUnavailable: {count}. Restore the missing links before collecting the documents."
+ ],
+ "shell.files.collectConfirm": [
+  "Собрать документы {scope} во внутреннее хранилище Canvas?\n\nДокументов: {documents}\nДоступно: {available}\nРазмер: {size}{note}\n\nИсходные файлы останутся на месте.",
+  "Collect documents from {scope} into Canvas storage?\n\nDocuments: {documents}\nAvailable: {available}\nSize: {size}{note}\n\nThe original files will remain where they are."
+ ],
+ "shell.files.collectUnavailable": [
+  "Сбор отменён: сначала исправьте недоступные ссылки.",
+  "Collection cancelled. Restore the missing links first."
+ ],
+ "shell.files.collected": [
+  "Собрано документов: {documents} · новых защищённых копий: {copied}",
+  "Documents collected: {documents} · new protected copies: {copied}"
+ ],
+ "shell.files.collectFailed": [
+  "Не удалось собрать документы в проект: {detail}",
+  "Could not collect the project documents: {detail}"
+ ],
+ "shell.generated.chatStopped": [" · остановлено", " · Stopped"],
+ "shell.generated.chatFailed": [" · ошибка", " · Error"],
+ "shell.generated.codeInspector": [" · код", " · Code"],
+ "shell.generated.dropInside": ["Внутрь", "Inside"],
+ "shell.generated.optionalInput": ["необязательно", "optional"],
+ "shell.generated.codexCommentary": ["Комментарий Codex", "Codex commentary"],
+ "shell.generated.canvasActivity": ["Действие Canvas", "Canvas action"],
+ "shell.generated.reasoningSummary": ["Ход работы", "Work progress"],
+ "shell.generated.completeDocument": [" · полностью", " · Full document"],
+ "shell.generated.insideIdea": [" · внутри идеи", " · Inside idea"],
+ "shell.canvas.view": ["Вид","View"],
+ "autotests.canvas.searchControls": ["Поиск файлов и проверок","Search files and checks"],
+ "testing.canvas.views": ["Представление тестирования","Testing views"],
+ "sidebar.section": [
+  "Раздел панели",
+  "Panel tabs"
+ ],
+ "shell.projectsButton": [
+  "Visual Structure Canvas · Проекты",
+  "Visual Structure Canvas · Projects"
+ ],
+ "shell.ideaSpace": [
+  "Пространство карты идей",
+  "Idea map workspace"
+ ],
+ "shell.fitStage": [
+  "Показать текущий этап",
+  "Show current stage"
+ ],
+ "shell.fitDocument": [
+  "Вписать выбранный документ",
+  "Fit selected document"
+ ],
+ "shell.fitGroups": [
+  "Показать все группы",
+  "Show all groups"
+ ],
+ "shell.resetZoom": [
+  "Сбросить масштаб до 100%",
+  "Reset zoom to 100%"
+ ],
+ "shell.zoomUnavailable": [
+  "Масштаб недоступен в этом представлении",
+  "Zoom is unavailable in this view"
+ ],
+ "shell.menu.changes": [
+  "Что изменилось",
+  "What changed"
+ ],
+ "shell.menu.history": [
+  "История и восстановление",
+  "History and recovery"
+ ],
+ "shell.menu.commands": [
+  "Палитра команд",
+  "Command palette"
+ ],
+ "shell.menu.shortcuts": [
+  "Горячие клавиши",
+  "Keyboard shortcuts"
+ ],
+ "shell.menu.aboutRelease": [
+  "О программе и обновления",
+  "About Canvas and updates"
+ ],
+ "shell.menu.aiSafety": [
+  "Безопасность и лимиты ИИ",
+  "AI safety and limits"
+ ],
+ "shell.menu.accounts": [
+  "Аккаунты Codex",
+  "Codex accounts"
+ ],
+ "shell.menu.emergencyClose": [
+  "Закрыть Canvas сейчас",
+  "Close Canvas now"
+ ],
+ "shell.menu.emergencyCloseTitle": [
+  "Прервать ожидание остановки и закрыть Canvas",
+  "Stop waiting and close Canvas"
+ ],
+ "shell.canvas.connectionPort": [
+  "Потяните связь",
+  "Drag to connect"
+ ],
+ "shell.canvas.controls": [
+  "Навигация и действия полотна",
+  "Canvas navigation and actions"
+ ],
+ "shell.canvas.navigation": [
+  "Навигация полотна",
+  "Canvas navigation"
+ ],
+ "shell.canvas.actions": [
+  "Действия полотна",
+  "Canvas actions"
+ ],
+ "shell.windowControls": [
+  "Управление окном",
+  "Window controls"
+ ],
+ "shell.openProjects": [
+  "Открытые проекты",
+  "Open projects"
+ ],
+ "shell.projectNotice.opened": [
+  "Проект открыт",
+  "Project opened"
+ ],
+ "shell.projectNotice.workflowUnavailable": [
+  "Проект открыт. Автоматические задачи временно недоступны: требуется восстановление workflow.",
+  "Project opened. Automatic tasks are temporarily unavailable until the workflow is restored."
+ ],
+ "shell.projectNotice.desktopOnly": [
+  "Открытие папки доступно в настольном приложении.",
+  "Open folders in the desktop app."
+ ],
+ "shell.projectNotice.unsavedSource": [
+  "Сначала сохраните или отмените изменения в открытом исходном файле.",
+  "First save or discard the changes to the open source file."
+ ],
+ "shell.projectNotice.profileBackup": [
+  "Папка подключена. Повреждённый профиль сохранён в резервную копию.",
+  "Folder connected. A backup of the damaged profile was saved."
+ ],
+ "shell.projectNotice.openFailed": [
+  "Не удалось открыть папку: {detail}",
+  "Could not open the folder: {detail}"
+ ],
+ "shell.projectNotice.restoredToIdeas": [
+  "Проект открыт. Не удалось восстановить раздел: {detail}. Открыта карта идей.",
+  "Project opened. Could not restore the section: {detail}. The idea map is open."
+ ],
+ "shell.windowMinimize": [
+  "Свернуть",
+  "Minimize"
+ ],
+ "shell.windowMinimizeAccessible": [
+  "Свернуть окно",
+  "Minimize window"
+ ],
+ "shell.windowMaximize": [
+  "Развернуть",
+  "Maximize"
+ ],
+ "shell.windowMaximizeAccessible": [
+  "Развернуть окно",
+  "Maximize window"
+ ],
+ "shell.windowRestore": [
+  "Восстановить",
+  "Restore"
+ ],
+ "shell.windowRestoreAccessible": [
+  "Восстановить окно",
+  "Restore window"
+ ],
+ "shell.windowCloseAccessible": [
+  "Закрыть окно",
+  "Close window"
+ ],
+ "shell.close.title": [
+  "Закрытие Canvas",
+  "Closing Canvas"
+ ],
+ "shell.close.retry": [
+  "Повторить сохранение",
+  "Retry saving"
+ ],
+ "shell.close.force": [
+  "Закрыть сейчас",
+  "Close now"
+ ],
+ "shell.close.saving": [
+  "Сохраняем изменения и приостанавливаем работу…",
+  "Saving changes and pausing work…"
+ ],
+ "shell.close.quitting": [
+  "Закрываем Canvas…",
+  "Closing Canvas…"
+ ],
+ "shell.close.saveUnconfirmed": [
+  "Не удалось подтвердить сохранение изменений.",
+  "Could not confirm that the changes were saved."
+ ],
+ "shell.close.checkpointWriteFailed": [
+  "Не удалось сохранить состояние остановленных задач.",
+  "Could not save the state of stopped tasks."
+ ],
+ "shell.close.captureFailed": [
+  "Не удалось получить состояние выполняемых задач.",
+  "Could not retrieve the state of running tasks."
+ ],
+ "shell.close.windowUnavailable": [
+  "Главное окно Canvas недоступно.",
+  "The main Canvas window is unavailable."
+ ],
+ "shell.close.saveStartFailed": [
+  "Не удалось запустить сохранение перед закрытием.",
+  "Could not start saving before closing."
+ ],
+ "shell.close.saveReceiptMissing": [
+  "Не получено подтверждение сохранения.",
+  "No save confirmation was received."
+ ],
+ "shell.close.actionFailed": [
+  "Не удалось выполнить выбранное действие.",
+  "Could not perform the selected action."
+ ],
+ "sidebar.selectedTaskSettings": [
+  "Настройки выбранной задачи",
+  "Selected task settings"
+ ],
+ "sidebar.noTasks": [
+  "Задач пока нет.",
+  "No tasks yet."
+ ],
+ "shell.file": [
+  "Файл",
+  "File"
+ ],
+ "content.tab.info": [
+  "Информация",
+  "Information"
+ ],
+ "shell.fileHelp": [
+  "Операции с файлами проекта",
+  "Project file operations"
+ ],
+ "shell.openProject": [
+  "Открыть проект…",
+  "Open project…"
+ ],
+ "shell.exportProject": [
+  "Экспорт проекта",
+  "Export project"
+ ],
+ "shell.exportProjectHelp": [
+  "Создать полную копию проекта и документов в другой папке",
+  "Create a full copy of the project and documents in another folder"
+ ],
+ "shell.collectDocuments": [
+  "Собрать документы в проект",
+  "Collect documents into project"
+ ],
+ "shell.collectHelp": [
+  "Скопировать выбранные или все связанные документы в защищённое хранилище текущего проекта Canvas",
+  "Copy selected or all linked documents to the current Canvas project’s protected storage"
+ ],
+ "shell.exportJson": [
+  "Экспорт JSON",
+  "Export JSON"
+ ],
+ "shell.importJson": [
+  "Импорт JSON",
+  "Import JSON"
+ ],
+ "shell.loadCapsule": [
+  "Загрузить капсулу",
+  "Load capsule"
+ ],
+ "shell.saveProject": [
+  "Сохранить проект",
+  "Save project"
+ ],
+ "shell.globalAssistant": [
+  "Глобальный Ассистент",
+  "Global Assistant"
+ ],
+ "shell.openAssistant": [
+  "Открыть глобального ассистента",
+  "Open global assistant"
+ ],
+ "shell.viewModes": [
+  "Представления и функции проекта",
+  "Project views and tools"
+ ],
+ "shell.maps": [
+  "Карты проекта",
+  "Project maps"
+ ],
+ "shell.tools": [
+  "Функции проекта",
+  "Project tools"
+ ],
+ "shell.testingHelp": [
+  "Тестирование и настройка",
+  "Testing and configuration"
+ ],
+ "shell.cleanupHelp": [
+  "Безопасная очистка проекта",
+  "Safe project cleanup"
+ ],
+ "shell.loggingHelp": [
+  "Управляемое логирование проекта",
+  "Managed project logging"
+ ],
+ "shell.contentHelp": [
+  "Наполнение контентом",
+  "Content population"
+ ],
+ "shell.autotestsHelp": [
+  "Каталог и запуск автотестов",
+  "Automated test catalog and execution"
+ ],
+ "shell.chatLayout": [
+  "Расположение чата Codex",
+  "Codex chat layout"
+ ],
+ "shell.chatBottom": [
+  "Чат снизу",
+  "Chat at bottom"
+ ],
+ "shell.showChatBottom": [
+  "Показать чат снизу",
+  "Show chat at bottom"
+ ],
+ "shell.chatLeft": [
+  "Чат слева",
+  "Chat on left"
+ ],
+ "shell.showChatLeft": [
+  "Показать чат слева",
+  "Show chat on left"
+ ],
+ "shell.codexLeft": [
+  "Чат Codex слева",
+  "Codex chat on left"
+ ],
+ "shell.zoomOut": [
+  "Уменьшить масштаб",
+  "Zoom out"
+ ],
+ "shell.zoomIn": [
+  "Увеличить масштаб",
+  "Zoom in"
+ ],
+ "shell.fitMap": [
+  "Показать всю карту",
+  "Show entire map"
+ ],
+ "shell.projectRules": [
+  "Правила проекта",
+  "Project rules"
+ ],
+ "shell.rulesHelp": [
+  "Правила Canvas и проектов",
+  "Canvas and project rules"
+ ],
+ "shell.interfaceSettings": [
+  "Настройки интерфейса",
+  "Interface settings"
+ ],
+ "shell.openInterfaceSettings": [
+  "Открыть настройки интерфейса",
+  "Open interface settings"
+ ],
+ "shell.currentTutorial": [
+  "Самоучитель для текущего экрана",
+  "Tutorial for the current screen"
+ ],
+ "shell.openTutorial": [
+  "Открыть самоучитель",
+  "Open tutorial"
+ ],
+ "shell.more": [
+  "Дополнительные действия",
+  "More actions"
+ ],
+ "shell.journal": [
+  "Журнал работы",
+  "Activity journal"
+ ],
+ "shell.journalHelp": [
+  "История действий, задач и диагностика",
+  "Action and task history, and diagnostics"
+ ],
+ "shell.trash": [
+  "Корзина Canvas",
+  "Canvas trash"
+ ],
+ "shell.clearCanvas": [
+  "Очистить полотно…",
+  "Clear canvas…"
+ ],
+ "shell.leftPanel": [
+  "Левая панель",
+  "Left panel"
+ ],
+ "shell.rightPanel": [
+  "Правая панель",
+  "Right panel"
+ ],
+ "shell.layoutActions": [
+  "Настройки и расположение",
+  "Settings and layout"
+ ],
+ "shell.removeOverlaps": [
+  "Убрать наложения",
+  "Remove overlaps"
+ ],
+ "shell.overlapsHelp": [
+  "Убрать наложения, не меняя нормально расположенные капсулы",
+  "Remove overlaps without moving correctly positioned capsules"
+ ],
+ "shell.expandLeft": [
+  "Развернуть левую панель",
+  "Expand left panel"
+ ],
+ "shell.collapseLeft": [
+  "Свернуть левую панель",
+  "Collapse left panel"
+ ],
+ "shell.expandRight": [
+  "Развернуть правую панель",
+  "Expand right panel"
+ ],
+ "shell.collapseRight": [
+  "Свернуть правую панель",
+  "Collapse right panel"
+ ],
+ "shell.resizePanel": [
+  "Перетащите для изменения ширины",
+  "Drag to resize width"
+ ],
+ "shell.showGroupText": [
+  "Показать текст групп",
+  "Show group text"
+ ],
+ "shell.hideGroupText": [
+  "Скрыть текст групп",
+  "Hide group text"
+ ],
+ "shell.gestures": [
+  "колесо: масштаб · фон: перемещение",
+  "wheel: zoom · background: pan"
+ ],
+ "shell.dropHint": [
+  "Отпустите капсулу здесь",
+  "Drop capsule here"
+ ],
+ "shell.toolOverflow": [
+  "Прокрутите группу, чтобы увидеть остальные инструменты",
+  "Scroll the group to see the other tools"
+ ],
+ "ideas.paletteHeading": [
+  "Добавить на полотно",
+  "Add to canvas"
+ ],
+ "ideas.addItem": [
+  "Добавить: {item}",
+  "Add: {item}"
+ ],
+ "ideas.templatesHeading": [
+  "Мои шаблоны",
+  "My templates"
+ ],
+ "ideas.custom.title": [
+  "Новый элемент",
+  "New element"
+ ],
+ "ideas.custom.tag": [
+  "настроить",
+  "configure"
+ ],
+ "ideas.custom.help": [
+  "Перетащите на полотно, затем укажите имя и описание",
+  "Drag to the canvas, then enter a name and description"
+ ],
+ "ideas.text.title": [
+  "Текстовая карточка",
+  "Text card"
+ ],
+ "ideas.text.tag": [
+  "текст",
+  "text"
+ ],
+ "ideas.text.help": [
+  "Простая карточка: по одному двустороннему порту слева и справа",
+  "Simple card: one bidirectional port on each side"
+ ],
+ "ideas.file.title": [
+  "Файл-капсула",
+  "File capsule"
+ ],
+ "ideas.file.tag": [
+  "файлы",
+  "files"
+ ],
+ "ideas.file.help": [
+  "Выберите отдельные файлы или папку с файлами",
+  "Select individual files or a folder containing files"
+ ],
+ "ideas.image.title": [
+  "Картинка",
+  "Image"
+ ],
+ "ideas.image.tag": [
+  "медиа",
+  "media"
+ ],
+ "ideas.music.title": [
+  "Музыка",
+  "Music"
+ ],
+ "ideas.music.tag": [
+  "плеер",
+  "player"
+ ],
+ "ideas.link.title": [
+  "Ссылка",
+  "Link"
+ ],
+ "ideas.link.tag": [
+  "URL",
+  "URL"
+ ],
+ "ideas.groupHeading": [
+  "▣ Группа",
+  "▣ Group"
+ ],
+ "ideas.group": [
+  "Группа",
+  "Group"
+ ],
+ "ideas.groupColors": [
+  "контур · фон",
+  "outline · background"
+ ],
+ "ideas.groupType": [
+  "Создаваемый элемент",
+  "Element to create"
+ ],
+ "ideas.groupColor": [
+  "Цвет группы",
+  "Group color"
+ ],
+ "ideas.drawGroup": [
+  "Нарисовать группу",
+  "Draw group"
+ ],
+ "ideas.templateHelp": [
+  "Перетащите на полотно или нажмите, чтобы добавить копию",
+  "Drag to the canvas or click to add a copy"
+ ],
+ "ideas.deleteTemplate": [
+  "Удалить шаблон",
+  "Delete template"
+ ],
+ "ideas.noTemplates": [
+  "Выделите свою капсулу и нажмите ☆, чтобы добавить её сюда.",
+  "Select your capsule and click ☆ to add it here."
+ ],
+ "ideas.nothingFound": [
+  "Ничего не найдено.",
+  "Nothing found."
+ ],
+ "ideas.customCapsule": [
+  "＋ Своя капсула",
+  "＋ Custom capsule"
+ ]
+}

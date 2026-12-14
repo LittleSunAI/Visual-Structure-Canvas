@@ -1,0 +1,426 @@
+{
+  "workflow.progress.heading": [
+    "Ход задачи",
+    "Task progress"
+  ],
+  "workflow.progress.unconfirmed": [
+    "Последние данные не подтверждают текущее выполнение. Пауза и стоп доступны в списке задач.",
+    "The latest data does not confirm current execution. Pause and stop remain available in the task list."
+  ],
+  "workflow.progress.current.done": [
+    "Работа завершена",
+    "Work completed"
+  ],
+  "workflow.progress.current.question": [
+    "Ожидает ответа пользователя",
+    "Waiting for the user’s answer"
+  ],
+  "workflow.progress.current.incident": [
+    "Требуется решение по ошибке",
+    "An error requires a decision"
+  ],
+  "workflow.progress.current.stopped": [
+    "Остановлено на: {title}",
+    "Stopped at: {title}"
+  ],
+  "workflow.progress.current.before": [
+    "Остановлено перед следующим шагом",
+    "Stopped before the next step"
+  ],
+  "workflow.progress.current.next": [
+    "Готовится следующий шаг",
+    "Preparing the next step"
+  ],
+  "workflow.progress.current.trash": [
+    "Задача в корзине",
+    "Task is in the trash"
+  ],
+  "workflow.progress.current.ready": [
+    "Готова к запуску",
+    "Ready to start"
+  ],
+  "workflow.progress.specPreparation": [
+    "Подготовка SPEC",
+    "Preparing SPEC"
+  ],
+  "workflow.progress.programChecks": [
+    "Проверка по программе",
+    "Verification program checks"
+  ],
+  "workflow.progress.discussionReady": [
+    "Обсуждение · готова к запуску",
+    "Discussion · ready to start"
+  ],
+  "workflow.progress.headline": [
+    "{stage} · {current}",
+    "{stage} · {current}"
+  ],
+  "workflow.progress.badge.pause": [
+    "пауза",
+    "paused"
+  ],
+  "workflow.progress.badge.stop": [
+    "стоп",
+    "stopped"
+  ],
+  "workflow.progress.badge.wait": [
+    "ждёт",
+    "waiting"
+  ],
+  "workflow.progress.badge.now": [
+    "сейчас",
+    "now"
+  ],
+  "workflow.progress.badge.before": [
+    "ранее",
+    "earlier"
+  ],
+  "workflow.progress.badge.next": [
+    "дальше",
+    "next"
+  ],
+  "workflow.progress.badge.done": [
+    "готово",
+    "done"
+  ],
+  "workflow.progress.wait.CAPACITY": [
+    "Ожидает модель",
+    "Waiting for a model"
+  ],
+  "workflow.progress.wait.TRANSPORT": [
+    "Ожидает связь",
+    "Waiting for a connection"
+  ],
+  "workflow.progress.wait.BASELINE": [
+    "Ожидает доступ к файлам",
+    "Waiting for file access"
+  ],
+  "workflow.progress.wait.DEPENDENCY": [
+    "Ждёт предыдущий шаг",
+    "Waiting for the previous step"
+  ],
+  "workflow.progress.wait.USER": [
+    "Ожидает ответа",
+    "Waiting for an answer"
+  ],
+  "workflow.progress.wait.BLOCKED": [
+    "Требуется решение",
+    "A decision is needed"
+  ],
+  "workflow.progress.wait.RECOVERY": [
+    "Восстановление",
+    "Recovery"
+  ],
+  "workflow.progress.interrupted": [
+    "Прервано",
+    "Interrupted"
+  ],
+  "workflow.progress.work": [
+    "Текущая работа",
+    "Current work"
+  ],
+  "workflow.progress.notStarted": [
+    "ещё не запускалась",
+    "not started yet"
+  ],
+  "workflow.progress.workAttempt": [
+    "попытка работы №{count}",
+    "work attempt #{count}"
+  ],
+  "workflow.progress.checkSweep": [
+    "проход проверки №{count}",
+    "check sweep #{count}"
+  ],
+  "workflow.progress.accepted": [
+    "{count} из {total} приняты",
+    "{count} of {total} accepted"
+  ],
+  "workflow.progress.unit.accepted": [
+    "Принята",
+    "Accepted"
+  ],
+  "workflow.progress.unit.checking": [
+    "Проверяется",
+    "Being checked"
+  ],
+  "workflow.progress.unit.preparing": [
+    "Готовится",
+    "Being prepared"
+  ],
+  "workflow.progress.sweep": [
+    "проход №{count}",
+    "sweep #{count}"
+  ],
+  "workflow.progress.executionCount": [
+    "Работ внедрения завершено: {count}",
+    "Implementation jobs completed: {count}"
+  ],
+  "workflow.progress.checkCount": [
+    "Проверок завершено: {count}",
+    "Checks completed: {count}"
+  ],
+  "workflow.progress.issueCount": [
+    "Открытых замечаний: {count}",
+    "Open issues: {count}"
+  ],
+  "workflow.progress.completedCount": [
+    "{count} завершено",
+    "{count} completed"
+  ],
+  "workflow.progress.revisedCount": [
+    "{count} с доработкой",
+    "{count} required rework"
+  ],
+  "workflow.progress.sequence": [
+    "Последовательность этапов",
+    "Stage sequence"
+  ],
+  "workflow.progress.routeHint": [
+    "Маршрут построен по настройкам этого запуска. Следующие этапы могут измениться после исправлений.",
+    "The route follows this run’s settings. Later stages may change after corrections."
+  ],
+  "workflow.progress.notLaunched": [
+    "Задача ещё не запущена.",
+    "The task has not started yet."
+  ],
+  "workflow.progress.choose": [
+    "Выберите задачу",
+    "Choose a task"
+  ],
+  "workflow.progress.history.loading": [
+    "Загружается история…",
+    "Loading history…"
+  ],
+  "workflow.progress.history.empty": [
+    "Пока нет записей",
+    "No entries yet"
+  ],
+  "workflow.progress.history.newer": [
+    "К новым записям",
+    "Go to newer entries"
+  ],
+  "workflow.progress.history.earlier": [
+    "Показать более ранние",
+    "Show earlier entries"
+  ],
+  "workflow.progress.history.fileCount": [
+    "Файлы · {count}",
+    "Files · {count}"
+  ],
+  "workflow.progress.history.current": [
+    "Текущий",
+    "Current"
+  ],
+  "workflow.progress.history.version": [
+    "Версия",
+    "Version"
+  ],
+  "workflow.progress.history.filter": [
+    "Фильтр истории",
+    "History filter"
+  ],
+  "workflow.progress.history.density": [
+    "Насыщенность истории",
+    "History detail"
+  ],
+  "workflow.progress.history.densityHint": [
+    "Главное: итоги и ошибки; Ход: плюс сообщения; Подробно: плюс файлы",
+    "Key events: results and errors; Progress: also messages; Detailed: also files"
+  ],
+  "workflow.progress.history.level.key": [
+    "Главное",
+    "Key events"
+  ],
+  "workflow.progress.history.level.work": [
+    "Ход",
+    "Progress"
+  ],
+  "workflow.progress.history.level.all": [
+    "Подробно",
+    "Detailed"
+  ],
+  "workflow.progress.history.type.all": [
+    "Все",
+    "All"
+  ],
+  "workflow.progress.history.type.message": [
+    "Сообщения",
+    "Messages"
+  ],
+  "workflow.progress.history.type.file": [
+    "Файлы",
+    "Files"
+  ],
+  "workflow.progress.history.type.check": [
+    "Проверки",
+    "Checks"
+  ],
+  "workflow.progress.history.type.error": [
+    "Ошибки",
+    "Errors"
+  ],
+  "workflow.progress.history.entry.message": [
+    "Сообщение",
+    "Message"
+  ],
+  "workflow.progress.history.entry.file": [
+    "Файлы",
+    "Files"
+  ],
+  "workflow.progress.history.entry.check": [
+    "Проверка",
+    "Check"
+  ],
+  "workflow.progress.history.entry.error": [
+    "Ошибка",
+    "Error"
+  ],
+  "workflow.progress.history.entry.control": [
+    "Состояние",
+    "State"
+  ],
+  "workflow.progress.history.entry.note": [
+    "Заметка",
+    "Note"
+  ],
+  "workflow.progress.history.entry.event": [
+    "Событие",
+    "Event"
+  ],
+  "workflow.progress.history.caption": [
+    "История · {count}",
+    "History · {count}"
+  ],
+  "workflow.progress.question.heading": [
+    "Сейчас решаем",
+    "Decision needed"
+  ],
+  "workflow.progress.question.pros": [
+    "Плюсы:",
+    "Advantages:"
+  ],
+  "workflow.progress.question.cons": [
+    "Минусы:",
+    "Disadvantages:"
+  ],
+  "workflow.progress.question.consequences": [
+    "Последствия:",
+    "Consequences:"
+  ],
+  "workflow.progress.question.recommendation": [
+    "Рекомендация AI:",
+    "AI recommendation:"
+  ],
+  "workflow.progress.question.answer": [
+    "Свой ответ",
+    "Your own answer"
+  ],
+  "workflow.progress.question.submit": [
+    "Ответить",
+    "Answer"
+  ],
+  "workflow.progress.question.waiting": [
+    "Мыслитель ждёт решения",
+    "The thinker is waiting for a decision"
+  ],
+  "workflow.progress.question.location": [
+    "Полный вопрос и ответ находятся в канале Мыслителя.",
+    "The full question and answer are in the thinker’s channel."
+  ],
+  "workflow.progress.question.open": [
+    "Открыть вопрос",
+    "Open question"
+  ],
+  "workflow.progress.acceptance.userPassed": [
+    "Пользователь подтвердил проверку.",
+    "User confirmed the check."
+  ],
+  "workflow.progress.acceptance.userSkipped": [
+    "Пользователь пропустил проверку.",
+    "User skipped the check."
+  ],
+  "workflow.progress.acceptance.heading": [
+    "Проверка пользователем · {count} из {total}",
+    "User acceptance · {count} of {total}"
+  ],
+  "workflow.progress.acceptance.action": [
+    "Что сделать",
+    "What to do"
+  ],
+  "workflow.progress.acceptance.expected": [
+    "Что должно быть",
+    "Expected result"
+  ],
+  "workflow.progress.acceptance.passed": [
+    "Прошло",
+    "Passed"
+  ],
+  "workflow.progress.acceptance.skip": [
+    "Пропустить",
+    "Skip"
+  ],
+  "workflow.progress.acceptance.comment": [
+    "Если нужно исправление — напишите замечание",
+    "If a correction is needed, describe the issue"
+  ],
+  "workflow.progress.acceptance.send": [
+    "Передать замечание",
+    "Submit feedback"
+  ],
+  "workflow.progress.issues.heading": [
+    "Открытые замечания · {count}",
+    "Open issues · {count}"
+  ],
+  "workflow.progress.incident.heading": [
+    "Требуется внимание",
+    "Attention required"
+  ],
+  "workflow.progress.incident.recovery": [
+    "Выполнение остановилось из-за ошибки Codex. Проверьте выбранный аккаунт и нажмите «Продолжить».",
+    "Execution stopped because of a Codex error. Check the selected account and click “Resume”."
+  ],
+  "workflow.progress.result.heading": [
+    "Результат принят",
+    "Result accepted"
+  ],
+  "workflow.progress.result.revision": [
+    "Версия результата",
+    "Result version"
+  ],
+  "workflow.progress.result.completed": [
+    "Завершено",
+    "Completed"
+  ],
+  "workflow.progress.result.limitations": [
+    "Ограничения",
+    "Limitations"
+  ],
+  "workflow.progress.result.none": [
+    "нет",
+    "none"
+  ],
+  "workflow.journal.file.saved": [
+    "сохранённая версия",
+    "saved version"
+  ],
+  "workflow.journal.file.current": [
+    "текущий файл",
+    "current file"
+  ],
+  "workflow.journal.file.unavailable": [
+    "Файл недоступен.",
+    "The file is unavailable."
+  ],
+  "workflow.journal.change.added": [
+    "Добавлен",
+    "Added"
+  ],
+  "workflow.journal.change.modified": [
+    "Изменён",
+    "Modified"
+  ],
+  "workflow.journal.change.deleted": [
+    "Удалён",
+    "Deleted"
+  ]
+}

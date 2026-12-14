@@ -1,0 +1,562 @@
+{
+  "cc.codeMap.scopeMissing": [
+    "Область не сохранена",
+    "Scope not saved"
+  ],
+  "cc.codeMap.scopeWhole": [
+    "Весь проект",
+    "Entire project"
+  ],
+  "cc.codeMap.scopeFile": [
+    "Файл",
+    "File"
+  ],
+  "cc.codeMap.scopeFolder": [
+    "Папка",
+    "Folder"
+  ],
+  "cc.codeMap.countersMissing": [
+    "Счётчики не сохранены.",
+    "Counters not saved."
+  ],
+  "cc.codeMap.countTotal": [
+    "Всего элементов",
+    "Total items"
+  ],
+  "cc.codeMap.position": [
+    "Текущая позиция",
+    "Current position"
+  ],
+  "cc.codeMap.countCompleted": [
+    "Закончено",
+    "Completed"
+  ],
+  "cc.codeMap.countDescribed": [
+    "Описано",
+    "Described"
+  ],
+  "cc.codeMap.countLocal": [
+    "Определено локально",
+    "Defined locally"
+  ],
+  "cc.codeMap.countSkipped": [
+    "Пропущено",
+    "Skipped"
+  ],
+  "cc.codeMap.countPolicySkipped": [
+    "Пропущено по политике изменений",
+    "Skipped by change policy"
+  ],
+  "cc.codeMap.countErrors": [
+    "Ошибок",
+    "Errors"
+  ],
+  "cc.codeMap.inputCharacters": [
+    "Символов входа",
+    "Input characters"
+  ],
+  "cc.codeMap.inputCodeCharacters": [
+    "Символов кода во входе",
+    "Code characters in input"
+  ],
+  "cc.codeMap.durationMs": [
+    "Зафиксированная длительность, мс",
+    "Recorded duration, ms"
+  ],
+  "cc.codeMap.descriptionsUnavailable": [
+    "Описания, точно связанные с этой записью native-задания, недоступны. Текущая карта другого задания не подставляется.",
+    "Descriptions linked to this exact task record are unavailable. Descriptions from another task are not shown in their place."
+  ],
+  "cc.codeMap.files": [
+    "Файлы",
+    "Files"
+  ],
+  "cc.codeMap.folders": [
+    "Папки",
+    "Folders"
+  ],
+  "cc.codeMap.filePurposes": [
+    "Назначение файлов",
+    "File descriptions"
+  ],
+  "cc.codeMap.symbols": [
+    "Функции и символы",
+    "Functions and symbols"
+  ],
+  "cc.codeMap.descriptions": [
+    "Описания",
+    "Descriptions"
+  ],
+  "cc.codeMap.descriptionsAria": [
+    "Описания карты кода",
+    "Code Map descriptions"
+  ],
+  "cc.codeMap.savedCount": [
+    "Сохранено: {count}",
+    "Saved: {count}"
+  ],
+  "cc.codeMap.notRecorded": [
+    "Не записано",
+    "Not recorded"
+  ],
+  "cc.codeMap.currentDescriptionsScope": [
+    "Текущие сохранённые описания родной карты в области задания. Это не неизменяемый итог старого запуска и не перепроверка нынешних исходников.",
+    "Current descriptions saved for the task scope. They neither represent a frozen result from an earlier run nor verify the current source files."
+  ],
+  "cc.codeMap.path": [
+    "Путь",
+    "Path"
+  ],
+  "cc.codeMap.originalName": [
+    "Исходное имя",
+    "Original name"
+  ],
+  "cc.codeMap.englishName": [
+    "Имя по-английски",
+    "English name"
+  ],
+  "cc.codeMap.role": [
+    "Роль",
+    "Role"
+  ],
+  "cc.codeMap.confidence": [
+    "Уверенность",
+    "Confidence"
+  ],
+  "cc.codeMap.descriptionMissing": [
+    "Текст описания не записан.",
+    "Description text was not recorded."
+  ],
+  "cc.codeMap.purpose": [
+    "Назначение",
+    "Purpose"
+  ],
+  "cc.codeMap.descriptionProvenance": [
+    "Версия описания, исходный хеш и точная запись",
+    "Description version, source hash, and exact record"
+  ],
+  "cc.codeMap.emptyList": [
+    "Этот сохранённый список пуст в выбранной области. Это не подтверждение отсутствия кода в текущих файлах.",
+    "This saved list is empty in the selected scope. This does not confirm that current files contain no code."
+  ],
+  "cc.codeMap.listUnavailable": [
+    "Выбранный вид описаний не сохранён. Неизвестное количество не считается нулём.",
+    "The selected description view was not saved. An unknown count is not treated as zero."
+  ],
+  "cc.codeMap.fileDescription": [
+    "Описание файла",
+    "File description"
+  ],
+  "cc.codeMap.folderDescription": [
+    "Описание папки",
+    "Folder description"
+  ],
+  "cc.codeMap.codePurpose": [
+    "Назначение кода",
+    "Code descriptions"
+  ],
+  "cc.codeMap.subject": [
+    "Предмет",
+    "Subject"
+  ],
+  "cc.codeMap.subjectMissing": [
+    "Не записан",
+    "Not recorded"
+  ],
+  "cc.codeMap.reply": [
+    "Ответ",
+    "Response"
+  ],
+  "cc.codeMap.openRequestAndReply": [
+    "Открыть поручение и ответ",
+    "Open request and response"
+  ],
+  "cc.codeMap.replyBinding": [
+    "Модель и точная привязка ответа",
+    "Model and exact response link"
+  ],
+  "cc.codeMap.replyModel": [
+    "Модель в сохранённом ответе",
+    "Model in saved response"
+  ],
+  "cc.codeMap.completedTurnsMissing": [
+    "Сохранённые завершённые ходы этой попытки недоступны. Старый диалог не восстанавливается по названию роли.",
+    "Saved completed turns for this attempt are unavailable. The old conversation is not reconstructed from the role name."
+  ],
+  "cc.codeMap.completedTurnsCoverage": [
+    "Только сохранённые завершённые ходы. Неподтверждённые и прерванные ходы, полный диалог и выдача всех системных инструкций этим журналом не покрыты.",
+    "Only saved completed turns are shown. The log does not cover interrupted or unconfirmed turns, the complete conversation, or delivery of all system instructions."
+  ],
+  "cc.codeMap.fullSavedReply": [
+    "Полный сохранённый текст ответа",
+    "Full saved response text"
+  ],
+  "cc.codeMap.structuredReplyIncomplete": [
+    "Структурированный ответ не разобран полностью; сохранённый текст доступен в подробностях.",
+    "Structured response not fully parsed; saved text is available in details."
+  ],
+  "cc.codeMap.unknownReplyFormat": [
+    "Формат сохранённого ответа не распознан; текст доступен в подробностях.",
+    "Saved response format not recognized; text is available in details."
+  ],
+  "cc.codeMap.roleUi": [
+    "Интерфейс",
+    "Interface"
+  ],
+  "cc.codeMap.roleLogic": [
+    "Логика",
+    "Logic"
+  ],
+  "cc.codeMap.roleData": [
+    "Данные",
+    "Data"
+  ],
+  "cc.codeMap.roleNetwork": [
+    "Сеть",
+    "Network"
+  ],
+  "cc.codeMap.roleModel": [
+    "Модель",
+    "Model"
+  ],
+  "cc.codeMap.roleConfig": [
+    "Конфигурация",
+    "Configuration"
+  ],
+  "cc.codeMap.roleTest": [
+    "Тесты",
+    "Tests"
+  ],
+  "cc.codeMap.roleInfrastructure": [
+    "Инфраструктура",
+    "Infrastructure"
+  ],
+  "cc.codeMap.roleUtility": [
+    "Вспомогательный код",
+    "Support code"
+  ],
+  "cc.codeMap.roleUnknown": [
+    "Не определена",
+    "Undetermined"
+  ],
+  "cc.codeMap.confidenceHigh": [
+    "Высокая",
+    "High"
+  ],
+  "cc.codeMap.confidenceMedium": [
+    "Средняя",
+    "Medium"
+  ],
+  "cc.codeMap.confidenceLow": [
+    "Низкая",
+    "Low"
+  ],
+  "cc.codeMap.subjectUnconfirmed": [
+    "Читаемые поля ответа не подтверждены для выбранного предмета. Проверьте сохранённый текст в подробностях.",
+    "Readable response fields are not confirmed for the selected item. Check the saved text in details."
+  ],
+  "cc.codeMap.name": [
+    "Название",
+    "Name"
+  ],
+  "cc.codeMap.answerOriginalName": [
+    "Исходное имя",
+    "Original name"
+  ],
+  "cc.codeMap.answerEnglishName": [
+    "Имя по-английски",
+    "English name"
+  ],
+  "cc.codeMap.answerRole": [
+    "Роль",
+    "Role"
+  ],
+  "cc.codeMap.answerConfidence": [
+    "Уверенность",
+    "Confidence"
+  ],
+  "cc.codeMap.answerPurpose": [
+    "Назначение",
+    "Purpose"
+  ],
+  "cc.codeMap.answerSymbols": [
+    "Функции и символы",
+    "Functions and symbols"
+  ],
+  "cc.codeMap.replyCountLimit": [
+    "Показаны первые 100 записей; полный сохранённый ответ в подробностях.",
+    "First 100 entries shown; full saved response in details."
+  ],
+  "cc.codeMap.receiptFile": [
+    "Описание файла",
+    "File description"
+  ],
+  "cc.codeMap.receiptFolder": [
+    "Описание папки",
+    "Folder description"
+  ],
+  "cc.codeMap.receiptCode": [
+    "Назначение кода",
+    "Code descriptions"
+  ],
+  "cc.codeMap.savedTurn": [
+    "Сохранённая запись хода",
+    "Saved turn record"
+  ],
+  "cc.codeMap.receiptRole": [
+    "Роль",
+    "Role"
+  ],
+  "cc.codeMap.receiptSubject": [
+    "Предмет",
+    "Subject"
+  ],
+  "cc.codeMap.receivedAt": [
+    "Получен",
+    "Received"
+  ],
+  "cc.codeMap.issuedRequest": [
+    "Переданное поручение",
+    "Submitted instruction"
+  ],
+  "cc.codeMap.truncatedRequest": [
+    "Локальный текст поручения сокращён; полный размер и хеш сохранены.",
+    "Local instruction text truncated; full size and hash saved."
+  ],
+  "cc.codeMap.receivedAnswer": [
+    "Полученный ответ",
+    "Received response"
+  ],
+  "cc.codeMap.truncatedAnswer": [
+    "Локальный ответ сокращён; полный размер и хеш сохранены.",
+    "Local response truncated; full size and hash saved."
+  ],
+  "cc.codeMap.receiptDelivery": [
+    "Модель, точные привязки и выдача инструкций",
+    "Model, exact bindings and instruction delivery"
+  ],
+  "cc.codeMap.receiptModel": [
+    "Модель в сохранённом ответе",
+    "Model in saved response"
+  ],
+  "cc.codeMap.task": [
+    "Задание Карты кода",
+    "Code map task"
+  ],
+  "cc.codeMap.state": [
+    "Состояние",
+    "Status"
+  ],
+  "cc.codeMap.phase": [
+    "Этап",
+    "Stage"
+  ],
+  "cc.codeMap.descriptionType": [
+    "Вид описания",
+    "Description type"
+  ],
+  "cc.codeMap.scope": [
+    "Область",
+    "Scope"
+  ],
+  "cc.codeMap.includeChanged": [
+    "Обновлять изменившиеся",
+    "Update changed items"
+  ],
+  "cc.codeMap.assignedModel": [
+    "Назначенная модель",
+    "Assigned model"
+  ],
+  "cc.codeMap.startedAt": [
+    "Начато",
+    "Started"
+  ],
+  "cc.codeMap.lastFact": [
+    "Последний факт",
+    "Last recorded update"
+  ],
+  "cc.codeMap.completedAt": [
+    "Завершено",
+    "Completed"
+  ],
+  "cc.codeMap.recordedWork": [
+    "Сохранённый ход",
+    "Saved turn"
+  ],
+  "cc.codeMap.jobBinding": [
+    "Точное задание, native-попытка и источник",
+    "Exact task, execution attempt and source"
+  ],
+  "cc.codeMap.descriptionWork": [
+    "Выполнение описания",
+    "Description progress"
+  ],
+  "cc.codeMap.currentPath": [
+    "Текущий путь",
+    "Current path"
+  ],
+  "cc.codeMap.exactTurn": [
+    "Точный native-ход",
+    "Exact turn record"
+  ],
+  "cc.codeMap.savedResult": [
+    "Сохранённый итог задания",
+    "Saved task result"
+  ],
+  "cc.codeMap.resultCoverage": [
+    "Завершение задания не подтверждает нынешние исходники или полную приёмку. Текущие описания доступны в Материалах с отдельным основанием версии.",
+    "Task completion does not verify the current sources or establish full acceptance. See Materials for current descriptions with their own version reference."
+  ],
+  "cc.codeMap.settings": [
+    "Условия",
+    "Conditions"
+  ],
+  "cc.codeMap.settingsAria": [
+    "Условия Карты кода",
+    "Code map settings"
+  ],
+  "cc.codeMap.settingsHistorical": [
+    "Выданные параметры",
+    "Settings used"
+  ],
+  "cc.codeMap.settingsFuture": [
+    "Будущие задания",
+    "Future tasks"
+  ],
+  "cc.codeMap.settingsResources": [
+    "Ресурсы и паузы",
+    "Resources and pauses"
+  ],
+  "cc.codeMap.configureNext": [
+    "Параметры следующей расшифровки",
+    "Settings for the next description run"
+  ],
+  "cc.codeMap.settingsUnavailable": [
+    "Параметры Карты кода недоступны: native-источник не вернул подтверждённые данные.",
+    "Code map settings are unavailable. The tool did not return confirmed data."
+  ],
+  "cc.codeMap.futureSettingsScope": [
+    "Родная форма содержит черновик следующей расшифровки: вид описаний, модель, Reasoning, область и обновление изменённых. Этот источник не хранит будущий профиль проекта; значения черновика не подставляются в историю.",
+    "The tool shows a draft for the next description run: description type, model, reasoning level, scope, and whether to update changed items. This source does not store future project settings. Draft values are not substituted into history."
+  ],
+  "cc.codeMap.nativeSettings": [
+    "Параметры native-задания",
+    "Recorded task settings"
+  ],
+  "cc.codeMap.profileCoverage": [
+    "Профиль native-задания не подтверждает фактическую модель провайдера. Полный неизменяемый запрос в этом источнике не сохранён.",
+    "The native task profile does not confirm the provider’s actual model. The full immutable request is not saved in this source."
+  ],
+  "cc.codeMap.historicalSettingsMissing": [
+    "Эти настройки не сохранены в доступном native-источнике. Параметры другого задания не подставляются.",
+    "These settings are not saved in the available native source. Parameters from another task are not substituted."
+  ],
+  "cc.codeMap.openNative": [
+    "Открыть родную Карту кода",
+    "Open the code map"
+  ],
+  "cc.codeMap.checksCoverage": [
+    "Отдельные проверки с точной версией исходников в записи описания не сохранены. Полученное описание и завершённый ответ не являются проверкой проекта.",
+    "Separate checks against the exact source version are not saved in the description record. The returned description and completed response are not a project check."
+  ],
+  "cc.codeMap.changesCoverage": [
+    "Полный diff исходников в этой записи не сохранён. Обновление описания карты не означает изменения исходного кода.",
+    "The full source diff is not saved in this record. Updating the map description does not mean the source code changed."
+  ],
+  "cc.codeMap.savedError": [
+    "Сохранённая ошибка",
+    "Saved error"
+  ],
+  "cc.codeMap.overallErrorMissing": [
+    "Общая ошибка не записана. Это не подтверждение успешного выполнения всех элементов.",
+    "No overall error was recorded. This does not confirm that all items completed successfully."
+  ],
+  "cc.codeMap.executionConfirmation": [
+    "Ожидание и подтверждение выполнения",
+    "Waiting and execution confirmation"
+  ],
+  "cc.codeMap.savedItemErrors": [
+    "Сохранённые ошибки элементов",
+    "Saved item errors"
+  ],
+  "cc.codeMap.itemError": [
+    "Ошибка элемента",
+    "Item error"
+  ],
+  "cc.codeMap.messageMissing": [
+    "Сообщение не сохранено",
+    "Message not saved"
+  ],
+  "cc.codeMap.itemErrorsEmpty": [
+    "Сохранённый список ошибок элементов пуст.",
+    "The saved item-error list is empty."
+  ],
+  "cc.codeMap.itemErrorsMissing": [
+    "Отдельный список ошибок элементов не записан.",
+    "No separate item-error list was recorded."
+  ],
+  "cc.codeMap.taskCounters": [
+    "Сохранённые счётчики задания",
+    "Saved task measurements"
+  ],
+  "cc.codeMap.statisticsCoverage": [
+    "Полный расход и уникальные ходы не подтверждены. Отсутствующая стоимость и usage не считаются нулевыми.",
+    "Total spend and unique turns are unconfirmed. Missing cost and usage are not treated as zero."
+  ],
+  "cc.codeMap.statisticsCounters": [
+    "Native счётчики без подтверждения полного turn coverage",
+    "Tool counters with unconfirmed turn coverage"
+  ],
+  "cc.codeMap.queued": [
+    "В очереди",
+    "Queued"
+  ],
+  "cc.codeMap.preparing": [
+    "Подготовка",
+    "Preparing"
+  ],
+  "cc.codeMap.model": [
+    "Описание моделью",
+    "Model-generated description"
+  ],
+  "cc.codeMap.saving": [
+    "Сохранение",
+    "Saving"
+  ],
+  "cc.codeMap.running": [
+    "Выполняется",
+    "In progress"
+  ],
+  "cc.codeMap.completed": [
+    "Завершено",
+    "Completed"
+  ],
+  "cc.codeMap.paused": [
+    "На паузе",
+    "Paused"
+  ],
+  "cc.codeMap.stopped": [
+    "Остановлено",
+    "Stopped"
+  ],
+  "cc.codeMap.failed": [
+    "Ошибка",
+    "Error"
+  ],
+  "cc.codeMap.modeProject": [
+    "Файлы и папки",
+    "Files and folders"
+  ],
+  "cc.codeMap.modeCode": [
+    "Назначение кода",
+    "Code descriptions"
+  ],
+  "cc.codeMap.scopeWithPath": [
+    "{kind} · {path}",
+    "{kind} · {path}"
+  ],
+  "cc.codeMap.instructionLanguage": [
+    "Язык запроса",
+    "Request language"
+  ]
+}

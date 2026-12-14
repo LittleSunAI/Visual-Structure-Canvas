@@ -1,0 +1,594 @@
+{
+  "advisor.live.offPaused": [
+    "Выключить голос · на паузе",
+    "Turn voice off · paused"
+  ],
+  "advisor.live.off": [
+    "Выключить голос",
+    "Turn voice off"
+  ],
+  "advisor.live.testing": [
+    "Проверяю фразу…",
+    "Testing phrase…"
+  ],
+  "advisor.live.connecting": [
+    "Подключаю Live…",
+    "Connecting Live…"
+  ],
+  "advisor.live.closing": [
+    "Завершаю Live…",
+    "Closing Live…"
+  ],
+  "advisor.live.on": [
+    "Включить Live",
+    "Enable Live"
+  ],
+  "advisor.codex.on": [
+    "Включить Codex",
+    "Enable Codex"
+  ],
+  "advisor.codex.off": [
+    "Выключить Codex",
+    "Disable Codex"
+  ],
+  "advisor.wake.on": [
+    "Включить обращение",
+    "Enable wake phrase"
+  ],
+  "advisor.wake.off": [
+    "Выключить обращение",
+    "Disable wake phrase"
+  ],
+  "advisor.wake.waiting": [
+    "Жду: «{phrase}»",
+    "Waiting for “{phrase}”"
+  ],
+  "advisor.wake.connecting": [
+    "Подключаю детектор…",
+    "Connecting detector…"
+  ],
+  "advisor.wake.microphone": [
+    "Подключаю микрофон…",
+    "Connecting microphone…"
+  ],
+  "advisor.wake.listening": [
+    "Слушаю",
+    "Listening"
+  ],
+  "advisor.voiceStatusAction": [
+    "{status} · {action}",
+    "{status} · {action}"
+  ],
+  "advisor.wake.modelPrompt": [
+    "Скажите «{phrase}». Запрос после пробуждения можно произнести по-русски.",
+    "Say “{phrase}”. After waking, you can make your request in Russian."
+  ],
+  "advisor.wake.verified": [
+    "Фраза проверена. После тишины ассистент будет ждать её локально.",
+    "The phrase has been tested. After silence, the assistant will wait for it locally."
+  ],
+  "advisor.wake.unverified": [
+    "Фраза ещё не проверена. Проверка поможет убедиться, что распознаватель слышит её правильно; пауза не выключает ассистента.",
+    "The phrase has not been tested. Testing helps confirm that the recognizer hears it correctly; pausing does not turn the assistant off."
+  ],
+  "advisor.wake.unconfigured": [
+    "Фраза ещё не настроена.",
+    "No phrase configured yet."
+  ],
+  "advisor.context.next": [
+    "Сохранённые договорённости будут переданы при следующем обращении.",
+    "Saved agreements will be passed on at the next interaction."
+  ],
+  "advisor.tokens": [
+    "Токены · {count}",
+    "Tokens · {count}"
+  ],
+  "advisor.noTokens": [
+    "Токены · нет данных",
+    "Tokens · no data"
+  ],
+  "advisor.tokenDetail": [
+    "Последний ответ · вход {input} · выход {output}",
+    "Last response · input {input} · output {output}"
+  ],
+  "advisor.noTokenDetail": [
+    "Нет подтверждённых данных о расходе последнего ответа",
+    "No confirmed usage data for the last response"
+  ],
+  "advisor.focus": [
+    "Тема: {title}",
+    "Topic: {title}"
+  ],
+  "advisor.generalQuestion": [
+    "Общий вопрос",
+    "General question"
+  ],
+  "advisor.focusTitle": [
+    "{project} · {title}",
+    "{project} · {title}"
+  ],
+  "advisor.roleEmpty.new": [
+    "Новый чат Аналитика. Напишите первое сообщение ниже; он будет связан с выбранным проектом.",
+    "New Analyst chat. Write the first message below; it will be linked to the selected project."
+  ],
+  "advisor.roleEmpty.loading": [
+    "Чат ещё не создан или загружается. Просмотр не запускает работу.",
+    "The chat has not been created or is loading. Viewing does not start work."
+  ],
+  "advisor.roleEmpty.none": [
+    "Связанных диалогов пока нет.",
+    "No linked conversations yet."
+  ],
+  "advisor.tts.installing": [
+    "Устанавливаю голосовой комплект…",
+    "Installing voice package…"
+  ],
+  "advisor.tts.installed": [
+    "Голосовой комплект установлен.",
+    "Voice package installed."
+  ],
+  "advisor.tts.selectFolder": [
+    "Выберите папку проверенного комплекта Piper и Silero. Нужно около 1 ГБ.",
+    "Select the folder containing a verified Piper and Silero package. About 1 GB is required."
+  ],
+  "advisor.tts.loading": [
+    "Загрузка настроек…",
+    "Loading settings…"
+  ],
+  "advisor.tts.unavailable": [
+    "Настройки озвучки недоступны.",
+    "Speech settings are unavailable."
+  ],
+  "advisor.tts.preparing": [
+    "Готовлю образец…",
+    "Preparing sample…"
+  ],
+  "advisor.tts.played": [
+    "Образец проигран · подготовка {seconds} с",
+    "Sample played · preparation {seconds} s"
+  ],
+  "advisor.tts.cancelled": [
+    "Образец отменён.",
+    "Sample cancelled."
+  ],
+  "advisor.tts.sampleFailed": [
+    "Не удалось воспроизвести образец голоса.",
+    "Could not play the voice sample."
+  ],
+  "advisor.tts.installCancelled": [
+    "Установка отменена.",
+    "Installation canceled."
+  ],
+  "advisor.tts.installFailed": [
+    "Не удалось установить комплект озвучки.",
+    "Could not install the voice package."
+  ],
+  "advisor.tts.russianVoices": [
+    "Локальные голоса Piper и Silero рассчитаны на русский. Английские ответы доступны в чате.",
+    "Local Piper and Silero voices are intended for Russian. English replies are available in chat."
+  ],
+  "advisor.tts.progress": [
+    "Установка · {copied} из {total} МБ",
+    "Installation · {copied} of {total} MB"
+  ],
+  "advisor.queue.uncertain": [
+    "Отправка не подтверждена",
+    "Delivery unconfirmed"
+  ],
+  "advisor.queue.off": [
+    "Сохранено · Ассистент выключен",
+    "Saved · Assistant off"
+  ],
+  "advisor.queue.paused": [
+    "Сохранено · очередь на паузе",
+    "Saved · queue paused"
+  ],
+  "advisor.queue.background": [
+    "В очереди · завершается фоновый запрос",
+    "Queued · finishing background request"
+  ],
+  "advisor.queue.previous": [
+    "В очереди · жду предыдущий ответ",
+    "Queued · waiting for previous answer"
+  ],
+  "advisor.queue.sending": [
+    "Готовится к отправке",
+    "Preparing to send"
+  ],
+  "advisor.queue.waiting": [
+    "Ожидает отправки",
+    "Waiting to send"
+  ],
+  "advisor.chat.background": [
+    "Обновление фоновой работы.",
+    "Background work update."
+  ],
+  "advisor.chat.live": [
+    "Live · сейчас",
+    "Live · now"
+  ],
+  "advisor.chat.responding": [
+    "Ассистент отвечает…",
+    "Assistant is replying…"
+  ],
+  "advisor.chat.retryVoice": [
+    "Можно повторить последнюю запись или говорить дальше",
+    "You can retry the last recording or keep speaking"
+  ],
+  "advisor.chat.microphone": [
+    "Микрофон включён",
+    "Microphone on"
+  ],
+  "advisor.chat.error": [
+    "Ошибка",
+    "Error"
+  ],
+  "advisor.chat.dismissError": [
+    "Закрыть ошибку",
+    "Dismiss error"
+  ],
+  "advisor.results.loading": [
+    "Загрузка материалов…",
+    "Loading materials…"
+  ],
+  "advisor.results.empty": [
+    "В этом результате нет доступных изображений.",
+    "No images are available for this result."
+  ],
+  "advisor.results.unaccepted": [
+    "Показаны текущие файлы результата. Просмотр не означает их приёмку.",
+    "Current result files are shown. Viewing them does not accept them."
+  ],
+  "advisor.results.partial": [
+    "Показана доступная часть материалов результата.",
+    "The available result materials are shown."
+  ],
+  "advisor.results.refresh": [
+    "Обновить материалы результата",
+    "Refresh result materials"
+  ],
+  "advisor.results.unavailable": [
+    "Материалы недоступны: {error}",
+    "Materials unavailable: {error}"
+  ],
+  "advisor.results.open": [
+    "Материалы результата",
+    "Result materials"
+  ],
+  "advisor.documents.analyze": [
+    "Обсудить с Аналитиком",
+    "Discuss with Analyst"
+  ],
+  "advisor.documents.attachHint": [
+    "Прикрепите файл кнопкой 📎. Анализ начинается только по вашей просьбе.",
+    "Attach a file using 📎. Analysis starts only at your request."
+  ],
+  "advisor.documents.back": [
+    "К списку разговоров",
+    "Back to conversations"
+  ],
+  "advisor.documents.loading": [
+    "Читаю переписку…",
+    "Loading conversation…"
+  ],
+  "advisor.documents.loadingArchive": [
+    "Читаю сохранённый разговор…",
+    "Loading saved conversation…"
+  ],
+  "advisor.documents.openConversation": [
+    "Открыть разговор",
+    "Open conversation"
+  ],
+  "advisor.documents.noArchives": [
+    "Сохранённых прежних разговоров пока нет.",
+    "No previous conversations saved yet."
+  ],
+  "advisor.documents.add": [
+    "Добавить запись",
+    "Add entry"
+  ],
+  "advisor.documents.empty": [
+    "В этом разделе пока нет записей.",
+    "No entries in this section yet."
+  ],
+  "advisor.documents.openAnalyst": [
+    "Открыть чат Аналитика",
+    "Open Analyst chat"
+  ],
+  "advisor.documents.openWorkflow": [
+    "Открыть внедрение",
+    "Open implementation"
+  ],
+  "advisor.documents.openChat": [
+    "Открыть чат",
+    "Open chat"
+  ],
+  "advisor.documents.edit": [
+    "Изменить",
+    "Edit"
+  ],
+  "advisor.documents.archive": [
+    "В архив",
+    "Archive"
+  ],
+  "advisor.activity.empty": [
+    "Новых событий пока нет.",
+    "No new events yet."
+  ],
+  "advisor.activity.openTask": [
+    "Открыть задачу",
+    "Open task"
+  ],
+  "advisor.activity.retry": [
+    "Повторить уведомление",
+    "Retry notification"
+  ],
+  "advisor.activity.seen": [
+    "Просмотрено",
+    "Mark as seen"
+  ],
+  "advisor.activity.markFailed": [
+    "Не удалось отметить событие: {error}",
+    "Could not mark event: {error}"
+  ],
+  "advisor.savedQueue.title": [
+    "Сохранённые сообщения",
+    "Saved messages"
+  ],
+  "advisor.savedQueue.old": [
+    "Сообщения прежнего разговора сохранены; в новый они не отправятся.",
+    "Messages from the previous conversation are saved; they will not be sent to the new one."
+  ],
+  "advisor.savedQueue.wait": [
+    "Ожидает включения Ассистента",
+    "Waiting for Assistant to be enabled"
+  ],
+  "advisor.savedQueue.resume": [
+    "Продолжить очередь",
+    "Resume queue"
+  ],
+  "advisor.savedQueue.check": [
+    "Сначала проверьте чат и удалите сообщение с неподтверждённым исходом",
+    "Check the chat first and remove the message with an unconfirmed outcome"
+  ],
+  "advisor.savedQueue.pending": [
+    "Сообщение сохранено, ожидает отправки · {message}",
+    "Message saved, waiting to send · {message}"
+  ],
+  "advisor.savedQueue.sending": [
+    "Отправляется · {message}",
+    "Sending · {message}"
+  ],
+  "advisor.savedQueue.uncertain": [
+    "Не подтверждено · {message}",
+    "Unconfirmed · {message}"
+  ],
+  "advisor.savedQueue.remove": [
+    "Удалить сообщение из очереди",
+    "Remove message from queue"
+  ],
+  "advisor.materials.remove": [
+    "Убрать из следующего сообщения",
+    "Remove from next message"
+  ],
+  "advisor.chat.notification": [
+    "Уведомление · {time} · {status}",
+    "Notification · {time} · {status}"
+  ],
+  "advisor.record.dialog": [
+    "Запись Ассистента",
+    "Assistant entry"
+  ],
+  "advisor.record.heading": [
+    "Запись",
+    "Entry"
+  ],
+  "advisor.record.title": [
+    "Название",
+    "Title"
+  ],
+  "advisor.record.text": [
+    "Текст",
+    "Text"
+  ],
+  "advisor.record.scope": [
+    "Относится к",
+    "Applies to"
+  ],
+  "advisor.record.section": [
+    "Раздел памяти",
+    "Memory section"
+  ],
+  "advisor.record.userAndAgreements": [
+    "Пользователь и договорённости",
+    "User and agreements"
+  ],
+  "advisor.record.environment": [
+    "Окружение",
+    "Environment"
+  ],
+  "advisor.record.verifiedPractices": [
+    "Проверенные подходы",
+    "Verified practices"
+  ],
+  "advisor.record.improvement": [
+    "Состояние улучшения",
+    "Improvement status"
+  ],
+  "advisor.record.state": [
+    "Состояние",
+    "Status"
+  ],
+  "advisor.record.new": [
+    "Новое",
+    "New"
+  ],
+  "advisor.record.planned": [
+    "Запланировано",
+    "Planned"
+  ],
+  "advisor.record.resolved": [
+    "Решено",
+    "Resolved"
+  ],
+  "advisor.record.dismissed": [
+    "Отклонено",
+    "Dismissed"
+  ],
+  "advisor.record.confidence": [
+    "Обоснованность",
+    "Confidence"
+  ],
+  "advisor.record.suspected": [
+    "Предположение",
+    "Suspected"
+  ],
+  "advisor.record.confirmed": [
+    "Подтверждено",
+    "Confirmed"
+  ],
+  "advisor.record.work": [
+    "Связанное дело",
+    "Related work item"
+  ],
+  "advisor.record.evidence": [
+    "Основание результата",
+    "Result evidence"
+  ],
+  "advisor.record.improvementHelp": [
+    "Сохранение улучшения не запускает исправление. Для «Запланировано» нужно существующее дело; для «Решено» — сохранённый фактический результат.",
+    "Saving an improvement does not start a fix. “Planned” requires an existing work item; “Resolved” requires a saved actual result."
+  ],
+  "advisor.record.save": [
+    "Сохранить запись",
+    "Save entry"
+  ],
+  "advisor.record.edit": [
+    "Изменить запись",
+    "Edit entry"
+  ],
+  "advisor.record.create": [
+    "Новая запись",
+    "New entry"
+  ],
+  "advisor.record.ruleHint": [
+    "Ваше явное правило. Запись не меняет технические права Codex или настройки внедрения.",
+    "Your explicit rule. The entry does not change Codex permissions or implementation settings."
+  ],
+  "advisor.record.hint": [
+    "Запись сохраняется отдельно от запуска задачи.",
+    "The entry is saved separately from starting a task."
+  ],
+  "advisor.record.global": [
+    "Общая запись",
+    "Global entry"
+  ],
+  "advisor.record.project": [
+    "Проект: {name}",
+    "Project: {name}"
+  ],
+  "advisor.record.workScope": [
+    "Дело: {name}",
+    "Work item: {name}"
+  ],
+  "advisor.record.unavailableScope": [
+    "Сохранённая область · сейчас недоступна",
+    "Saved scope · currently unavailable"
+  ],
+  "advisor.record.noWork": [
+    "Не связывать",
+    "No link"
+  ],
+  "advisor.record.noEvidence": [
+    "Без основания",
+    "No evidence"
+  ],
+  "advisor.questions.unavailable": [
+    "Список вопросов пока недоступен. Обновите состояние.",
+    "The question list is unavailable. Refresh the state."
+  ],
+  "advisor.questions.add": [
+    "Добавить общий вопрос",
+    "Add general question"
+  ],
+  "advisor.questions.sourceError": [
+    "Вопросы внедрения недоступны: {error}. Это не означает, что вопросов нет.",
+    "Implementation questions unavailable: {error}. This does not mean there are no questions."
+  ],
+  "advisor.questions.empty": [
+    "Открытых вопросов в доступных источниках нет.",
+    "No open questions in the available sources."
+  ],
+  "advisor.questions.general": [
+    "Общие",
+    "General"
+  ],
+  "advisor.questions.recommendation": [
+    "Рекомендация: {text}",
+    "Recommendation: {text}"
+  ],
+  "advisor.questions.answerLabel": [
+    "Ответ: {text}",
+    "Answer: {text}"
+  ],
+  "advisor.questions.answer": [
+    "Ответить",
+    "Answer"
+  ],
+  "advisor.questions.answerError": [
+    "Ответ не передан: {error}",
+    "Answer not submitted: {error}"
+  ],
+  "advisor.questions.edit": [
+    "Изменить вопрос",
+    "Edit question"
+  ],
+  "advisor.questions.more": [
+    "Ещё вопросы",
+    "More questions"
+  ],
+  "advisor.documents.scopeStatus": [
+    "{scope}{state}{confidence}",
+    "{scope}{state}{confidence}"
+  ],
+  "advisor.documents.materialMeta": [
+    "{kind} · {size} КиБ · {project}",
+    "{kind} · {size} KiB · {project}"
+  ],
+  "advisor.documents.generalMaterial": [
+    "общий материал",
+    "shared material"
+  ],
+  "advisor.documents.workMeta": [
+    "{project} · {state}{check}",
+    "{project} · {state}{check}"
+  ],
+  "advisor.documents.launched": [
+    "Передано во внедрение",
+    "Handed off to implementation"
+  ],
+  "advisor.documents.intentReady": [
+    "INTENT.md подготовлен",
+    "INTENT.md prepared"
+  ],
+  "advisor.documents.recorded": [
+    "Записано",
+    "Recorded"
+  ],
+  "advisor.documents.check": [
+    " · проверка: {verdict}",
+    " · review: {verdict}"
+  ],
+  "advisor.documents.analystMeta": [
+    "Аналитик · {project} · {state}",
+    "Analyst · {project} · {state}"
+  ],
+  "advisor.documents.unknown": [
+    "неизвестно",
+    "unknown"
+  ],
+  "advisor.documents.date": [
+    "{date}",
+    "{date}"
+  ]
+}

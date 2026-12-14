@@ -1,4 +1,0 @@
-interface:
-  display_name: "Проверка качества"
-  short_description: "Checks, reviews и final verification"
-  default_prompt: "Используй $agent-dev-quality для проверки текущей TASK."

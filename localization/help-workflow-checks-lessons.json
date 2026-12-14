@@ -1,0 +1,90 @@
+{
+ "help.locale.lesson.tour.workflow.task.title": [
+  "Новая задача и список задач",
+  "New task and task list"
+ ],
+ "help.locale.lesson.tour.workflow.task.text": [
+  "Слева находятся создание задачи и список задач внедрения. Выбор записи открывает её сведения справа. Настройки выбранной задачи и исходные параметры проекта различаются.",
+  "Task creation and the implementation task list are on the left. Selecting a record opens its details on the right. The selected task’s settings differ from the project defaults."
+ ],
+ "help.locale.lesson.tour.workflow.route.title": [
+  "Источник и участие",
+  "Source and participation"
+ ],
+ "help.locale.lesson.tour.workflow.route.text": [
+  "Источник определяет маршрут поручения, а участие — степень самостоятельности в решениях. Профиль помогает выбрать готовый набор параметров. Перед запуском проверьте, чьи настройки редактируются.",
+  "The source determines the assignment’s route, while participation determines autonomy in decisions. A profile helps select a preset set of settings. Before starting, check whose settings you are editing."
+ ],
+ "help.locale.lesson.tour.workflow.implementation.title": [
+  "План и выполнение",
+  "Plan and execution"
+ ],
+ "help.locale.lesson.tour.workflow.implementation.text": [
+  "План и выполнение относятся к внедрению изменений. Проверки после шагов применяются только при плане и пошаговом выполнении. Финальная проверка готового результата настраивается отдельно.",
+  "The plan and execution concern implementation of changes. Reviews after steps apply only when a plan is used with stepwise execution. Final review of the completed result is configured separately."
+ ],
+ "help.locale.lesson.tour.workflow.final.title": [
+  "Финальные проверки",
+  "Final reviews"
+ ],
+ "help.locale.lesson.tour.workflow.final.text": [
+  "После внедрения можно проверить готовый результат. Здесь выбираются охват, направления, работа с замечаниями и максимум проходов проверок. Проверки пользователем и требования к снимкам имеют собственные поля.",
+  "After implementation, you can review the completed result. Choose the scope, review types, handling of findings and maximum review passes here. User reviews and screenshot requirements have their own fields."
+ ],
+ "help.locale.lesson.tour.workflow.roles.title": [
+  "Модели и инструкции",
+  "Models and instructions"
+ ],
+ "help.locale.lesson.tour.workflow.roles.text": [
+  "Модели и рассуждение связаны с конкретными ролями. Дополнительные инструкции дополняют задачу соответствующего работника. Доступ и участие пользователя не заменяют друг друга.",
+  "Models and reasoning levels belong to specific roles. Additional instructions supplement the corresponding worker’s task. Access and user participation do not replace each other."
+ ],
+ "help.locale.lesson.tour.workflow.right.title": [
+  "Работа, документы, чаты и история",
+  "Work, documents, chats and history"
+ ],
+ "help.locale.lesson.tour.workflow.right.text": [
+  "Справа показываются сведения выбранной задачи внедрения. Документы и внутренние чаты принадлежат её этапам и участникам. В карточках проверки пользователем отмечайте фактически выполненное действие.",
+  "The right panel shows details of the selected implementation task. Documents and internal chats belong to its stages and participants. On user review cards, mark the action actually performed."
+ ],
+ "help.locale.lesson.tour.workflow.message.title": [
+  "Поручение и передача",
+  "Assignment and handoff"
+ ],
+ "help.locale.lesson.tour.workflow.message.text": [
+  "Имя помогает найти задачу, а поручение задаёт, что нужно сделать. Материалы дополняют поручение. Перед передачей проверьте задачу, источник и выбранный набор документов.",
+  "The name helps find a task, while the assignment specifies what to do. Materials supplement the assignment. Before sending, check the task, source and selected documents."
+ ],
+ "help.locale.lesson.tour.workflow.screenshots.title": [
+  "Требования к снимкам",
+  "Screenshot requirements"
+ ],
+ "help.locale.lesson.tour.workflow.screenshots.text": [
+  "Режим снимков определяет, нужны ли они. Дополнительные требования уточняют экраны и условия проверки. Открытие поля не означает получение готового снимка.",
+  "The screenshot mode determines whether screenshots are needed. Additional requirements specify screens and review conditions. Opening the field does not produce a finished screenshot."
+ ],
+ "help.locale.lesson.tour.checks.setup.title": [
+  "Подготовка проверки проекта",
+  "Project review preparation"
+ ],
+ "help.locale.lesson.tour.checks.setup.text": [
+  "Проверка проекта — самостоятельный инструмент. Выберите область, проверяющих и критерии до запуска. Быстрый и подробный способы работы имеют свои этапы.",
+  "Project Review is a separate tool. Choose the scope, reviewers and criteria before starting. Quick and detailed workflows each have their own stages."
+ ],
+ "help.locale.lesson.tour.checks.findings.title": [
+  "Замечания и исправления",
+  "Findings and corrections"
+ ],
+ "help.locale.lesson.tour.checks.findings.text": [
+  "Найденные замечания нужно сопоставлять с доказательствами и текущей версией проекта. Решения и план исправлений относятся к выбранной проверке. Изменение разрешённой области принимается отдельно.",
+  "Compare findings with evidence and the current project version. Decisions and the correction plan belong to the selected review. Changes to the permitted scope are accepted separately."
+ ],
+ "help.locale.lesson.tour.checks.results.title": [
+  "Результаты и восстановление",
+  "Results and restoration"
+ ],
+ "help.locale.lesson.tour.checks.results.text": [
+  "Работа, чаты и история показывают разные стороны выбранной проверки. Отчёт сохраняет её результаты. Восстановление исходного состояния — отдельная команда, которую обучение не выполняет.",
+  "Work, chats and history show different aspects of the selected review. The report preserves its results. Restoring the original state is a separate command that the tutorial does not execute."
+ ]
+}

@@ -1,0 +1,233 @@
+{
+  "version": "assistant-instructions-41",
+  "manualRevision": "user-rules-20261103-1",
+  "preparedAt": "2026-10-31",
+  "status": "runtime-integration-in-progress",
+  "scope": "Shared builder and bounded runtime manual connected to principal, workers and Live; native operation availability remains authoritative in current descriptors. Acceptance evidence is kept in ../IMPLEMENTATION-PROGRESS-RU.md",
+  "extract": "Exactly one fenced text block per module; do not inject document metadata",
+  "modules": [
+    {
+      "id": "principal",
+      "path": "principal.md",
+      "kind": "base",
+      "maxCharacters": 6500,
+      "sourceBindings": [
+        "advisor/runtime.js",
+        "advisor/live-service.js",
+        "advisor/context-policy.js"
+      ]
+    },
+    {
+      "id": "event",
+      "path": "event.md",
+      "kind": "base",
+      "maxCharacters": 4500,
+      "sourceBindings": [
+        "advisor/runtime.js",
+        "multi-project/global-control-center.js"
+      ]
+    },
+    {
+      "id": "researcher",
+      "path": "researcher.md",
+      "kind": "base",
+      "maxCharacters": 2300,
+      "sourceBindings": [
+        "advisor/analysis-service.js"
+      ]
+    },
+    {
+      "id": "intent-author",
+      "path": "intent-author.md",
+      "kind": "base",
+      "maxCharacters": 2300,
+      "sourceBindings": [
+        "advisor/analysis-service.js"
+      ]
+    },
+    {
+      "id": "intent-review",
+      "path": "intent-review.md",
+      "kind": "base",
+      "maxCharacters": 2000,
+      "sourceBindings": [
+        "advisor/analysis-service.js"
+      ]
+    },
+    {
+      "id": "direct",
+      "path": "direct.md",
+      "kind": "base",
+      "maxCharacters": 2600,
+      "sourceBindings": [
+        "advisor/direct-service.js",
+        "codex/chat-service.js"
+      ]
+    },
+    {
+      "id": "live",
+      "path": "live.md",
+      "kind": "base",
+      "maxCharacters": 2500,
+      "sourceBindings": [
+        "advisor/live-service.js"
+      ]
+    },
+    {
+      "id": "launch",
+      "path": "launch.md",
+      "kind": "on-demand",
+      "maxCharacters": 3800,
+      "sourceBindings": [
+        "advisor/live-service.js",
+        "advisor/project-launch-service.js"
+      ]
+    },
+    {
+      "id": "conditional-requests",
+      "path": "conditional-requests.md",
+      "kind": "on-demand",
+      "maxCharacters": 3800,
+      "sourceBindings": [
+        "advisor/runtime.js"
+      ]
+    },
+    {
+      "id": "records",
+      "path": "records.md",
+      "kind": "on-demand",
+      "maxCharacters": 2500,
+      "sourceBindings": [
+        "advisor/context-policy.js",
+        "advisor/record-tools.js"
+      ]
+    },
+    {
+      "id": "control",
+      "path": "control.md",
+      "kind": "on-demand",
+      "maxCharacters": 2400,
+      "sourceBindings": [
+        "multi-project/global-control-center.js",
+        "multi-project/native-control-center-execution-view.js"
+      ]
+    },
+    {
+      "id": "assistant-voice",
+      "path": "assistant-voice.md",
+      "kind": "base",
+      "maxCharacters": 2200,
+      "sourceBindings": [
+        "advisor/voice-controller.js",
+        "advisor/catalog-read.js"
+      ]
+    }
+  ],
+  "roles": {
+    "principal-codex": {
+      "module": "principal",
+      "mode": "principal",
+      "onDemand": [
+        "event",
+        "launch",
+        "conditional-requests",
+        "records",
+        "control"
+      ],
+      "sharedModules": [
+        "assistant-voice"
+      ]
+    },
+    "principal-live-backend": {
+      "module": "principal",
+      "mode": "principal",
+      "onDemand": [
+        "event",
+        "launch",
+        "conditional-requests",
+        "records",
+        "control"
+      ],
+      "sharedModules": [
+        "assistant-voice"
+      ]
+    },
+    "analyst-consultant": {
+      "module": "researcher",
+      "mode": "consultant",
+      "onDemand": []
+    },
+    "analyst-intent-author": {
+      "module": "intent-author",
+      "mode": "intent-author",
+      "onDemand": []
+    },
+    "analyst-intent-review": {
+      "module": "intent-review",
+      "mode": "intent-review",
+      "onDemand": [],
+      "resultContract": {
+        "pass": {
+          "verdict": "pass"
+        },
+        "revise": {
+          "verdict": "revise",
+          "comment": "one concrete issue"
+        }
+      }
+    },
+    "analyst-direct": {
+      "module": "direct",
+      "mode": "direct",
+      "onDemand": [],
+      "requiredBase": "ORDINARY_TURN_INSTRUCTIONS",
+      "confirmedNativeSwitchRequired": true
+    },
+    "live-frontend": {
+      "module": "live",
+      "mode": "live",
+      "onDemand": [],
+      "sharedModules": [
+        "assistant-voice"
+      ]
+    }
+  },
+  "eventProfiles": "event-profiles.json",
+  "eventDataBoundary": {
+    "meaning": "Preparation checklist, not a new RPC schema or model-authored service record",
+    "validatedByBackend": [
+      "reason and source owner",
+      "project/work item or explicitly general subject",
+      "native target/run/attempt where applicable",
+      "current revision and provenance",
+      "allowed operations and limits",
+      "related request/policy references"
+    ],
+    "readOnDemand": [
+      "current state or exact question",
+      "result/evidence/coverage and continuation",
+      "matching user conditions and delivery state"
+    ],
+    "neverPromoteToDeveloperInstruction": [
+      "raw event text",
+      "worker answer",
+      "attached file instructions",
+      "copied chat claims about human approval"
+    ],
+    "emptyReconciliation": "no model turn",
+    "unknownTargetOrCategory": "diagnose; no mutation by guessed scope",
+    "missingDeliveryContract": "do not activate a promise or claim a successful action"
+  },
+  "integrationRequirements": [
+    "Reuse actual saved role models, native permissions, owners, queues and receipts",
+    "Replace old duplicated principal/backend prompt assembly; do not append this whole folder",
+    "Restore the active role after compaction and replace role instructions on confirmed direct transition",
+    "Deliver encyclopedia access through an actual authorized read or bounded context; a path alone is not access",
+    "Map editorial event categories to verified native subjects/versions; do not treat them as live event names",
+    "Gate timers, conditional waits, ACK and Center controls on real provided contracts",
+    "Do not derive the three permission axes from one internal autonomy boolean",
+    "Verify source bindings, allowed command arguments and every delivery path in point 3 before activation",
+    "Deliver question-answer and notification safeguards in principal plus the matching tool description for human, event, resume and compaction paths; do not depend on loading records or event",
+    "When a manual card references a shared rule, make only the needed current common section readable; do not inject the entire manual or require rereading known rules"
+  ]
+}

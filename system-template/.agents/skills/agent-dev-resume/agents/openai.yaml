@@ -1,4 +1,0 @@
-interface:
-  display_name: "Продолжить проект"
-  short_description: "Безопасно принять и продолжить проект"
-  default_prompt: "Используй $agent-dev-resume для безопасного продолжения этого проекта."

@@ -1,0 +1,20 @@
+{
+  "cc.readFailure.CENTER_SESSION_NOT_FOUND": ["Сеанс Центра управления завершился. Откройте Центр заново.", "The Control Center session has ended. Reopen the Control Center."],
+  "cc.readFailure.STALE_REVISION": ["Данные изменились. Обновите Центр и повторите чтение.", "The data has changed. Refresh the Control Center and try again."],
+  "cc.readFailure.CENTER_READ_CHANGED": ["Данные изменились во время чтения. Повторите чтение.", "The data changed while it was being read. Try again."],
+  "cc.readFailure.CENTER_READ_LIMIT": ["Выбранные данные превышают допустимый размер. Откройте более узкий раздел.", "The selection exceeds the read limit. Open a smaller section."],
+  "cc.readFailure.CENTER_SECTION_UNAVAILABLE": ["Выбранный раздел сейчас недоступен.", "The selected section is currently unavailable."],
+  "cc.readFailure.CENTER_DETAIL_UNAVAILABLE": ["Подробности выбранной задачи сейчас недоступны.", "Details for the selected task are currently unavailable."],
+  "cc.readFailure.CENTER_PROJECT_UNAVAILABLE": ["Выбранный проект сейчас недоступен.", "The selected project is currently unavailable."],
+  "cc.readFailure.TARGET_MISMATCH": ["Цель чтения изменилась. Выберите нужную задачу или раздел заново.", "The read target has changed. Select the task or section again."],
+  "cc.readFailure.projectsUnavailable": ["Список проектов недоступен.", "The project list is unavailable."],
+  "cc.window.loadFailed": ["Не удалось загрузить Центр управления.", "The Control Center could not load."],
+  "cc.window.nativeOpeningUnconfirmed": ["Родной инструмент не подтвердил открытие.", "The tool did not confirm that it opened."],
+  "cc.navigationFailure.TARGET_MISMATCH": ["Проект или инструмент изменился. Выберите задачу заново.", "The project or tool changed. Select the task again."],
+  "cc.navigationFailure.COMMAND_PAYLOAD_MISMATCH": ["Этот переход уже относится к другому инструменту. Повторите открытие.", "This navigation request belongs to another tool. Try opening it again."],
+  "cc.navigationFailure.NAVIGATION_BUSY": ["Другой переход ещё не завершён. Повторите немного позже.", "Another navigation request is still in progress. Try again shortly."],
+  "cc.navigationFailure.NAVIGATION_UNAVAILABLE": ["Основное окно Canvas недоступно.", "The main Canvas window is unavailable."],
+  "cc.navigationFailure.NAVIGATION_TIMEOUT": ["Родной инструмент ещё не подтвердил открытие. Центр остаётся открыт.", "The tool has not confirmed that it opened. The Control Center stays open."],
+  "cc.navigationFailure.NAVIGATION_FAILED": ["Не удалось открыть инструмент. Центр остаётся открыт.", "The tool could not open. The Control Center stays open."],
+  "cc.taskOverview.discussingDraftAssignment": ["Поручение ещё обсуждается", "The assignment is still being discussed."]
+}

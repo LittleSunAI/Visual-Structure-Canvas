@@ -1,0 +1,278 @@
+{
+ "cleanup.status.ANALYZING": [
+  "Анализ",
+  "Analysis"
+ ],
+ "cleanup.status.REVIEWING": [
+  "Согласование",
+  "Review"
+ ],
+ "cleanup.status.PLANNING": [
+  "Планирование",
+  "Planning"
+ ],
+ "cleanup.status.PREPARING_WORKSPACE": [
+  "Подготовка копии",
+  "Preparing a copy"
+ ],
+ "cleanup.status.EXECUTING": [
+  "Очистка",
+  "Cleanup"
+ ],
+ "cleanup.status.VERIFYING_BATCH": [
+  "Проверка порции",
+  "Batch verification"
+ ],
+ "cleanup.status.FINAL_VERIFYING": [
+  "Финальная проверка",
+  "Final verification"
+ ],
+ "cleanup.status.PAUSE_REQUESTED": [
+  "Завершение текущего шага",
+  "Finishing current step"
+ ],
+ "cleanup.status.PAUSED": [
+  "Пауза",
+  "Paused"
+ ],
+ "cleanup.status.STOPPING": [
+  "Немедленная остановка",
+  "Stopping immediately"
+ ],
+ "cleanup.status.STOPPED": [
+  "Остановлено",
+  "Stopped"
+ ],
+ "cleanup.status.RECOVERY_REQUIRED": [
+  "Нужно восстановление",
+  "Recovery required"
+ ],
+ "cleanup.status.COMPLETED": [
+  "Завершено",
+  "Completed"
+ ],
+ "cleanup.status.FAILED": [
+  "Ошибка",
+  "Error"
+ ],
+ "cleanup.status.empty": [
+  "Не запущено",
+  "Not started"
+ ],
+ "cleanup.candidate.PROVEN": [
+  "Доказано",
+  "Proven"
+ ],
+ "cleanup.candidate.VERIFIED": [
+  "Проверено",
+  "Verified"
+ ],
+ "cleanup.candidate.NEEDS_VERIFICATION": [
+  "Нужна проверка",
+  "Verification needed"
+ ],
+ "cleanup.candidate.DEFERRED": [
+  "Отложено",
+  "Deferred"
+ ],
+ "cleanup.candidate.PROTECTED": [
+  "Защищено",
+  "Protected"
+ ],
+ "cleanup.candidate.REJECTED": [
+  "Отклонено",
+  "Rejected"
+ ],
+ "cleanup.candidate.empty": [
+  "Не оценено",
+  "Not assessed"
+ ],
+ "cleanup.phase.analysis": [
+  "Анализ",
+  "Analysis"
+ ],
+ "cleanup.phase.review": [
+  "Согласование",
+  "Review"
+ ],
+ "cleanup.phase.planning": [
+  "План",
+  "Plan"
+ ],
+ "cleanup.phase.workspace": [
+  "Рабочая копия",
+  "Working copy"
+ ],
+ "cleanup.phase.execution": [
+  "Очистка",
+  "Cleanup"
+ ],
+ "cleanup.phase.batch-verification": [
+  "Проверки порций",
+  "Batch checks"
+ ],
+ "cleanup.phase.final-verification": [
+  "Итоговая проверка",
+  "Final check"
+ ],
+ "cleanup.phase.completed": [
+  "Готово",
+  "Done"
+ ],
+ "cleanup.chooseSettings": [
+  "Выберите настройки слева",
+  "Choose settings on the left"
+ ],
+ "cleanup.emptyCanvas": [
+  "Слева выберите пресет поиска и глубину, затем начните анализ.",
+  "Select a search preset and depth on the left, then start analysis."
+ ],
+ "cleanup.candidates": [
+  "Кандидаты",
+  "Candidates"
+ ],
+ "cleanup.filteredCount": [
+  "{shown} из {total}",
+  "{shown} of {total}"
+ ],
+ "cleanup.analysisSummary": [
+  "Глубина: {depth} · политика: {policy}",
+  "Depth: {depth} · policy: {policy}"
+ ],
+ "cleanup.candidateSearch": [
+  "Найти путь, причину или категорию…",
+  "Find a path, reason or category…"
+ ],
+ "cleanup.allDecisions": [
+  "Все решения",
+  "All decisions"
+ ],
+ "cleanup.defer": [
+  "Отложить",
+  "Defer"
+ ],
+ "cleanup.protect": [
+  "Защитить",
+  "Protect"
+ ],
+ "cleanup.admit": [
+  "Допустить к очистке",
+  "Allow cleanup"
+ ],
+ "cleanup.noCandidates": [
+  "По текущему фильтру кандидатов нет.",
+  "No candidates match the current filter."
+ ],
+ "cleanup.loadMore": [
+  "Показать ещё {count} · осталось {remaining}",
+  "Show {count} more · {remaining} remaining"
+ ],
+ "cleanup.found": [
+  "Найдено",
+  "Found"
+ ],
+ "cleanup.admitted": [
+  "Допущено",
+  "Allowed"
+ ],
+ "cleanup.removed": [
+  "Удалено",
+  "Removed"
+ ],
+ "cleanup.returned": [
+  "Возвращено",
+  "Restored"
+ ],
+ "cleanup.scope": [
+  "Область очистки",
+  "Cleanup scope"
+ ],
+ "cleanup.scopeMissing": [
+  "Не определена",
+  "Not defined"
+ ],
+ "cleanup.currentPath": [
+  "Сейчас: {path}",
+  "Now: {path}"
+ ],
+ "cleanup.phaseHint": [
+  "Текущая фаза и фактический результат выбранного запуска.",
+  "Current phase and actual result of the selected run."
+ ],
+ "cleanup.applied": [
+  "Изменения применены",
+  "Changes applied"
+ ],
+ "cleanup.notNeeded": [
+  "Очистка не потребовалась",
+  "No cleanup was needed"
+ ],
+ "cleanup.receipt": [
+  "{summary} Изменений: {changes}. Фактических команд: {commands}.",
+  "{summary} Changes: {changes}. Actual commands: {commands}."
+ ],
+ "cleanup.retainedBackups": [
+  "Сохранены технические резервы: {paths}. Их удаление не подтверждено; повторная очистка не требуется.",
+  "Technical backups retained: {paths}. Their deletion is not confirmed; no repeat cleanup is required."
+ ],
+ "cleanup.runSummary": [
+  "{status} · найдено {found} · удалено {removed}",
+  "{status} · found {found} · removed {removed}"
+ ],
+ "cleanup.chatsTitle": [
+  "Чаты очистки",
+  "Cleanup chats"
+ ],
+ "cleanup.historyTitle": [
+  "История очистки",
+  "Cleanup history"
+ ],
+ "cleanup.loading": [
+  "Загрузка…",
+  "Loading…"
+ ],
+ "cleanup.retry": [
+  "Повторить",
+  "Retry"
+ ],
+ "cleanup.roleLabel": [
+  "Роль",
+  "Role"
+ ],
+ "cleanup.modelMissing": [
+  "Фактическая модель не записана",
+  "Actual model was not recorded"
+ ],
+ "cleanup.assignment": [
+  "Поручение",
+  "Assignment"
+ ],
+ "cleanup.response": [
+  "Ответ",
+  "Response"
+ ],
+ "cleanup.noRoleChats": [
+  "Чаты появятся после запуска ролей.",
+  "Chats will appear after roles start."
+ ],
+ "cleanup.commandCheck": [
+  "Проверка команды",
+  "Command check"
+ ],
+ "cleanup.exitCode": [
+  " · код {code}",
+  " · code {code}"
+ ],
+ "cleanup.noEvents": [
+  "Событий пока нет.",
+  "No events yet."
+ ],
+ "cleanup.historyLimited": [
+  "Показана последняя часть истории; полный журнал сохранён.",
+  "The latest part of the history is shown; the full log is preserved."
+ ],
+ "cleanup.continue": [
+  "Продолжить очистку",
+  "Continue cleanup"
+ ]
+}

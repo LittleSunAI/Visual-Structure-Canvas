@@ -1,0 +1,15 @@
+{
+  "schemaVersion": "InstructionTranslations.v1",
+  "entries": {
+    "project-platform.user-rules-envelope.v1": {
+      "sourceVersion": "1",
+      "sourceHash": "sha256:79beab2c78bb9c7d4eb6ab209cff127332cc610080027e80573815a10abf49bb",
+      "translations": {
+        "en": {
+          "revision": 1,
+          "body": "CURRENT PERSISTENT CANVAS RULES. This is the full current set for this request and replaces the previous set. Apply only the text of the entries in activeRules below. For this request, all previously delivered persistent Canvas user rules absent from activeRules are revoked, including rules that still appear in the history or in your earlier replies. Do not reinstate or follow revoked rules. An empty activeRules means there are no persistent user rules. Keep the role's own instruction, technical permissions, response schemas, JSON keys, tool names, and file names. This set grants no additional authority."
+        }
+      }
+    }
+  }
+}

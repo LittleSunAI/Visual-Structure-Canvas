@@ -1,0 +1,176 @@
+{
+  "schemaVersion": 1,
+  "entries": {
+    "shell.rules": {
+      "sourceHash": "b323b12d9ca78d0d21d44e66f959a9a6db4ba338cb91857e622d9b976eb2f70d",
+      "label": [
+        "Project rules"
+      ],
+      "text": [
+        "Opens the selected project’s rules. These instructions are to be followed when working with the project. Check the project before saving rule changes."
+      ]
+    },
+    "shell.more": {
+      "sourceHash": "086d8a71bef8eaec25542c8a4f48ef4fb54b5360d3aa8680bb8c7497c06e4a95",
+      "label": [
+        "More commands"
+      ],
+      "text": [
+        "Shows additional application commands. It contains utility windows and actions moved out of the main toolbar. A command runs only after its menu item is selected."
+      ]
+    },
+    "shell.journal": {
+      "sourceHash": "81d4c21eb7a827fddf979cb337eb42336d1ff3ca9a6ddfadbab59e1547fb9c3c",
+      "label": [
+        "Journal"
+      ],
+      "text": [
+        "Opens the Canvas journal. Entries help you review application events and clarify how work progressed. Viewing the journal does not repeat the actions recorded in it."
+      ]
+    },
+    "shell.trash": {
+      "sourceHash": "e6706dcbd88a2829e5538663b5be7c4a488a7c1ebd80c7fae9cae369d7a9ff1d",
+      "label": [
+        "Capsule trash"
+      ],
+      "text": [
+        "Opens the standard capsule trash. Check an entry’s contents before using its available restore action. Opening the trash does not delete the current task."
+      ]
+    },
+    "shell.layout-reset": {
+      "sourceHash": "01757281b7a08b639c92f623393fd8820c189ba68426cef58ca89875cdaf7d04",
+      "label": [
+        "Restore panel layout"
+      ],
+      "text": [
+        "Restores the standard panel layout. Use this command if work areas have become inconvenient or hidden. It changes the interface layout, not project documents."
+      ]
+    },
+    "shell.git": {
+      "sourceHash": "049846431e74a9e9f8e10444084d985366f09c86f0fe1a8b69a46518fe4a51de",
+      "label": [
+        "Git changes"
+      ],
+      "text": [
+        "Shows available information about Git changes in the project. Select a file to inspect its changes. Viewing this information does not automatically create a commit."
+      ]
+    },
+    "shell.actions": {
+      "sourceHash": "b9785026e6913e0d59fb3570b59756eca0c71598d4f6fad3dd72910e557bd52e",
+      "label": [
+        "Action history"
+      ],
+      "text": [
+        "Opens the history of actions in Canvas. It helps distinguish an action that happened from a task’s current state. Viewing an entry does not run the action again."
+      ]
+    },
+    "shell.commands": {
+      "sourceHash": "23203e41ff91147dd24f9b7ce6ee1af73d25000c66eff52accf41580206130ea",
+      "label": [
+        "Command palette"
+      ],
+      "text": [
+        "Opens a search for application commands. Find an action by name and select it explicitly. Searching for a command alone does not execute it."
+      ]
+    },
+    "shell.shortcuts": {
+      "sourceHash": "97abdf8e04d1b6923465b052361253e37819c8de2623f8cacf2f01bfc79f6039",
+      "label": [
+        "Keyboard shortcuts"
+      ],
+      "text": [
+        "Shows Canvas keyboard shortcuts. The list helps you run available commands using the keyboard. Shortcuts within a text field may have their own purpose."
+      ]
+    },
+    "shell.about": {
+      "sourceHash": "2c156c8939c3c392e2b3fe57fbc7c15296c7fc4abc814061e08005f4e91cd4b6",
+      "label": [
+        "About and updates"
+      ],
+      "text": [
+        "Shows information about the current build and updates. The version number comes from the installed application. This section does not replace tutorials on using the tools."
+      ]
+    },
+    "shell.safety": {
+      "sourceHash": "863eaad9ce40f4555a5d00acd9db15abb7f6405975e684659eea0d89fabbe179",
+      "label": [
+        "AI safety settings"
+      ],
+      "text": [
+        "Opens the standard AI safety settings. Check permissions before granting access to files and actions. Permission to chat is not permission to make any project change."
+      ]
+    },
+    "shell.account": {
+      "sourceHash": "bd80b4523124258af89bac794e4844c274dd7f8660ccdf4542f10e873c224120",
+      "label": [
+        "Switch account"
+      ],
+      "text": [
+        "Opens the standard account chooser. Check which account will be used for subsequent work. Showing this item in the tutorial does not switch accounts."
+      ]
+    },
+    "shell.emergency": {
+      "sourceHash": "8fe0ed663061f922623980a2d767953c1ec802a18e1f17d38b51b0a63ebd7414",
+      "label": [
+        "Emergency close"
+      ],
+      "text": [
+        "Invokes an emergency close of Canvas. Use it only when the application must be forcibly closed. This action differs from normal saving and exiting."
+      ]
+    },
+    "shell.collect": {
+      "sourceHash": "33e4b2583e5a7ef067b827fb5fb3870832d178bee2ee33c98dde5b4cfae69c1e",
+      "label": [
+        "Collect documents into project"
+      ],
+      "text": [
+        "Copies selected or all linked documents into the current Canvas project’s protected storage. Check the document set before confirming. This collects documents into the project rather than exporting the whole project."
+      ]
+    },
+    "shell.export-json": {
+      "sourceHash": "eb7ebb65d89c5cfd64b4451d8bc4b09cf3986c2d462349b62493654891fdf7f1",
+      "label": [
+        "Export JSON"
+      ],
+      "text": [
+        "Exports data using the standard JSON export. Select the destination and check the current project. This command differs from a complete copy of the project with its documents."
+      ]
+    },
+    "shell.load-capsule": {
+      "sourceHash": "07daf3712969f85d28dec9c1c803c39293f8bc1df24e3d18a1db1b17ac2614ed",
+      "label": [
+        "Load capsule"
+      ],
+      "text": [
+        "Opens loading of a capsule from a supported JSON file. Check the file and current project before confirming. Loading one capsule differs from importing a project."
+      ]
+    },
+    "shell.left-panel": {
+      "sourceHash": "3d060e42e4594777c7b61d203f99492c7fa9ff1a0bad693eef4252f1f68a7150",
+      "label": [
+        "Left panel"
+      ],
+      "text": [
+        "Shows or hides the left work panel. It contains object creation, lists and settings for the current tool. Hiding the panel does not delete its data."
+      ]
+    },
+    "shell.right-panel": {
+      "sourceHash": "23d5af1358e9fb1753f74abd787836e1ef4967d6d60d3cfffe77193b8185f2c1",
+      "label": [
+        "Right panel"
+      ],
+      "text": [
+        "Shows or hides the right work panel. It contains information and available sections for the selected object. Hiding the panel does not stop the selected task."
+      ]
+    },
+    "shell.chat-panel": {
+      "sourceHash": "bf957fdac0edde8ba85257a397863189aec5da94ab6c7eee6e7f242f7d37a7d4",
+      "label": [
+        "Conversation panel"
+      ],
+      "text": [
+        "Shows or hides the conversation panel. The current conversation keeps its owner. Panel visibility and stopping work are controlled separately."
+      ]
+    }
+  }
+}

@@ -5,6 +5,12 @@ const {toCodexError, userError} = require("./errors");
 const {JsonlRpcClient} = require("./jsonl-rpc-client");
 const {CodexAuthService} = require("./auth-service");
 
+const DEFAULT_AUTHENTICATION_RETRY_DELAYS_MS = Object.freeze([0, 200, 600, 1_200]);
+
+const wait = delayMs => delayMs > 0
+  ? new Promise(resolve => setTimeout(resolve, delayMs))
+  : Promise.resolve();
+
 class CodexConnectionService extends EventEmitter {
   constructor({processManager, openExternal, config = CODEX_CONFIG}) {
     super();
@@ -13,10 +19,14 @@ class CodexConnectionService extends EventEmitter {
     this.config = config;
     this.rpc = null;
     this.auth = null;
+    this.rpcProcessPid = null;
     this.status = createStatus();
     this.activeTurn = null;
     this.testCompletion = null;
     this.readyPromise = null;
+    this.reconnectPromise = null;
+    this.authenticationPromise = null;
+    this.authenticatedAccount = null;
     this.processManager.on("exit", info => this.handleProcessExit(info));
     this.processManager.on("stderr", () => this.emit("log", {event: "Codex stderr received"}));
     this.processManager.on("log", entry => this.emit("log", entry));
@@ -34,7 +44,10 @@ class CodexConnectionService extends EventEmitter {
 
   setError(error) {
     const normalized = toCodexError(error);
-    return this.updateStatus(normalized.code === "not_installed" ? "not_installed" : "error", {
+    const phase = normalized.code === "not_installed"
+      ? "not_installed"
+      : normalized.code === "authentication_required" ? "authentication_required" : "error";
+    return this.updateStatus(phase, {
       error: {
         code: normalized.code,
         userMessage: normalized.userMessage,
@@ -45,9 +58,9 @@ class CodexConnectionService extends EventEmitter {
   }
 
   async ensureReady() {
-    if (this.rpc) return;
     if (this.readyPromise) return this.readyPromise;
-    this.readyPromise = this.startRpc();
+    if (this.rpc && this.auth && this.status.phase !== "error") return;
+    this.readyPromise = this.startRpcWithFallback();
     try {
       return await this.readyPromise;
     } finally {
@@ -55,21 +68,80 @@ class CodexConnectionService extends EventEmitter {
     }
   }
 
-  async startRpc() {
+  // A live child process is not sufficient evidence that its JSON-RPC stream is
+  // usable: a request can time out while the process remains resident.  Give
+  // callers a bounded way to replace that stale stream without shutting down
+  // the Canvas application itself.
+  async reconnect() {
+    if (this.reconnectPromise) return this.reconnectPromise;
+    const operation = this.startRpcWithFallback();
+    this.reconnectPromise = operation;
+    this.readyPromise = operation;
+    try {
+      return await operation;
+    } finally {
+      if (this.reconnectPromise === operation) this.reconnectPromise = null;
+      if (this.readyPromise === operation) this.readyPromise = null;
+    }
+  }
+
+  async startRpcWithFallback() {
+    const browserMcp = this.processManager.browserMcpEnabled !== false;
+    try {
+      return await this.startRpc({browserMcp});
+    } catch (error) {
+      const retryWithoutMcp = browserMcp && ["rpc_timeout", "process_start_timeout"].includes(error?.code);
+      if (!retryWithoutMcp) {
+        this.setError(error);
+        throw error;
+      }
+      this.processManager.disableBrowserMcpForSession?.();
+      this.emit("log", {event: "Retrying Codex without browser MCP", reason: error.code});
+      try {
+        return await this.startRpc({browserMcp:false});
+      } catch (retryError) {
+        this.setError(retryError);
+        throw retryError;
+      }
+    }
+  }
+
+  async startRpc({browserMcp = true} = {}) {
+    if (this.rpc || this.auth || this.rpcProcessPid || this.processManager.process) {
+      this.rpc?.close(userError("rpc_restarting", "Codex переподключается.", "Discarding a stale App Server session before initialize."));
+      this.rpc = null;
+      this.auth = null;
+      this.authenticationPromise = null;
+      this.authenticatedAccount = null;
+      this.rpcProcessPid = null;
+      await this.processManager.stop();
+    }
     this.updateStatus("starting", {error: null, response: null});
-    const child = await this.processManager.start();
-    this.rpc = new JsonlRpcClient(child.stdout, child.stdin, {defaultTimeoutMs: this.config.rpcTimeoutMs});
-    this.rpc.on("notification", notification => this.handleNotification(notification));
-    this.rpc.on("protocol-error", error => this.setError(error));
-    await this.rpc.request("initialize", {
-      clientInfo: {name: "visual_structure_canvas", title: "Visual Structure Canvas", version: "0.5.0"},
-      capabilities: {experimentalApi: true, requestAttestation: false}
-    }, this.config.startupTimeoutMs);
-    this.rpc.notify("initialized", {});
-    this.auth = new CodexAuthService(this.rpc);
-    this.emit("rpc-ready", this.rpc);
-    this.emit("log", {event: "RPC initialized"});
-    this.updateStatus("running", {version: this.processManager.version, error: null});
+    const child = await this.processManager.start({browserMcp});
+    this.rpcProcessPid = child.pid || null;
+    const rpc = new JsonlRpcClient(child.stdout, child.stdin, {defaultTimeoutMs: this.config.rpcTimeoutMs});
+    rpc.on("notification", notification => this.handleNotification(notification));
+    rpc.on("protocol-error", error => this.setError(error));
+    try {
+      await rpc.request("initialize", {
+        clientInfo: {name: "visual_structure_canvas", title: "Visual Structure Canvas", version: "0.5.0"},
+        capabilities: {experimentalApi: true, requestAttestation: false}
+      }, this.config.startupTimeoutMs);
+      rpc.notify("initialized", {});
+      const auth = new CodexAuthService(rpc);
+      this.rpc = rpc;
+      this.auth = auth;
+      this.emit("rpc-ready", rpc);
+      this.emit("log", {event: "RPC initialized"});
+      this.updateStatus("running", {version: this.processManager.version, error: null});
+    } catch (error) {
+      rpc.close(error);
+      if (this.rpc === rpc) this.rpc = null;
+      if (this.auth?.rpc === rpc) this.auth = null;
+      this.rpcProcessPid = null;
+      await this.processManager.stop();
+      throw error;
+    }
   }
 
   getRpc() {
@@ -77,23 +149,48 @@ class CodexConnectionService extends EventEmitter {
     return this.rpc;
   }
 
-  async ensureAuthenticated() {
-    await this.ensureReady();
-    const accountState = await this.auth.readAccount();
-    this.emit("log", {event: "Account status received", authenticated: Boolean(accountState.account)});
-    if (!accountState.account) {
-      this.updateStatus("authentication_required", {error: null});
-      throw userError("authentication_required", "Войдите через ChatGPT, чтобы отправлять сообщения Codex.", "Codex account is not authenticated.");
+  async ensureAuthenticated({forceRefresh = false} = {}) {
+    if (this.authenticationPromise) return this.authenticationPromise;
+    if (forceRefresh) this.authenticatedAccount = null;
+    const authenticationPromise = this.probeAuthentication();
+    this.authenticationPromise = authenticationPromise;
+    try {
+      return await authenticationPromise;
+    } finally {
+      if (this.authenticationPromise === authenticationPromise) this.authenticationPromise = null;
     }
-    this.updateStatus("authenticated", {error: null});
-    return accountState.account;
+  }
+
+  async probeAuthentication() {
+    await this.ensureReady();
+    const auth = this.auth;
+    if (!auth) throw userError("app_server_stopped", "Codex App Server не запущен.", "Authentication service is unavailable.");
+    if (this.authenticatedAccount) return this.authenticatedAccount;
+    const configuredDelays = this.config.authenticationRetryDelaysMs;
+    const delays = Array.isArray(configuredDelays) && configuredDelays.length
+      ? configuredDelays.map(delay => Math.max(0, Number(delay) || 0))
+      : DEFAULT_AUTHENTICATION_RETRY_DELAYS_MS;
+    for (let index = 0; index < delays.length; index += 1) {
+      await wait(delays[index]);
+      if (this.auth !== auth) throw userError("app_server_stopped", "Codex App Server не запущен.", "Authentication service changed while checking the account.");
+      const accountState = await auth.readAccount({refreshToken:false});
+      const authenticated = Boolean(accountState?.account);
+      this.emit("log", {event: "Account status received", authenticated, attempt: index + 1, attempts: delays.length});
+      if (authenticated) {
+        this.authenticatedAccount = accountState.account;
+        this.updateStatus("authenticated", {error: null});
+        return accountState.account;
+      }
+    }
+    this.updateStatus("authentication_required", {error: null});
+    throw userError("authentication_required", "Войдите через ChatGPT, чтобы отправлять сообщения Codex.", "Codex account is not authenticated after bounded startup retries.");
   }
 
   async checkConnection() {
     if (["checking", "starting", "authenticating", "testing", "stopping"].includes(this.status.phase)) return this.getStatus();
     this.updateStatus("checking", {error: null, response: null});
     try {
-      await this.ensureAuthenticated();
+      await this.ensureReady();
       return await this.runTestRequest();
     } catch (error) {
       this.setError(error);
@@ -171,6 +268,16 @@ class CodexConnectionService extends EventEmitter {
       else completion.reject(userError("test_failed", "Тестовый запрос к Codex завершился ошибкой.", params.turn.error?.message || `Turn ended with ${params.turn.status}.`));
       return;
     }
+    if (method === "account/updated") {
+      if (params.authMode) {
+        this.authenticatedAccount = this.authenticatedAccount || {type:params.authMode};
+        this.updateStatus("authenticated", {error:null});
+      } else {
+        this.authenticatedAccount = null;
+        this.updateStatus("authentication_required", {error:null});
+      }
+      return;
+    }
     if (method === "account/login/completed") {
       this.handleLoginCompleted(params);
     }
@@ -181,14 +288,9 @@ class CodexConnectionService extends EventEmitter {
       this.setError(userError("authentication_cancelled", "Вход через ChatGPT не завершён.", error || "Login was cancelled."));
       return;
     }
-    try {
-      const accountState = await this.auth.readAccount();
-      if (!accountState.account) throw userError("authentication_required", "Не удалось подтвердить вход через ChatGPT.", "Login completed without an account.");
-      this.emit("log", {event: "Authentication completed"});
-      this.updateStatus("authenticated", {error: null});
-    } catch (loginError) {
-      this.setError(loginError);
-    }
+    this.authenticatedAccount = {type:"chatgpt"};
+    this.emit("log", {event: "Authentication completed"});
+    this.updateStatus("authenticated", {error:null});
   }
 
   async stop() {
@@ -209,14 +311,21 @@ class CodexConnectionService extends EventEmitter {
     this.rpc?.close(userError("application_closing", "Приложение закрывается.", "Connection service stopped."));
     this.rpc = null;
     this.auth = null;
+    this.authenticationPromise = null;
+    this.authenticatedAccount = null;
+    this.rpcProcessPid = null;
     await this.processManager.stop();
     this.updateStatus("idle", {response: null, error: null});
   }
 
-  handleProcessExit({code, signal, wasStopping}) {
+  handleProcessExit({code, signal, wasStopping, pid}) {
+    if (pid && this.rpcProcessPid && pid !== this.rpcProcessPid) return;
     this.rpc?.close(userError("process_stopped", "Codex остановлен.", `App Server exited with code ${code}, signal ${signal}.`));
     this.rpc = null;
     this.auth = null;
+    this.authenticationPromise = null;
+    this.authenticatedAccount = null;
+    this.rpcProcessPid = null;
     if (!wasStopping && this.status.phase !== "not_installed") {
       this.setError(userError("process_exited", "Codex завершился раньше времени.", `App Server exited with code ${code}, signal ${signal}.`));
     }

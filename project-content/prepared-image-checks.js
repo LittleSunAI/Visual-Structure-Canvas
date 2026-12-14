@@ -1,0 +1,13 @@
+"use strict";
+const {invariant}=require('../multi-project/errors'),{clone}=require('./contracts');
+// Measurements supplied by the guarded decoder, not a substitute for IO proof
+// or independent visual/semantic review. This helper remains route-independent.
+function checkPreparedImage(job,image){
+ invariant(require('./preparation-capability').imagePreparationJob(job)&&['png','jpeg','webp'].includes(image.container)&&Number.isSafeInteger(image.width)&&image.width>0&&Number.isSafeInteger(image.height)&&image.height>0&&image.width*image.height<=16*1024*1024&&Number.isSafeInteger(image.material?.asset?.byteLength)&&image.material.asset.byteLength>=0,'CONTENT_PREPARED_IMAGE_INVALID','Image checks need exact decoded pixels and a native assigned image job.');
+ const requirements=job.requirements?.image||{},issues=[];
+ invariant(requirements&&typeof requirements==='object'&&!Array.isArray(requirements),'CONTENT_IMAGE_CONSTRAINT_INVALID','Image requirements must describe measurements or semantic wishes.');
+ for(const dimension of ['width','height'])if(requirements[dimension]!==undefined){const expected=requirements[dimension],range=Number.isSafeInteger(expected)?{min:expected,max:expected}:expected;invariant(range&&typeof range==='object'&&!Array.isArray(range)&&Object.keys(range).every(k=>['min','max'].includes(k))&&['min','max'].every(k=>range[k]===undefined||Number.isSafeInteger(range[k])&&range[k]>0)&&(range.min!==undefined||range.max!==undefined)&&(range.min===undefined||range.max===undefined||range.min<=range.max),'CONTENT_IMAGE_CONSTRAINT_INVALID','Image dimensions use positive pixels with exact size or coherent min/max.');const actual=image[dimension];if(range.min!==undefined&&actual<range.min||range.max!==undefined&&actual>range.max)issues.push({code:'CONTENT_IMAGE_DIMENSION_MISMATCH',dimension,expected:clone(expected),actual});}
+ if(requirements.format!==undefined){const format=requirements.format==='jpg'?'jpeg':requirements.format;invariant(['png','jpeg','webp'].includes(format),'CONTENT_IMAGE_FORMAT_UNSUPPORTED','Requested image format has no connected supported still-image handler.');if(format!==image.container)issues.push({code:'CONTENT_IMAGE_FORMAT_MISMATCH',expected:format,actual:image.container});}
+ return {measurements:{bytes:image.material.asset.byteLength,width:image.width,height:image.height,container:image.container},issues,pending:[{kind:'image-semantic',requirements:clone(job.requirements||{}),instructions:clone(job.instructions||[])}],mechanicalValid:issues.length===0,semanticReviewed:false,actualDisplayChecked:false,accepted:false};
+}
+module.exports={checkPreparedImage};

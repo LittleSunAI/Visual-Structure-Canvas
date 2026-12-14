@@ -1,0 +1,319 @@
+{
+ "cleanup.settings.sessionStale": ["Состояние очистки уже изменилось. Ваши правки остались в форме.", "The cleanup run changed. Your edits are still in the form."],
+ "cleanup.settings.sessionLocked": ["Настройки меняются после фактической остановки операции.", "You can change settings once the operation stops."],
+ "cleanup.settings.sessionMissing": ["Сессия очистки не найдена.", "The cleanup run is no longer available."],
+ "cleanup.settings.sessionRevisionRequired": ["Откройте сведения очистки заново: версия не получена.", "Reopen the cleanup details. The settings revision is unavailable."],
+ "cleanup.settings.sessionOwnerChanged": ["Выбрана другая очистка. Откройте настройки заново.", "A different cleanup run is selected. Reopen settings."],
+ "cleanup.title": [
+  "Очистка проекта",
+  "Project cleanup"
+ ],
+ "cleanup.discussPlaceholder": [
+  "Обсудить найденное…",
+  "Discuss the findings…"
+ ],
+ "cleanup.chatEmpty": [
+  "После анализа здесь можно обсудить сомнительные находки. Автоматический режим не останавливается на вопросах.",
+  "After analysis, discuss uncertain findings here. Automatic mode does not pause for questions."
+ ],
+ "cleanup.chatNavigation": [
+  "Запуск очистки",
+  "Cleanup run"
+ ],
+ "cleanup.noSelectedRun": [
+  "Нет выбранного запуска",
+  "No run selected"
+ ],
+ "cleanup.settings": [
+  "Настройки очистки",
+  "Cleanup settings"
+ ],
+ "cleanup.field.searchPreset": [
+  "Что искать",
+  "What to find"
+ ],
+ "cleanup.field.depth": [
+  "Глубина",
+  "Depth"
+ ],
+ "cleanup.field.policy": [
+  "Политика",
+  "Policy"
+ ],
+ "cleanup.field.confirmation": [
+  "Подтверждение",
+  "Confirmation"
+ ],
+ "cleanup.field.scopeKind": [
+  "Область",
+  "Scope"
+ ],
+ "cleanup.field.executionStrategy": [
+  "Как выполнять",
+  "Execution method"
+ ],
+ "cleanup.option.searchPreset.code": [
+  "Код",
+  "Code"
+ ],
+ "cleanup.option.searchPreset.interface": [
+  "Ресурсы и интерфейс",
+  "Resources and interface"
+ ],
+ "cleanup.option.searchPreset.dependencies": [
+  "Зависимости и конфигурация",
+  "Dependencies and configuration"
+ ],
+ "cleanup.option.searchPreset.safe": [
+  "Безопасная очистка",
+  "Safe cleanup"
+ ],
+ "cleanup.option.searchPreset.full": [
+  "Полная очистка",
+  "Full cleanup"
+ ],
+ "cleanup.option.searchPreset.custom": [
+  "Свой набор",
+  "Custom set"
+ ],
+ "cleanup.option.depth.fast": [
+  "Быстрая",
+  "Quick"
+ ],
+ "cleanup.option.depth.normal": [
+  "Обычная",
+  "Normal"
+ ],
+ "cleanup.option.depth.deep": [
+  "Глубокая",
+  "Deep"
+ ],
+ "cleanup.option.policy.proven": [
+  "Только доказанное",
+  "Proven only"
+ ],
+ "cleanup.option.policy.verified": [
+  "Доказанное и проверенное",
+  "Proven and verified"
+ ],
+ "cleanup.option.policy.extended": [
+  "Расширенный разбор",
+  "Extended analysis"
+ ],
+ "cleanup.option.confirmation.basic": [
+  "Базовое",
+  "Basic"
+ ],
+ "cleanup.option.confirmation.standard": [
+  "Стандартное",
+  "Standard"
+ ],
+ "cleanup.option.confirmation.full": [
+  "Усиленное",
+  "Enhanced"
+ ],
+ "cleanup.option.scopeKind.whole-project": [
+  "Весь проект",
+  "Entire project"
+ ],
+ "cleanup.option.scopeKind.selected": [
+  "Выбранные пути",
+  "Selected paths"
+ ],
+ "cleanup.option.executionStrategy.automatic": [
+  "Автоматически",
+  "Automatically"
+ ],
+ "cleanup.option.executionStrategy.batches": [
+  "Безопасными порциями",
+  "In safe batches"
+ ],
+ "cleanup.option.executionStrategy.single-safe-pass": [
+  "Одним безопасным проходом",
+  "In one safe pass"
+ ],
+ "cleanup.autoContinue": [
+  " После анализа продолжать без ожидания",
+  " Continue without waiting after analysis"
+ ],
+ "cleanup.includePaths": [
+  "Пути области, по одному в строке",
+  "Scope paths, one per line"
+ ],
+ "cleanup.protectedPaths": [
+  "Защищённые пути, по одному в строке",
+  "Protected paths, one per line"
+ ],
+ "cleanup.customCategories": [
+  "Категории своего набора",
+  "Custom set categories"
+ ],
+ "cleanup.category.code": [
+  "Код",
+  "Code"
+ ],
+ "cleanup.category.files": [
+  "Файлы",
+  "Files"
+ ],
+ "cleanup.category.resources": [
+  "Ресурсы",
+  "Resources"
+ ],
+ "cleanup.category.styles": [
+  "Стили",
+  "Styles"
+ ],
+ "cleanup.category.localization": [
+  "Локализация",
+  "Localization"
+ ],
+ "cleanup.category.dependencies": [
+  "Зависимости",
+  "Dependencies"
+ ],
+ "cleanup.category.configuration": [
+  "Конфигурация",
+  "Configuration"
+ ],
+ "cleanup.category.artifacts": [
+  "Артефакты",
+  "Artifacts"
+ ],
+ "cleanup.category.test-leftovers": [
+  "Остатки тестов",
+  "Test leftovers"
+ ],
+ "cleanup.category.adapters": [
+  "Адаптеры",
+  "Adapters"
+ ],
+ "cleanup.category.feature-flags": [
+  "Флаги функций",
+  "Feature flags"
+ ],
+ "cleanup.category.compatibility": [
+  "Совместимость",
+  "Compatibility"
+ ],
+ "cleanup.category.public-contracts": [
+  "Публичные контракты",
+  "Public contracts"
+ ],
+ "cleanup.category.migrations": [
+  "Миграции",
+  "Migrations"
+ ],
+ "cleanup.start": [
+  "Начать анализ",
+  "Start analysis"
+ ],
+ "cleanup.noRuns": [
+  "Запусков пока нет.",
+  "No runs yet."
+ ],
+ "cleanup.newSettings": [
+  "Настройки нового запуска",
+  "New run settings"
+ ],
+ "cleanup.selectedSettings": [
+  "Настройки выбранной очистки",
+  "Selected cleanup settings"
+ ],
+ "cleanup.settingsHelpNew": [
+  "Модели и инструкции каждой роли задаются отдельно. Изменения применяются к будущим запускам.",
+  "Set each role’s model and instructions separately. Changes apply to future runs."
+ ],
+ "cleanup.settingsHelpSelected": [
+  "Модели и инструкции каждой роли задаются отдельно. Изменения применяются к следующим ходам выбранной сессии.",
+  "Set each role’s model and instructions separately. Changes apply to subsequent turns in the selected session."
+ ],
+ "cleanup.additionalInstruction": [
+  "Дополнительная инструкция",
+  "Additional instructions"
+ ],
+ "cleanup.role.cleanupAdvisor.title": [
+  "Ассистент",
+  "Assistant"
+ ],
+ "cleanup.role.cleanupAdvisor.description": [
+  "Обсуждает результат анализа",
+  "Discusses analysis results"
+ ],
+ "cleanup.role.cleanupAnalyzer.title": [
+  "Аналитик",
+  "Analyst"
+ ],
+ "cleanup.role.cleanupAnalyzer.description": [
+  "Находит и доказывает кандидатов",
+  "Finds candidates and provides evidence"
+ ],
+ "cleanup.role.cleanupSafetyReviewer.title": [
+  "Ревьюер безопасности",
+  "Safety reviewer"
+ ],
+ "cleanup.role.cleanupSafetyReviewer.description": [
+  "Ищет скрытые зависимости",
+  "Looks for hidden dependencies"
+ ],
+ "cleanup.role.cleanupExecutionSpecifier.title": [
+  "Автор задания",
+  "Task author"
+ ],
+ "cleanup.role.cleanupExecutionSpecifier.description": [
+  "Ограничивает каждую порцию",
+  "Defines limits for each batch"
+ ],
+ "cleanup.role.cleanupVerificationPlanner.title": [
+  "Планировщик проверок",
+  "Verification planner"
+ ],
+ "cleanup.role.cleanupVerificationPlanner.description": [
+  "Определяет проверки затронутого",
+  "Plans checks for affected areas"
+ ],
+ "cleanup.role.cleanupExecutor.title": [
+  "Исполнитель",
+  "Executor"
+ ],
+ "cleanup.role.cleanupExecutor.description": [
+  "Выполняет допустимые изменения",
+  "Performs allowed changes"
+ ],
+ "cleanup.role.cleanupBatchVerifier.title": [
+  "Проверяющий порции",
+  "Batch verifier"
+ ],
+ "cleanup.role.cleanupBatchVerifier.description": [
+  "Реально проверяет каждый пакет",
+  "Actually verifies every batch"
+ ],
+ "cleanup.role.cleanupFinalVerifier.title": [
+  "Финальный проверяющий",
+  "Final verifier"
+ ],
+ "cleanup.role.cleanupFinalVerifier.description": [
+  "Проверяет весь результат",
+  "Verifies the entire result"
+ ],
+ "cleanup.continue.staleRevision": [
+  "Сведения очистки изменились; обновите их перед продолжением.",
+  "The cleanup run changed. Refresh its details before continuing."
+ ],
+ "cleanup.continue.revisionRequired": [
+  "Откройте сведения очистки заново: версия не получена.",
+  "Reopen the cleanup run. Its revision could not be loaded."
+ ],
+ "cleanup.continue.revisionUnavailable": [
+  "Обновите сведения очистки: версия не получена.",
+  "Refresh the cleanup details. Its revision could not be loaded."
+ ],
+ "cleanup.role.cleanupReconciler.title": [
+  "Согласователь",
+  "Reconciler"
+ ],
+ "cleanup.role.cleanupReconciler.description": [
+  "Разбирает изменение оригинала",
+  "Examines changes to the original"
+ ]
+}

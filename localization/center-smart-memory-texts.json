@@ -1,0 +1,1302 @@
+{
+  "cc.smartMemoryCenter.workBody.noPlan": [
+    "Без плана",
+    "No plan"
+  ],
+  "cc.smartMemoryCenter.workBody.acceptedRouteWithPlan": [
+    "Принятый маршрут с планом",
+    "Accepted route with plan"
+  ],
+  "cc.smartMemoryCenter.workBody.savedWorkflowRoute": [
+    "Сохранённый маршрут Workflow",
+    "Saved Workflow route"
+  ],
+  "cc.smartMemoryCenter.workBody.planApplicabilityNotConfirmed": [
+    "Применимость плана не подтверждена",
+    "Plan applicability not confirmed"
+  ],
+  "cc.smartMemoryCenter.workBody.planAndFullCycle": [
+    "План и полный цикл",
+    "Plan and full cycle"
+  ],
+  "cc.smartMemoryCenter.workBody.savedState": [
+    "Сохранённое состояние",
+    "Saved state"
+  ],
+  "cc.smartMemoryCenter.workBody.stage": [
+    "Этап",
+    "Stage"
+  ],
+  "cc.smartMemoryCenter.workBody.taskPreparation": [
+    "Подготовка заданий",
+    "Task preparation"
+  ],
+  "cc.smartMemoryCenter.workBody.taskSetBeingPrepared": [
+    "Готовится комплект заданий",
+    "Task set being prepared"
+  ],
+  "cc.smartMemoryCenter.workBody.taskSetPrepared": [
+    "Комплект подготовлен",
+    "Task set prepared"
+  ],
+  "cc.smartMemoryCenter.workBody.taskSetFoundationIsOutdated": [
+    "Основа комплекта устарела",
+    "Task set foundation is outdated"
+  ],
+  "cc.smartMemoryCenter.workBody.route": [
+    "Маршрут",
+    "Route"
+  ],
+  "cc.smartMemoryCenter.workBody.basis": [
+    "Основание",
+    "Basis"
+  ],
+  "cc.smartMemoryCenter.workBody.openTheAcceptedPlanVersion": [
+    "Открыть принятую версию плана",
+    "Open the accepted plan version"
+  ],
+  "cc.smartMemoryCenter.workBody.openTheSavedPlan": [
+    "Открыть сохранённый план",
+    "Open the saved plan"
+  ],
+  "cc.smartMemoryCenter.workBody.planVersion": [
+    "Версия плана",
+    "Plan version"
+  ],
+  "cc.smartMemoryCenter.workBody.planStatus": [
+    "Состояние плана",
+    "Plan status"
+  ],
+  "cc.smartMemoryCenter.workBody.acceptedByOwner": [
+    "Принят владельцем",
+    "Accepted by owner"
+  ],
+  "cc.smartMemoryCenter.workBody.notUsed": [
+    "Не используется",
+    "Not used"
+  ],
+  "cc.smartMemoryCenter.workBody.beingPrepared": [
+    "Готовится",
+    "Being prepared"
+  ],
+  "cc.smartMemoryCenter.workBody.underReview": [
+    "Проверяется",
+    "Under review"
+  ],
+  "cc.smartMemoryCenter.workBody.beingCorrected": [
+    "Исправляется",
+    "Being corrected"
+  ],
+  "cc.smartMemoryCenter.workBody.currentPart": [
+    "Текущая часть",
+    "Current part"
+  ],
+  "cc.smartMemoryCenter.workBody.noActivePartAssignedInTheSavedSnapshot": [
+    "Активная часть в сохранённом снимке не назначена",
+    "No active part assigned in the saved snapshot"
+  ],
+  "cc.smartMemoryCenter.workBody.theCurrentPartsNameIsNotRecordedInTheAvailableSnapshot": [
+    "Название текущей части не записано в доступном снимке",
+    "The current part’s name is not recorded in the available snapshot"
+  ],
+  "cc.smartMemoryCenter.workBody.lastSavedOperation": [
+    "Последняя сохранённая операция",
+    "Last saved operation"
+  ],
+  "cc.smartMemoryCenter.workBody.executionCompleted": [
+    "Выполнение завершено",
+    "Execution completed"
+  ],
+  "cc.smartMemoryCenter.workBody.waiting": [
+    "Ожидание",
+    "Waiting"
+  ],
+  "cc.smartMemoryCenter.workBody.executionError": [
+    "Ошибка выполнения",
+    "Execution error"
+  ],
+  "cc.smartMemoryCenter.workBody.attempt": [
+    "Попытка",
+    "Attempt"
+  ],
+  "cc.smartMemoryCenter.workBody.latestFact": [
+    "Последний факт",
+    "Latest fact"
+  ],
+  "cc.smartMemoryCenter.workBody.theInstructionIsSavedInAStructuredRecordTheHumanReadableFieldWasNotRecognizedTheFullTextIsAvailableInTheS": [
+    "Поручение сохранено в структурированной записи. Человекочитаемое поле не распознано; полный текст доступен в исходной записи.",
+    "The instruction is saved in a structured record. The human-readable field was not recognized; the full text is available in the source record."
+  ],
+  "cc.smartMemoryCenter.workBody.partIndex": [
+    "Часть {index}",
+    "Part {index}"
+  ],
+  "cc.smartMemoryCenter.workBody.pending": [
+    "Ожидает",
+    "Pending"
+  ],
+  "cc.smartMemoryCenter.workBody.inProgress": [
+    "Выполняется",
+    "In progress"
+  ],
+  "cc.smartMemoryCenter.workBody.whatToDo": [
+    "Что выполнить",
+    "What to do"
+  ],
+  "cc.smartMemoryCenter.workBody.role": [
+    "Роль",
+    "Role"
+  ],
+  "cc.smartMemoryCenter.workBody.inTheSavedAssignment": [
+    "В сохранённой выдаче",
+    "In the saved assignment"
+  ],
+  "cc.smartMemoryCenter.workBody.expectedResult": [
+    "Ожидаемый итог",
+    "Expected result"
+  ],
+  "cc.smartMemoryCenter.workBody.whatWasObtained": [
+    "Что получено",
+    "What was obtained"
+  ],
+  "cc.smartMemoryCenter.workBody.transitionCondition": [
+    "Условие перехода",
+    "Transition condition"
+  ],
+  "cc.smartMemoryCenter.workBody.exactSourceRecordDependenciesAndLinks": [
+    "Точная исходная запись, зависимости и связи",
+    "Exact source record, dependencies, and links"
+  ],
+  "cc.smartMemoryCenter.workBody.subject": [
+    "Предмет",
+    "Subject"
+  ],
+  "cc.smartMemoryCenter.workBody.assignmentGeneration": [
+    "Поколение выдачи",
+    "Assignment generation"
+  ],
+  "cc.smartMemoryCenter.workBody.historyOfIssuedPartsCount": [
+    "История выданных частей: {count}",
+    "History of issued parts: {count}"
+  ],
+  "cc.smartMemoryCenter.workBody.assignmentIndex": [
+    "Выдача {index}",
+    "Assignment {index}"
+  ],
+  "cc.smartMemoryCenter.workBody.assignmentGenerationRecorded46": [
+    "выдача {generation}",
+    "assignment {generation}"
+  ],
+  "cc.smartMemoryCenter.workBody.assignmentGenerationNotRecorded": [
+    "поколение выдачи не записано",
+    "assignment generation not recorded"
+  ],
+  "cc.smartMemoryCenter.workBody.savedRoleResponse": [
+    "Сохранённый ответ роли",
+    "Saved role response"
+  ],
+  "cc.smartMemoryCenter.workBody.time": [
+    "Время",
+    "Time"
+  ],
+  "cc.smartMemoryCenter.workBody.assignedModel": [
+    "Назначенная модель",
+    "Assigned model"
+  ],
+  "cc.smartMemoryCenter.workBody.actualModel": [
+    "Фактическая модель",
+    "Actual model"
+  ],
+  "cc.smartMemoryCenter.workBody.exactReceiptsAndDispatchDetails": [
+    "Точные квитанции и сведения выдачи",
+    "Exact receipts and dispatch details"
+  ],
+  "cc.smartMemoryCenter.workBody.workPartsHaveNotYetBeenSavedInTheSelectedRun": [
+    "В выбранном запуске части работы ещё не сохранены.",
+    "Work parts have not yet been saved in the selected run."
+  ],
+  "cc.smartMemoryCenter.workBody.parentResourcesAndExactFullCycleDocuments": [
+    "Родитель, ресурсы и точные документы полного цикла",
+    "Parent, resources, and exact full-cycle documents"
+  ],
+  "cc.smartMemoryCenter.workBody.activeParts": [
+    "Активные части",
+    "Active parts"
+  ],
+  "cc.smartMemoryCenter.eventsBody.roleTaskCreated": [
+    "Создано задание роли",
+    "Role task created"
+  ],
+  "cc.smartMemoryCenter.eventsBody.roleResponseSaved": [
+    "Сохранён ответ роли",
+    "Role response saved"
+  ],
+  "cc.smartMemoryCenter.eventsBody.workStarted": [
+    "Запуск работы",
+    "Work started"
+  ],
+  "cc.smartMemoryCenter.eventsBody.workCompleted": [
+    "Работа завершена",
+    "Work completed"
+  ],
+  "cc.smartMemoryCenter.eventsBody.operationCompleted": [
+    "Завершена операция",
+    "Operation completed"
+  ],
+  "cc.smartMemoryCenter.eventsBody.planNeedsCorrection": [
+    "План требует исправления",
+    "Plan needs correction"
+  ],
+  "cc.smartMemoryCenter.eventsBody.workPaused": [
+    "Работа приостановлена",
+    "Work paused"
+  ],
+  "cc.smartMemoryCenter.eventsBody.workResumed": [
+    "Работа продолжена",
+    "Work resumed"
+  ],
+  "cc.smartMemoryCenter.eventsBody.checkCreated": [
+    "Создана проверка",
+    "Check created"
+  ],
+  "cc.smartMemoryCenter.eventsBody.checkAcceptedForLaunch": [
+    "Проверка принята к запуску",
+    "Check accepted for launch"
+  ],
+  "cc.smartMemoryCenter.eventsBody.scopePreparationStarted": [
+    "Начата подготовка области",
+    "Scope preparation started"
+  ],
+  "cc.smartMemoryCenter.eventsBody.scopeAndPlanSaved": [
+    "Область и план сохранены",
+    "Scope and plan saved"
+  ],
+  "cc.smartMemoryCenter.eventsBody.criteriaCheckStarted": [
+    "Начата проверка критериев",
+    "Criteria check started"
+  ],
+  "cc.smartMemoryCenter.eventsBody.criterionStatusSaved": [
+    "Сохранено состояние критерия",
+    "Criterion status saved"
+  ],
+  "cc.smartMemoryCenter.eventsBody.checkResultSaved": [
+    "Сохранён результат проверки",
+    "Check result saved"
+  ],
+  "cc.smartMemoryCenter.eventsBody.intentEvent": [
+    "Намерение: {event}",
+    "Intent: {event}"
+  ],
+  "cc.smartMemoryCenter.eventsBody.checkEventSaved": [
+    "Сохранено событие проверки",
+    "Check event saved"
+  ],
+  "cc.smartMemoryCenter.eventsBody.stateSaved": [
+    "Состояние сохранено",
+    "State saved"
+  ],
+  "cc.smartMemoryCenter.eventsBody.eventSource": [
+    "Источник событий",
+    "Event source"
+  ],
+  "cc.smartMemoryCenter.eventsBody.workLog": [
+    "Журнал работы",
+    "Work log"
+  ],
+  "cc.smartMemoryCenter.eventsBody.savedStates": [
+    "Сохранённые состояния",
+    "Saved states"
+  ],
+  "cc.smartMemoryCenter.eventsBody.typeAmongLoadedEvents": [
+    "Тип среди загруженных событий",
+    "Type among loaded events"
+  ],
+  "cc.smartMemoryCenter.eventsBody.allTypes": [
+    "Все типы",
+    "All types"
+  ],
+  "cc.smartMemoryCenter.eventsBody.shownOfTotalLoadedRecords": [
+    "{shown} из {total} загруженных записей",
+    "{shown} of {total} loaded records"
+  ],
+  "cc.smartMemoryCenter.eventsBody.selectedRun": [
+    "Выбранный запуск",
+    "Selected run"
+  ],
+  "cc.smartMemoryCenter.eventsBody.runNotSpecifiedInTheRecord": [
+    "Запуск в записи не указан",
+    "Run not specified in the record"
+  ],
+  "cc.smartMemoryCenter.eventsBody.taskLinkageNotConfirmed": [
+    "Привязка к задаче не подтверждена",
+    "Task linkage not confirmed"
+  ],
+  "cc.smartMemoryCenter.eventsBody.linkageInTheOriginalRecord": [
+    "Привязка — в исходной записи",
+    "Linkage — in the original record"
+  ],
+  "cc.smartMemoryCenter.eventsBody.source": [
+    "Источник",
+    "Source"
+  ],
+  "cc.smartMemoryCenter.eventsBody.taskCreationInTheNativeRecord": [
+    "Создание задания в native-записи",
+    "Task creation in the native record"
+  ],
+  "cc.smartMemoryCenter.eventsBody.savedResponseForExactThreadTurn": [
+    "Сохранённый ответ по точному thread/turn",
+    "Saved response for exact thread/turn"
+  ],
+  "cc.smartMemoryCenter.eventsBody.savedNativeReceipt": [
+    "Сохранённая native-квитанция",
+    "Saved native receipt"
+  ],
+  "cc.smartMemoryCenter.eventsBody.roleTask": [
+    "Задание роли",
+    "Role task"
+  ],
+  "cc.smartMemoryCenter.eventsBody.chat": [
+    "Чат",
+    "Chat"
+  ],
+  "cc.smartMemoryCenter.eventsBody.turn": [
+    "Ход",
+    "Turn"
+  ],
+  "cc.smartMemoryCenter.eventsBody.savedOutcome": [
+    "Сохранённый исход",
+    "Saved outcome"
+  ],
+  "cc.smartMemoryCenter.eventsBody.awaitingContinuation": [
+    "Ожидает продолжения",
+    "Awaiting continuation"
+  ],
+  "cc.smartMemoryCenter.eventsBody.responseComplete": [
+    "Ответ завершён",
+    "Response complete"
+  ],
+  "cc.smartMemoryCenter.eventsBody.responseError": [
+    "Ошибка ответа",
+    "Response error"
+  ],
+  "cc.smartMemoryCenter.eventsBody.canceled": [
+    "Отменён",
+    "Canceled"
+  ],
+  "cc.smartMemoryCenter.eventsBody.shortAnswer": [
+    "Краткий ответ",
+    "Short answer"
+  ],
+  "cc.smartMemoryCenter.eventsBody.theSavedSummaryIsShortenedOnThisPage": [
+    "Сохранённая сводка сокращена в этой странице.",
+    "The saved summary is shortened on this page."
+  ],
+  "cc.smartMemoryCenter.eventsBody.nativeWorkLog": [
+    "Native-журнал работы",
+    "Native work log"
+  ],
+  "cc.smartMemoryCenter.eventsBody.savedNativeEvents": [
+    "Сохранённые native-события",
+    "Saved native events"
+  ],
+  "cc.smartMemoryCenter.eventsBody.link": [
+    "Привязка",
+    "Link"
+  ],
+  "cc.smartMemoryCenter.eventsBody.type": [
+    "Тип",
+    "Type"
+  ],
+  "cc.smartMemoryCenter.eventsBody.who": [
+    "Кто",
+    "Who"
+  ],
+  "cc.smartMemoryCenter.eventsBody.attempt": [
+    "Попытка",
+    "Attempt"
+  ],
+  "cc.smartMemoryCenter.eventsBody.assignmentGeneration": [
+    "Поколение выдачи",
+    "Assignment generation"
+  ],
+  "cc.smartMemoryCenter.eventsBody.whatHappened": [
+    "Что произошло",
+    "What happened"
+  ],
+  "cc.smartMemoryCenter.eventsBody.relatedInformation": [
+    "Связанные сведения",
+    "Related information"
+  ],
+  "cc.smartMemoryCenter.eventsBody.workItem": [
+    "Часть работы",
+    "Work item"
+  ],
+  "cc.smartMemoryCenter.eventsBody.check": [
+    "Проверка",
+    "Check"
+  ],
+  "cc.smartMemoryCenter.eventsBody.operation": [
+    "Операция",
+    "Operation"
+  ],
+  "cc.smartMemoryCenter.eventsBody.exactEventAndSavedSource": [
+    "Точное событие и сохранённый источник",
+    "Exact event and saved source"
+  ],
+  "cc.smartMemoryCenter.eventsBody.taskCreationDatesAndResponseSaveDatesComeFromTheNativeRoleRecordsThisIsNotACompleteTransitionHistoryOrCon": [
+    "Даты создания заданий и сохранения ответов взяты из родных записей ролей. Это не полная история переходов и не подтверждение приёмки.",
+    "Task creation dates and response save dates come from the native role records. This is not a complete transition history or confirmation of acceptance."
+  ],
+  "cc.smartMemoryCenter.eventsBody.theSavedObservationsLogDoesNotConfirmThatTheWorkWasCompletedEntriesWithoutARunLinkAreNotAttributedToTheSe": [
+    "Журнал сохранённых наблюдений не подтверждает полноту выполнения. Записи без run-привязки не приписываются выбранному запуску.",
+    "The saved observations log does not confirm that the work was completed. Entries without a run link are not attributed to the selected run."
+  ],
+  "cc.smartMemoryCenter.eventsBody.sourceUnavailableTheAbsenceOfErrorsAndEventsHasNotBeenConfirmed": [
+    "Источник недоступен. Отсутствие ошибок и событий не подтверждено.",
+    "Source unavailable. The absence of errors and events has not been confirmed."
+  ],
+  "cc.smartMemoryCenter.eventsBody.thereAreNoEventsForThisFilterInTheLoadedPortion": [
+    "В загруженной части нет событий по этому фильтру.",
+    "There are no events for this filter in the loaded portion."
+  ],
+  "cc.smartMemoryCenter.eventsBody.internalRecordCount": [
+    "Внутренняя фиксация · {count}",
+    "Internal record · {count}"
+  ],
+  "cc.smartMemoryCenter.eventsBody.logCompletenessPageBoundariesAndTransitions": [
+    "Полнота журнала, границы страницы и переходы",
+    "Log completeness, page boundaries, and transitions"
+  ],
+  "cc.smartMemoryCenter.errorsBody.currentNativeError": [
+    "Текущая native-ошибка",
+    "Current native error"
+  ],
+  "cc.smartMemoryCenter.errorsBody.savedWorkflowError": [
+    "Сохранённая ошибка маршрута",
+    "Saved workflow error"
+  ],
+  "cc.smartMemoryCenter.errorsBody.incident": [
+    "Инцидент",
+    "Incident"
+  ],
+  "cc.smartMemoryCenter.errorsBody.whatHappened": [
+    "Что произошло",
+    "What happened"
+  ],
+  "cc.smartMemoryCenter.errorsBody.code": [
+    "Код",
+    "Code"
+  ],
+  "cc.smartMemoryCenter.errorsBody.source": [
+    "Источник",
+    "Source"
+  ],
+  "cc.smartMemoryCenter.errorsBody.time": [
+    "Время",
+    "Time"
+  ],
+  "cc.smartMemoryCenter.errorsBody.exactDetails": [
+    "Точные сведения",
+    "Exact details"
+  ],
+  "cc.smartMemoryCenter.errorsBody.theCurrentErrorIsNotRecordedInTheAvailableSnapshot": [
+    "В доступном снимке текущая ошибка не записана.",
+    "The current error is not recorded in the available snapshot."
+  ],
+  "cc.smartMemoryCenter.errorsBody.theSavedWorkflowErrorStateIsUnknown": [
+    " Сохранённое состояние ошибки маршрута неизвестно.",
+    " The saved workflow error state is unknown."
+  ],
+  "cc.smartMemoryCenter.errorsBody.thisDoesNotConfirmThatThereWereNoErrorsThroughoutTheHistory": [
+    "Это не подтверждает отсутствие ошибок во всей истории.",
+    "This does not confirm that there were no errors throughout the history."
+  ],
+  "cc.smartMemoryCenter.errorsBody.waitingAndRecovery": [
+    "Ожидание и восстановление",
+    "Waiting and recovery"
+  ],
+  "cc.smartMemoryCenter.errorsBody.recoveryStatus": [
+    "Состояние восстановления",
+    "Recovery status"
+  ],
+  "cc.smartMemoryCenter.errorsBody.notRunning": [
+    "Не выполняется",
+    "Not running"
+  ],
+  "cc.smartMemoryCenter.errorsBody.required": [
+    "Требуется",
+    "Required"
+  ],
+  "cc.smartMemoryCenter.errorsBody.inProgress": [
+    "Выполняется",
+    "In progress"
+  ],
+  "cc.smartMemoryCenter.errorsBody.recoveryRequired": [
+    "Требуется восстановление",
+    "Recovery required"
+  ],
+  "cc.smartMemoryCenter.errorsBody.reason": [
+    "Причина",
+    "Reason"
+  ],
+  "cc.smartMemoryCenter.errorsBody.incompleteTransition": [
+    "Незавершённый переход",
+    "Incomplete transition"
+  ],
+  "cc.smartMemoryCenter.errorsBody.consecutiveErrors": [
+    "Ошибок подряд",
+    "Consecutive errors"
+  ],
+  "cc.smartMemoryCenter.errorsBody.retryNumber": [
+    "Номер повтора",
+    "Retry number"
+  ],
+  "cc.smartMemoryCenter.errorsBody.nextRetry": [
+    "Следующий повтор",
+    "Next retry"
+  ],
+  "cc.smartMemoryCenter.errorsBody.waitingForResourcesAndAccess": [
+    "Ожидание ресурсов и доступа",
+    "Waiting for resources and access"
+  ],
+  "cc.smartMemoryCenter.errorsBody.nextAction": [
+    "Следующее действие",
+    "Next action"
+  ],
+  "cc.smartMemoryCenter.errorsBody.onlyTheAvailableNativeCommandReadingThisSectionDoesNotRerunTheOperationOrLiftThePause": [
+    "Только доступная native-команда. Чтение этого раздела не повторяет запуск и не снимает паузы.",
+    "Only the available native command. Reading this section does not rerun the operation or lift the pause."
+  ],
+  "cc.smartMemoryCenter.errorsBody.initialStateAndCompletenessOfErrorHistory": [
+    "Исходное состояние и полнота истории ошибок",
+    "Initial state and completeness of error history"
+  ],
+  "cc.smartMemoryCenter.changesBody.sourceOfChanges": [
+    "Источник изменений",
+    "Source of changes"
+  ],
+  "cc.smartMemoryCenter.changesBody.fileReceipts": [
+    "Квитанции файлов",
+    "File receipts"
+  ],
+  "cc.smartMemoryCenter.changesBody.executionEffects": [
+    "Эффекты выполнения",
+    "Execution effects"
+  ],
+  "cc.smartMemoryCenter.changesBody.countLoaded": [
+    "{count} загружено",
+    "{count} loaded"
+  ],
+  "cc.smartMemoryCenter.changesBody.countInSavedList": [
+    "{count} в сохранённом списке",
+    "{count} in saved list"
+  ],
+  "cc.smartMemoryCenter.changesBody.write": [
+    "Запись",
+    "Write"
+  ],
+  "cc.smartMemoryCenter.changesBody.create": [
+    "Создание",
+    "Create"
+  ],
+  "cc.smartMemoryCenter.changesBody.delete": [
+    "Удаление",
+    "Delete"
+  ],
+  "cc.smartMemoryCenter.changesBody.rename": [
+    "Переименование",
+    "Rename"
+  ],
+  "cc.smartMemoryCenter.changesBody.apply": [
+    "Применение",
+    "Apply"
+  ],
+  "cc.smartMemoryCenter.changesBody.noFileSpecifiedInTheRecord": [
+    "Файл в записи не указан",
+    "No file specified in the record"
+  ],
+  "cc.smartMemoryCenter.changesBody.receiptCompleted": [
+    "Квитанция завершена",
+    "Receipt completed"
+  ],
+  "cc.smartMemoryCenter.changesBody.effectRecorded": [
+    "Эффект зафиксирован",
+    "Effect recorded"
+  ],
+  "cc.smartMemoryCenter.changesBody.source": [
+    "Источник",
+    "Source"
+  ],
+  "cc.smartMemoryCenter.changesBody.savedNativeReceiptForTheWorkItem": [
+    "Сохранённая native-квитанция части",
+    "Saved native receipt for the work item"
+  ],
+  "cc.smartMemoryCenter.changesBody.savedNativeExecutionEffect": [
+    "Сохранённый native-эффект выполнения",
+    "Saved native execution effect"
+  ],
+  "cc.smartMemoryCenter.changesBody.paths": [
+    "Пути",
+    "Paths"
+  ],
+  "cc.smartMemoryCenter.changesBody.notRecorded": [
+    "Не записаны",
+    "Not recorded"
+  ],
+  "cc.smartMemoryCenter.changesBody.action": [
+    "Действие",
+    "Action"
+  ],
+  "cc.smartMemoryCenter.changesBody.fileChangeTypeUnspecified": [
+    "Изменение файла — тип не уточнён",
+    "File change — type unspecified"
+  ],
+  "cc.smartMemoryCenter.changesBody.role": [
+    "Роль",
+    "Role"
+  ],
+  "cc.smartMemoryCenter.changesBody.workItem": [
+    "Часть работы",
+    "Work item"
+  ],
+  "cc.smartMemoryCenter.changesBody.assignmentGeneration": [
+    "Поколение выдачи",
+    "Assignment generation"
+  ],
+  "cc.smartMemoryCenter.changesBody.turn": [
+    "Ход",
+    "Turn"
+  ],
+  "cc.smartMemoryCenter.changesBody.time": [
+    "Время",
+    "Time"
+  ],
+  "cc.smartMemoryCenter.changesBody.receiptVersion": [
+    "Версия квитанции",
+    "Receipt version"
+  ],
+  "cc.smartMemoryCenter.changesBody.resultVersion": [
+    "Версия результата",
+    "Result version"
+  ],
+  "cc.smartMemoryCenter.changesBody.resultHash": [
+    "Хеш результата",
+    "Result hash"
+  ],
+  "cc.smartMemoryCenter.changesBody.beforeAfter": [
+    "До / после",
+    "Before / after"
+  ],
+  "cc.smartMemoryCenter.changesBody.theExactVersionPairWasNotSavedNoComparisonWasGenerated": [
+    "Точная пара версий не сохранена. Сравнение не построено.",
+    "The exact version pair was not saved. No comparison was generated."
+  ],
+  "cc.smartMemoryCenter.changesBody.currentFile": [
+    "Текущий файл",
+    "Current file"
+  ],
+  "cc.smartMemoryCenter.changesBody.thisRecordDoesNotConfirmTheFilesCurrentContents": [
+    "Эта запись не подтверждает нынешнее содержимое файла.",
+    "This record does not confirm the file’s current contents."
+  ],
+  "cc.smartMemoryCenter.changesBody.originalReceiptAndLinks": [
+    "Исходная квитанция и привязки",
+    "Original receipt and links"
+  ],
+  "cc.smartMemoryCenter.changesBody.dataBoundariesCompleteChangeListNotConfirmed": [
+    "Границы данных: полный перечень изменений не подтверждён",
+    "Data boundaries: complete change list not confirmed"
+  ],
+  "cc.smartMemoryCenter.changesBody.anAuditOfAllFilesReadIsNotCollectedTheCurrentVersionAndExactBeforeAfterComparisonRequireSavedEvidence": [
+    "Аудит всех прочитанных файлов не собирается. Текущая версия и точное сравнение «до/после» требуют сохранённого основания.",
+    "An audit of all files read is not collected. The current version and exact before/after comparison require saved evidence."
+  ],
+  "cc.smartMemoryCenter.changesBody.theSelectedSavedListContainsNoFileRecordsThisDoesNotProveThatNoFilesWereChanged": [
+    "В выбранном сохранённом списке файловые записи отсутствуют. Это не доказывает, что файлы не менялись.",
+    "The selected saved list contains no file records. This does not prove that no files were changed."
+  ],
+  "cc.smartMemoryCenter.changesBody.theChangeListIsUnavailableTheAbsenceOfFileChangesIsNotConfirmed": [
+    "Список изменений недоступен. Отсутствие файловых изменений не подтверждено.",
+    "The change list is unavailable. The absence of file changes is not confirmed."
+  ],
+  "cc.smartMemoryCenter.resultBody.savedResult": [
+    "Сохранённый итог",
+    "Saved result"
+  ],
+  "cc.smartMemoryCenter.resultBody.runStatus": [
+    "Состояние запуска",
+    "Run status"
+  ],
+  "cc.smartMemoryCenter.resultBody.resultSummary": [
+    "Краткий результат",
+    "Result summary"
+  ],
+  "cc.smartMemoryCenter.resultBody.completed": [
+    "Завершён",
+    "Completed"
+  ],
+  "cc.smartMemoryCenter.resultBody.planVersion": [
+    "Версия плана",
+    "Plan version"
+  ],
+  "cc.smartMemoryCenter.resultBody.resultVersion": [
+    "Версия результата",
+    "Result version"
+  ],
+  "cc.smartMemoryCenter.resultBody.resultHash": [
+    "Хеш результата",
+    "Result hash"
+  ],
+  "cc.smartMemoryCenter.resultBody.currentSourceFiles": [
+    "Текущие исходники",
+    "Current source files"
+  ],
+  "cc.smartMemoryCenter.resultBody.confirmedInASeparateCheck": [
+    "Подтверждены отдельной проверкой",
+    "Confirmed in a separate check"
+  ],
+  "cc.smartMemoryCenter.resultBody.theSavedResultDoesNotConfirmTheCurrentSourceFiles": [
+    "Сохранённый итог не подтверждает текущие исходники.",
+    "The saved result does not confirm the current source files."
+  ],
+  "cc.smartMemoryCenter.resultBody.savedResultChecks": [
+    "Сохранённые проверки результата",
+    "Saved result checks"
+  ],
+  "cc.smartMemoryCenter.resultBody.checkIndex": [
+    "Проверка {index}",
+    "Check {index}"
+  ],
+  "cc.smartMemoryCenter.resultBody.versionOfTheResultUnderReview": [
+    "Версия проверяемого результата",
+    "Version of the result under review"
+  ],
+  "cc.smartMemoryCenter.resultBody.exactHash": [
+    "Точный хеш",
+    "Exact hash"
+  ],
+  "cc.smartMemoryCenter.resultBody.subject": [
+    "Предмет",
+    "Subject"
+  ],
+  "cc.smartMemoryCenter.resultBody.limitation": [
+    "Ограничение",
+    "Limitation"
+  ],
+  "cc.smartMemoryCenter.resultBody.theVerdictAppliesToTheSavedSubjectAMatchWithTheCurrentFilesHasNotBeenEstablishedSeparately": [
+    "Вердикт относится к сохранённому предмету. Совпадение с текущими файлами отдельно не доказано.",
+    "The verdict applies to the saved subject. A match with the current files has not been established separately."
+  ],
+  "cc.smartMemoryCenter.resultBody.exactVerificationRecord": [
+    "Точная запись проверки",
+    "Exact verification record"
+  ],
+  "cc.smartMemoryCenter.resultBody.evidenceIndex": [
+    "Подтверждение {index}",
+    "Evidence {index}"
+  ],
+  "cc.smartMemoryCenter.resultBody.test": [
+    "Тест",
+    "Test"
+  ],
+  "cc.smartMemoryCenter.resultBody.check": [
+    "Проверка",
+    "Check"
+  ],
+  "cc.smartMemoryCenter.resultBody.log": [
+    "Журнал",
+    "Log"
+  ],
+  "cc.smartMemoryCenter.resultBody.screenshot": [
+    "Снимок",
+    "Screenshot"
+  ],
+  "cc.smartMemoryCenter.resultBody.other": [
+    "Другое",
+    "Other"
+  ],
+  "cc.smartMemoryCenter.resultBody.descriptionNotRecorded": [
+    "Описание не записано",
+    "Description not recorded"
+  ],
+  "cc.smartMemoryCenter.resultBody.savedLink": [
+    "Сохранённая ссылка",
+    "Saved link"
+  ],
+  "cc.smartMemoryCenter.resultBody.source": [
+    "Источник",
+    "Source"
+  ],
+  "cc.smartMemoryCenter.resultBody.detailsOfTheSavedResultThisTextDoesNotReplaceIndependentAcceptanceOfTheCurrentVersion": [
+    "Сведения сохранённого результата; текст не заменяет независимую приёмку текущей версии.",
+    "Details of the saved result; this text does not replace independent acceptance of the current version."
+  ],
+  "cc.smartMemoryCenter.resultBody.originalOutcomeControlGateAndRoleResponses": [
+    "Исходный итог, контрольный gate и ответы ролей",
+    "Original outcome, control gate, and role responses"
+  ],
+  "cc.smartMemoryCenter.materialsBody.materialsList": [
+    "Список материалов",
+    "Materials list"
+  ],
+  "cc.smartMemoryCenter.materialsBody.materials": [
+    "Материалы",
+    "Materials"
+  ],
+  "cc.smartMemoryCenter.materialsBody.taskSources": [
+    "Источники задачи",
+    "Task sources"
+  ],
+  "cc.smartMemoryCenter.materialsBody.runDocuments": [
+    "Документы запуска",
+    "Run documents"
+  ],
+  "cc.smartMemoryCenter.materialsBody.savedSavedOnPageTotalDocumentTypes": [
+    "{saved} сохранено на странице · {total} типа документов",
+    "{saved} saved on page · {total} document types"
+  ],
+  "cc.smartMemoryCenter.materialsBody.countInTheSavedList": [
+    "{count} в сохранённом списке",
+    "{count} in the saved list"
+  ],
+  "cc.smartMemoryCenter.materialsBody.plan": [
+    "План",
+    "Plan"
+  ],
+  "cc.smartMemoryCenter.materialsBody.verificationPlan": [
+    "Программа проверок",
+    "Verification plan"
+  ],
+  "cc.smartMemoryCenter.materialsBody.saved": [
+    "Сохранён",
+    "Saved"
+  ],
+  "cc.smartMemoryCenter.materialsBody.notSaved": [
+    "Не сохранён",
+    "Not saved"
+  ],
+  "cc.smartMemoryCenter.materialsBody.view": [
+    "Просмотреть",
+    "View"
+  ],
+  "cc.smartMemoryCenter.materialsBody.runModeWithoutAPlan": [
+    "Режим запуска без плана",
+    "Run mode without a plan"
+  ],
+  "cc.smartMemoryCenter.materialsBody.aPlanIsSpecifiedInTheRunConditions": [
+    "План предусмотрен условиями запуска",
+    "A plan is specified in the run conditions"
+  ],
+  "cc.smartMemoryCenter.materialsBody.applicabilityNotRecorded": [
+    "Применимость не записана",
+    "Applicability not recorded"
+  ],
+  "cc.smartMemoryCenter.materialsBody.aVerificationPlanIsNotSpecifiedInTheRunConditions": [
+    "Программа не предусмотрена условиями запуска",
+    "A verification plan is not specified in the run conditions"
+  ],
+  "cc.smartMemoryCenter.materialsBody.aVerificationPlanIsSpecifiedInTheRunConditions": [
+    "Программа предусмотрена условиями запуска",
+    "A verification plan is specified in the run conditions"
+  ],
+  "cc.smartMemoryCenter.materialsBody.versionLinkAndOriginalRecord": [
+    "Версия, привязка и исходная запись",
+    "Version, link, and original record"
+  ],
+  "cc.smartMemoryCenter.materialsBody.sourceIndex": [
+    "Источник {index}",
+    "Source {index}"
+  ],
+  "cc.smartMemoryCenter.materialsBody.file": [
+    "Файл",
+    "File"
+  ],
+  "cc.smartMemoryCenter.materialsBody.image": [
+    "Изображение",
+    "Image"
+  ],
+  "cc.smartMemoryCenter.materialsBody.document": [
+    "Документ",
+    "Document"
+  ],
+  "cc.smartMemoryCenter.materialsBody.text": [
+    "Текст",
+    "Text"
+  ],
+  "cc.smartMemoryCenter.materialsBody.source": [
+    "Источник",
+    "Source"
+  ],
+  "cc.smartMemoryCenter.materialsBody.excludedFromTheCurrentSet": [
+    "Исключён из текущего набора",
+    "Excluded from the current set"
+  ],
+  "cc.smartMemoryCenter.materialsBody.inTheCurrentSet": [
+    "В текущем наборе",
+    "In the current set"
+  ],
+  "cc.smartMemoryCenter.materialsBody.purpose": [
+    "Назначение",
+    "Purpose"
+  ],
+  "cc.smartMemoryCenter.materialsBody.context": [
+    "Контекст",
+    "Context"
+  ],
+  "cc.smartMemoryCenter.materialsBody.inputMaterial": [
+    "Входной материал",
+    "Input material"
+  ],
+  "cc.smartMemoryCenter.materialsBody.reference": [
+    "Референс",
+    "Reference"
+  ],
+  "cc.smartMemoryCenter.materialsBody.origin": [
+    "Происхождение",
+    "Origin"
+  ],
+  "cc.smartMemoryCenter.materialsBody.attachedPath": [
+    "Прикреплённый путь",
+    "Attached path"
+  ],
+  "cc.smartMemoryCenter.materialsBody.projectFile": [
+    "Файл проекта",
+    "Project file"
+  ],
+  "cc.smartMemoryCenter.materialsBody.version": [
+    "Версия",
+    "Version"
+  ],
+  "cc.smartMemoryCenter.materialsBody.added": [
+    "Добавлен",
+    "Added"
+  ],
+  "cc.smartMemoryCenter.materialsBody.linkToTheSourceMaterialTheSourceFilesContentsAndVersionHaveNotBeenCheckedByReadingThisRecord": [
+    "Ссылка на исходный материал. Содержимое и версия исходного файла этим чтением не проверены.",
+    "Link to the source material. The source file’s contents and version have not been checked by reading this record."
+  ],
+  "cc.smartMemoryCenter.materialsBody.fullSourceRecord": [
+    "Полная исходная запись",
+    "Full source record"
+  ],
+  "cc.smartMemoryCenter.materialsBody.theDocumentsPresenceDoesNotConfirmThatItWasAcceptedOrAppliedToTheCurrentSourceFiles": [
+    "Наличие документа не подтверждает его принятие или применение к текущим исходникам.",
+    "The document’s presence does not confirm that it was accepted or applied to the current source files."
+  ],
+  "cc.smartMemoryCenter.materialsBody.currentTaskSourceSetVersionThisDoesNotReplaceTheSavedInputsForTheSelectedRun": [
+    "Текущий набор источников задачи{version}; это не замена сохранённых входов выбранного запуска.",
+    "Current task source set{version}; this does not replace the saved inputs for the selected run."
+  ],
+  "cc.smartMemoryCenter.materialsBody.versionVersion": [
+    " · версия {version}",
+    " · version {version}"
+  ],
+  "cc.smartMemoryCenter.materialsBody.thereAreNoSourceRecordsOnThisPage": [
+    "В этой странице источника записей нет.",
+    "There are no source records on this page."
+  ],
+  "cc.smartMemoryCenter.materialsBody.requirementsAndSavedBasis": [
+    "Требования и сохранённое основание",
+    "Requirements and saved basis"
+  ],
+  "cc.smartMemoryCenter.settingsBody.settingsSection": [
+    "Раздел настроек",
+    "Settings section"
+  ],
+  "cc.smartMemoryCenter.settingsBody.conditions": [
+    "Условия",
+    "Conditions"
+  ],
+  "cc.smartMemoryCenter.settingsBody.runHistory": [
+    "История запуска",
+    "Run history"
+  ],
+  "cc.smartMemoryCenter.settingsBody.futureParts": [
+    "Будущие части",
+    "Future parts"
+  ],
+  "cc.smartMemoryCenter.settingsBody.resourcesAndPauses": [
+    "Ресурсы и паузы",
+    "Resources and pauses"
+  ],
+  "cc.smartMemoryCenter.settingsBody.openNativeSettingsForm": [
+    "Открыть родную форму настроек",
+    "Open native settings form"
+  ],
+  "cc.smartMemoryCenter.settingsBody.currentTaskSettingsForFuturePartsVersionVersionTheyDoNotReplaceTheConditionsOfPartsAlreadyIssued": [
+    "Текущие настройки задачи для будущих частей · версия {version}. Они не заменяют условия уже выданных частей.",
+    "Current task settings for future parts · version {version}. They do not replace the conditions of parts already issued."
+  ],
+  "cc.smartMemoryCenter.settingsBody.settingsForFutureParts": [
+    "Параметры будущих частей",
+    "Settings for future parts"
+  ],
+  "cc.smartMemoryCenter.settingsBody.accessAndSettingsChangeHistory": [
+    "Доступ и история изменения настроек",
+    "Access and settings change history"
+  ],
+  "cc.smartMemoryCenter.settingsBody.changesMadeWithTheNativeToolApplyOnlyToPartsThatHaveNotYetStarted": [
+    "Изменения применяются родным инструментом только к ещё не начатым частям.",
+    "Changes made with the native tool apply only to parts that have not yet started."
+  ],
+  "cc.smartMemoryCenter.settingsBody.savedConditionsForEachIssuedPartCountInTheAvailableList": [
+    "Сохранённые условия каждой выданной части · {count} в доступном списке",
+    "Saved conditions for each issued part · {count} in the available list"
+  ],
+  "cc.smartMemoryCenter.settingsBody.partIndex": [
+    "Часть {index}",
+    "Part {index}"
+  ],
+  "cc.smartMemoryCenter.settingsBody.assignmentGeneration": [
+    "Выдача {generation}",
+    "Assignment {generation}"
+  ],
+  "cc.smartMemoryCenter.settingsBody.effortNotRecorded": [
+    "Усилие не записано",
+    "Effort not recorded"
+  ],
+  "cc.smartMemoryCenter.settingsBody.completed": [
+    "Завершено",
+    "Completed"
+  ],
+  "cc.smartMemoryCenter.settingsBody.settingsVersion": [
+    "Версия настроек",
+    "Settings version"
+  ],
+  "cc.smartMemoryCenter.settingsBody.accessScope": [
+    "Область доступа",
+    "Access scope"
+  ],
+  "cc.smartMemoryCenter.settingsBody.turn": [
+    "Ход",
+    "Turn"
+  ],
+  "cc.smartMemoryCenter.settingsBody.openAssignedSettings": [
+    "Открыть выданные настройки",
+    "Open assigned settings"
+  ],
+  "cc.smartMemoryCenter.settingsBody.theSnapshotOfTheAssignedSettingsWasNotSavedTheFutureProfileIsNotSubstitutedForIt": [
+    "Снимок выданных настроек не сохранён. Будущий профиль вместо него не подставляется.",
+    "The snapshot of the assigned settings was not saved. The future profile is not substituted for it."
+  ],
+  "cc.smartMemoryCenter.settingsBody.actualModelsAccordingToNativeReceipts": [
+    "Фактические модели по native-квитанциям",
+    "Actual models according to native receipts"
+  ],
+  "cc.smartMemoryCenter.settingsBody.noUnambiguousReceiptForThisSpecificTurnWasSaved": [
+    "Однозначная квитанция именно этого хода не сохранена.",
+    "No unambiguous receipt for this specific turn was saved."
+  ],
+  "cc.smartMemoryCenter.settingsBody.instructionVersionsProfilesAndAssignment": [
+    "Версии инструкций, профили и привязка",
+    "Instruction versions, profiles, and assignment"
+  ],
+  "cc.smartMemoryCenter.settingsBody.issuedPartsWereNotSavedOnThisSourcePage": [
+    "Выданные части не сохранены в этой странице источника.",
+    "Issued parts were not saved on this source page."
+  ],
+  "cc.smartMemoryCenter.settingsSummary.settingsSnapshotNotSaved": [
+    "Снимок параметров не сохранён.",
+    "Settings snapshot not saved."
+  ],
+  "cc.smartMemoryCenter.settingsSummary.fast": [
+    "Быстрый",
+    "Fast"
+  ],
+  "cc.smartMemoryCenter.settingsSummary.balanced": [
+    "Сбалансированный",
+    "Balanced"
+  ],
+  "cc.smartMemoryCenter.settingsSummary.detailed": [
+    "Подробный",
+    "Detailed"
+  ],
+  "cc.smartMemoryCenter.settingsSummary.work": [
+    "Рабочий",
+    "Work"
+  ],
+  "cc.smartMemoryCenter.settingsSummary.detailedRecorded284": [
+    "Подробное",
+    "Detailed"
+  ],
+  "cc.smartMemoryCenter.settingsSummary.required": [
+    "Обязательная",
+    "Required"
+  ],
+  "cc.smartMemoryCenter.settingsSummary.whenApplicable": [
+    "Когда применима",
+    "When applicable"
+  ],
+  "cc.smartMemoryCenter.settingsSummary.userAndAI": [
+    "Пользователь и ИИ",
+    "User and AI"
+  ],
+  "cc.smartMemoryCenter.settingsSummary.helpersAllowed": [
+    "Помощники разрешены",
+    "Helpers allowed"
+  ],
+  "cc.smartMemoryCenter.settingsSummary.custom": [
+    "Свой",
+    "Custom"
+  ],
+  "cc.smartMemoryCenter.settingsSummary.disabled": [
+    "Отключена",
+    "Disabled"
+  ],
+  "cc.smartMemoryCenter.settingsSummary.functionality": [
+    "Работоспособность",
+    "Functionality"
+  ],
+  "cc.smartMemoryCenter.settingsSummary.requirementsCompliance": [
+    "Соответствие требованиям",
+    "Requirements compliance"
+  ],
+  "cc.smartMemoryCenter.settingsSummary.safety": [
+    "Сохранность",
+    "Safety"
+  ],
+  "cc.smartMemoryCenter.settingsSummary.resources": [
+    "Ресурсы",
+    "Resources"
+  ],
+  "cc.smartMemoryCenter.settingsSummary.writingToTheProject": [
+    "Запись в проекте",
+    "Writing to the project"
+  ],
+  "cc.smartMemoryCenter.settingsSummary.writingExecutionDocuments": [
+    "Запись документов выполнения",
+    "Writing execution documents"
+  ],
+  "cc.smartMemoryCenter.settingsSummary.readOnly": [
+    "Только чтение",
+    "Read-only"
+  ],
+  "cc.smartMemoryCenter.settingsSummary.allAtOnce": [
+    "Целиком",
+    "All at once"
+  ],
+  "cc.smartMemoryCenter.settingsSummary.stepByStep": [
+    "По шагам",
+    "Step by step"
+  ],
+  "cc.smartMemoryCenter.settingsSummary.no": [
+    "Нет",
+    "No"
+  ],
+  "cc.smartMemoryCenter.settingsSummary.attached": [
+    "Прикреплённый",
+    "Attached"
+  ],
+  "cc.smartMemoryCenter.settingsSummary.prepared": [
+    "Подготовленный",
+    "Prepared"
+  ],
+  "cc.smartMemoryCenter.settingsSummary.aiOnly": [
+    "Только ИИ",
+    "AI only"
+  ],
+  "cc.smartMemoryCenter.settingsSummary.withUserParticipation": [
+    "С участием пользователя",
+    "With user participation"
+  ],
+  "cc.smartMemoryCenter.settingsSummary.oneRoleAtATime": [
+    "Одна роль за раз",
+    "One role at a time"
+  ],
+  "cc.smartMemoryCenter.settingsSummary.standard": [
+    "Обычный",
+    "Standard"
+  ],
+  "cc.smartMemoryCenter.settingsSummary.project": [
+    "Проект",
+    "Project"
+  ],
+  "cc.smartMemoryCenter.settingsSummary.entireProject": [
+    "Весь проект",
+    "Entire project"
+  ],
+  "cc.smartMemoryCenter.settingsSummary.assignedModelsAndRoles": [
+    "Назначенные модели и роли",
+    "Assigned models and roles"
+  ],
+  "cc.smartMemoryCenter.settingsSummary.modelNotRecorded": [
+    "Модель не записана",
+    "Model not recorded"
+  ],
+  "cc.smartMemoryCenter.settingsSummary.effortNotRecorded": [
+    "Усилие не записано",
+    "Effort not recorded"
+  ],
+  "cc.smartMemoryCenter.settingsSummary.fullSavedSnapshot": [
+    "Полный сохранённый снимок",
+    "Full saved snapshot"
+  ],
+  "cc.smartMemoryCenter.criterionStates.needsReview": [
+    "Требует разбора",
+    "Needs review"
+  ],
+  "cc.smartMemoryCenter.criterionStates.falsePositive": [
+    "Ложное срабатывание",
+    "False positive"
+  ],
+  "cc.smartMemoryCenter.criterionStates.postponed": [
+    "Отложена",
+    "Postponed"
+  ],
+  "cc.smartMemoryCenter.criterionStates.riskAccepted": [
+    "Риск принят",
+    "Risk accepted"
+  ],
+  "cc.smartMemoryCenter.criterionStates.checked": [
+    "Проверена",
+    "Checked"
+  ],
+  "cc.smartMemoryCenter.criterionStates.decisionNeeded": [
+    "Нужно решение",
+    "Decision needed"
+  ],
+  "cc.smartMemoryCenter.criterionStates.proposed": [
+    "Предложен",
+    "Proposed"
+  ],
+  "cc.smartMemoryCenter.criterionStates.included": [
+    "Включён",
+    "Included"
+  ],
+  "cc.smartMemoryCenter.criterionStates.beingChecked": [
+    "Проверяется",
+    "Being checked"
+  ],
+  "cc.smartMemoryCenter.criterionStates.savedNoIssues": [
+    "Сохранено: без замечаний",
+    "Saved: no issues"
+  ],
+  "cc.smartMemoryCenter.criterionStates.findingReported": [
+    "Есть находка",
+    "Finding reported"
+  ],
+  "cc.smartMemoryCenter.criterionStates.notChecked": [
+    "Не проверен",
+    "Not checked"
+  ],
+  "cc.smartMemoryCenter.criterionStates.blocked": [
+    "Заблокирован",
+    "Blocked"
+  ],
+  "cc.smartMemoryCenter.criterionStates.excluded": [
+    "Исключён",
+    "Excluded"
+  ],
+  "cc.smartMemoryCenter.criterionStates.outOfDate": [
+    "Устарел",
+    "Out of date"
+  ],
+  "cc.smartMemoryCenter.criterionStates.closed": [
+    "Закрыт",
+    "Closed"
+  ],
+  "cc.smartMemoryCenter.criterionStates.open": [
+    "Открыт",
+    "Open"
+  ]
+}

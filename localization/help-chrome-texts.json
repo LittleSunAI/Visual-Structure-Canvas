@@ -1,0 +1,218 @@
+{
+ "help.chrome.close": [
+  "Закрыть помощь",
+  "Close help"
+ ],
+ "help.chrome.tabs": [
+  "Разделы помощи",
+  "Help sections"
+ ],
+ "help.chrome.hero": [
+  "От идеи — к работающему проекту",
+  "From idea to working project"
+ ],
+ "help.chrome.lead": [
+  "Идеи, документы, код и задачи — в одном рабочем пространстве.",
+  "Ideas, documents, code and tasks — in one workspace."
+ ],
+ "help.chrome.imageAlt": [
+  "Связанные идеи и материалы переходят в документы, код и проверенный результат.",
+  "Linked ideas and materials become documents, code and a verified result."
+ ],
+ "help.chrome.story.1.title": [
+  "Соберите замысел",
+  "Bring your idea together"
+ ],
+ "help.chrome.story.1.lead": [
+  "Начните с того, что важно сохранить.",
+  "Start with what matters to you."
+ ],
+ "help.chrome.story.1.keywords": [
+  "Капсулы и связи  ·  Группы и шаблоны  ·  Проработка идеи",
+  "Capsules and links  ·  Groups and templates  ·  Idea development"
+ ],
+ "help.chrome.story.2.title": [
+  "Превратите решение в результат",
+  "Turn a solution into a result"
+ ],
+ "help.chrome.story.2.lead": [
+  "Документы, выполнение и проверки связаны, но у каждого этапа своё назначение.",
+  "Documents, execution and checks are connected, and each stage has its own purpose."
+ ],
+ "help.chrome.story.2.keywords": [
+  "План внедрения  ·  Выполнение по шагам  ·  Финальные проверки",
+  "Implementation plan  ·  Step-by-step execution  ·  Final checks"
+ ],
+ "help.chrome.story.3.title": [
+  "Выберите инструмент под задачу",
+  "Choose the tool for your task"
+ ],
+ "help.chrome.story.3.lead": [
+  "От структуры кода до внешнего вида интерфейса.",
+  "From code structure to interface appearance."
+ ],
+ "help.chrome.story.3.keywords": [
+  "Карта кода  ·  Проверка и тестирование  ·  Очистка и логирование  ·  Наполнение и UI-дизайн  ·  Автотесты",
+  "Code map  ·  Checking and testing  ·  Cleanup and logging  ·  Content and UI design  ·  Automated tests"
+ ],
+ "help.chrome.story.4.title": [
+  "Держите работу в поле зрения",
+  "Keep work in view"
+ ],
+ "help.chrome.story.4.lead": [
+  "Ассистент рядом, состояние проекта — перед вами.",
+  "Your Assistant is nearby and project status is in view."
+ ],
+ "help.chrome.story.4.keywords": [
+  "Обсуждение и поручения  ·  Голосовое общение  ·  Центр управления",
+  "Discussion and assignments  ·  Voice conversation  ·  Control Center"
+ ],
+ "help.chrome.learningTitle": [
+  "Знакомство с интерфейсом",
+  "Getting to know the interface"
+ ],
+ "help.chrome.learningIntro": [
+  "Начните с общих панелей, пройдите текущий экран или выберите отдельную тему. Обучение показывает элементы без запуска рабочих команд.",
+  "Start with the shared panels, explore the current screen or choose a topic. Tutorials show interface elements without running work commands."
+ ],
+ "help.chrome.currentScreen": [
+  "Текущий экран: {context}",
+  "Current screen: {context}"
+ ],
+ "help.chrome.workspace": [
+  "Рабочая область",
+  "Workspace"
+ ],
+ "help.chrome.migrated": [
+  "Обучение обновлено. Часть прежних шагов изменилась: выберите нужную тему заново. Выполненными они не отмечены.",
+  "Tutorials have been updated. Some previous steps changed; select the topic again. They have not been marked complete."
+ ],
+ "help.chrome.viewed": [
+  "Просмотрено",
+  "Viewed"
+ ],
+ "help.chrome.search": [
+  "Поиск по энциклопедии",
+  "Search the encyclopedia"
+ ],
+ "help.chrome.show": [
+  "Показать: {label}",
+  "Show: {label}"
+ ],
+ "help.chrome.context.shell": [
+  "Общие панели",
+  "Shared panels"
+ ],
+ "help.chrome.context.ideas": [
+  "Мои идеи",
+  "My ideas"
+ ],
+ "help.chrome.context.realization": [
+  "Реализация",
+  "Implementation map"
+ ],
+ "help.chrome.context.code": [
+  "Карта кода",
+  "Code map"
+ ],
+ "help.chrome.context.architect": [
+  "Проработка идей",
+  "Idea development"
+ ],
+ "help.chrome.context.workflow": [
+  "Внедрение",
+  "Implementation"
+ ],
+ "help.chrome.context.checks": [
+  "Проверка проекта",
+  "Project check"
+ ],
+ "help.chrome.context.testing": [
+  "Тестирование",
+  "Testing"
+ ],
+ "help.chrome.context.cleanup": [
+  "Очистка",
+  "Cleanup"
+ ],
+ "help.chrome.context.logging": [
+  "Логирование",
+  "Logging"
+ ],
+ "help.chrome.context.content": [
+  "Наполнение",
+  "Content"
+ ],
+ "help.chrome.context.design": [
+  "UI-дизайн",
+  "UI design"
+ ],
+ "help.chrome.context.autotests": [
+  "Автотесты",
+  "Automated tests"
+ ],
+ "help.chrome.context.advisor": [
+  "Ассистент",
+  "Assistant"
+ ],
+ "help.chrome.context.center": [
+  "Центр управления",
+  "Control Center"
+ ],
+ "help.chrome.context.settings": [
+  "Настройки",
+  "Settings"
+ ],
+ "help.chrome.context.chat": [
+  "Чат",
+  "Chat"
+ ],
+ "help.chrome.context.reading": [
+  "Документы",
+  "Documents"
+ ],
+ "help.chrome.context.help": [
+  "Помощь",
+  "Help"
+ ],
+ "help.chrome.context.journal": [
+  "Журнал",
+  "Journal"
+ ],
+ "help.chrome.value": [
+  "{value}",
+  "{value}"
+ ],
+ "help.chrome.inline.file-preview.title": [
+  "Объяснить просмотр файла",
+  "Explain the file preview"
+ ],
+ "help.chrome.inline.file-preview.aria": [
+  "Открыть самоучитель просмотра файла",
+  "Open the file preview tutorial"
+ ],
+ "help.chrome.inline.journal.title": [
+  "Объяснить журнал",
+  "Explain the journal"
+ ],
+ "help.chrome.inline.journal.aria": [
+  "Открыть самоучитель журнала",
+  "Open the journal tutorial"
+ ],
+ "help.chrome.inline.settings.title": [
+  "Объяснить настройки",
+  "Explain settings"
+ ],
+ "help.chrome.inline.settings.aria": [
+  "Открыть самоучитель настроек",
+  "Open the settings tutorial"
+ ],
+ "help.chrome.inline.center.local": [
+  "Помощь по Центру управления",
+  "Control Center help"
+ ],
+ "help.chrome.inline.journal.local": [
+  "Помощь по журналу",
+  "Journal help"
+ ]
+}

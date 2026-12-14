@@ -1,0 +1,158 @@
+{
+  "schemaVersion": 1,
+  "entries": {
+    "autotests.refresh": {
+      "sourceHash": "491552b77d18e071b050807d4f0ac92ba21098f0f77d8239411131089a32b727",
+      "label": [
+        "Refresh test list"
+      ],
+      "text": [
+        "Refreshes the project’s available test list. This helps show changes in the set of test files. Refreshing the list does not run tests."
+      ]
+    },
+    "autotests.kind": {
+      "sourceHash": "e82111eb7e561b9a188e226fd0f62f119df86ef0dca28417c6fd2a4f60aed2b4",
+      "label": [
+        "Test kind"
+      ],
+      "text": [
+        "Filters tests by kind: Unit, integration, UI, Smoke or Real. Check the active kind before selecting a set. Filtering the list and running tests are separate actions."
+      ]
+    },
+    "autotests.filter": {
+      "sourceHash": "479724e19e8e041c6afa775a5d2c72e7176af68afc23ccbad599b5d9c33de7d7",
+      "label": [
+        "Test filters"
+      ],
+      "text": [
+        "Refines the displayed test set. Available filters include failures and exclusion of particular kinds. A test hidden by a filter is not considered run or passed."
+      ]
+    },
+    "autotests.select": {
+      "sourceHash": "b6153065559b723487cd479f36549f8d090bfc9cec23f0658f17b77aafbaceb8",
+      "label": [
+        "Select tests"
+      ],
+      "text": [
+        "Changes whether the selected test is marked in the set. Marks determine the contents of a selected-tests run. Marking a test alone does not start execution."
+      ]
+    },
+    "autotests.select-kind": {
+      "sourceHash": "7901c51b910108db84925149eaf1b7c9c551575b63be7e811dc91ea3bab0577e",
+      "label": [
+        "Select test kind"
+      ],
+      "text": [
+        "Changes selection of the supported test group. Check the kind and current filters before selecting in bulk. Review the marked set before starting."
+      ]
+    },
+    "autotests.run": {
+      "sourceHash": "912ba6e0eacfd3caaf2ca19641f04ddcc8cb672a287190104eb3f8a85963bfb8",
+      "label": [
+        "Run tests"
+      ],
+      "text": [
+        "Starts the selected set of automated tests. Check the set, filters and settings before starting. Stopping the assistant’s response does not stop this run."
+      ]
+    },
+    "autotests.run-one": {
+      "sourceHash": "101b2065d4d59f78d8e24872300b708877089978632066b6033abdd45beb21d3",
+      "label": [
+        "Run one test"
+      ],
+      "text": [
+        "Starts the specific test in this row. The result applies to the selected test and run. This command is not equivalent to executing the entire marked set."
+      ]
+    },
+    "autotests.file": {
+      "sourceHash": "fff4046952a5e7cf40af4d7b3049034d4918dc4078356fc2c7599e9adf7b95a0",
+      "label": [
+        "Open test file"
+      ],
+      "text": [
+        "Opens the selected test’s source file. Use it to examine the test’s conditions and assertions. Viewing the file does not run the test."
+      ]
+    },
+    "autotests.run-details": {
+      "sourceHash": "02fcd75fd311152c21dafe3a66411d952410e3fce01adabba7a7c7bfe0b2034f",
+      "label": [
+        "Run result"
+      ],
+      "text": [
+        "Opens details of the selected test run. Inspect checks, output and errors from that specific run. An old successful result does not verify the current code version."
+      ]
+    },
+    "autotests.settings": {
+      "sourceHash": "16813b0af0a7636070b88f1232e37c44b295fc722b8f21bb9e75ef8cdfd06e61",
+      "label": [
+        "Automated test settings"
+      ],
+      "text": [
+        "Opens run settings and models for automated test workers. Assistant, Diagnostician and Reviewer roles have different tasks. Check the selected role and restrictions before saving."
+      ]
+    },
+    "autotests.role": {
+      "sourceHash": "65d059874b464554c383bff693cf6c7e2fdb80a8d16b91e6b3ad63bb081f8bf4",
+      "label": [
+        "Test assistant role"
+      ],
+      "text": [
+        "Selects the role for discussing automated tests. The role determines the response’s purpose in the tool’s shared conversation. Selecting a role does not create a separate new test run."
+      ]
+    },
+    "autotests.right": {
+      "sourceHash": "a989ab3cd946aabd0bcd4ac4dce0e117cd8912a5f7ab5d01a42f3b1003922af6",
+      "label": [
+        "Work, chats and history"
+      ],
+      "text": [
+        "Switches information for the selected automated test context. History contains individual run results; chats contain discussion. Switching tabs does not repeat tests."
+      ]
+    },
+    "autotests.history-filter": {
+      "sourceHash": "a3637f081d6584dbc6cf5b13e3678a66bf23c19702e8c37220992e9788c6f1bf",
+      "label": [
+        "Run history filter"
+      ],
+      "text": [
+        "Limits the displayed test history entries. Select the required states and period in the available form. The filter does not change results of tests already run."
+      ]
+    },
+    "autotests.stop-reply": {
+      "sourceHash": "28b5c7994ab59466ad6da750536934f8a0a5b7f91123f1250d9d3484e1861607",
+      "label": [
+        "Stop response"
+      ],
+      "text": [
+        "Stops the current response in the automated test conversation. Test execution itself is controlled by a separate run command. Check the required process’s state before stopping."
+      ]
+    },
+    "autotests.control": {
+      "sourceHash": "1b5157fc6c5437d5328aa96a5b6e7608b26531b2fbb52ef6c7131dd5610e502c",
+      "label": [
+        "Test run control"
+      ],
+      "text": [
+        "Controls the current automated test run. The available command depends on that run’s state. This differs from stopping a chat response."
+      ]
+    },
+    "autotests.save": {
+      "sourceHash": "84fb39f5b65a3025943812b8c64407fe4103ffb747aa28f8b0fc9f7108355508",
+      "label": [
+        "Save automated test settings"
+      ],
+      "text": [
+        "Saves automated test role and run settings. Check models, reasoning levels and restrictions. Saving does not execute the selected test set."
+      ]
+    },
+    "autotests.surface": {
+      "sourceHash": "a8135953ae266885533894bc47b823e291a2525c76dc21f61e60e6be3ecbedfb",
+      "label": [
+        "Automated test canvas catalog"
+      ],
+      "text": [
+        "Shows test files and their checks. Selection and filters define a useful set for viewing. Execution starts with a separate run command."
+      ]
+    }
+  }
+}

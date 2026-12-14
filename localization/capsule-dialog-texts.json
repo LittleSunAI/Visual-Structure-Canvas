@@ -1,0 +1,572 @@
+{
+  "capsule.groupSurface.group": ["Группа", "Group"],
+  "capsule.groupSurface.name": ["Название", "Name"],
+  "capsule.groupSurface.description": ["Описание", "Description"],
+  "capsule.groupSurface.groupDescriptionHint": ["Что объединяет эта группа", "What this group brings together"],
+  "capsule.groupSurface.required": ["Название и описание обязательны для закрепления и передачи в Codex.", "A name and description are required to pin the group or send it to Codex."],
+  "capsule.groupSurface.edit": ["Изменить", "Edit"],
+  "capsule.groupSurface.editTitle": ["Название, описание, цвет и оформление", "Name, description, color, and appearance"],
+  "capsule.groupSurface.refresh": ["Обновить состав", "Refresh members"],
+  "capsule.groupSurface.unpin": ["Открепить", "Unpin"],
+  "capsule.groupSurface.pin": ["Закрепить состав", "Pin members"],
+  "capsule.groupSurface.detachSelf": ["Отделить от родителя", "Detach from parent"],
+  "capsule.groupSurface.nestedSizeLocked": ["Размер заблокирован: группа входит в родительскую группу.", "Size locked: this group is nested in a parent group."],
+  "capsule.groupSurface.pinnedSizeLocked": ["Размер заблокирован: состав группы закреплён.", "Size locked: the group members are pinned."],
+  "capsule.groupSurface.notPinned": ["Состав ещё не закреплён.", "Group members are not pinned yet."],
+  "capsule.groupSurface.directGroups": ["Непосредственно вложенные группы", "Directly nested groups"],
+  "capsule.groupSurface.directCapsules": ["Непосредственные капсулы", "Direct member capsules"],
+  "capsule.groupSurface.detachTitle": ["Отделить от группы", "Detach from the group"],
+  "capsule.groupSurface.detach": ["Отделить", "Detach"],
+  "capsule.groupSurface.exclude": ["Исключить из группы", "Remove from the group"],
+  "capsule.groupSurface.resizeNorth": ["Изменить высоту сверху", "Resize from the top"],
+  "capsule.groupSurface.resizeEast": ["Изменить ширину справа", "Resize from the right"],
+  "capsule.groupSurface.resizeSouth": ["Изменить высоту снизу", "Resize from the bottom"],
+  "capsule.groupSurface.resizeWest": ["Изменить ширину слева", "Resize from the left"],
+  "capsule.groupSurface.untitled": ["Группа без названия", "Untitled group"],
+  "capsule.groupSurface.openIdea": ["Открыть идею", "Open idea"],
+  "capsule.groupSurface.unpinTitle": ["Открепить и очистить состав группы", "Unpin and clear group members"],
+  "capsule.groupSurface.pinTitle": ["Закрепить состав группы", "Pin group members"],
+  "capsule.groupSurface.deleteOnly": ["Удалить только группу", "Delete the group only"],
+  "capsule.groupSurface.connect": ["Связать с другой группой", "Connect to another group"],
+  "capsule.groupSurface.canvasSummary": ["{capsules} · {documents}", "{capsules} · {documents}"],
+  "capsule.groupSurface.canvasSummaryNested": ["{capsules} · {documents} · вложенных: {nested}", "{capsules} · {documents} · nested: {nested}"],
+  "capsule.groupSurface.inspectorSummary": ["Капсул: {capsules} · документов: {documents} · вложенных групп: {nested}", "Capsules: {capsules} · documents: {documents} · nested groups: {nested}"],
+  "capsule.groupSurface.capsules.one": ["{count} капсула", "{count} capsule"],
+  "capsule.groupSurface.capsules.few": ["{count} капсулы", "{count} capsules"],
+  "capsule.groupSurface.capsules.many": ["{count} капсул", "{count} capsules"],
+  "capsule.groupSurface.capsules.other": ["{count} капсулы", "{count} capsules"],
+  "capsule.groupSurface.documents.one": ["{count} документ", "{count} document"],
+  "capsule.groupSurface.documents.few": ["{count} документа", "{count} documents"],
+  "capsule.groupSurface.documents.many": ["{count} документов", "{count} documents"],
+  "capsule.groupSurface.documents.other": ["{count} документа", "{count} documents"],
+  "capsule.groupSurface.area": ["Область", "Area"],
+  "capsule.groupSurface.areaNote": ["Пояснение", "Note"],
+  "capsule.groupSurface.areaHint": ["Для чего нужна эта область", "What this area is for"],
+  "capsule.groupSurface.areaLock": ["Зафиксировать элементы", "Lock items"],
+  "capsule.groupSurface.areaCount": ["В группе: {count}", "Items in the area: {count}"],
+  "capsule.groupSurface.areaUnlocked": ["Сейчас это только визуальная область. Капсулы двигаются независимо.", "This area is visual only. Capsules move independently."],
+  "capsule.groupSurface.areaLockNotice": ["В старой области закреплено: {capsules}", "Pinned in the legacy area: {capsules}"],
+  "capsule.groupSurface.areaUnlockNotice": ["Старая область снова визуальная", "The legacy area is visual only again"],
+  "capsule.groupSurface.disappeared": ["Группа больше недоступна", "The group is no longer available"],
+  "capsule.groupSurface.excludedNotice": ["Капсула исключена из группы", "Capsule removed from the group"],
+  "capsule.groupSurface.detachedNotice": ["Группа «{name}» отделена", "Group “{name}” detached"],
+  "capsule.groupSurface.refreshedNotice": ["Состав группы обновлён: {capsules}", "Group members refreshed: {capsules}"],
+  "capsule.groupSurface.editorRequired": ["Укажите название и описание группы", "Enter a group name and description"],
+  "capsule.groupSurface.savedNotice": ["Группа сохранена", "Group saved"],
+  "capsule.groupSurface.connectedNotice": ["Группы соединены", "Groups connected"],
+  "capsule.groupSurface.detailsRequired": ["У группы обязательны название и описание", "A group name and description are required"],
+  "capsule.groupSurface.unpinnedNotice": ["Состав группы откреплён и очищен", "Group members unpinned and cleared"],
+  "capsule.groupSurface.pinnedNotice": ["Состав группы закреплён: {capsules}", "Group members pinned: {capsules}"],
+  "capsule.groupSurface.detachBeforeResize": ["Сначала отделите группу от родителя", "Detach the group from its parent first"],
+  "capsule.groupSurface.unpinBeforeResize": ["Сначала открепите состав группы", "Unpin the group members first"],
+  "capsule.groupSurface.removedMany": ["Удалено групп: {count}", "Groups deleted: {count}"],
+  "capsule.groupSurface.removed": ["Группа или область удалена; содержимое сохранено", "Group or area deleted. Its contents were kept."],
+  "capsule.new": [
+    "Новая капсула",
+    "New capsule"
+  ],
+  "capsule.edit": [
+    "Редактировать капсулу",
+    "Edit capsule"
+  ],
+  "capsule.newText": [
+    "Новая текстовая карточка",
+    "New text card"
+  ],
+  "capsule.editText": [
+    "Редактировать текстовую карточку",
+    "Edit text card"
+  ],
+  "capsule.newCard": [
+    "Новая карточка",
+    "New card"
+  ],
+  "capsule.new.image": [
+    "Новая картинку",
+    "New image"
+  ],
+  "capsule.edit.image": [
+    "Редактировать картинку",
+    "Edit image"
+  ],
+  "capsule.new.music": [
+    "Новая музыку",
+    "New music"
+  ],
+  "capsule.edit.music": [
+    "Редактировать музыку",
+    "Edit music"
+  ],
+  "capsule.new.link": [
+    "Новая ссылку",
+    "New link"
+  ],
+  "capsule.edit.link": [
+    "Редактировать ссылку",
+    "Edit link"
+  ],
+  "capsule.newGroup": [
+    "Новая группа",
+    "New group"
+  ],
+  "capsule.editGroup": [
+    "Редактировать группу",
+    "Edit group"
+  ],
+  "capsule.add": [
+    "Добавить",
+    "Add"
+  ],
+  "capsule.saveChanges": [
+    "Сохранить изменения",
+    "Save changes"
+  ],
+  "capsule.name": [
+    "Название",
+    "Name"
+  ],
+  "capsule.category": [
+    "Категория",
+    "Category"
+  ],
+  "capsule.type": [
+    "Тип",
+    "Type"
+  ],
+  "capsule.appearanceType": [
+    "Тип оформления",
+    "Appearance type"
+  ],
+  "capsule.color": [
+    "Цвет",
+    "Color"
+  ],
+  "capsule.byType": [
+    " По типу",
+    " By type"
+  ],
+  "capsule.text": [
+    "Текст",
+    "Text"
+  ],
+  "capsule.description": [
+    "Описание",
+    "Description"
+  ],
+  "capsule.link": [
+    "Ссылка",
+    "Link"
+  ],
+  "capsule.textTitlePlaceholder": [
+    "Название карточки",
+    "Card name"
+  ],
+  "capsule.fileTitlePlaceholder": [
+    "Например: Документы проекта",
+    "For example: Project documents"
+  ],
+  "capsule.descriptionPlaceholder": [
+    "Короткая подпись или описание.",
+    "Short caption or description."
+  ],
+  "capsule.textPlaceholder": [
+    "Введите текст карточки.",
+    "Enter the card text."
+  ],
+  "capsule.customDescriptionPlaceholder": [
+    "Введите краткое описание.",
+    "Enter a short description."
+  ],
+  "capsule.groupTitlePlaceholder": [
+    "Например: Память при прохождении",
+    "For example: Memory during gameplay"
+  ],
+  "capsule.groupDescriptionPlaceholder": [
+    "Что объединяет эта группа и зачем она нужна",
+    "What this group brings together and why it is needed"
+  ],
+  "capsule.groupOpacity": [
+    "Прозрачность фона",
+    "Background opacity"
+  ],
+  "capsule.groupTextSize": [
+    "Размер текста",
+    "Text size"
+  ],
+  "capsule.fileNote": [
+    "Файлы могут находиться в разных папках. Папка добавляется как набор отдельных файлов.",
+    "Files can be in different folders. A folder is added as a set of individual files."
+  ],
+  "capsule.noFiles": [
+    "Файлы пока не выбраны.",
+    "No files selected yet."
+  ],
+  "capsule.noFile": [
+    "Файл пока не выбран.",
+    "No file selected yet."
+  ],
+  "capsule.addFiles": [
+    "+ Добавить файлы / папку",
+    "+ Add files / folder"
+  ],
+  "capsule.files": [
+    "Файлы",
+    "Files"
+  ],
+  "capsule.folder": [
+    "Папку",
+    "Folder"
+  ],
+  "capsule.chooseFile": [
+    "Выбрать файл",
+    "Choose file"
+  ],
+  "capsule.addFileCapsule": [
+    "Добавить капсулу",
+    "Add capsule"
+  ],
+  "capsule.basic": [
+    "Основное",
+    "General"
+  ],
+  "capsule.technicalDocument": [
+    "Технический документ",
+    "Technical document"
+  ],
+  "capsule.oldStructure": [
+    "Старая структура ",
+    "Legacy structure "
+  ],
+  "capsule.editorSections": [
+    "Раздел редактора капсулы",
+    "Capsule editor section"
+  ],
+  "capsule.closeEditor": [
+    "Закрыть редактор",
+    "Close editor"
+  ],
+  "capsule.additionalItems": [
+    "Дополнительные пункты",
+    "Additional items"
+  ],
+  "capsule.onePerLine": [
+    "По одному пункту на строку",
+    "One item per line"
+  ],
+  "capsule.categoryPlaceholder": [
+    "Например: Интерфейс",
+    "For example: Interface"
+  ],
+  "capsule.formatText": [
+    "Форматирование текста",
+    "Text formatting"
+  ],
+  "capsule.formatDescription": [
+    "Форматирование описания",
+    "Description formatting"
+  ],
+  "capsule.format.bold": [
+    "Жирный",
+    "Bold"
+  ],
+  "capsule.format.italic": [
+    "Курсив",
+    "Italic"
+  ],
+  "capsule.format.underline": [
+    "Подчёркнутый",
+    "Underline"
+  ],
+  "capsule.format.insertUnorderedList": [
+    "Маркированный список",
+    "Bulleted list"
+  ],
+  "capsule.format.insertOrderedList": [
+    "Нумерованный список",
+    "Numbered list"
+  ],
+  "capsule.format.indent": [
+    "Увеличить отступ",
+    "Increase indent"
+  ],
+  "capsule.format.outdent": [
+    "Уменьшить отступ",
+    "Decrease indent"
+  ],
+  "capsule.boldSymbol": [
+    "Ж",
+    "B"
+  ],
+  "capsule.italicSymbol": [
+    "К",
+    "I"
+  ],
+  "capsule.underlineSymbol": [
+    "Ч",
+    "U"
+  ],
+  "capsule.jsonTitle": [
+    "Загрузить JSON в капсулу",
+    "Load JSON into capsule"
+  ],
+  "capsule.jsonHelp": [
+    "Полный JSON выбранной капсулы. Его можно изменить, вставить новый текст или загрузить файл с компьютера.",
+    "The selected capsule’s complete JSON. Edit it, paste new text or load a file from your computer."
+  ],
+  "capsule.loadFromComputer": [
+    "Загрузить с компьютера",
+    "Load from computer"
+  ],
+  "capsule.applyJson": [
+    "Применить JSON",
+    "Apply JSON"
+  ],
+  "capsule.runFunction": [
+    "Запустить функцию",
+    "Run function"
+  ],
+  "capsule.run": [
+    "Запустить",
+    "Run"
+  ],
+  "capsule.enterTitle": [
+    "Введите название",
+    "Enter a name"
+  ],
+  "capsule.newFile": [
+    "Новая файл-капсула",
+    "New file capsule"
+  ],
+  "capsule.editFile": [
+    "Редактировать файл-капсулу",
+    "Edit file capsule"
+  ],
+  "capsule.textNamePlaceholder": [
+    "Например: Замысел сцены",
+    "For example: Scene concept"
+  ],
+  "capsule.type.core": [
+    "Ядро",
+    "Core"
+  ],
+  "capsule.type.signal": [
+    "Сигнал",
+    "Signal"
+  ],
+  "capsule.type.system": [
+    "Система",
+    "System"
+  ],
+  "capsule.type.subsystem": [
+    "Подсистема",
+    "Subsystem"
+  ],
+  "capsule.type.memory": [
+    "Память",
+    "Memory"
+  ],
+  "capsule.type.micro": [
+    "Мелкий механизм",
+    "Small mechanism"
+  ],
+  "capsule.attachedCount": [
+    "Прикреплено в капсуле: {count}. Изменения применятся после сохранения.",
+    "Attached to capsule: {count}. Changes apply after saving."
+  ],
+  "capsule.developWithAi": [
+    "Сохранить и разработать с AI",
+    "Save and develop with AI"
+  ],
+  "capsule.idea": [
+    "Идея",
+    "Idea"
+  ],
+  "capsule.colorName.amber": [
+    "Янтарный",
+    "Amber"
+  ],
+  "capsule.colorName.orange": [
+    "Оранжевый",
+    "Orange"
+  ],
+  "capsule.colorName.yellow": [
+    "Жёлтый",
+    "Yellow"
+  ],
+  "capsule.colorName.sky": [
+    "Голубой",
+    "Sky blue"
+  ],
+  "capsule.colorName.blue": [
+    "Синий",
+    "Blue"
+  ],
+  "capsule.colorName.violet": [
+    "Фиолетовый",
+    "Violet"
+  ],
+  "capsule.colorName.indigo": [
+    "Индиго",
+    "Indigo"
+  ],
+  "capsule.colorName.lilac": [
+    "Сиреневый",
+    "Lilac"
+  ],
+  "capsule.colorName.green": [
+    "Зелёный",
+    "Green"
+  ],
+  "capsule.colorName.lime": [
+    "Лаймовый",
+    "Lime"
+  ],
+  "capsule.colorName.turquoise": [
+    "Бирюзовый",
+    "Turquoise"
+  ],
+  "capsule.colorName.mint": [
+    "Мятный",
+    "Mint"
+  ],
+  "capsule.colorName.pink": [
+    "Розовый",
+    "Pink"
+  ],
+  "capsule.colorName.raspberry": [
+    "Малиновый",
+    "Raspberry"
+  ],
+  "capsule.colorName.red": [
+    "Красный",
+    "Red"
+  ],
+  "capsule.colorName.burgundy": [
+    "Бордовый",
+    "Burgundy"
+  ],
+  "capsule.colorName.brown": [
+    "Коричневый",
+    "Brown"
+  ],
+  "capsule.colorName.gray": [
+    "Серый",
+    "Gray"
+  ],
+  "capsule.colorName.steel": [
+    "Стальной",
+    "Steel"
+  ],
+  "capsule.colorName.white": [
+    "Белый",
+    "White"
+  ],
+  "capsule.colorByType": [
+    "Цвет: по типу",
+    "Color: by type"
+  ],
+  "capsule.selectedColor": [
+    "Цвет: {color}",
+    "Color: {color}"
+  ],
+  "capsule.colorPalette": [
+    "Выбор цвета оформления",
+    "Choose appearance color"
+  ],
+  "capsule.typeColorHelp": [
+    "Цвет по выбранному типу",
+    "Color from selected type"
+  ],
+  "capsule.documentPrevious": [
+    "Предыдущий документ",
+    "Previous document"
+  ],
+  "capsule.documentNext": [
+    "Следующий документ",
+    "Next document"
+  ],
+  "capsule.documentActions": [
+    "Управление документами",
+    "Document controls"
+  ],
+  "capsule.documentAdd": [
+    "Добавить документ",
+    "Add document"
+  ],
+  "capsule.documentRename": [
+    "Переименовать документ",
+    "Rename document"
+  ],
+  "capsule.documentMoveLeft": [
+    "Переместить документ влево",
+    "Move document left"
+  ],
+  "capsule.documentMoveRight": [
+    "Переместить документ вправо",
+    "Move document right"
+  ],
+  "capsule.documentDelete": [
+    "Удалить дополнительный документ",
+    "Delete supporting document"
+  ],
+  "capsule.documentName": [
+    "Название документа",
+    "Document name"
+  ],
+  "capsule.done": [
+    "Готово",
+    "Done"
+  ],
+  "capsule.technicalMarkdown": [
+    "Технический документ Markdown",
+    "Technical Markdown document"
+  ],
+  "capsule.supportingDocument": [
+    "Дополнительный документ {name}",
+    "Supporting document {name}"
+  ],
+  "capsule.documentPlaceholder": [
+    "# Название капсулы",
+    "# Capsule name"
+  ],
+  "capsule.documentMain": [
+    "Главный технический документ капсулы",
+    "Main technical document of the capsule"
+  ],
+  "capsule.documentLegacy": [
+    "При сохранении старая структура будет заменена этим TECHNICAL.md",
+    "Saving will replace the legacy structure with this TECHNICAL.md"
+  ],
+  "capsule.documentLoadingCurrent": [
+    "Загружаем текущий документ…",
+    "Loading current document…"
+  ],
+  "capsule.documentLoading": [
+    "Загружаем {name}…",
+    "Loading {name}…"
+  ],
+  "capsule.documentReadFailed": [
+    "Не удалось загрузить документ: {message}",
+    "Could not load document: {message}"
+  ],
+  "capsule.documentSize": [
+    "{role} · {bytes} {unit}",
+    "{role} · {bytes} {unit}"
+  ],
+  "capsule.documentRole.technical": [
+    "Главный технический документ",
+    "Main technical document"
+  ],
+  "capsule.documentRole.supporting": [
+    "Дополнительный документ",
+    "Supporting document"
+  ],
+  "capsule.byte.one": [
+    "байт",
+    "byte"
+  ],
+  "capsule.byte.other": [
+    "байт",
+    "bytes"
+  ]
+}

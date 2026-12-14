@@ -1,0 +1,172 @@
+/* Generated references: sidebar A (user choice), toolbar H2.
+   Decorative assets are raster PNGs; existing controls and handlers retain their meaning. */
+.advisor-shell {
+  --advisor-edge: #2b4161;
+  --advisor-field: #18273d;
+  --advisor-ink: #eef4ff;
+  --advisor-muted: #a7bad8;
+  color: var(--advisor-ink);
+  background: #0e192b;
+  border-color: #344d70;
+  border-radius: 16px;
+  font-family: "Segoe UI", system-ui, sans-serif;
+}
+.advisor-shell .advisor-ui-icon { width: 22px; height: 22px; object-fit: contain; flex: 0 0 auto; pointer-events: none; }
+.advisor-shell button, .advisor-shell select, .advisor-shell input { font-family: inherit; }
+.advisor-shell button:focus-visible, .advisor-shell input:focus-visible,
+.advisor-shell select:focus-visible, .advisor-shell summary:focus-visible {
+  outline: 2px solid #77b9f5; outline-offset: 3px;
+}
+
+/* Sidebar: quiet navy cards, inset fields and generated outlined symbols. */
+.advisor-shell .advisor-layout { grid-template-columns: 280px minmax(0, 1fr); }
+.advisor-shell .advisor-settings {
+  padding: 16px 14px; border-right: 1px solid #2a3e59;
+  background: radial-gradient(ellipse at 0 15%, #16324e55, transparent 70%), #101d30;
+  scrollbar-width: thin; scrollbar-color: #375474 transparent;
+}
+.advisor-shell .advisor-settings details {
+  margin: 0 0 14px; overflow: hidden;
+  border: 1px solid #29415f; border-radius: 11px;
+  background: linear-gradient(140deg, #14263be0, #0f1c2fd9);
+  box-shadow: 0 5px 15px #060e191f, inset 0 1px 0 #8aacdc05;
+}
+.advisor-shell .advisor-settings summary {
+  display: flex; align-items: center; gap: 11px; position: relative;
+  min-height: 46px; padding: 9px 14px; box-sizing: border-box;
+  list-style: none; font-size: 14px; font-weight: 600; line-height: 1.35;
+  color: #eef4ff; border-bottom: 1px solid transparent;
+}
+.advisor-shell .advisor-settings summary::-webkit-details-marker { display: none; }
+.advisor-shell .advisor-settings summary::after {
+  content: ""; margin-left: auto; flex: 0 0 12px; height: 12px;
+  background: url(../assets/advisor-ui/chevron-right.png) center/contain no-repeat; opacity: .8;
+}
+.advisor-shell .advisor-settings details[open] > summary { border-bottom-color: #2a405c; margin-bottom: 14px; }
+.advisor-shell .advisor-settings details[open] > summary::after { background-image: url(../assets/advisor-ui/chevron-up.png); }
+.advisor-shell .advisor-settings summary:hover { background: #507cad0b; }
+.advisor-shell .advisor-settings label {
+  gap: 8px; margin: 0 14px 15px; font-size: 12px; line-height: 1.45; color: #cbd8ed;
+}
+.advisor-shell .advisor-settings select {
+  box-sizing: border-box; width: 100%; min-height: 36px; margin: 0; padding: 8px 29px 8px 11px;
+  font-size: 12px; color: #edf4ff !important; border: 1px solid #3a506c; border-radius: 8px;
+  appearance: none; background: url(../assets/advisor-ui/chevron-down.png) right 11px center/12px 12px no-repeat,
+    linear-gradient(115deg, #1b2c43, #162238) !important;
+  box-shadow: inset 0 1px 0 #b7cff506;
+}
+.advisor-shell .advisor-settings select:hover { border-color: #53739b; }
+.advisor-shell select option { background: #17263b; color: #edf4ff; }
+.advisor-shell .advisor-settings .advisor-switch {
+  grid-template-columns: 22px minmax(0, 1fr) 38px 18px !important;
+  gap: 8px; align-items: center; border-top: 1px solid #2b405b; padding-top: 14px;
+}
+.advisor-shell .advisor-settings .advisor-switch::before {
+  content: ""; grid-column: 1; grid-row: 1; width: 22px; height: 22px;
+  background: url(../assets/advisor-ui/moon.png) center/contain no-repeat;
+}
+.advisor-shell .advisor-settings .advisor-switch > span { grid-column: 2; grid-row: 1; white-space: nowrap; }
+.advisor-shell .advisor-switch input[type="checkbox"] {
+  appearance: none; width: 38px; height: 22px; min-height: 22px; padding: 0; margin: 0;
+  border: 0; border-radius: 999px; cursor: pointer;
+  background: url(../assets/advisor-ui/toggle-off.png) center/contain no-repeat !important;
+}
+.advisor-shell .advisor-switch input[type="checkbox"]:checked { background-image: url(../assets/advisor-ui/toggle-on.png) !important; }
+.advisor-shell .advisor-settings .advisor-switch input { grid-column: 3; grid-row: 1; }
+.advisor-shell .advisor-settings .advisor-switch > .advisor-help-button { grid-column: 4; grid-row: 1; }
+.advisor-shell .advisor-overview { padding: 2px 14px 14px; color: var(--advisor-muted); font-size: 11px; }
+.advisor-shell .advisor-settings > button {
+  margin: 0; width: 100%; min-height: 34px; background: #17273e; border-color: #3a5377; color: #d6e4fa;
+}
+
+/* One row, including resume. Narrow windows scroll the strip instead of wrapping controls. */
+.advisor-shell .advisor-header {
+  display: flex; flex-wrap: nowrap; gap: 9px; align-items: center;
+  min-height: 56px; padding: 10px 14px; box-sizing: border-box;
+  background: linear-gradient(100deg, #14263b, #101d30); border-bottom: 1px solid #2a415e;
+  overflow-x: auto; scrollbar-width: thin; scrollbar-color: #405d82 transparent;
+}
+.advisor-shell .advisor-header > * { flex: 0 0 auto; }
+.advisor-shell .advisor-header .advisor-identity { min-width: 0; }
+.advisor-shell .advisor-roles {
+  flex-wrap: nowrap; align-items: center; gap: 2px; padding: 3px;
+  border: 1px solid #2b4362; border-radius: 10px; background: #0c1a2c7a;
+}
+.advisor-shell .advisor-header button {
+  display: inline-flex; align-items: center; justify-content: center; gap: 6px; white-space: nowrap;
+  height: 32px; box-sizing: border-box; padding: 0 10px; font-size: 12px; font-weight: 500;
+  border: 1px solid #344e6d; border-color: #344e6d !important; border-radius: 8px; color: #cbd9ed !important; background: #15273d !important;
+  box-shadow: inset 0 1px 0 #b1d4ff06;
+}
+.advisor-shell .advisor-roles button { border-color: transparent !important; background: transparent !important; }
+.advisor-shell .advisor-roles button[aria-pressed="true"],
+.advisor-shell .advisor-modes button[aria-pressed="true"] {
+  color: #f2f8ff !important; border-color: #4389bc !important; background: linear-gradient(130deg, #194169, #162f4c) !important;
+  box-shadow: inset 0 0 0 1px #71b4e916, 0 1px 5px #00142a40;
+}
+.advisor-shell .advisor-header button:hover:not(:disabled) { border-color: #5381ab !important; color: white !important; }
+.advisor-shell .advisor-header button:disabled { cursor: default; opacity: .55; }
+.advisor-shell .advisor-modes {
+  flex-wrap: nowrap; align-items: center; gap: 3px; padding: 0 0 0 10px; border-left: 1px solid #345271;
+}
+.advisor-shell .advisor-header .advisor-search { display: block; flex: 1 1 250px; min-width: 130px; margin: 0; }
+.advisor-shell .advisor-search input {
+  width: 100%; box-sizing: border-box; height: 34px; padding: 0 27px 0 33px;
+  border: 1px solid #354d6a; border-radius: 8px; color: #e4efff; font-size: 12px;
+  background: url(../assets/advisor-ui/search.png) 11px center/16px 16px no-repeat, #15253b !important;
+}
+.advisor-shell .advisor-search input::placeholder { color: #95abc9; opacity: 1; }
+.advisor-shell .advisor-search input::-webkit-search-cancel-button {
+  appearance: none; width: 12px; height: 12px; background: url(../assets/advisor-ui/close.png) center/contain no-repeat;
+}
+.advisor-shell .advisor-header .advisor-live-toggle { min-width: 127px; }
+.advisor-shell .advisor-header .advisor-live-indicator {
+  display: block; flex: 0 0 9px; width: 9px; height: 9px; font-size: 0;
+  background: currentColor; mask: url(../assets/advisor-ui/status-dot.png) center/contain no-repeat;
+}
+.advisor-shell .advisor-header .advisor-live-toggle[data-state="active"] { background: #143b35 !important; border-color: #49877b !important; }
+.advisor-shell .advisor-header .advisor-live-toggle[data-state="sleep"] { background: #34301f !important; border-color: #887346 !important; }
+.advisor-shell #advisorQuestions { margin-left: 1px; padding-left: 9px; }
+.advisor-shell #advisorQuestions .advisor-ui-icon { width: 18px; height: 18px; }
+.advisor-shell .advisor-header b { background: #405a7a; color: #ecf5ff; font-weight: 600; box-shadow: inset 0 1px 0 #adcdf530; }
+.advisor-shell .advisor-header b:not(:empty) { min-width: 17px; }
+.advisor-shell .advisor-header #advisorVoiceSettingsOpen, .advisor-shell .advisor-header #advisorClose,
+.advisor-shell .advisor-voice-settings-heading button {
+  width: 32px; flex: 0 0 32px; padding: 0; font-size: 0;
+  background: url(../assets/advisor-ui/settings.png) center/18px 18px no-repeat, #13253a !important;
+}
+.advisor-shell .advisor-header #advisorClose, .advisor-shell .advisor-voice-settings-heading button { background-image: url(../assets/advisor-ui/close.png) !important; }
+.advisor-shell .advisor-help-button {
+  width: 18px !important; height: 18px; min-height: 18px !important; padding: 0 !important;
+  border: 0 !important; box-shadow: none !important; background: url(../assets/advisor-ui/help.png) center/contain no-repeat !important;
+  color: transparent !important; font-size: 0; opacity: .65;
+}
+.advisor-shell .advisor-help-button:hover, .advisor-shell .advisor-help-button[aria-expanded="true"] { opacity: 1; }
+.advisor-shell button.advisor-help-button:hover:not(:disabled), .advisor-shell button.advisor-help-button:focus-visible {
+  background: url(../assets/advisor-ui/help.png) center/contain no-repeat !important;
+}
+.advisor-shell .advisor-header .advisor-help-button { flex: 0 0 18px; height: 18px; font-size: 0; background-color: transparent !important; }
+.advisor-shell .advisor-header .advisor-help-button { background: url(../assets/advisor-ui/help.png) center/contain no-repeat !important; }
+.advisor-shell select {
+  appearance: none; padding-right: 28px;
+  background: url(../assets/advisor-ui/chevron-down.png) right 10px center/12px 12px no-repeat, #15253b !important;
+}
+.advisor-shell .advisor-tab-group { flex-wrap: nowrap; }
+.advisor-shell .advisor-tabs { scrollbar-width: thin; }
+
+/* Adjacent existing content keeps the palette; no chat/layout behavior changes. */
+.advisor-shell .advisor-content { background: #101c2e; }
+.advisor-shell .advisor-voice-settings, .advisor-shell .advisor-record-editor { background: #15263d; border-color: #456186; }
+@media (max-width: 1050px) {
+  .advisor-shell .advisor-header { gap: 6px; padding: 9px 10px; }
+  .advisor-shell .advisor-header button { font-size: 11px; padding-left: 8px; padding-right: 8px; }
+  .advisor-shell .advisor-header .advisor-search { min-width: 110px; }
+}
+@media (max-width: 850px) {
+  .advisor-shell .advisor-layout { grid-template-columns: 230px minmax(0, 1fr); grid-template-rows: minmax(0, 1fr); }
+  .advisor-shell .advisor-settings { display: block; border-right: 1px solid #2a3e59; border-bottom: 0; padding: 10px; }
+  .advisor-shell .advisor-settings summary { padding: 9px 11px; gap: 8px; font-size: 12px; }
+  .advisor-shell .advisor-settings label { margin-left: 11px; margin-right: 11px; font-size: 11px; }
+  .advisor-shell .advisor-settings .advisor-switch { gap: 5px; }
+  .advisor-shell .advisor-settings select { font-size: 10.5px; }
+}

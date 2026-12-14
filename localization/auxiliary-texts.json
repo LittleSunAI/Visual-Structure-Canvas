@@ -1,0 +1,2502 @@
+{
+ "aux.workflowCenter.cancelNotApproved": [
+  "Отмена проверки не подтверждена.",
+  "Cancelling the check was not approved."
+ ],
+ "aux.workflowCenter.restoreNotApproved": [
+  "Восстановление исходного состояния не подтверждено.",
+  "Restoring the baseline was not approved."
+ ],
+ "aux.workflowCenter.evidenceDeletionNotApproved": [
+  "Досрочное удаление доказательств не подтверждено.",
+  "Early evidence deletion was not approved."
+ ],
+ "aux.workflowCenter.exportNotApproved": [
+  "Экспорт отчёта не подтверждён.",
+  "Report export was not approved."
+ ],
+ "aux.workflowCenter.grantNotApproved": [
+  "Разрешение на выполнение не выдано.",
+  "Permission to run was not granted."
+ ],
+ "aux.workflowCenter.checkOperationFailure": [
+  "Операция проверки не выполнена: {detail}",
+  "The check operation could not be completed: {detail}"
+ ],
+ "aux.workflowCenter.scopeDeltaTitle": [
+  "Выбор на карте изменился",
+  "Canvas selection changed"
+ ],
+ "aux.workflowCenter.scopeDeltaHelp": [
+  "Проверка прежнего выбора не запускалась.",
+  "The previous selection was not checked."
+ ],
+ "aux.workflowCenter.addedCapsules": [
+  "Добавленные капсулы",
+  "Added capsules"
+ ],
+ "aux.workflowCenter.removedCapsules": [
+  "Удалённые капсулы",
+  "Removed capsules"
+ ],
+ "aux.workflowCenter.changedCapsules": [
+  "Изменённые капсулы",
+  "Changed capsules"
+ ],
+ "aux.workflowCenter.addedGroups": [
+  "Добавленные группы",
+  "Added groups"
+ ],
+ "aux.workflowCenter.removedGroups": [
+  "Удалённые группы",
+  "Removed groups"
+ ],
+ "aux.workflowCenter.changedGroups": [
+  "Изменённые группы",
+  "Changed groups"
+ ],
+ "aux.workflowCenter.acceptScopeDelta": [
+  "Принять текущий выбор и продолжить",
+  "Accept current selection and continue"
+ ],
+ "aux.workflowCenter.reviewScopeCounts": [
+  "Файлов: {count}. Неподдерживаемые и нечитаемые области остаются видимыми пробелами.",
+  "Files: {count}. Unsupported and unreadable areas remain visible as coverage gaps."
+ ],
+ "aux.workflowCenter.quickChangesReview": [
+  "Предложенные локальные правки будут записаны через QuickPassJournal.",
+  "The proposed local changes will be recorded through QuickPassJournal."
+ ],
+ "aux.workflowCenter.executionMethods": [
+  "Исполняемые методы: {methods}",
+  "Methods to run: {methods}"
+ ],
+ "aux.workflowCenter.grantShownPlan": [
+  "Разрешить показанный план",
+  "Approve the plan shown"
+ ],
+ "aux.workflowCenter.reviewFixPlan": [
+  "Проверьте план исправлений",
+  "Review the fix plan"
+ ],
+ "aux.workflowCenter.reviewFixPlanHelp": [
+  "До выдачи разрешения измените порядок, исключите шаг или проверьте существующие и новые относительные пути записи.",
+  "Before approving, change the order, exclude a step, or review existing and new relative write paths."
+ ],
+ "aux.workflowCenter.fixPlanInclude": [
+  "Включить",
+  "Include"
+ ],
+ "aux.workflowCenter.fixPlanOrder": [
+  "Порядок",
+  "Order"
+ ],
+ "aux.workflowCenter.findingSeverity.critical": [
+  "Критическая",
+  "Critical"
+ ],
+ "aux.workflowCenter.findingSeverity.high": [
+  "Высокая",
+  "High"
+ ],
+ "aux.workflowCenter.findingSeverity.medium": [
+  "Средняя",
+  "Medium"
+ ],
+ "aux.workflowCenter.findingSeverity.low": [
+  "Низкая",
+  "Low"
+ ],
+ "aux.workflowCenter.findingSeverity.info": [
+  "Информация",
+  "Informational"
+ ],
+ "aux.workflowCenter.findingConfidence.high": [
+  "Высокая",
+  "High"
+ ],
+ "aux.workflowCenter.findingConfidence.medium": [
+  "Средняя",
+  "Medium"
+ ],
+ "aux.workflowCenter.findingConfidence.low": [
+  "Низкая",
+  "Low"
+ ],
+ "aux.workflowCenter.findingState.active": [
+  "Активная",
+  "Active"
+ ],
+ "aux.workflowCenter.findingState.false-positive": [
+  "Ложная",
+  "False positive"
+ ],
+ "aux.workflowCenter.findingState.deferred": [
+  "Отложена",
+  "Deferred"
+ ],
+ "aux.workflowCenter.findingState.excluded": [
+  "Исключена",
+  "Excluded"
+ ],
+ "aux.workflowCenter.findingState.fixed-needs-recheck": [
+  "Исправлена, нужна перепроверка",
+  "Fixed, needs recheck"
+ ],
+ "aux.workflowCenter.findingState.verified": [
+  "Подтверждена",
+  "Verified"
+ ],
+ "aux.workflowCenter.findingUnmapped": [
+  "Без привязки к файлу",
+  "No file location"
+ ],
+ "aux.workflowCenter.findingDecision": [
+  "Решение по находке",
+  "Finding decision"
+ ],
+ "aux.workflowCenter.findingDecisionReason": [
+  "Причина решения",
+  "Reason for the decision"
+ ],
+ "aux.workflowCenter.decisionNotes": [
+  "Зафиксируйте решение и ответы",
+  "Record the decision and answers"
+ ],
+ "aux.workflowCenter.optionRisks": [
+  " (риски: {risks})",
+  " (risks: {risks})"
+ ],
+ "aux.workflowCenter.analysisRisks": [
+  "Общие риски: {risks}",
+  "Overall risks: {risks}"
+ ],
+ "aux.workflowCenter.fixConflictStep": [
+  "{code} · шаг {step}",
+  "{code} · step {step}"
+ ],
+ "aux.workflowCenter.reportDisclaimer": [
+  "Результат отражает только выполненные методы и охват; он не гарантирует абсолютную безопасность или отсутствие всех дефектов.",
+  "The results reflect only the methods used and areas covered. They cannot guarantee complete safety or rule out every defect."
+ ],
+ "aux.workflowCenter.mapCoverage.symbol": [
+  "Символ",
+  "Symbol"
+ ],
+ "aux.workflowCenter.mapCoverage.included": [
+  "В охвате",
+  "In scope"
+ ],
+ "aux.workflowCenter.mapCoverage.excluded": [
+  "Исключён",
+  "Excluded"
+ ],
+ "aux.workflowCenter.mapCoverage.unsupported": [
+  "Не поддерживается",
+  "Unsupported"
+ ],
+ "aux.workflowCenter.mapCoverage.unreadable": [
+  "Не удалось прочитать",
+  "Unreadable"
+ ],
+ "aux.workflowCenter.mapCoverage.truncated": [
+  "Прочитан частично",
+  "Partially read"
+ ],
+ "aux.workflowCenter.checkPhase.preparing-check": [
+  "Предпроверка материалов",
+  "Preparing materials for review"
+ ],
+ "aux.workflowCenter.checkPhase.reviewing-check-brief": [
+  "Уточнение задания",
+  "Reviewing the check brief"
+ ],
+ "aux.workflowCenter.checkPhase.preparing-plan": [
+  "Подготовка плана",
+  "Preparing the plan"
+ ],
+ "aux.workflowCenter.checkPhase.grouping-fixes": [
+  "Группировка находок",
+  "Grouping findings"
+ ],
+ "aux.workflowCenter.checkPhase.reviewing-findings": [
+  "Согласование находок",
+  "Reviewing findings"
+ ],
+ "aux.workflowCenter.checkPhase.preparing-fix-specifications": [
+  "Подготовка спецификаций",
+  "Preparing fix specifications"
+ ],
+ "aux.workflowCenter.fixPlanTitle": [
+  "Название",
+  "Title"
+ ],
+ "aux.workflowCenter.fixPlanWritePaths": [
+  "Пути записи",
+  "Write paths"
+ ],
+ "aux.workflowCenter.fixPlanStepStatus": [
+  "Шагов проверки: {count} · откат {rollback}",
+  "Verification steps: {count} · rollback {rollback}"
+ ],
+ "aux.workflowCenter.backToFixAnalysis": [
+  "Вернуться к анализу исправлений",
+  "Back to fix analysis"
+ ],
+ "aux.workflowCenter.confirmEditedFixPlan": [
+  "Подтвердить изменённый план",
+  "Confirm the edited plan"
+ ],
+ "aux.workflowCenter.executeFixStep": [
+  "Выполнить шаг",
+  "Run step"
+ ],
+ "aux.workflowCenter.unknownPath": [
+  "неизвестный путь",
+  "unknown path"
+ ],
+ "aux.workflowCenter.quickScopeDeltaTitle": [
+  "Изменение охвата быстрой проверки",
+  "Quick check coverage change"
+ ],
+ "aux.workflowCenter.quickScopeDeltaHelp": [
+  "Проход запросил дополнительные пути. Проверьте их перед выдачей нового разрешения.",
+  "The pass requested additional paths. Review them before issuing a new permission."
+ ],
+ "aux.workflowCenter.approveQuickScopeDelta": [
+  "Подтвердить изменение охвата",
+  "Approve the coverage change"
+ ],
+ "aux.workflowCenter.findingEvidenceCurrent": [
+  "Актуальное evidence",
+  "Current evidence"
+ ],
+ "aux.workflowCenter.findingEvidenceStale": [
+  "Evidence устарело или недоступно",
+  "Evidence is stale or unavailable"
+ ],
+ "aux.workflowCenter.evidenceId": [
+  "ID доказательства",
+  "Evidence ID"
+ ],
+ "aux.workflowCenter.evidenceGeneration": [
+  "Поколение",
+  "Generation"
+ ],
+ "aux.workflowCenter.evidenceCurrentGeneration": [
+  "{observed} / текущее {current}",
+  "{observed} / current {current}"
+ ],
+ "aux.workflowCenter.evidenceFileHash": [
+  "Хеш файла",
+  "File hash"
+ ],
+ "aux.workflowCenter.evidenceNotFound": [
+  "не найдено",
+  "not found"
+ ],
+ "aux.workflowCenter.evidenceUnmapped": [
+  "не сопоставлено",
+  "unmapped"
+ ],
+ "aux.workflowCenter.evidenceBodyMissing": [
+  "Raw-содержимое не сохранено в проекции.",
+  "Raw content was not saved in this view."
+ ],
+ "aux.workflowCenter.evidenceRemoved": [
+  "Удалено: {reason}; hash {hash}",
+  "Removed: {reason}; hash {hash}"
+ ],
+ "aux.recovery.windowTitle": [
+  "Восстановление Canvas",
+  "Canvas recovery"
+ ],
+ "aux.center.title": [
+  "Центр управления — Visual Structure Canvas",
+  "Control Center — Visual Structure Canvas"
+ ],
+ "aux.journal.title": [
+  "Журнал — Visual Structure Canvas",
+  "Journal — Visual Structure Canvas"
+ ],
+ "aux.accounts.title": [
+  "Аккаунты Codex",
+  "Codex accounts"
+ ],
+ "aux.accounts.intro": [
+  "Фоновый модуль проверяет лимиты после прерываний и меняет только Codex App Server. Canvas и сохранённая задача остаются на месте.",
+  "The background module checks limits after interruptions and switches only Codex App Server. Canvas and the saved task remain in place."
+ ],
+ "aux.accounts.automatic": [
+  "Автоматическое переключение аккаунтов",
+  "Automatic account switching"
+ ],
+ "aux.accounts.summaryAutomatic": [
+  "Автопереключение",
+  "Automatic switching"
+ ],
+ "aux.accounts.disabledHelp": [
+  "Когда настройка выключена, Canvas не запускает фоновый мониторинг и не меняет аккаунт.",
+  "When this setting is off, Canvas does not start background monitoring or switch accounts."
+ ],
+ "aux.accounts.refresh": [
+  "Обновить лимиты",
+  "Refresh limits"
+ ],
+ "aux.accounts.sync": [
+  "Обновить список",
+  "Refresh list"
+ ],
+ "aux.accounts.switch": [
+  "Переключить сейчас",
+  "Switch now"
+ ],
+ "aux.accounts.manager": [
+  "Открыть полный менеджер",
+  "Open full manager"
+ ],
+ "aux.accounts.stop": [
+  "Остановить фоновые процессы",
+  "Stop background processes"
+ ],
+ "aux.accounts.foot": [
+  "По умолчанию автопереключение выключено. Остановка фоновых процессов завершает только брокеры Account Manager; Canvas, обычный Codex App Server и окно менеджера не закрываются.",
+  "Automatic switching is off by default. Stopping background processes ends only Account Manager brokers; Canvas, the regular Codex App Server and the manager window remain open."
+ ],
+ "aux.accounts.loading": [
+  "Загрузка…",
+  "Loading…"
+ ],
+ "aux.accounts.unknown": [
+  "неизвестно",
+  "unknown"
+ ],
+ "aux.accounts.forceDisabled": [
+  "Автоматическое переключение принудительно отключено параметрами запуска.",
+  "Automatic switching is disabled by launch parameters."
+ ],
+ "aux.accounts.disabledBrokers": [
+  "Автопереключение выключено, но найдено фоновых брокеров: {count}.",
+  "Automatic switching is off, but background brokers were found: {count}."
+ ],
+ "aux.accounts.disabled": [
+  "Автопереключение выключено. Ручные команды доступны.",
+  "Automatic switching is off. Manual commands are available."
+ ],
+ "aux.accounts.waiting": [
+  "Все аккаунты исчерпаны. Следующая проверка: {date}",
+  "All accounts have reached their limits. Next check: {date}"
+ ],
+ "aux.accounts.background": [
+  "Фоновый модуль: {status}",
+  "Background module: {status}"
+ ],
+ "aux.accounts.ready": [
+  "готов",
+  "ready"
+ ],
+ "aux.accounts.phase.preparing": [
+  "подготовка к смене аккаунта",
+  "preparing to switch accounts"
+ ],
+ "aux.accounts.phase.stopping": [
+  "остановка предыдущего сеанса",
+  "stopping the previous session"
+ ],
+ "aux.accounts.phase.switching": [
+  "смена аккаунта",
+  "switching accounts"
+ ],
+ "aux.accounts.phase.starting": [
+  "запуск нового сеанса",
+  "starting the new session"
+ ],
+ "aux.accounts.phase.verifying": [
+  "проверка нового сеанса",
+  "checking the new session"
+ ],
+ "aux.accounts.phase.stabilizing": [
+  "ожидание готовности нового сеанса",
+  "waiting for the new session to be ready"
+ ],
+ "aux.accounts.phase.completed": [
+  "смена завершена",
+  "account switch complete"
+ ],
+ "aux.accounts.phase.failed": [
+  "ошибка смены аккаунта",
+  "account switch failed"
+ ],
+ "aux.accounts.brokers": [
+  "Фоновые брокеры",
+  "Background brokers"
+ ],
+ "aux.accounts.threshold": [
+  "Порог смены",
+  "Switch threshold"
+ ],
+ "aux.accounts.enabledValue": [
+  "Включено",
+  "On"
+ ],
+ "aux.accounts.disabledValue": [
+  "Выключено",
+  "Off"
+ ],
+ "aux.accounts.reset": [
+  "сброс {date}",
+  "reset {date}"
+ ],
+ "aux.accounts.selected": [
+  "Выбран для переключения",
+  "Selected for switching"
+ ],
+ "aux.accounts.empty": [
+  "В менеджере пока нет доступных аккаунтов.",
+  "No accounts are available in the manager yet."
+ ],
+ "aux.accounts.unavailable": [
+  "Модуль аккаунтов недоступен.",
+  "The accounts module is unavailable."
+ ],
+ "aux.accounts.enabling": [
+  "Включаю автоматическое переключение…",
+  "Enabling automatic switching…"
+ ],
+ "aux.accounts.disabling": [
+  "Отключаю автоматическое переключение…",
+  "Disabling automatic switching…"
+ ],
+ "aux.accounts.stopping": [
+  "Останавливаю фоновые процессы переключения…",
+  "Stopping background switching processes…"
+ ],
+ "aux.accounts.syncing": [
+  "Обновляю список аккаунтов…",
+  "Refreshing account list…"
+ ],
+ "aux.accounts.refreshing": [
+  "Обновляю лимиты всех аккаунтов…",
+  "Refreshing limits for all accounts…"
+ ],
+ "aux.accounts.switchingSelected": [
+  "Переключаюсь на выбранный аккаунт…",
+  "Switching to the selected account…"
+ ],
+ "aux.accounts.switching": [
+  "Переключаю App Server…",
+  "Switching App Server…"
+ ],
+ "aux.accounts.loadingSettings": [
+  "Загружаю настройки…",
+  "Loading settings…"
+ ],
+ "aux.recovery.title": [
+  "Интерфейс Canvas аварийно остановился",
+  "The Canvas interface crashed"
+ ],
+ "aux.recovery.summary": [
+  "Основной процесс приложения продолжает работать. Диагностика падения сохранена, а последний проверенный аварийный снимок проекта не удалён.",
+  "The main application process is still running. Crash diagnostics have been saved, and the latest verified emergency project snapshot has been retained."
+ ],
+ "aux.recovery.reason": [
+  "Причина Electron",
+  "Electron reason"
+ ],
+ "aux.recovery.unknown": [
+  "не определена",
+  "not determined"
+ ],
+ "aux.recovery.exit": [
+  "Код завершения",
+  "Exit code"
+ ],
+ "aux.recovery.repeated": [
+  "Renderer упал повторно за короткий интервал. Рекомендуется безопасный режим: он уменьшает частоту тяжёлых снимков истории интерфейса.",
+  "The renderer crashed again within a short interval. Safe mode is recommended: it reduces the frequency of resource-intensive interface history snapshots."
+ ],
+ "aux.recovery.reopen": [
+  "Открыть Canvas снова",
+  "Reopen Canvas"
+ ],
+ "aux.recovery.safe": [
+  "Открыть в безопасном режиме",
+  "Open in safe mode"
+ ],
+ "aux.recovery.support": [
+  "Сохранить отчёт диагностики",
+  "Save diagnostic report"
+ ],
+ "aux.recovery.opening": [
+  "Открываем Canvas…",
+  "Opening Canvas…"
+ ],
+ "aux.recovery.openingSafe": [
+  "Открываем безопасный режим…",
+  "Opening safe mode…"
+ ],
+ "aux.recovery.preparing": [
+  "Подготавливаем отчёт…",
+  "Preparing report…"
+ ],
+ "aux.recovery.cancelled": [
+  "Сохранение отменено.",
+  "Saving cancelled."
+ ],
+ "aux.recovery.saved": [
+  "Отчёт диагностики сохранён.",
+  "Diagnostic report saved."
+ ],
+ "aux.recovery.failed": [
+  "Не удалось сохранить отчёт.",
+  "Could not save the report."
+ ],
+ "aux.smartMemorySettings.title": [
+  "Настройки умной памяти",
+  "Smart Memory settings"
+ ],
+ "aux.smartMemorySettings.intro": [
+  "Задают следующую задачу и выбранную задачу до её запуска. Начатая часть сохраняет свой план и модель; маршрут будущей части можно изменить в Центре управления.",
+  "These settings apply to the selected task before it starts and to the next task. Work already underway keeps its plan and model. You can change the route for future work in the Control Center."
+ ],
+ "aux.smartMemorySettings.close": [
+  "Закрыть",
+  "Close"
+ ],
+ "aux.smartMemorySettings.preset": [
+  "Пресет",
+  "Preset"
+ ],
+ "aux.smartMemorySettings.presetFast": [
+  "Быстро",
+  "Fast"
+ ],
+ "aux.smartMemorySettings.presetBalanced": [
+  "Сбалансированно",
+  "Balanced"
+ ],
+ "aux.smartMemorySettings.presetDeep": [
+  "Глубоко",
+  "Thorough"
+ ],
+ "aux.smartMemorySettings.presetCustom": [
+  "Свой",
+  "Custom"
+ ],
+ "aux.smartMemorySettings.plan": [
+  "План внедрения",
+  "Implementation plan"
+ ],
+ "aux.smartMemorySettings.usePlan": [
+  "Использовать план",
+  "Use a plan"
+ ],
+ "aux.smartMemorySettings.usePlanHelp": [
+  "Без плана поручение выполняется целиком одним рабочим ходом.",
+  "Without a plan, the entire task runs in one work turn."
+ ],
+ "aux.smartMemorySettings.planSource": [
+  "Источник плана",
+  "Plan source"
+ ],
+ "aux.smartMemorySettings.planAttached": [
+  "Прикреплённый",
+  "Attached"
+ ],
+ "aux.smartMemorySettings.planGenerated": [
+  "Создать новый",
+  "Create a new plan"
+ ],
+ "aux.smartMemorySettings.noPlanInitial": [
+  "Прикреплённый план не найден.",
+  "No attached plan found."
+ ],
+ "aux.smartMemorySettings.planProfile": [
+  "Профиль нового плана",
+  "Profile for the new plan"
+ ],
+ "aux.smartMemorySettings.profileStandard": [
+  "Обычный",
+  "Standard"
+ ],
+ "aux.smartMemorySettings.profileDetailed": [
+  "Подробный",
+  "Detailed"
+ ],
+ "aux.smartMemorySettings.planProfileHelp": [
+  "Подробный профиль подробнее разделяет самостоятельные части задачи без искусственного увеличения числа пунктов. Настройка не влияет на способ внедрения.",
+  "The detailed profile separates independent parts of the task more precisely. This setting leaves the implementation method and the need for each step unchanged."
+ ],
+ "aux.smartMemorySettings.attachedPlanProfile": [
+  "Профиль прикреплённого плана",
+  "Attached plan profile"
+ ],
+ "aux.smartMemorySettings.implementation": [
+  "Внедрение",
+  "Implementation"
+ ],
+ "aux.smartMemorySettings.implementationWhole": [
+  "Одним потоком",
+  "In one pass"
+ ],
+ "aux.smartMemorySettings.implementationSteps": [
+  "По смысловым шагам",
+  "In logical steps"
+ ],
+ "aux.smartMemorySettings.checks": [
+  "Проверки",
+  "Checks"
+ ],
+ "aux.smartMemorySettings.checkEachStep": [
+  "Проверять каждый изменённый шаг",
+  "Check each changed step"
+ ],
+ "aux.smartMemorySettings.checkEachStepHelp": [
+  "Одна локальная проверка результата шага, без глобального аудита.",
+  "Run one check on the result of the step."
+ ],
+ "aux.smartMemorySettings.finalChecks": [
+  "Финальные системные проверки",
+  "Final system checks"
+ ],
+ "aux.smartMemorySettings.checkSpec": [
+  "Соответствие плану и требованиям",
+  "Plan and requirements compliance"
+ ],
+ "aux.smartMemorySettings.checkSafety": [
+  "Безопасность и целостность",
+  "Safety and integrity"
+ ],
+ "aux.smartMemorySettings.checkPerformance": [
+  "Производительность и ресурсы",
+  "Performance and resource use"
+ ],
+ "aux.smartMemorySettings.useFinalPlan": [
+  "Использовать план финальной проверки",
+  "Use a final verification plan"
+ ],
+ "aux.smartMemorySettings.useFinalPlanHelp": [
+  "Критерии фиксируются в VERIFICATION_PLAN.json до внедрения и выполняются после него.",
+  "Save the criteria in VERIFICATION_PLAN.json before implementation and check them afterward."
+ ],
+ "aux.smartMemorySettings.finalPlanMode": [
+  "План финальной проверки выполнять",
+  "Run the final verification plan"
+ ],
+ "aux.smartMemorySettings.finalPlanWhole": [
+  "Целиком",
+  "As a whole"
+ ],
+ "aux.smartMemorySettings.finalPlanItems": [
+  "По пунктам",
+  "Item by item"
+ ],
+ "aux.smartMemorySettings.checkFunctional": [
+  "Работоспособность",
+  "Functionality"
+ ],
+ "aux.smartMemorySettings.checkFunctionalHelp": [
+  "Завершающая обязательная проверка — после всех выбранных направлений и плана проверки.",
+  "This required check runs last, after the selected checks and the verification plan."
+ ],
+ "aux.smartMemorySettings.correctionCycles": [
+  "Максимум циклов исправления",
+  "Maximum correction cycles"
+ ],
+ "aux.smartMemorySettings.visualChecks": [
+  "Визуальная проверка",
+  "Visual verification"
+ ],
+ "aux.smartMemorySettings.visualOff": [
+  "Не использовать",
+  "Off"
+ ],
+ "aux.smartMemorySettings.visualApplicable": [
+  "Когда применимо",
+  "When applicable"
+ ],
+ "aux.smartMemorySettings.visualRequired": [
+  "Обязательно для применимых пунктов",
+  "Required for applicable items"
+ ],
+ "aux.smartMemorySettings.participation": [
+  "Участие в проверке",
+  "Verification participation"
+ ],
+ "aux.smartMemorySettings.participationAi": [
+  "Только ИИ",
+  "AI only"
+ ],
+ "aux.smartMemorySettings.participationUserAi": [
+  "Пользователь + ИИ",
+  "User and AI"
+ ],
+ "aux.smartMemorySettings.agents": [
+  "Агенты",
+  "Agents"
+ ],
+ "aux.smartMemorySettings.agentsSolo": [
+  "Solo — экономия трафика",
+  "Solo — lower usage"
+ ],
+ "aux.smartMemorySettings.agentsFree": [
+  "Free — можно подключать агентов",
+  "Free — agents allowed"
+ ],
+ "aux.smartMemorySettings.access": [
+  "Доступ Smart Memory",
+  "Smart Memory access"
+ ],
+ "aux.smartMemorySettings.accessProject": [
+  "Весь проект",
+  "Entire project"
+ ],
+ "aux.smartMemorySettings.accessFull": [
+  "Полный доступ к компьютеру",
+  "Full computer access"
+ ],
+ "aux.smartMemorySettings.accessHelp": [
+  "«Весь проект» разрешает любые изменения внутри папки проекта. Полный доступ сохраняется для этого проекта между перезапусками и сменой аккаунта.",
+  "Entire project allows changes anywhere in the project folder. Full access stays enabled for this project across restarts and account switches."
+ ],
+ "aux.smartMemorySettings.commentary": [
+  "Комментарии хода",
+  "Progress commentary"
+ ],
+ "aux.smartMemorySettings.commentaryOff": [
+  "Выкл.",
+  "Off"
+ ],
+ "aux.smartMemorySettings.commentaryConcise": [
+  "Краткие",
+  "Brief"
+ ],
+ "aux.smartMemorySettings.commentaryDetailed": [
+  "Подробные",
+  "Detailed"
+ ],
+ "aux.smartMemorySettings.commentaryHelp": [
+  "Комментарии модели и реальные события работы Canvas. Скрытые сырые мысли не показываются.",
+  "Shows model commentary and actual Canvas events. Private reasoning stays hidden."
+ ],
+ "aux.smartMemorySettings.analysisInstructions": [
+  "Дополнительные указания для анализа",
+  "Additional analysis instructions"
+ ],
+ "aux.smartMemorySettings.implementationInstructions": [
+  "Дополнительные указания для внедрения",
+  "Additional implementation instructions"
+ ],
+ "aux.smartMemorySettings.verificationInstructions": [
+  "Дополнительные указания для проверки",
+  "Additional verification instructions"
+ ],
+ "aux.smartMemorySettings.optional": [
+  "Необязательно",
+  "Optional"
+ ],
+ "aux.smartMemorySettings.verificationExample": [
+  "Например: проверить реальный интерфейс и сохранить лог",
+  "For example, verify the actual interface and save the log"
+ ],
+ "aux.smartMemorySettings.phaseModels": [
+  "Модели фаз",
+  "Phase models"
+ ],
+ "aux.smartMemorySettings.phaseModelsHelp": [
+  "Три маршрута задачи и отдельный профиль локальной проверки шага.",
+  "Three task routes and a separate profile for local step checks."
+ ],
+ "aux.smartMemorySettings.phaseAnalysis": [
+  "Анализ и план",
+  "Analysis and plan"
+ ],
+ "aux.smartMemorySettings.phaseAnalysisHelp": [
+  "Анализ и авторитетный JSON-план по группам",
+  "Analysis and a canonical JSON plan organized by group"
+ ],
+ "aux.smartMemorySettings.phaseExecution": [
+  "Выполнение",
+  "Execution"
+ ],
+ "aux.smartMemorySettings.phaseExecutionHelp": [
+  "Внедрение изменений",
+  "Implement changes"
+ ],
+ "aux.smartMemorySettings.phaseStepChecks": [
+  "Проверка после шага",
+  "Post-step check"
+ ],
+ "aux.smartMemorySettings.phaseStepChecksHelp": [
+  "Один локальный проход после каждого изменённого шага",
+  "One local check after each changed step"
+ ],
+ "aux.smartMemorySettings.phaseVerification": [
+  "Проверка",
+  "Verification"
+ ],
+ "aux.smartMemorySettings.phaseVerificationHelp": [
+  "Финальные проверочные проходы",
+  "Final verification passes"
+ ],
+ "aux.smartMemorySettings.model": [
+  "Модель",
+  "Model"
+ ],
+ "aux.smartMemorySettings.reasoning": [
+  "Reasoning",
+  "Reasoning effort"
+ ],
+ "aux.smartMemorySettings.cancel": [
+  "Отмена",
+  "Cancel"
+ ],
+ "aux.smartMemorySettings.save": [
+  "Сохранить",
+  "Save"
+ ],
+ "aux.smartMemorySettings.tierLow": [
+  "Низкий уровень",
+  "Low tier"
+ ],
+ "aux.smartMemorySettings.tierMedium": [
+  "Средний уровень",
+  "Medium tier"
+ ],
+ "aux.smartMemorySettings.tierHigh": [
+  "Высокий уровень",
+  "High tier"
+ ],
+ "aux.smartMemorySettings.effort.none": [
+  "Без рассуждения",
+  "None"
+ ],
+ "aux.smartMemorySettings.effort.minimal": [
+  "Минимальное",
+  "Minimal"
+ ],
+ "aux.smartMemorySettings.effort.low": [
+  "Низкое",
+  "Low"
+ ],
+ "aux.smartMemorySettings.effort.medium": [
+  "Среднее",
+  "Medium"
+ ],
+ "aux.smartMemorySettings.effort.high": [
+  "Высокое",
+  "High"
+ ],
+ "aux.smartMemorySettings.effort.xhigh": [
+  "Очень высокое",
+  "Very high"
+ ],
+ "aux.smartMemorySettings.effort.max": [
+  "Максимальное",
+  "Maximum"
+ ],
+ "aux.smartMemorySettings.effort.ultra": [
+  "Ультра",
+  "Ultra"
+ ],
+ "aux.smartMemorySettings.planFound": [
+  "Найден пакет {packageId}; профиль определяется из PLAN.json.",
+  "Package {packageId} found. The profile comes from PLAN.json."
+ ],
+ "aux.smartMemorySettings.planMissing": [
+  "В текущем чате прикреплённый JSON-план не найден.",
+  "No attached JSON plan was found in the current chat."
+ ],
+ "aux.smartMemorySettings.unsaved": [
+  "Есть несохранённые изменения",
+  "Unsaved changes"
+ ],
+ "aux.smartMemorySettings.saving": [
+  "Сохранение…",
+  "Saving…"
+ ],
+ "aux.smartMemorySettings.fullAccessConfirm": [
+  "Полный доступ Smart Memory отключает файловую песочницу и разрешает задаче работать во всех каталогах компьютера. Разрешение сохранится для этого проекта после перезапуска приложения и смены аккаунта. Включить полный доступ?",
+  "Full Smart Memory access disables file sandboxing and allows the task to work in any folder on the computer. This permission stays enabled for this project across restarts and account switches. Enable full access?"
+ ],
+ "aux.smartMemorySettings.fullAccessDeclined": [
+  "Полный доступ не включён",
+  "Full access was not enabled"
+ ],
+ "aux.smartMemorySettings.saved": [
+  "Настройки сохранены",
+  "Settings saved"
+ ],
+ "aux.smartMemorySettings.saveFailed": [
+  "Не удалось сохранить настройки",
+  "Could not save settings"
+ ],
+ "aux.smartMemorySettings.loadFailed": [
+  "Не удалось загрузить настройки",
+  "Could not load settings"
+ ],
+ "aux.smartMemorySettings.planUpdated": [
+  "Выбранный прикреплённый план обновлён до текущего пакета; изменение будет сохранено после нажатия «Сохранить»",
+  "The selected attached plan now points to the current package. Select Save to keep the change."
+ ],
+ "aux.smartMemorySettings.savedPlanUnavailable": [
+  "Сохранённый прикреплённый план сейчас недоступен; выберите источник плана или закройте окно без сохранения",
+  "The saved attached plan is unavailable. Choose a plan source or close the window without saving."
+ ],
+ "aux.workflowCenter.windowTitle": [
+  "Центр управления — Visual Structure Canvas",
+  "Control Center — Visual Structure Canvas"
+ ],
+ "aux.workflowCenter.title": [
+  "Центр управления",
+  "Control Center"
+ ],
+ "aux.workflowCenter.noProject": [
+  "Проект не выбран",
+  "No project selected"
+ ],
+ "aux.workflowCenter.inProgress": [
+  "В работе",
+  "In progress"
+ ],
+ "aux.workflowCenter.tokens": [
+  "Токены",
+  "Tokens"
+ ],
+ "aux.workflowCenter.time": [
+  "Время",
+  "Time"
+ ],
+ "aux.workflowCenter.managedTasks": [
+  "Управляемые задачи",
+  "Managed tasks"
+ ],
+ "aux.workflowCenter.ordinaryChats": [
+  "Обычные чаты",
+  "Regular chats"
+ ],
+ "aux.workflowCenter.projectChecks": [
+  "Проверки проекта",
+  "Project checks"
+ ],
+ "aux.workflowCenter.projects": [
+  "Проекты",
+  "Projects"
+ ],
+ "aux.workflowCenter.tasks": [
+  "Задачи",
+  "Tasks"
+ ],
+ "aux.workflowCenter.allStatuses": [
+  "Все статусы",
+  "All statuses"
+ ],
+ "aux.workflowCenter.discussion": [
+  "Обсуждение",
+  "Discussion"
+ ],
+ "aux.workflowCenter.statusPending": [
+  "Статус уточняется",
+  "Checking status"
+ ],
+ "aux.workflowCenter.recovery": [
+  "Восстановление",
+  "Recovery"
+ ],
+ "aux.workflowCenter.awaitOverlap": [
+  "Ждёт пересечения",
+  "Waiting for overlapping work"
+ ],
+ "aux.workflowCenter.pause": [
+  "Пауза",
+  "Pause"
+ ],
+ "aux.workflowCenter.attention": [
+  "Требует внимания",
+  "Needs attention"
+ ],
+ "aux.workflowCenter.closed": [
+  "Закрыто",
+  "Closed"
+ ],
+ "aux.workflowCenter.done": [
+  "Готово",
+  "Done"
+ ],
+ "aux.workflowCenter.newChat": [
+  "＋ Новый чат",
+  "＋ New chat"
+ ],
+ "aux.workflowCenter.newCheck": [
+  "＋ Новая проверка",
+  "＋ New check"
+ ],
+ "aux.workflowCenter.project": [
+  "Проект",
+  "Project"
+ ],
+ "aux.workflowCenter.task": [
+  "Задача",
+  "Task"
+ ],
+ "aux.workflowCenter.plan": [
+  "План",
+  "Plan"
+ ],
+ "aux.workflowCenter.work": [
+  "Ход работы",
+  "Work progress"
+ ],
+ "aux.workflowCenter.checks": [
+  "Проверки",
+  "Checks"
+ ],
+ "aux.workflowCenter.models": [
+  "Модели",
+  "Models"
+ ],
+ "aux.workflowCenter.memory": [
+  "Память",
+  "Memory"
+ ],
+ "aux.workflowCenter.history": [
+  "История",
+  "History"
+ ],
+ "aux.workflowCenter.result": [
+  "Результат",
+  "Result"
+ ],
+ "aux.workflowCenter.preset": [
+  "Пресет",
+  "Preset"
+ ],
+ "aux.workflowCenter.implementation": [
+  "Внедрение",
+  "Implementation"
+ ],
+ "aux.workflowCenter.check": [
+  "Проверка",
+  "Verification"
+ ],
+ "aux.workflowCenter.pass": [
+  "Проход",
+  "Pass"
+ ],
+ "aux.workflowCenter.chooseTask": [
+  "Выберите задачу",
+  "Select a task"
+ ],
+ "aux.workflowCenter.managedEmpty": [
+  "Задачи создаются в главном чате при включённой Умной памяти. Здесь видны RunState, план, SourceSet, проверки, пересечения и история.",
+  "Create tasks in the main chat with Smart Memory enabled. View the run state, plan, source set, checks, overlaps, and history here."
+ ],
+ "aux.workflowCenter.selectedChat": [
+  "Выбранный чат",
+  "Selected chat"
+ ],
+ "aux.workflowCenter.selectChat": [
+  "Выберите чат слева",
+  "Select a chat on the left"
+ ],
+ "aux.workflowCenter.previewChatQueue": [
+  "Нажатие на карточку только покажет его очередь справа.",
+  "Select a card to preview its queue on the right."
+ ],
+ "aux.workflowCenter.openChat": [
+  "Открыть чат ↗",
+  "Open chat ↗"
+ ],
+ "aux.workflowCenter.messageQueue": [
+  "Очередь сообщений",
+  "Message queue"
+ ],
+ "aux.workflowCenter.noMessages": [
+  "Нет сообщений",
+  "No messages"
+ ],
+ "aux.workflowCenter.newSession": [
+  "Новая сессия",
+  "New session"
+ ],
+ "aux.workflowCenter.projectCheck": [
+  "Проверка проекта",
+  "Project check"
+ ],
+ "aux.workflowCenter.draftHelp": [
+  "Создание черновика ничего не запускает. Чтение файлов начнётся только после отдельной команды «Запустить проверку».",
+  "Creating a draft leaves the project untouched. Select Start check when you are ready for Canvas to read files."
+ ],
+ "aux.workflowCenter.quickCheck": [
+  "Быстрая проверка",
+  "Quick check"
+ ],
+ "aux.workflowCenter.quickCheckHelp": [
+  "Несколько одинаковых проходов с компактным итогом.",
+  "Run several identical passes and get a concise result."
+ ],
+ "aux.workflowCenter.logicalParts": [
+  "По смысловым частям",
+  "By logical section"
+ ],
+ "aux.workflowCenter.logicalPartsHelp": [
+  "Один анализ, затем последовательная проверка частей в одном чате.",
+  "Run one analysis, then check each section in sequence in the same chat."
+ ],
+ "aux.workflowCenter.stepCheck": [
+  "Пошаговая проверка",
+  "Step-by-step check"
+ ],
+ "aux.workflowCenter.stepCheckHelp": [
+  "Доказательные критерии, находки и видимый охват.",
+  "Review evidence-based criteria, findings, and check coverage."
+ ],
+ "aux.workflowCenter.name": [
+  "Название",
+  "Name"
+ ],
+ "aux.workflowCenter.checkGoal": [
+  "Цель проверки",
+  "Check goal"
+ ],
+ "aux.workflowCenter.checkGoalDefault": [
+  "Проверить проект на безопасность, уязвимости, надёжность и возможности оптимизации.",
+  "Review the project for security, vulnerabilities, reliability, and ways to improve performance."
+ ],
+ "aux.workflowCenter.checkTitleDefault": [
+  "Проверка безопасности и оптимизации",
+  "Security and performance review"
+ ],
+ "aux.workflowCenter.semanticPasses": [
+  "Проходов на каждую смысловую часть",
+  "Passes per section"
+ ],
+ "aux.workflowCenter.commandCwd": [
+  "Command cwd",
+  "Command working directory"
+ ],
+ "aux.workflowCenter.httpUrl": [
+  "HTTP URL",
+  "HTTP URL"
+ ],
+ "aux.workflowCenter.httpMethod": [
+  "HTTP method",
+  "HTTP method"
+ ],
+ "aux.workflowCenter.visualHtmlPath": [
+  "Visual htmlPath",
+  "HTML file for visual checks"
+ ],
+ "aux.workflowCenter.jsonArrayExpected": [
+  "В поле «{field}» укажите корректный JSON-массив.",
+  "Enter a valid JSON array in “{field}”."
+ ],
+ "aux.workflowCenter.missingNetworkIsolation": [
+  "Метод недоступен: изоляция исходящего сетевого доступа не подтверждена.",
+  "This method is unavailable because outbound network isolation could not be verified."
+ ],
+ "aux.workflowCenter.missingDnsProtection": [
+  "Метод недоступен: защита от подмены DNS-адреса не подтверждена.",
+  "This method is unavailable because protection against DNS rebinding could not be verified."
+ ],
+ "aux.workflowCenter.missingVisualCapture": [
+  "Метод недоступен: нет средства захвата изображения.",
+  "This method is unavailable because image capture is unavailable."
+ ],
+ "aux.workflowCenter.missingMethodAdapter": [
+  "Метод недоступен: нет средства выполнения этого метода.",
+  "This method is unavailable because its execution adapter is missing."
+ ],
+ "aux.workflowCenter.methodUnavailable": [
+  "Недоступно: {reason}",
+  "Unavailable: {reason}"
+ ],
+ "aux.workflowCenter.context": [
+  "Контекст и комментарии",
+  "Context and comments"
+ ],
+ "aux.workflowCenter.exclusions": [
+  "Исключения",
+  "Exclusions"
+ ],
+ "aux.workflowCenter.reviewers": [
+  "Проверяющие",
+  "Reviewers"
+ ],
+ "aux.workflowCenter.importTemplate": [
+  "Импорт шаблона",
+  "Import template"
+ ],
+ "aux.workflowCenter.allowedMethods": [
+  "Допустимые методы",
+  "Allowed methods"
+ ],
+ "aux.workflowCenter.staticRead": [
+  "Статическое чтение",
+  "Static reading"
+ ],
+ "aux.workflowCenter.commandsAndTests": [
+  "Команды и тесты",
+  "Commands and tests"
+ ],
+ "aux.workflowCenter.visualRun": [
+  "Визуальный запуск",
+  "Visual run"
+ ],
+ "aux.workflowCenter.network": [
+  "Сеть",
+  "Network"
+ ],
+ "aux.workflowCenter.networkForbidden": [
+  "Запрещена",
+  "Prohibited"
+ ],
+ "aux.workflowCenter.networkPlan": [
+  "Разрешена по плану",
+  "Allowed by the plan"
+ ],
+ "aux.workflowCenter.networkRequired": [
+  "Обязательна",
+  "Required"
+ ],
+ "aux.workflowCenter.visualMethod": [
+  "Визуальный метод",
+  "Visual method"
+ ],
+ "aux.workflowCenter.methodForbidden": [
+  "Запрещён",
+  "Prohibited"
+ ],
+ "aux.workflowCenter.methodPlan": [
+  "Разрешён по плану",
+  "Allowed by the plan"
+ ],
+ "aux.workflowCenter.methodRequired": [
+  "Обязателен",
+  "Required"
+ ],
+ "aux.workflowCenter.dynamicMethods": [
+  "Точные параметры динамических методов",
+  "Parameters for dynamic methods"
+ ],
+ "aux.workflowCenter.commandArgv": [
+  "Command argv (JSON-массив)",
+  "Command argv (JSON array)"
+ ],
+ "aux.workflowCenter.visualTarget": [
+  "Visual URL или пусто для htmlPath",
+  "Visual URL, or leave blank to use htmlPath"
+ ],
+ "aux.workflowCenter.endpoints": [
+  "Разрешённые endpoints, по одному на строку",
+  "Allowed endpoints, one per line"
+ ],
+ "aux.workflowCenter.services": [
+  "Сервисы (JSON-массив)",
+  "Services (JSON array)"
+ ],
+ "aux.workflowCenter.cleanup": [
+  "Cleanup (JSON-массив)",
+  "Cleanup (JSON array)"
+ ],
+ "aux.workflowCenter.passCount": [
+  "Количество проходов",
+  "Number of passes"
+ ],
+ "aux.workflowCenter.wholeProjectScope": [
+  "Область: весь подключённый проект.",
+  "Scope: the entire connected project."
+ ],
+ "aux.workflowCenter.createDraft": [
+  "Создать черновик",
+  "Create draft"
+ ],
+ "aux.workflowCenter.stop": [
+  "Стоп",
+  "Stop"
+ ],
+ "aux.workflowCenter.startCheck": [
+  "Запустить проверку",
+  "Start check"
+ ],
+ "aux.workflowCenter.noCoverage": [
+  "Охват ещё не построен",
+  "Coverage is not available yet"
+ ],
+ "aux.workflowCenter.beforeCheck": [
+  "До запуска проект остаётся нетронутым.",
+  "The project stays untouched until you start the check."
+ ],
+ "aux.workflowCenter.checkChat": [
+  "Чат проверки",
+  "Check chat"
+ ],
+ "aux.workflowCenter.stateAndFindings": [
+  "Состояние и находки",
+  "Status and findings"
+ ],
+ "aux.workflowCenter.chooseSession": [
+  "Выберите сессию",
+  "Select a session"
+ ],
+ "aux.workflowCenter.projectBackground": [
+  "Фоновая работа проекта",
+  "Project background work"
+ ],
+ "aux.workflowCenter.openProjectDevelopment": [
+  "Открыть проработку проекта",
+  "Open project development"
+ ],
+ "aux.workflowCenter.openMap": [
+  "Открыть карту",
+  "Open map"
+ ],
+ "aux.workflowCenter.createVariant": [
+  "Создать вариант",
+  "Create variant"
+ ],
+ "aux.workflowCenter.settings": [
+  "Настройки",
+  "Settings"
+ ],
+ "aux.workflowCenter.noProjectTasks": [
+  "Проектный control plane пока не содержит задач для текущего проекта.",
+  "The project control plane contains no tasks for this project yet."
+ ],
+ "aux.workflowCenter.workspaceLocation": [
+  "Рабочая область не дублируется в Центре управления",
+  "Project workspace"
+ ],
+ "aux.workflowCenter.workspaceHelp": [
+  "Документы, Советчик, Мыслитель и ответы на проектные развилки находятся в «Проработке проекта». Здесь остаются фоновые состояния и команды управления.",
+  "Open Project development for documents, the Advisor, the Thinker, and decisions on project options. Use the Control Center to view background status and manage tasks."
+ ],
+ "aux.workflowCenter.projectProgress": [
+  "Ход проекта",
+  "Project progress"
+ ],
+ "aux.workflowCenter.noTask": [
+  "Нет выбранной задачи",
+  "No task selected"
+ ],
+ "aux.workflowCenter.editFutureStep": [
+  "Изменить будущий шаг",
+  "Edit a future step"
+ ],
+ "aux.workflowCenter.editFutureStepHelp": [
+  "Изменяется раздел единого plan.md. Текущий шаг заблокирован.",
+  "Edit the matching section in plan.md. The current step is locked."
+ ],
+ "aux.workflowCenter.stepText": [
+  "Текст смыслового шага",
+  "Step text"
+ ],
+ "aux.workflowCenter.cancel": [
+  "Отмена",
+  "Cancel"
+ ],
+ "aux.workflowCenter.save": [
+  "Сохранить",
+  "Save"
+ ],
+ "aux.workflowCenter.editQueueMessage": [
+  "Редактировать сообщение очереди",
+  "Edit queued message"
+ ],
+ "aux.workflowCenter.editQueueHelp": [
+  "После сохранения сообщение останется на прежнем месте.",
+  "The message keeps its position in the queue after you save it."
+ ],
+ "aux.workflowCenter.message": [
+  "Сообщение",
+  "Message"
+ ],
+ "aux.workflowCenter.filesAndImages": [
+  "Файлы и изображения",
+  "Files and images"
+ ],
+ "aux.workflowCenter.attachFiles": [
+  "📎 Прикрепить файлы",
+  "📎 Attach files"
+ ],
+ "aux.workflowCenter.saveQueue": [
+  "Сохранить на месте",
+  "Save in place"
+ ],
+ "aux.workflowCenter.restartQuestion": [
+  "Начать задачу заново?",
+  "Restart the task?"
+ ],
+ "aux.workflowCenter.restartHelp": [
+  "Будет создан новый проход с анализа. Без подтверждения Canvas продолжит текущий проход, если он был на паузе.",
+  "A new pass starts from analysis. If you decline and the current pass was paused, Canvas resumes that pass."
+ ],
+ "aux.workflowCenter.continuePass": [
+  "Продолжить текущий проход",
+  "Continue current pass"
+ ],
+ "aux.workflowCenter.startAgain": [
+  "Начать заново",
+  "Start again"
+ ],
+ "aux.workflowCenter.projectSettings": [
+  "Настройки проекта",
+  "Project settings"
+ ],
+ "aux.workflowCenter.futureSettings": [
+  "Изменения применяются к следующей ещё не запущенной работе.",
+  "Changes apply to the next work that has not started."
+ ],
+ "aux.workflowCenter.modelsAndReasoning": [
+  "Модели и reasoning",
+  "Models and reasoning"
+ ],
+ "aux.workflowCenter.planAndExecution": [
+  "План и исполнение",
+  "Plan and execution"
+ ],
+ "aux.workflowCenter.screenshots": [
+  "Скриншоты",
+  "Screenshots"
+ ],
+ "aux.workflowCenter.map": [
+  "Карта",
+  "Map"
+ ],
+ "aux.workflowCenter.taskCommands": [
+  "Управление задачей",
+  "Task controls"
+ ],
+ "aux.workflowCenter.openTaskChat": [
+  "Открыть чат задачи",
+  "Open task chat"
+ ],
+ "aux.workflowCenter.startTask": [
+  "Запустить задачу",
+  "Start task"
+ ],
+ "aux.workflowCenter.continueTask": [
+  "Продолжить задачу",
+  "Continue task"
+ ],
+ "aux.workflowCenter.pauseAfterTurn": [
+  "Поставить на паузу после текущего хода",
+  "Pause after the current turn"
+ ],
+ "aux.workflowCenter.stopTurn": [
+  "Остановить текущий ход сейчас",
+  "Stop current turn now"
+ ],
+ "aux.workflowCenter.restartTask": [
+  "Начать задачу заново",
+  "Restart task"
+ ],
+ "aux.workflowCenter.closeTask": [
+  "Закрыть задачу",
+  "Close task"
+ ],
+ "aux.workflowCenter.smartMemorySettings": [
+  "Настройки умной памяти",
+  "Smart Memory settings"
+ ],
+ "aux.workflowCenter.chooseProject": [
+  "Выбрать проект",
+  "Choose project"
+ ],
+ "aux.workflowCenter.refresh": [
+  "Обновить",
+  "Refresh"
+ ],
+ "aux.workflowCenter.centerMode": [
+  "Режим Центра управления",
+  "Control Center mode"
+ ],
+ "aux.workflowCenter.search": [
+  "Поиск",
+  "Search"
+ ],
+ "aux.workflowCenter.statusFilter": [
+  "Фильтр статуса",
+  "Status filter"
+ ],
+ "aux.workflowCenter.searchChats": [
+  "Поиск чатов",
+  "Search chats"
+ ],
+ "aux.workflowCenter.searchProjectTasks": [
+  "Поиск задач проекта",
+  "Search project tasks"
+ ],
+ "aux.workflowCenter.taskSections": [
+  "Разделы задачи",
+  "Task sections"
+ ],
+ "aux.workflowCenter.selectedTaskProgress": [
+  "Ход работы выбранной задачи",
+  "Selected task progress"
+ ],
+ "aux.workflowCenter.checkMode": [
+  "Режим проверки",
+  "Check mode"
+ ],
+ "aux.workflowCenter.checkPriority": [
+  "Что особенно важно проверить",
+  "What should the check prioritize?"
+ ],
+ "aux.workflowCenter.relativePaths": [
+  "По одному относительному пути на строку",
+  "One relative path per line"
+ ],
+ "aux.workflowCenter.checkStages": [
+  "Этапы проверки",
+  "Check stages"
+ ],
+ "aux.workflowCenter.codeMapAuditLayer": [
+  "AuditMapLayer карты кода",
+  "Code map audit layer"
+ ],
+ "aux.workflowCenter.unnamedChat": [
+  "Новый чат",
+  "New chat"
+ ],
+ "aux.workflowCenter.queuedCount": [
+  "в очереди {count}",
+  "{count} queued"
+ ],
+ "aux.workflowCenter.openThisChat": [
+  "Открыть этот чат",
+  "Open this chat"
+ ],
+ "aux.workflowCenter.noOrdinaryChats": [
+  "Обычных чатов пока нет",
+  "No regular chats yet"
+ ],
+ "aux.workflowCenter.selectedChatQueue": [
+  "Чат выбран. Справа показана его очередь.",
+  "The queue for this chat appears on the right."
+ ],
+ "aux.workflowCenter.namedQueue": [
+  "Очередь · {threadName}",
+  "Queue · {threadName}"
+ ],
+ "aux.workflowCenter.messageCount": [
+  "{count} сообщ.",
+  "Messages: {count}"
+ ],
+ "aux.workflowCenter.queuePaused": [
+  "приостановлена",
+  "paused"
+ ],
+ "aux.workflowCenter.attachmentsOnly": [
+  "Сообщение с вложениями",
+  "Message with attachments"
+ ],
+ "aux.workflowCenter.edit": [
+  "Редактировать",
+  "Edit"
+ ],
+ "aux.workflowCenter.delete": [
+  "Удалить",
+  "Delete"
+ ],
+ "aux.workflowCenter.emptyQueue": [
+  "Для выбранного чата очередь пуста",
+  "The queue for this chat is empty"
+ ],
+ "aux.workflowCenter.taskActive": [
+  "Активная",
+  "Active"
+ ],
+ "aux.workflowCenter.noResults": [
+  "Ничего не найдено",
+  "No matching tasks"
+ ],
+ "aux.workflowCenter.noManagedTasks": [
+  "Управляемых задач пока нет",
+  "No managed tasks yet"
+ ],
+ "aux.workflowCenter.loadingState": [
+  "Загрузка состояния",
+  "Loading status"
+ ],
+ "aux.workflowCenter.stateUnavailable": [
+  "Состояние Центра временно недоступно",
+  "Control Center status is temporarily unavailable"
+ ],
+ "aux.workflowCenter.loadingTechnicalData": [
+  "Получаю данные из технического Control Plane…",
+  "Loading status from the control plane…"
+ ],
+ "aux.workflowCenter.retryTechnicalData": [
+  "Последние сохранённые данные сохранены; повторяю чтение технического состояния.",
+  "The last saved data is available. Retrying the status request."
+ ],
+ "aux.workflowCenter.removeFile": [
+  "Убрать файл",
+  "Remove file"
+ ],
+ "aux.workflowCenter.noAttachments": [
+  "Файлы не прикреплены",
+  "No files attached"
+ ],
+ "aux.workflowCenter.close": [
+  "Закрыть",
+  "Close"
+ ],
+ "aux.workflowCenter.stepCheckLabel": [
+  "Проверка шага",
+  "Step check"
+ ],
+ "aux.workflowCenter.finalChecksLabel": [
+  "Финальные проверки",
+  "Final checks"
+ ],
+ "aux.workflowCenter.thinkerChecks": [
+  "Проверки Мыслителя",
+  "Thinker checks"
+ ],
+ "aux.workflowCenter.participationLabel": [
+  "Участие",
+  "Participation"
+ ],
+ "aux.workflowCenter.agentsLabel": [
+  "Агенты",
+  "Agents"
+ ],
+ "aux.workflowCenter.accessLabel": [
+  "Доступ",
+  "Access"
+ ],
+ "aux.workflowCenter.noRuntime": [
+  "Для этой задачи пока нет связанного runtime-owned состояния.",
+  "This task has no linked runtime state yet."
+ ],
+ "aux.workflowCenter.runtimeReadOnly": [
+  "READ-ONLY backend-проекция: UI ничего не вычисляет и не меняет переходы.",
+  "This read-only view displays the runtime state and available transitions."
+ ],
+ "aux.workflowCenter.role": [
+  "Роль",
+  "Role"
+ ],
+ "aux.workflowCenter.operation": [
+  "Операция",
+  "Operation"
+ ],
+ "aux.workflowCenter.stepOrAudit": [
+  "Шаг / аудит",
+  "Step or audit"
+ ],
+ "aux.workflowCenter.openDefects": [
+  "Открыто",
+  "Open"
+ ],
+ "aux.workflowCenter.candidateVersion": [
+  "Версия кандидата",
+  "Candidate version"
+ ],
+ "aux.workflowCenter.noFinalPipeline": [
+  "Финальный pipeline ещё не создан.",
+  "The final verification process has not been created yet."
+ ],
+ "aux.workflowCenter.lifecycleReadOnly": [
+  "Только проекция RunState и execution ledger; UI и legacy-документы не записывают lifecycle.",
+  "Read-only view of the run state and execution ledger."
+ ],
+ "aux.workflowCenter.state": [
+  "Состояние",
+  "Status"
+ ],
+ "aux.workflowCenter.planSteps": [
+  "Шаги плана",
+  "Plan steps"
+ ],
+ "aux.workflowCenter.part": [
+  "Часть",
+  "Section"
+ ],
+ "aux.workflowCenter.modelTime": [
+  "Время модели",
+  "Model time"
+ ],
+ "aux.workflowCenter.timelineExplanation": [
+  "Разговор находится в общей task-timeline; worker contexts скрыты и изолированы.",
+  "The conversation appears in the task timeline. Worker contexts are isolated and hidden."
+ ],
+ "aux.workflowCenter.openChatLabel": [
+  "Открыть чат",
+  "Open chat"
+ ],
+ "aux.workflowCenter.taskId": [
+  "ID задачи",
+  "Task ID"
+ ],
+ "aux.workflowCenter.startFromStep": [
+  "Запустить с шага",
+  "Start from step"
+ ],
+ "aux.workflowCenter.stepsNotAccepted": [
+  "Смысловые шаги появятся после принятия PLAN.json и файлов groups/*.json.",
+  "Logical steps appear after Canvas accepts PLAN.json and the files in groups/*.json."
+ ],
+ "aux.workflowCenter.noActiveSequence": [
+  "Нет активной последовательности",
+  "No active sequence"
+ ],
+ "aux.workflowCenter.noCompletedTurns": [
+  "Завершённых ходов пока нет.",
+  "No completed turns yet."
+ ],
+ "aux.workflowCenter.noCompletedCheckSections": [
+  "Проверочные части ещё не завершались.",
+  "No verification sections have been completed yet."
+ ],
+ "aux.workflowCenter.apply": [
+  "Применить",
+  "Apply"
+ ],
+ "aux.workflowCenter.phaseStarted": [
+  "Фаза уже началась",
+  "Phase already started"
+ ],
+ "aux.workflowCenter.postStepCheck": [
+  "Проверка после шага",
+  "Post-step check"
+ ],
+ "aux.workflowCenter.sectionStarted": [
+  "Текущая часть уже началась",
+  "Current section already started"
+ ],
+ "aux.workflowCenter.taskSnapshotHelp": [
+  "Snapshot задачи не зависит от общих настроек. Проверка после шага — отдельный профиль, а не четвёртый маршрут жизненного цикла.",
+  "The task snapshot is independent of the general settings. A separate profile governs post-step checks."
+ ],
+ "aux.workflowCenter.open": [
+  "Открыть",
+  "Open"
+ ],
+ "aux.workflowCenter.noEntries": [
+  "Нет записей",
+  "No entries"
+ ],
+ "aux.workflowCenter.noEvents": [
+  "Событий пока нет.",
+  "No events yet."
+ ],
+ "aux.workflowCenter.olderEvents": [
+  "Показать более ранние события",
+  "Show earlier events"
+ ],
+ "aux.workflowCenter.noCheckSessions": [
+  "Сессий проверки пока нет",
+  "No review sessions yet"
+ ],
+ "aux.workflowCenter.confirmCoverage": [
+  "Подтвердить охват",
+  "Confirm coverage"
+ ],
+ "aux.workflowCenter.confirmPlan": [
+  "Подтвердить план",
+  "Confirm plan"
+ ],
+ "aux.workflowCenter.allowThisPlan": [
+  "Разрешить показанный план",
+  "Approve the displayed plan"
+ ],
+ "aux.workflowCenter.writeGuard": [
+  "Код остаётся read-only до review общего плана, campaign grant и baseline.",
+  "The code stays read-only until you review the overall plan, grant permission, and create a baseline."
+ ],
+ "aux.workflowCenter.beginFixAnalysis": [
+  "Начать анализ исправлений",
+  "Start fix analysis"
+ ],
+ "aux.workflowCenter.createPlanDraft": [
+  "Сформировать черновик плана",
+  "Draft a plan"
+ ],
+ "aux.workflowCenter.beforeWriteHelp": [
+  "Будут созданы campaign grant и проверенный baseline всего project root.",
+  "Canvas will record permission and create a verified baseline of the entire project root."
+ ],
+ "aux.workflowCenter.startFixCampaign": [
+  "Создать baseline и начать",
+  "Create baseline and start"
+ ],
+ "aux.workflowCenter.runStep": [
+  "Выполнить шаг",
+  "Run step"
+ ],
+ "aux.workflowCenter.recheckAll": [
+  "Перепроверить весь выбранный набор",
+  "Recheck the full selection"
+ ],
+ "aux.workflowCenter.externalEditHelp": [
+  "Чужая версия файла сохранена: проверка ничего поверх неё не записала. Верните файл к ожидаемой версии и нажмите «Продолжить» либо отмените проверку с предварительным просмотром восстановления.",
+  "Canvas preserved the external version of the file. Restore the expected version and select Continue, or cancel the review and preview the recovery."
+ ],
+ "aux.workflowCenter.quickPassStoppedHelp": [
+  "Оставшиеся быстрые проходы остановлены. Контекст и тот же ChatCheckConversation будут сохранены.",
+  "The remaining quick passes have stopped. Canvas keeps the context and the same review conversation."
+ ],
+ "aux.workflowCenter.continueStructured": [
+  "Продолжить как структурированное исправление",
+  "Continue with structured fixes"
+ ],
+ "aux.workflowCenter.pinEvidence": [
+  "Закрепить evidence",
+  "Pin evidence"
+ ],
+ "aux.workflowCenter.question": [
+  "Вопрос:",
+  "Question:"
+ ],
+ "aux.workflowCenter.saveDecision": [
+  "Сохранить DecisionRecord",
+  "Save decision record"
+ ],
+ "aux.workflowCenter.createGlobalPlan": [
+  "Сформировать глобальный план",
+  "Create the overall plan"
+ ],
+ "aux.workflowCenter.removeRawEvidence": [
+  "Удалить raw evidence сейчас",
+  "Delete raw evidence now"
+ ],
+ "aux.workflowCenter.file": [
+  "Файл",
+  "File"
+ ],
+ "aux.workflowCenter.checkChatEmpty": [
+  "Сообщения появятся после прохода или при обсуждении находки.",
+  "Messages appear after a pass or when you discuss a finding."
+ ],
+ "aux.workflowCenter.checkSelectOrCreate": [
+  "Создайте черновик или выберите сессию.",
+  "Create a draft or select a session."
+ ],
+ "aux.workflowCenter.noFindings": [
+  "Находок пока нет. Непроверенные области показываются отдельно и не считаются успехом.",
+  "No findings yet. Unchecked areas appear separately, outside the passed checks."
+ ],
+ "aux.workflowCenter.projectNoTasks": [
+  "В проекте пока нет задач",
+  "No tasks in this project yet"
+ ],
+ "aux.workflowCenter.trash": [
+  "Корзина",
+  "Trash"
+ ],
+ "aux.workflowCenter.restore": [
+  "Восстановить",
+  "Restore"
+ ],
+ "aux.workflowCenter.moveUp": [
+  "Выше",
+  "Move up"
+ ],
+ "aux.workflowCenter.moveDown": [
+  "Ниже",
+  "Move down"
+ ],
+ "aux.workflowCenter.archive": [
+  "В архив",
+  "Archive"
+ ],
+ "aux.workflowCenter.resume": [
+  "Продолжить",
+  "Resume"
+ ],
+ "aux.workflowCenter.refreshMap": [
+  "Обновить карту",
+  "Refresh map"
+ ],
+ "aux.workflowCenter.projectQuestionPending": [
+  "Ожидается решение в «Проработке проекта»",
+  "Project development is waiting for a decision"
+ ],
+ "aux.workflowCenter.openQuestion": [
+  "Открыть вопрос",
+  "Open question"
+ ],
+ "aux.workflowCenter.activeTasks": [
+  "Активных",
+  "Active"
+ ],
+ "aux.workflowCenter.waitingTasks": [
+  "Ожидание",
+  "Waiting"
+ ],
+ "aux.workflowCenter.projectDevelopmentHint": [
+  "Откройте «Проработку проекта», чтобы подготовить и передать задачу.",
+  "Open Project development to prepare and hand off a task."
+ ],
+ "aux.workflowCenter.previewBundle": [
+  "Предпросмотр JSON bundle",
+  "Preview JSON bundle"
+ ],
+ "aux.workflowCenter.checkCategories": [
+  "Направления",
+  "Check categories"
+ ],
+ "aux.workflowCenter.namedVerification": [
+  "Именованная проверка",
+  "Named verification"
+ ],
+ "aux.workflowCenter.overlapWait": [
+  "Ожидание пересечения",
+  "Waiting for overlapping work"
+ ],
+ "aux.workflowCenter.finalVerification": [
+  "Финальная проверка",
+  "Final verification"
+ ],
+ "aux.workflowCenter.noVerification": [
+  "Без проверки",
+  "No verification"
+ ],
+ "aux.workflowCenter.quickVerification": [
+  "Быстрая",
+  "Quick"
+ ],
+ "aux.workflowCenter.workingVerification": [
+  "Рабочая",
+  "Working"
+ ],
+ "aux.workflowCenter.fullVerification": [
+  "Полная",
+  "Full"
+ ],
+ "aux.workflowCenter.historicReadOnly": [
+  "Только чтение (legacy)",
+  "Read-only (legacy)"
+ ],
+ "aux.workflowCenter.pauseScheduled": [
+  "Пауза после текущего хода уже запланирована",
+  "Pause is already scheduled after the current turn"
+ ],
+ "aux.workflowCenter.stoppingTask": [
+  "Останавливаю задачу…",
+  "Stopping task…"
+ ],
+ "aux.workflowCenter.stopTask": [
+  "Остановить задачу",
+  "Stop task"
+ ],
+ "aux.workflowCenter.codexConnected": [
+  "Codex подключён",
+  "Codex connected"
+ ],
+ "aux.workflowCenter.usageSummary": [
+  "{running} / пересечения {overlap} / лимит {capacity}",
+  "{running} / overlaps {overlap} / limit {capacity}"
+ ],
+ "aux.workflowCenter.requestedModel": [
+  "Запрошено: {model} · {effort}",
+  "Requested: {model} · {effort}"
+ ],
+ "aux.workflowCenter.actualModel": [
+  "Фактически: {model} · {effort}",
+  "Actual: {model} · {effort}"
+ ],
+ "aux.workflowCenter.separateModel": [
+  "Отдельный профиль: {model} · {effort}",
+  "Separate profile: {model} · {effort}"
+ ],
+ "aux.workflowCenter.actualNow": [
+  "Фактически сейчас: {model} · {effort}",
+  "Actual now: {model} · {effort}"
+ ],
+ "aux.workflowCenter.enabled": [
+  "Вкл.",
+  "On"
+ ],
+ "aux.workflowCenter.none": [
+  "Нет",
+  "None"
+ ],
+ "aux.workflowCenter.legacySafety": [
+  "Безопасность",
+  "Safety"
+ ],
+ "aux.workflowCenter.resources": [
+  "Ресурсы",
+  "Resources"
+ ],
+ "aux.workflowCenter.runtimeState": [
+  "Состояние control plane",
+  "Control plane status"
+ ],
+ "aux.workflowCenter.lightExecution": [
+  "Лёгкий контур выполнения",
+  "Lightweight execution"
+ ],
+ "aux.workflowCenter.currentOperation": [
+  "Текущая операция",
+  "Current operation"
+ ],
+ "aux.workflowCenter.steps": [
+  "Шаги",
+  "Steps"
+ ],
+ "aux.workflowCenter.finalAudits": [
+  "Финальные аудиты",
+  "Final audits"
+ ],
+ "aux.workflowCenter.defectsAndFixCycles": [
+  "Дефекты и циклы исправлений",
+  "Defects and fix cycles"
+ ],
+ "aux.workflowCenter.fileEffects": [
+  "Файловые эффекты",
+  "File changes"
+ ],
+ "aux.workflowCenter.revisionsAndStats": [
+  "Ревизии и статистика",
+  "Revisions and statistics"
+ ],
+ "aux.workflowCenter.logicalTask": [
+  "Логическая задача",
+  "Logical task"
+ ],
+ "aux.workflowCenter.taskSettingsSnapshot": [
+  "Snapshot настроек задачи",
+  "Task settings snapshot"
+ ],
+ "aux.workflowCenter.unifiedPlan": [
+  "Единый план задачи",
+  "Task plan"
+ ],
+ "aux.workflowCenter.sequence": [
+  "Последовательность",
+  "Sequence"
+ ],
+ "aux.workflowCenter.completedModelTurns": [
+  "Завершённые ходы модели",
+  "Completed model turns"
+ ],
+ "aux.workflowCenter.stepAndResultChecks": [
+  "Проверки шагов и результата",
+  "Step and result checks"
+ ],
+ "aux.workflowCenter.taskRoutesAndStepCheck": [
+  "Три маршрута задачи и проверка шага",
+  "Three task routes and the step check"
+ ],
+ "aux.workflowCenter.versionedTaskMemory": [
+  "Версионированная память задачи",
+  "Versioned task memory"
+ ],
+ "aux.workflowCenter.liveSourceReferences": [
+  "SourceSet · живые locators",
+  "Source set · live references"
+ ],
+ "aux.workflowCenter.workflowHistory": [
+  "История workflow",
+  "Workflow history"
+ ],
+ "aux.workflowCenter.sectionUnavailable": [
+  "Раздел временно недоступен",
+  "Section temporarily unavailable"
+ ],
+ "aux.workflowCenter.reviewCoverage": [
+  "Проверьте охват",
+  "Review coverage"
+ ],
+ "aux.workflowCenter.atomicCriteria": [
+  "Атомарные критерии",
+  "Individual criteria"
+ ],
+ "aux.workflowCenter.separatePermission": [
+  "Требуется отдельное разрешение",
+  "Separate approval required"
+ ],
+ "aux.workflowCenter.findingsReady": [
+  "Находки готовы к анализу",
+  "Findings ready for analysis"
+ ],
+ "aux.workflowCenter.causeGroups": [
+  "Группы причин",
+  "Groups of causes"
+ ],
+ "aux.workflowCenter.beforeFirstWrite": [
+  "Перед первой записью",
+  "Before writing changes"
+ ],
+ "aux.workflowCenter.smallSteps": [
+  "Мини-шаги",
+  "Small steps"
+ ],
+ "aux.workflowCenter.integrationChecksDone": [
+  "Интеграционная проверка завершена",
+  "Integration check complete"
+ ],
+ "aux.workflowCenter.externalChange": [
+  "Обнаружено внешнее изменение",
+  "External change detected"
+ ],
+ "aux.workflowCenter.decisionRequired": [
+  "Требуется решение",
+  "Decision required"
+ ],
+ "aux.workflowCenter.finalReport": [
+  "Итоговый отчёт",
+  "Final report"
+ ],
+ "aux.workflowCenter.deepAnalysisDecisions": [
+  "Глубокий анализ и решения",
+  "In-depth analysis and decisions"
+ ],
+ "aux.workflowCenter.auditFunctional": [
+  "Проверка работоспособности",
+  "Functional verification"
+ ],
+ "aux.workflowCenter.auditSpec": [
+  "Проверка соответствия требованиям",
+  "Requirements verification"
+ ],
+ "aux.workflowCenter.auditSafety": [
+  "Проверка безопасности и целостности",
+  "Safety and integrity verification"
+ ],
+ "aux.workflowCenter.auditPerformance": [
+  "Проверка производительности и ресурсов",
+  "Performance and resource verification"
+ ],
+ "aux.workflowCenter.auditVerificationPlan": [
+  "Дополнительная проверка по плану проверки",
+  "Additional check from the verification plan"
+ ],
+ "aux.workflowCenter.planDraftReview": [
+  "Составление и рецензия плана",
+  "Draft and review the plan"
+ ],
+ "aux.workflowCenter.directExecution": [
+  "Прямое выполнение поручения",
+  "Direct task execution"
+ ],
+ "aux.workflowCenter.wholeAcceptedPlan": [
+  "Выполнение полного принятого плана",
+  "Execute the full accepted plan"
+ ],
+ "aux.workflowCenter.stepVerificationDetail": [
+  "Step verification:",
+  "Step verification:"
+ ],
+ "aux.workflowCenter.futurePartSettings": [
+  "новые настройки действуют со следующей not-started part.",
+  "New settings apply to the next part that has not started."
+ ],
+ "aux.workflowCenter.analysisPass": [
+  "Анализ задачи · проход {pass}",
+  "Task analysis · pass {pass}"
+ ],
+ "aux.workflowCenter.currentStep": [
+  "Текущий: {step}",
+  "Current: {step}"
+ ],
+ "aux.workflowCenter.awaitStart": [
+  "Ожидают запуска",
+  "Waiting to start"
+ ],
+ "aux.workflowCenter.allStepsCompleted": [
+  "Все шаги завершены",
+  "All steps completed"
+ ],
+ "aux.workflowCenter.noActiveTurn": [
+  "Нет активного turn",
+  "No active turn"
+ ],
+ "aux.workflowCenter.tokenCounts": [
+  "{input} вход · {output} выход",
+  "{input} input · {output} output"
+ ],
+ "aux.workflowCenter.turnsDone": [
+  "{count} завершённых ходов",
+  "Completed turns: {count}"
+ ],
+ "aux.workflowCenter.planMap": [
+  "Карта PLAN.json",
+  "PLAN.json map"
+ ],
+ "aux.workflowCenter.fullPlanText": [
+  "Полный текст плана",
+  "Full plan text"
+ ],
+ "aux.workflowCenter.planMissing": [
+  "План ещё не создан",
+  "No plan yet"
+ ],
+ "aux.workflowCenter.taskCompleted": [
+  "Задача завершена",
+  "Task complete"
+ ],
+ "aux.workflowCenter.resultProvenance": [
+  "Финальный результат и evidence привязаны к exact requirement/source/plan revisions и видны в общей task-timeline.",
+  "The result and its evidence are linked to exact revisions of the requirements, sources, and plan. Both appear in the task timeline."
+ ],
+ "aux.workflowCenter.currentPhase": [
+  "Текущая фаза",
+  "Current phase"
+ ],
+ "aux.workflowCenter.runStateSource": [
+  "Lifecycle truth хранится только в RunState.",
+  "RunState records the current lifecycle status."
+ ],
+ "aux.workflowCenter.checkPhase.draft": [
+  "Черновик",
+  "Draft"
+ ],
+ "aux.workflowCenter.checkPhase.mapping-scope": [
+  "Построение охвата",
+  "Building coverage"
+ ],
+ "aux.workflowCenter.checkPhase.analyzing-parts": [
+  "Смысловое разделение",
+  "Dividing into logical sections"
+ ],
+ "aux.workflowCenter.checkPhase.reviewing-scope": [
+  "Review охвата",
+  "Reviewing coverage"
+ ],
+ "aux.workflowCenter.checkPhase.reviewing-plan": [
+  "Review плана",
+  "Reviewing the plan"
+ ],
+ "aux.workflowCenter.checkPhase.waiting-permission": [
+  "Ожидает разрешения",
+  "Waiting for permission"
+ ],
+ "aux.workflowCenter.checkPhase.auditing": [
+  "Проверка",
+  "Checking"
+ ],
+ "aux.workflowCenter.checkPhase.reviewing-audit": [
+  "Review находок",
+  "Reviewing findings"
+ ],
+ "aux.workflowCenter.checkPhase.deep-fix-analysis": [
+  "Анализ исправлений",
+  "Analyzing fixes"
+ ],
+ "aux.workflowCenter.checkPhase.reviewing-fix-plan": [
+  "Review плана исправлений",
+  "Reviewing the fix plan"
+ ],
+ "aux.workflowCenter.checkPhase.preparing-campaign": [
+  "Подготовка campaign",
+  "Preparing the fix campaign"
+ ],
+ "aux.workflowCenter.checkPhase.fixing": [
+  "Исправление",
+  "Applying fixes"
+ ],
+ "aux.workflowCenter.checkPhase.integration-verify": [
+  "Интеграционная проверка",
+  "Integration verification"
+ ],
+ "aux.workflowCenter.checkPhase.reauditing": [
+  "Финальная перепроверка",
+  "Final recheck"
+ ],
+ "aux.workflowCenter.checkPhase.complete": [
+  "Завершено",
+  "Completed"
+ ],
+ "aux.workflowCenter.checkPhase.attention": [
+  "Требует внимания",
+  "Needs attention"
+ ],
+ "aux.workflowCenter.checkPhase.paused": [
+  "Пауза",
+  "Paused"
+ ],
+ "aux.workflowCenter.checkPhase.stopped": [
+  "Остановлено",
+  "Stopped"
+ ],
+ "aux.workflowCenter.checkPhase.recovery-required": [
+  "Требуется восстановление",
+  "Recovery required"
+ ],
+ "aux.workflowCenter.draftNoRead": [
+  "Черновик не запускает чтение проекта",
+  "A draft does not read project files"
+ ],
+ "aux.workflowCenter.checkFullMode.quick": [
+  "Быстрая проверка",
+  "Quick check"
+ ],
+ "aux.workflowCenter.checkFullMode.semantic": [
+  "По смысловым частям проверка",
+  "Check by logical section"
+ ],
+ "aux.workflowCenter.checkFullMode.structured": [
+  "Пошаговая проверка",
+  "Step-by-step check"
+ ],
+ "aux.workflowCenter.checkPassProgress": [
+  "проходы {completed}/{total}",
+  "passes {completed}/{total}"
+ ],
+ "aux.workflowCenter.coveredCount": [
+  "охвачено {count}",
+  "covered: {count}"
+ ],
+ "aux.workflowCenter.checkSetup": [
+  "Подготовка",
+  "Setup"
+ ],
+ "aux.workflowCenter.scope": [
+  "Охват",
+  "Scope"
+ ],
+ "aux.workflowCenter.findings": [
+  "Находки",
+  "Findings"
+ ],
+ "aux.workflowCenter.analysis": [
+  "Анализ",
+  "Analysis"
+ ],
+ "aux.workflowCenter.fix": [
+  "Исправление",
+  "Fixes"
+ ],
+ "aux.workflowCenter.conclusion": [
+  "Итог",
+  "Outcome"
+ ],
+ "aux.workflowCenter.findingsAndGaps": [
+  "Находок: {findings} · пробелов: {gaps}",
+  "Findings: {findings} · Coverage gaps: {gaps}"
+ ],
+ "aux.workflowCenter.checkNotStarted": [
+  "Проверка ещё не запускалась",
+  "The check has not started"
+ ],
+ "aux.workflowCenter.checkSelectedScope": [
+  "Область: капсулы {capsules}, группы {groups}. Канонический состав будет перечитан в main process.",
+  "Scope: {capsules} capsules, {groups} groups. Canvas will verify the selection before starting."
+ ],
+ "aux.workflowCenter.agent": [
+  "Агент",
+  "Agent"
+ ],
+ "aux.workflowCenter.checkMode.quick": [
+  "Быстрая",
+  "Quick"
+ ],
+ "aux.workflowCenter.checkMode.semantic": [
+  "По смысловым частям",
+  "By logical section"
+ ],
+ "aux.workflowCenter.checkMode.structured": [
+  "Пошаговая",
+  "Step by step"
+ ],
+ "aux.workflowCenter.findingDisposition.active": [
+  "Активная",
+  "Active"
+ ],
+ "aux.workflowCenter.findingDisposition.false-positive": [
+  "Ложная",
+  "False positive"
+ ],
+ "aux.workflowCenter.findingDisposition.deferred": [
+  "Отложить",
+  "Deferred"
+ ],
+ "aux.workflowCenter.findingDisposition.excluded": [
+  "Исключить",
+  "Excluded"
+ ],
+ "aux.workflowCenter.rollbackQuickCheck": [
+  "Откатить быстрый проход",
+  "Rollback quick pass"
+ ],
+ "aux.workflowCenter.restoreBaseline": [
+  "Восстановить исходное состояние…",
+  "Restore baseline…"
+ ],
+ "aux.workflowCenter.exportCheckReport": [
+  "Экспортировать отчёт JSON",
+  "Export JSON report"
+ ],
+ "aux.workflowCenter.cancelEntireCheck": [
+  "Отменить проверку целиком…",
+  "Cancel entire check…"
+ ],
+ "aux.workflowCenter.checkMapMissing": [
+  "Для этой проверки карта не создана",
+  "No map was created for this check"
+ ],
+ "aux.workflowCenter.checkCoverageInRail": [
+  "Сводка охвата и находки доступны справа.",
+  "See coverage and findings on the right."
+ ],
+ "aux.workflowCenter.workNotStarted": [
+  "Работа ещё не запускалась",
+  "Work has not started"
+ ],
+ "aux.workflowCenter.projectDecisionMode": [
+  "Режим решений",
+  "Decision mode"
+ ],
+ "aux.workflowCenter.projectPlan": [
+  "План",
+  "Plan"
+ ],
+ "aux.workflowCenter.projectExecution": [
+  "Выполнение",
+  "Execution"
+ ],
+ "aux.workflowCenter.projectPlanProfile": [
+  "Профиль плана",
+  "Plan profile"
+ ],
+ "aux.workflowCenter.projectStepChecks": [
+  "Проверки шагов",
+  "Step checks"
+ ],
+ "aux.workflowCenter.projectCheckScope": [
+  "Объём проверки",
+  "Check scope"
+ ],
+ "aux.workflowCenter.projectCheckBehavior": [
+  "Режим проверки",
+  "Check behavior"
+ ],
+ "aux.workflowCenter.projectMaxSweeps": [
+  "Максимум проходов",
+  "Maximum passes"
+ ],
+ "aux.workflowCenter.projectVerificationPlan": [
+  "План проверки",
+  "Verification plan"
+ ],
+ "aux.workflowCenter.projectScreenshotMode": [
+  "Режим снимков",
+  "Screenshot mode"
+ ],
+ "aux.workflowCenter.projectScreenshotInstructions": [
+  "Инструкции",
+  "Instructions"
+ ],
+ "aux.workflowCenter.projectMapAfter": [
+  "После COMPLETE",
+  "After completion"
+ ],
+ "aux.workflowCenter.projectPrompt": [
+  "Инструкция",
+  "Instructions"
+ ],
+ "aux.workflowCenter.projectPromptText": [
+  "Текст",
+  "Text"
+ ],
+ "aux.workflowCenter.projectPromptImport": [
+  "Импорт .txt/.md/.json",
+  "Import .txt, .md, or .json"
+ ]
+}

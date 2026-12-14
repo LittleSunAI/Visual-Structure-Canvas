@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Восстановление Canvas</title>
+  <link rel="stylesheet" href="crash-recovery.css">
+<link rel="stylesheet" href="ui/control-interaction.css">
+<script src="ui/localization.js"></script>
+</head>
+<body>
+  <main>
+    <div class="mark">!</div>
+    <p class="eyebrow">Visual Structure Canvas</p>
+    <h1>Интерфейс Canvas аварийно остановился</h1>
+    <p id="summary">Основной процесс приложения продолжает работать. Диагностика падения сохранена, а последний проверенный аварийный снимок проекта не удалён.</p>
+    <section>
+      <div><span>Причина Electron</span><strong id="reason">не определена</strong></div>
+      <div><span>Код завершения</span><strong id="exitCode">—</strong></div>
+    </section>
+    <p class="note" id="repeatNote" hidden>Renderer упал повторно за короткий интервал. Рекомендуется безопасный режим: он уменьшает частоту тяжёлых снимков истории интерфейса.</p>
+    <div class="actions">
+      <button id="reopen" class="primary">Открыть Canvas снова</button>
+      <button id="safe">Открыть в безопасном режиме</button>
+      <button id="support">Сохранить отчёт диагностики</button>
+    </div>
+    <p class="status" id="status" aria-live="polite"></p>
+  </main>
+  <script src="ui/localization-auxiliary-data.js"></script>
+<script src="ui/localization-auxiliary.js"></script>
+<script src="crash-recovery.js"></script>
+</body>
+</html>

@@ -1,0 +1,26 @@
+{
+ "help.locale.lesson.tour.autotests.selection.title": [
+  "Выбор тестов",
+  "Selecting tests"
+ ],
+ "help.locale.lesson.tour.autotests.selection.text": [
+  "Сначала обновите список и выберите нужные тесты. Вид и фильтры помогают собрать набор. Отметка теста не является запуском.",
+  "First refresh the list and select the required tests. Kind and filters help assemble the set. Marking a test does not run it."
+ ],
+ "help.locale.lesson.tour.autotests.run.title": [
+  "Запуск и результаты",
+  "Runs and results"
+ ],
+ "help.locale.lesson.tour.autotests.run.text": [
+  "Результаты относятся к конкретному запуску тестов. В карточке доступны проверки, вывод и сведения об ошибках. Старый результат не подтверждает новую версию кода.",
+  "Results belong to a specific test run. The card provides checks, output and error details. An old result does not verify a new code version."
+ ],
+ "help.locale.lesson.tour.autotests.chat.title": [
+  "Модели, чат и история",
+  "Models, chat and history"
+ ],
+ "help.locale.lesson.tour.autotests.chat.text": [
+  "У работников автотестов разные задачи и настройки. Разговор и выполнение тестов имеют отдельное управление остановкой. Справа находятся работа, чаты и история.",
+  "Automated test workers have different tasks and settings. Conversation and test execution have separate stop controls. Work, chats and history are on the right."
+ ]
+}

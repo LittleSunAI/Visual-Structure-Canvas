@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Control Center Command Result v1",
+  "type": "object",
+  "required": ["commandId", "status"],
+  "properties": {
+    "commandId": {"type": "string"},
+    "status": {"enum": ["accepted", "completed", "rejected", "revision-conflict", "indeterminate"]},
+    "taskRevision": {"type": ["integer", "null"]},
+    "runRevision": {"type": ["integer", "null"]},
+    "planRevision": {"type": ["integer", "null"]},
+    "operationId": {"type": ["string", "null"]},
+    "message": {"type": ["string", "null"]},
+    "result": {}
+  },
+  "additionalProperties": true
+}

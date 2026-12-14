@@ -1,0 +1,1734 @@
+{
+  "cc.check.phases.draft": [
+    "Черновик",
+    "Draft"
+  ],
+  "cc.check.phases.preparingCheck": [
+    "Подготовка проверки",
+    "Preparing check"
+  ],
+  "cc.check.phases.taskAcceptance": [
+    "Приёмка задания",
+    "Task acceptance"
+  ],
+  "cc.check.phases.scopeMap": [
+    "Карта области",
+    "Scope map"
+  ],
+  "cc.check.phases.partAnalysis": [
+    "Анализ частей",
+    "Part analysis"
+  ],
+  "cc.check.phases.scopeReconciliation": [
+    "Сверка области",
+    "Scope reconciliation"
+  ],
+  "cc.check.phases.preparingPlan": [
+    "Подготовка плана",
+    "Preparing plan"
+  ],
+  "cc.check.phases.planAcceptance": [
+    "Приёмка плана",
+    "Plan acceptance"
+  ],
+  "cc.check.phases.check": [
+    "Проверка",
+    "Check"
+  ],
+  "cc.check.phases.resultsReconciliation": [
+    "Сверка результатов",
+    "Results reconciliation"
+  ],
+  "cc.check.phases.groupingFixes": [
+    "Группировка исправлений",
+    "Grouping fixes"
+  ],
+  "cc.check.phases.fixAnalysis": [
+    "Анализ исправлений",
+    "Fix analysis"
+  ],
+  "cc.check.phases.findingReview": [
+    "Разбор находок",
+    "Finding review"
+  ],
+  "cc.check.phases.fixAcceptance": [
+    "Приёмка исправлений",
+    "Fix acceptance"
+  ],
+  "cc.check.phases.preparingSpecifications": [
+    "Подготовка спецификаций",
+    "Preparing specifications"
+  ],
+  "cc.check.phases.preparingImplementation": [
+    "Подготовка внедрения",
+    "Preparing implementation"
+  ],
+  "cc.check.phases.implementingFixes": [
+    "Внедрение исправлений",
+    "Implementing fixes"
+  ],
+  "cc.check.phases.integrationCheck": [
+    "Интеграционная проверка",
+    "Integration check"
+  ],
+  "cc.check.phases.recheck": [
+    "Повторная проверка",
+    "Recheck"
+  ],
+  "cc.check.phases.completed": [
+    "Завершена",
+    "Completed"
+  ],
+  "cc.check.phases.needsAttention": [
+    "Требует внимания",
+    "Needs attention"
+  ],
+  "cc.check.phases.paused": [
+    "На паузе",
+    "Paused"
+  ],
+  "cc.check.phases.stopped": [
+    "Остановлена",
+    "Stopped"
+  ],
+  "cc.check.phases.awaitingAuthorization": [
+    "Ожидает разрешения",
+    "Awaiting authorization"
+  ],
+  "cc.check.phases.recoveryRequired": [
+    "Требует восстановления",
+    "Recovery required"
+  ],
+  "cc.check.roles.assistant": [
+    "Ассистент",
+    "Assistant"
+  ],
+  "cc.check.roles.checkers": [
+    "Проверяющие",
+    "Checkers"
+  ],
+  "cc.check.roles.fixAnalyst": [
+    "Аналитик исправлений",
+    "Fix analyst"
+  ],
+  "cc.check.roles.executor": [
+    "Исполнитель",
+    "Executor"
+  ],
+  "cc.check.roles.controller": [
+    "Контролёр",
+    "Controller"
+  ],
+  "cc.check.roles.specificationAuthor": [
+    "Автор спецификации",
+    "Specification author"
+  ],
+  "cc.check.roles.specificationAnalyst": [
+    "Аналитик спецификации",
+    "Specification analyst"
+  ],
+  "cc.check.roles.specificationEditor": [
+    "Редактор спецификации",
+    "Specification editor"
+  ],
+  "cc.check.values.quick": [
+    "Быстрая",
+    "Quick"
+  ],
+  "cc.check.values.byCriteria": [
+    "По критериям",
+    "By criteria"
+  ],
+  "cc.check.values.byConceptualParts": [
+    "По смысловым частям",
+    "By conceptual parts"
+  ],
+  "cc.check.values.asAWhole": [
+    "Целиком",
+    "As a whole"
+  ],
+  "cc.check.values.entireProject": [
+    "Весь проект",
+    "Entire project"
+  ],
+  "cc.check.values.selectedObjects": [
+    "Выбранные объекты",
+    "Selected objects"
+  ],
+  "cc.check.values.automatic": [
+    "Автоматически",
+    "Automatic"
+  ],
+  "cc.check.values.required": [
+    "Обязательно",
+    "Required"
+  ],
+  "cc.check.values.userGuided": [
+    "Под руководством пользователя",
+    "User-guided"
+  ],
+  "cc.check.values.collaborative": [
+    "Совместно",
+    "Collaborative"
+  ],
+  "cc.check.values.afterApproval": [
+    "После согласования",
+    "After approval"
+  ],
+  "cc.check.values.automaticallyWithinSafeLimits": [
+    "Автоматически в безопасных пределах",
+    "Automatically within safe limits"
+  ],
+  "cc.check.values.projectAccess": [
+    "Доступ к проекту",
+    "Project access"
+  ],
+  "cc.check.values.prohibited": [
+    "Запрещено",
+    "Prohibited"
+  ],
+  "cc.check.values.allowed": [
+    "Разрешено",
+    "Allowed"
+  ],
+  "cc.check.values.readingSourceFiles": [
+    "Чтение исходников",
+    "Reading source files"
+  ],
+  "cc.check.values.ownTestData": [
+    "Собственные тестовые данные",
+    "Own test data"
+  ],
+  "cc.check.text.no": [
+    "Нет",
+    "No"
+  ],
+  "cc.check.scopeNames.namesUnnamedInSavedRecordCount": [
+    "{names} · Без сохранённого названия: {count}",
+    "{names} · Unnamed in saved record: {count}"
+  ],
+  "cc.check.scopeNames.selectedCountNamesNotSaved": [
+    "Выбрано: {count} · Названия не сохранены",
+    "Selected: {count} · Names not saved"
+  ],
+  "cc.check.scope.scopeNotRecorded": [
+    "Область не записана",
+    "Scope not recorded"
+  ],
+  "cc.check.scope.pathsCountMoreFullListInTheExactScopeDetails": [
+    "{paths}\n… ещё {count}; полный список в точной области",
+    "{paths}\n… {count} more; full list in the exact scope details"
+  ],
+  "cc.check.scope.recordedListIsEmpty": [
+    "Записанный список пуст",
+    "Recorded list is empty"
+  ],
+  "cc.check.scope.mode": [
+    "Режим",
+    "Mode"
+  ],
+  "cc.check.scope.breakdown": [
+    "Разбиение",
+    "Breakdown"
+  ],
+  "cc.check.scope.scope": [
+    "Область",
+    "Scope"
+  ],
+  "cc.check.scope.recordedFileSet": [
+    "Зафиксированный набор файлов",
+    "Recorded file set"
+  ],
+  "cc.check.scope.recordedPaths": [
+    "Зафиксированные пути",
+    "Recorded paths"
+  ],
+  "cc.check.scope.capsules": [
+    "Капсулы",
+    "Capsules"
+  ],
+  "cc.check.scope.groups": [
+    "Группы",
+    "Groups"
+  ],
+  "cc.check.scope.exactScopeBaselineAndSourceEvidence": [
+    "Точная область, baseline и основания",
+    "Exact scope, baseline and source evidence"
+  ],
+  "cc.check.recordTitle.dynamicCodeExecution": [
+    "Динамическое исполнение кода",
+    "Dynamic code execution"
+  ],
+  "cc.check.recordTitle.electronTrustBoundary": [
+    "Граница доверия Electron",
+    "Electron trust boundary"
+  ],
+  "cc.check.recordTitle.contentSecurityPolicy": [
+    "Политика безопасности содержимого",
+    "Content Security Policy"
+  ],
+  "cc.check.recordTitle.blockingIOOperations": [
+    "Блокирующие операции ввода-вывода",
+    "Blocking I/O operations"
+  ],
+  "cc.check.recordTitle.sourceFileSize": [
+    "Размер исходных файлов",
+    "Source file size"
+  ],
+  "cc.check.recordTitle.errorHandling": [
+    "Обработка ошибок",
+    "Error handling"
+  ],
+  "cc.check.recordTitle.incompleteCodeSections": [
+    "Незавершённые участки кода",
+    "Incomplete code sections"
+  ],
+  "cc.check.recordTitle.separatingInstructionsFromData": [
+    "Разделение инструкций и данных",
+    "Separating instructions from data"
+  ],
+  "cc.check.recordTitle.toolAuthority": [
+    "Полномочия инструментов",
+    "Tool authority"
+  ],
+  "cc.check.recordTitle.codeMaintainability": [
+    "Сопровождаемость кода",
+    "Code maintainability"
+  ],
+  "cc.check.recordTitle.recordWithoutASeparateName": [
+    "Запись без отдельного названия",
+    "Record without a separate name"
+  ],
+  "cc.check.observationConclusion.noMatchToTheFindingDetected": [
+    "Совпадений с находкой не обнаружено",
+    "No match to the finding detected"
+  ],
+  "cc.check.observationConclusion.conclusionSavedInTheOriginalRecord": [
+    "Вывод сохранён в исходной записи",
+    "Conclusion saved in the original record"
+  ],
+  "cc.check.records.openExactEvidence": [
+    "Открыть точное доказательство",
+    "Open exact evidence"
+  ],
+  "cc.check.records.openEvidenceIndex": [
+    "Открыть свидетельство {index}",
+    "Open evidence {index}"
+  ],
+  "cc.check.records.expected": [
+    "Ожидалось",
+    "Expected"
+  ],
+  "cc.check.records.actual": [
+    "Фактически",
+    "Actual"
+  ],
+  "cc.check.records.severity": [
+    "Важность",
+    "Severity"
+  ],
+  "cc.check.records.critical": [
+    "Критическая",
+    "Critical"
+  ],
+  "cc.check.records.high": [
+    "Высокая",
+    "High"
+  ],
+  "cc.check.records.medium": [
+    "Средняя",
+    "Medium"
+  ],
+  "cc.check.records.low": [
+    "Низкая",
+    "Low"
+  ],
+  "cc.check.records.information": [
+    "Информация",
+    "Information"
+  ],
+  "cc.check.records.method": [
+    "Метод",
+    "Method"
+  ],
+  "cc.check.records.reasonForRestriction": [
+    "Причина ограничения",
+    "Reason for restriction"
+  ],
+  "cc.check.records.path": [
+    "Путь",
+    "Path"
+  ],
+  "cc.check.records.time": [
+    "Время",
+    "Time"
+  ],
+  "cc.check.records.confirmation": [
+    "Подтверждение",
+    "Confirmation"
+  ],
+  "cc.check.records.first30LinksShownFullListInTheOriginalRecord": [
+    "Показаны первые 30 ссылок;полный список — в исходной записи.",
+    "First 30 links shown; full list in the original record."
+  ],
+  "cc.check.records.provenanceVersionAndExactBinding": [
+    "Происхождение, версия и точная привязка",
+    "Provenance, version and exact binding"
+  ],
+  "cc.check.records.rationaleFindingsAndOriginalRecord": [
+    "Основание, находки и исходная запись",
+    "Rationale, findings, and original record"
+  ],
+  "cc.check.records.criterion": [
+    "Критерий",
+    "Criterion"
+  ],
+  "cc.check.records.checker": [
+    "Проверяющий",
+    "Checker"
+  ],
+  "cc.check.records.observationGeneration": [
+    "Поколение наблюдения",
+    "Observation generation"
+  ],
+  "cc.check.records.subjectHash": [
+    "Хеш предмета",
+    "Subject hash"
+  ],
+  "cc.check.records.turn": [
+    "Ход",
+    "Turn"
+  ],
+  "cc.check.records.thereAreNoSavedRecordsInThisListThisDoesNotConfirmThatTheCheckWasSuccessful": [
+    "В этом списке нет сохранённых записей. Это не подтверждение успешной проверки.",
+    "There are no saved records in this list. This does not confirm that the check was successful."
+  ],
+  "cc.check.semanticBranches.draft": [
+    "Черновик",
+    "Draft"
+  ],
+  "cc.check.semanticBranches.breakdownPrepared": [
+    "Разбиение подготовлено",
+    "Breakdown prepared"
+  ],
+  "cc.check.semanticBranches.inPlan": [
+    "В плане",
+    "In plan"
+  ],
+  "cc.check.semanticBranches.awaitingRun": [
+    "Ожидает прохода",
+    "Awaiting run"
+  ],
+  "cc.check.semanticBranches.pending": [
+    "Ожидает",
+    "Pending"
+  ],
+  "cc.check.semanticBranches.inProgress": [
+    "Выполняется",
+    "In progress"
+  ],
+  "cc.check.semanticBranches.completed": [
+    "Завершена",
+    "Completed"
+  ],
+  "cc.check.semanticBranches.needsAttention": [
+    "Требует внимания",
+    "Needs attention"
+  ],
+  "cc.check.semanticBranches.paused": [
+    "На паузе",
+    "Paused"
+  ],
+  "cc.check.semanticBranches.stopped": [
+    "Остановлена",
+    "Stopped"
+  ],
+  "cc.check.semanticBranches.permissionRequired": [
+    "Нужно разрешение",
+    "Permission required"
+  ],
+  "cc.check.semanticBranches.statusUnconfirmed": [
+    "Состояние не подтверждено",
+    "Status unconfirmed"
+  ],
+  "cc.check.semanticBranches.thisIsTheSemanticBreakdownOfThePlanCriteriaResultsAppearOnTheChecksTabSeparateRunsForTheseAreasAreNotConfirmedHere": [
+    "Это смысловое разбиение плана. Результаты критериев показаны во вкладке «Проверки»; отдельные проходы по этим областям здесь не подтверждены.",
+    "This is the semantic breakdown of the plan. Criteria results appear on the Checks tab; separate runs for these areas are not confirmed here."
+  ],
+  "cc.check.semanticBranches.conceptualPlanAreas": [
+    "Смысловые области плана",
+    "Conceptual plan areas"
+  ],
+  "cc.check.semanticBranches.conceptualCheckAreas": [
+    "Смысловые части проверки",
+    "Conceptual check areas"
+  ],
+  "cc.check.semanticBranches.breakdownStatus": [
+    "Состояние разбиения",
+    "Breakdown status"
+  ],
+  "cc.check.semanticBranches.runsPerPart": [
+    "Проходов на часть",
+    "Runs per part"
+  ],
+  "cc.check.semanticBranches.partsPrepared": [
+    "Подготовлено частей",
+    "Parts prepared"
+  ],
+  "cc.check.semanticBranches.partNameNotRecorded": [
+    "Название части не записано",
+    "Part name not recorded"
+  ],
+  "cc.check.semanticBranches.paths": [
+    "Пути",
+    "Paths"
+  ],
+  "cc.check.semanticBranches.runsCompleted": [
+    "Выполнено проходов",
+    "Runs completed"
+  ],
+  "cc.check.semanticBranches.exactPartRecord": [
+    "Точная запись части",
+    "Exact part record"
+  ],
+  "cc.check.semanticBranches.semanticPartsHaveNotYetBeenDefined": [
+    "Смысловые части ещё не определены.",
+    "Semantic parts have not yet been defined."
+  ],
+  "cc.check.semanticBranches.theListOfSemanticPartsIsNotSavedInAnAvailableSource": [
+    "Список смысловых частей не сохранён в доступном источнике.",
+    "The list of semantic parts is not saved in an available source."
+  ],
+  "cc.check.semanticBranches.fullBreakdownRecord": [
+    "Полная запись разбиения",
+    "Full breakdown record"
+  ],
+  "cc.check.fixAnalysis.groupAnalysis": [
+    "Анализ по группам",
+    "Group analysis"
+  ],
+  "cc.check.fixAnalysis.questions": [
+    "Вопросы",
+    "Questions"
+  ],
+  "cc.check.fixAnalysis.decisions": [
+    "Решения",
+    "Decisions"
+  ],
+  "cc.check.fixAnalysis.implementationSteps": [
+    "Шаги внедрения",
+    "Implementation steps"
+  ],
+  "cc.check.fixAnalysis.specifications": [
+    "Спецификации",
+    "Specifications"
+  ],
+  "cc.check.fixAnalysis.decisionRequired": [
+    "Нужно решение",
+    "Decision required"
+  ],
+  "cc.check.fixAnalysis.analysisSaved": [
+    "Анализ сохранён",
+    "Analysis saved"
+  ],
+  "cc.check.fixAnalysis.awaitingAnalysis": [
+    "Ожидает анализа",
+    "Awaiting analysis"
+  ],
+  "cc.check.fixAnalysis.decisionRecorded": [
+    "Решение записано",
+    "Decision recorded"
+  ],
+  "cc.check.fixAnalysis.awaitingResponse": [
+    "Ожидает ответа",
+    "Awaiting response"
+  ],
+  "cc.check.fixAnalysis.responseRecorded": [
+    "Ответ записан",
+    "Response recorded"
+  ],
+  "cc.check.fixAnalysis.statusUnconfirmed": [
+    "Состояние не подтверждено",
+    "Status unconfirmed"
+  ],
+  "cc.check.fixAnalysis.yourDecisionIsRequired": [
+    "Ожидается ваше решение",
+    "Your decision is required"
+  ],
+  "cc.check.fixAnalysis.savedFixAnalysis": [
+    "Сохранённый анализ исправлений",
+    "Saved fix analysis"
+  ],
+  "cc.check.fixAnalysis.records": [
+    "Записи",
+    "Records"
+  ],
+  "cc.check.fixAnalysis.unknown": [
+    "неизвестно",
+    "unknown"
+  ],
+  "cc.check.fixAnalysis.openDetailsInProjectCheck": [
+    "Открыть сведения в родной Проверке проекта",
+    "Open details in Project Check"
+  ],
+  "cc.check.fixAnalysis.open": [
+    "Открыть",
+    "Open"
+  ],
+  "cc.check.fixAnalysis.completedAndVerified": [
+    "Выполнен и проверен",
+    "Completed and verified"
+  ],
+  "cc.check.fixAnalysis.verificationNotConfirmed": [
+    "Проверка не подтверждена",
+    "Verification not confirmed"
+  ],
+  "cc.check.fixAnalysis.inThePlan": [
+    "В плане",
+    "In the plan"
+  ],
+  "cc.check.fixAnalysis.sentToExecutor": [
+    "Передан исполнителю",
+    "Sent to executor"
+  ],
+  "cc.check.fixAnalysis.needsRework": [
+    "Нужна доработка",
+    "Needs rework"
+  ],
+  "cc.check.fixAnalysis.blocked": [
+    "Заблокирован",
+    "Blocked"
+  ],
+  "cc.check.fixAnalysis.completedWithoutConfirmedVerification": [
+    "Выполнен без подтверждённой проверки",
+    "Completed without confirmed verification"
+  ],
+  "cc.check.fixAnalysis.stateNotRecognized": [
+    "Состояние не распознано",
+    "State not recognized"
+  ],
+  "cc.check.fixAnalysis.stepNameNotRecorded": [
+    "Название шага не записано",
+    "Step name not recorded"
+  ],
+  "cc.check.fixAnalysis.attemptAttempt": [
+    "Попытка {attempt}",
+    "Attempt {attempt}"
+  ],
+  "cc.check.fixAnalysis.versionRevision": [
+    "Версия {revision}",
+    "Version {revision}"
+  ],
+  "cc.check.fixAnalysis.after": [
+    "После:",
+    "After:"
+  ],
+  "cc.check.fixAnalysis.subjectNotConfirmed": [
+    "Предмет не подтверждён",
+    "Subject not confirmed"
+  ],
+  "cc.check.fixAnalysis.exactStepAndResult": [
+    "Точный шаг и результат",
+    "Exact step and result"
+  ],
+  "cc.check.fixAnalysis.taskChanged": [
+    "Задание изменилось",
+    "Task changed"
+  ],
+  "cc.check.fixAnalysis.sPECAccepted": [
+    "SPEC принята",
+    "SPEC accepted"
+  ],
+  "cc.check.fixAnalysis.taskLinkNotRecorded": [
+    "Связь с заданием не записана",
+    "Task link not recorded"
+  ],
+  "cc.check.fixAnalysis.awaitingPreparation": [
+    "Ожидает подготовки",
+    "Awaiting preparation"
+  ],
+  "cc.check.fixAnalysis.underReview": [
+    "На проверке",
+    "Under review"
+  ],
+  "cc.check.fixAnalysis.acceptanceNotConfirmed": [
+    "Принятие не подтверждено",
+    "Acceptance not confirmed"
+  ],
+  "cc.check.fixAnalysis.preparationBlocked": [
+    "Подготовка заблокирована",
+    "Preparation blocked"
+  ],
+  "cc.check.fixAnalysis.files": [
+    "Файлы",
+    "Files"
+  ],
+  "cc.check.fixAnalysis.saved": [
+    "Сохранено",
+    "Saved"
+  ],
+  "cc.check.fixAnalysis.documentVerificationAndToolBinding": [
+    "Документ, проверка и native-привязка",
+    "Document, verification and tool binding"
+  ],
+  "cc.check.fixAnalysis.groupMembershipNotConfirmed": [
+    "Принадлежность группе не подтверждена",
+    "Group membership not confirmed"
+  ],
+  "cc.check.fixAnalysis.textNotSaved": [
+    "Текст не сохранён",
+    "Text not saved"
+  ],
+  "cc.check.fixAnalysis.exactRecordAndBinding": [
+    "Точная запись и привязка",
+    "Exact record and binding"
+  ],
+  "cc.check.fixAnalysis.groupNameNotSaved": [
+    "Название группы не сохранено",
+    "Group name not saved"
+  ],
+  "cc.check.fixAnalysis.analysisTextNotRecorded": [
+    "Текст анализа не записан.",
+    "Analysis text not recorded."
+  ],
+  "cc.check.fixAnalysis.reason": [
+    "Причина",
+    "Reason"
+  ],
+  "cc.check.fixAnalysis.recommendation": [
+    "Рекомендация",
+    "Recommendation"
+  ],
+  "cc.check.fixAnalysis.proposedSolution": [
+    "Вариант решения",
+    "Proposed solution"
+  ],
+  "cc.check.fixAnalysis.descriptionNotSaved": [
+    "Описание не сохранено",
+    "Description not saved"
+  ],
+  "cc.check.fixAnalysis.risks": [
+    "Риски",
+    "Risks"
+  ],
+  "cc.check.fixAnalysis.exactGroupProfileAndAnalysisBasis": [
+    "Точная группа, профиль и основания анализа",
+    "Exact group, profile and analysis basis"
+  ],
+  "cc.check.fixAnalysis.savedStepsAndResultsCurrentFilesAreNotRechecked": [
+    "Сохранённые шаги и результаты. Текущие файлы не перепроверяются.",
+    "Saved steps and results. Current files are not rechecked."
+  ],
+  "cc.check.fixAnalysis.savedSPECDocumentsAcceptingADocumentDoesNotConfirmThatTheStepWasPerformed": [
+    "Сохранённые SPEC. Принятие документа не подтверждает выполнение шага.",
+    "Saved SPEC documents. Accepting a document does not confirm that the step was performed."
+  ],
+  "cc.check.fixAnalysis.thisIsASavedAnalysisViewingItDoesNotAnswerQuestionsOrRunFixes": [
+    "Это сохранённый анализ. Просмотр не отвечает на вопросы и не запускает исправления.",
+    "This is a saved analysis. Viewing it does not answer questions or run fixes."
+  ],
+  "cc.check.fixAnalysis.thereAreNoRecordsOnTheSelectedPageThisDoesNotConfirmThatTheFixWasSuccessful": [
+    "В выбранной странице записей нет. Это не подтверждение успешного исправления.",
+    "There are no records on the selected page. This does not confirm that the fix was successful."
+  ],
+  "cc.check.stepRecords.verificationInProgress": [
+    "Выполняется проверка",
+    "Verification in progress"
+  ],
+  "cc.check.stepRecords.verificationPassed": [
+    "Проверка пройдена",
+    "Verification passed"
+  ],
+  "cc.check.stepRecords.findingsRecorded": [
+    "Есть замечания",
+    "Findings recorded"
+  ],
+  "cc.check.stepRecords.notVerified": [
+    "Не проверено",
+    "Not verified"
+  ],
+  "cc.check.stepRecords.verificationBlocked": [
+    "Проверка заблокирована",
+    "Verification blocked"
+  ],
+  "cc.check.stepRecords.passed": [
+    "Пройдена",
+    "Passed"
+  ],
+  "cc.check.stepRecords.notVerifiedRecorded": [
+    "Не проверена",
+    "Not verified"
+  ],
+  "cc.check.stepRecords.blocked": [
+    "Заблокирована",
+    "Blocked"
+  ],
+  "cc.check.stepRecords.awaitingVerification": [
+    "Ожидает проверки",
+    "Awaiting verification"
+  ],
+  "cc.check.stepRecords.checkNotYetRecorded": [
+    "Проверка ещё не записана",
+    "Check not yet recorded"
+  ],
+  "cc.check.stepRecords.checkStatusNotRecognized": [
+    "Состояние проверки не распознано",
+    "Check status not recognized"
+  ],
+  "cc.check.stepRecords.subjectOfCheckNotConfirmed": [
+    "Предмет проверки не подтверждён",
+    "Subject of check not confirmed"
+  ],
+  "cc.check.stepRecords.stepNameNotRecorded": [
+    "Название шага не записано",
+    "Step name not recorded"
+  ],
+  "cc.check.stepRecords.attemptAttempt": [
+    "Попытка {attempt}",
+    "Attempt {attempt}"
+  ],
+  "cc.check.stepRecords.versionRevision": [
+    "Версия {revision}",
+    "Version {revision}"
+  ],
+  "cc.check.stepRecords.stepCheck": [
+    "Проверка шага",
+    "Step check"
+  ],
+  "cc.check.stepRecords.statusNotRecognized": [
+    "Состояние не распознано",
+    "Status not recognized"
+  ],
+  "cc.check.stepRecords.noLocalChecksAssignedCompletingTheStepDoesNotMeanItHasBeenChecked": [
+    "Локальные проверки не назначены. Выполнение шага не означает, что он проверен.",
+    "No local checks assigned. Completing the step does not mean it has been checked."
+  ],
+  "cc.check.stepRecords.exactStepChecksAndResultBinding": [
+    "Точный шаг, проверки и привязка результата",
+    "Exact step, checks and result binding"
+  ],
+  "cc.check.stepRecords.stepChecksAreNotRecordedOnThisPageThisDoesNotConfirmSuccessfulImplementation": [
+    "Проверки шагов в этой странице не записаны. Это не подтверждает успешное внедрение.",
+    "Step checks are not recorded on this page. This does not confirm successful implementation."
+  ],
+  "cc.check.states.passed": [
+    "Пройдена",
+    "Passed"
+  ],
+  "cc.check.states.findingsRecorded": [
+    "Есть замечания",
+    "Findings recorded"
+  ],
+  "cc.check.states.notChecked": [
+    "Не проверена",
+    "Not checked"
+  ],
+  "cc.check.states.blocked": [
+    "Заблокирована",
+    "Blocked"
+  ],
+  "cc.check.states.awaitingCheck": [
+    "Ожидает проверки",
+    "Awaiting check"
+  ],
+  "cc.check.body.recordsReferToTheSpecifiedAttemptCurrentFilesAndProjectAcceptanceAreNotRechecked": [
+    "Записи относятся к указанной попытке. Текущие файлы и приёмка проекта не перепроверяются.",
+    "Records refer to the specified attempt. Current files and project acceptance are not rechecked."
+  ],
+  "cc.check.body.pathNotRecorded": [
+    "Путь не записан",
+    "Path not recorded"
+  ],
+  "cc.check.body.attemptAttempt": [
+    "Попытка {attempt}",
+    "Attempt {attempt}"
+  ],
+  "cc.check.body.checkPassed": [
+    "Проверка пройдена",
+    "Check passed"
+  ],
+  "cc.check.body.findingsRecorded": [
+    "Есть замечания",
+    "Findings recorded"
+  ],
+  "cc.check.body.notChecked": [
+    "Не проверено",
+    "Not checked"
+  ],
+  "cc.check.body.checkBlocked": [
+    "Проверка заблокирована",
+    "Check blocked"
+  ],
+  "cc.check.body.subjectNotConfirmed": [
+    "Предмет не подтверждён",
+    "Subject not confirmed"
+  ],
+  "cc.check.body.result": [
+    "Результат",
+    "Result"
+  ],
+  "cc.check.body.step": [
+    "Шаг",
+    "Step"
+  ],
+  "cc.check.body.change": [
+    "Изменение",
+    "Change"
+  ],
+  "cc.check.body.fileChanged": [
+    "Изменён файл",
+    "File changed"
+  ],
+  "cc.check.body.fileAdded": [
+    "Добавлен файл",
+    "File added"
+  ],
+  "cc.check.body.fileDeleted": [
+    "Удалён файл",
+    "File deleted"
+  ],
+  "cc.check.body.originalStateRestored": [
+    "Возвращено исходное состояние",
+    "Original state restored"
+  ],
+  "cc.check.body.recorded": [
+    "Записано",
+    "Recorded"
+  ],
+  "cc.check.body.comparison": [
+    "Сравнение",
+    "Comparison"
+  ],
+  "cc.check.body.theVersionBeforeThisAttemptIsNotPinnedByThisRecordNoHistoricalDiffWasCreated": [
+    "Версия до этой попытки не закреплена этой записью. Исторический diff не построен.",
+    "The version before this attempt is not pinned by this record. No historical diff was created."
+  ],
+  "cc.check.body.exactAttemptCheckAndVersions": [
+    "Точная попытка, проверка и версии",
+    "Exact attempt, check, and versions"
+  ],
+  "cc.check.body.savedStepChangesAreNotYetAvailableThisDoesNotConfirmThatNoFilesWereChanged": [
+    "Сохранённые изменения шагов пока недоступны. Это не подтверждает отсутствие изменений файлов.",
+    "Saved step changes are not yet available. This does not confirm that no files were changed."
+  ],
+  "cc.check.body.sourceAndImplementationCompleteness": [
+    "Источник и полнота внедрения",
+    "Source and implementation completeness"
+  ],
+  "cc.check.body.savedChangesFromQuickPassesCurrentFilesAreNotRecheckedContentAfterTheChangeWasNotSavedInThisLog": [
+    "Сохранённые изменения быстрых проходов. Текущие файлы не перепроверяются; содержимое после изменения этим журналом не сохранено.",
+    "Saved changes from quick passes. Current files are not rechecked; content after the change was not saved in this log."
+  ],
+  "cc.check.body.changeRecordsForThisModeAreNotFullyAvailableYet": [
+    "Изменения этого режима пока подключены не полностью.",
+    "Change records for this mode are not fully available yet."
+  ],
+  "cc.check.body.passPass": [
+    "Проход {pass}",
+    "Pass {pass}"
+  ],
+  "cc.check.body.rollbackConfirmed": [
+    "Откат подтверждён",
+    "Rollback confirmed"
+  ],
+  "cc.check.body.rollbackRequiresVerification": [
+    "Откат требует проверки",
+    "Rollback requires verification"
+  ],
+  "cc.check.body.rollbackRecorded": [
+    "Откат зафиксирован",
+    "Rollback recorded"
+  ],
+  "cc.check.body.applied": [
+    "Применено",
+    "Applied"
+  ],
+  "cc.check.body.applicationNotConfirmed": [
+    "Применение не подтверждено",
+    "Application not confirmed"
+  ],
+  "cc.check.body.beforeChange": [
+    "До изменения",
+    "Before change"
+  ],
+  "cc.check.body.recordedAction": [
+    "Записанное действие",
+    "Recorded action"
+  ],
+  "cc.check.body.deletionOfAnExistingFile": [
+    "Удаление существующего файла",
+    "Deletion of an existing file"
+  ],
+  "cc.check.body.existingFileChange": [
+    "Изменение существующего файла",
+    "Existing file change"
+  ],
+  "cc.check.body.recordedAt": [
+    "Время записи",
+    "Recorded at"
+  ],
+  "cc.check.body.afterTheChange": [
+    "После изменения",
+    "After the change"
+  ],
+  "cc.check.body.theContentsOfThisVersionAreNotPinnedNoHistoricalComparisonHasBeenCreated": [
+    "Содержимое этой версии не закреплено. Историческое сравнение не построено.",
+    "The contents of this version are not pinned. No historical comparison has been created."
+  ],
+  "cc.check.body.exactRecordVersionsAndBindings": [
+    "Точная запись, версии и привязки",
+    "Exact record, versions and bindings"
+  ],
+  "cc.check.body.noSavedChangeRecordsAreAvailableOnThisPageThisDoesNotConfirmThatNoFilesWereChanged": [
+    "В доступной странице нет сохранённых записей изменений. Это не подтверждает отсутствие изменений файлов.",
+    "No saved change records are available on this page. This does not confirm that no files were changed."
+  ],
+  "cc.check.body.sourceImplementationAndLogCompleteness": [
+    "Источник, внедрение и полнота журнала",
+    "Source, implementation and log completeness"
+  ],
+  "cc.check.body.checkAssignment": [
+    "Поручение проверки",
+    "Check assignment"
+  ],
+  "cc.check.body.theOriginalAssignmentWasNotRecorded": [
+    "Исходное поручение не записано.",
+    "The original assignment was not recorded."
+  ],
+  "cc.check.body.sessionAndScope": [
+    "Сессия и область",
+    "Session and scope"
+  ],
+  "cc.check.body.savedPhase": [
+    "Сохранённая фаза",
+    "Saved phase"
+  ],
+  "cc.check.body.created": [
+    "Создана",
+    "Created"
+  ],
+  "cc.check.body.lastRecordedEvent": [
+    "Последний факт",
+    "Last recorded event"
+  ],
+  "cc.check.body.expectedOutcome": [
+    "Ожидаемый итог",
+    "Expected outcome"
+  ],
+  "cc.check.body.reviewerAssignmentAcceptedConditionsAndPendingStatus": [
+    "Задание проверяющим, принятые условия и ожидание",
+    "Reviewer assignment, accepted conditions and pending status"
+  ],
+  "cc.check.body.quickPasses": [
+    "Быстрые проходы",
+    "Quick passes"
+  ],
+  "cc.check.body.criteriaPlan": [
+    "План критериев",
+    "Criteria plan"
+  ],
+  "cc.check.body.criterionObservations": [
+    "Наблюдения критериев",
+    "Criterion observations"
+  ],
+  "cc.check.body.findings": [
+    "Находки",
+    "Findings"
+  ],
+  "cc.check.body.stepChecks": [
+    "Проверки шагов",
+    "Step checks"
+  ],
+  "cc.check.body.findingReview": [
+    "Разбор находок",
+    "Finding review"
+  ],
+  "cc.check.body.records": [
+    "Записи",
+    "Records"
+  ],
+  "cc.check.body.checksApplyToTheSavedVersionOfTheStepCurrentFilesAreNotRechecked": [
+    "Проверки относятся к сохранённой версии шага. Текущие файлы не перепроверяются.",
+    "Checks apply to the saved version of the step. Current files are not rechecked."
+  ],
+  "cc.check.body.decisionsApplyToTheSavedFindingsCurrentFilesHaveNotBeenRechecked": [
+    "Решения относятся к сохранённым находкам; текущие файлы не перепроверены.",
+    "Decisions apply to the saved findings; current files have not been rechecked."
+  ],
+  "cc.check.body.thePlanObservationsAndFindingsApplyToTheSavedSubjectCurrentSourceFilesHaveNotBeenRecheckedInThisViewAnExclusionAndT": [
+    "План, наблюдения и находки относятся к сохранённому предмету. Текущие исходники этим просмотром не перепроверены; исключение и отсутствие замечаний не заменяют полную приёмку.",
+    "The plan, observations and findings apply to the saved subject. Current source files have not been rechecked in this view; an exclusion and the absence of findings do not replace full acceptance."
+  ],
+  "cc.check.body.planVersionSubjectAndRecheck": [
+    "Версия плана, предмет и повторная проверка",
+    "Plan version, subject and recheck"
+  ],
+  "cc.check.body.materials": [
+    "Материалы",
+    "Materials"
+  ],
+  "cc.check.body.attachments": [
+    "Вложения",
+    "Attachments"
+  ],
+  "cc.check.body.evidence": [
+    "Доказательства",
+    "Evidence"
+  ],
+  "cc.check.body.pinnedCheckers": [
+    "Закреплённые проверяющие",
+    "Pinned checkers"
+  ],
+  "cc.check.body.contextReceiptsAndExactScope": [
+    "Квитанции контекста и точная область",
+    "Context receipts and exact scope"
+  ],
+  "cc.check.body.conditions": [
+    "Условия",
+    "Conditions"
+  ],
+  "cc.check.body.savedSession": [
+    "Сохранённая сессия",
+    "Saved session"
+  ],
+  "cc.check.body.preparingThisCheck": [
+    "Подготовка этой проверки",
+    "Preparing this check"
+  ],
+  "cc.check.body.upcomingSessions": [
+    "Следующие сессии",
+    "Upcoming sessions"
+  ],
+  "cc.check.body.resourcesAndPauses": [
+    "Ресурсы и паузы",
+    "Resources and pauses"
+  ],
+  "cc.check.body.openProjectCheck": [
+    "Открыть родную Проверку проекта",
+    "Open Project Check"
+  ],
+  "cc.check.body.open": [
+    "Открыть",
+    "Open"
+  ],
+  "cc.check.body.configureThisCheckInTheTool": [
+    "Настроить эту проверку в родной форме",
+    "Configure this check in the tool"
+  ],
+  "cc.check.body.viewCheckSettingsInTheTool": [
+    "Просмотреть родные настройки проверки",
+    "View check settings in the tool"
+  ],
+  "cc.check.body.configure": [
+    "Настроить",
+    "Configure"
+  ],
+  "cc.check.body.view": [
+    "Просмотреть",
+    "View"
+  ],
+  "cc.check.body.checkSettingsAreUnavailableTheToolDidNotReturnConfirmedData": [
+    "Условия проверки недоступны: native-источник не вернул подтверждённые данные.",
+    "Check settings are unavailable: the tool did not return confirmed data."
+  ],
+  "cc.check.body.theCurrentSessionDoesNotSupplyNextSessionSettingsTheirSeparateFormIsAvailableInTheTool": [
+    "Параметры следующей сессии не читаются из текущей. Их отдельная форма остаётся в родном инструменте.",
+    "The current session does not supply next-session settings. Their separate form is available in the tool."
+  ],
+  "cc.check.body.userParticipation": [
+    "Участие пользователя",
+    "User participation"
+  ],
+  "cc.check.body.permissions": [
+    "Разрешения",
+    "Permissions"
+  ],
+  "cc.check.body.retryLimit": [
+    "Предел повторов",
+    "Retry limit"
+  ],
+  "cc.check.body.allowedMethods": [
+    "Разрешённые методы",
+    "Allowed methods"
+  ],
+  "cc.check.body.visualCheck": [
+    "Визуальная проверка",
+    "Visual check"
+  ],
+  "cc.check.body.network": [
+    "Сеть",
+    "Network"
+  ],
+  "cc.check.body.data": [
+    "Данные",
+    "Data"
+  ],
+  "cc.check.body.finalChecks": [
+    "Итоговые проверки",
+    "Final checks"
+  ],
+  "cc.check.body.specificationConsistency": [
+    "Согласованность спецификаций",
+    "Specification consistency"
+  ],
+  "cc.check.body.protectedPaths": [
+    "Защищённые пути",
+    "Protected paths"
+  ],
+  "cc.check.body.exclusions": [
+    "Исключения",
+    "Exclusions"
+  ],
+  "cc.check.body.addressesToCheck": [
+    "Адреса проверки",
+    "Addresses to check"
+  ],
+  "cc.check.body.changesApplyToTheNextRunOfTheCheckBeingPreparedTheseAreNotGeneralProjectSettingsOrSettingsForOtherSessions": [
+    "Изменения относятся к следующему запуску этой подготавливаемой проверки. Это не общие параметры проекта или других сессий.",
+    "Changes apply to the next run of the check being prepared. These are not general project settings or settings for other sessions."
+  ],
+  "cc.check.body.savedSessionConditionsThisSourceDoesNotConfirmASeparateImmutableSnapshotForEachAttempt": [
+    "Сохранённые условия сессии. Отдельный неизменяемый снимок каждой попытки этим источником не подтверждён.",
+    "Saved session conditions. This source does not confirm a separate immutable snapshot for each attempt."
+  ],
+  "cc.check.body.checkProcedure": [
+    "Порядок проверки",
+    "Check procedure"
+  ],
+  "cc.check.body.defaultAcceptance": [
+    "Приёмка по умолчанию",
+    "Default acceptance"
+  ],
+  "cc.check.body.passesPerPart": [
+    "Проходов на часть",
+    "Passes per part"
+  ],
+  "cc.check.body.checkPasses": [
+    "Проходов проверки",
+    "Check passes"
+  ],
+  "cc.check.body.theTotalWillBeDeterminedAfterTheBreakdown": [
+    "Общее число определится после разбиения",
+    "The total will be determined after the breakdown"
+  ],
+  "cc.check.body.assignedRoles": [
+    "Назначенные роли",
+    "Assigned roles"
+  ],
+  "cc.check.body.pinnedInstruction": [
+    "Закреплённая инструкция",
+    "Pinned instruction"
+  ],
+  "cc.check.body.actualModel": [
+    "Фактическая модель",
+    "Actual model"
+  ],
+  "cc.check.body.aSeparateTurnReceiptIsRequired": [
+    "Нужна отдельная квитанция хода",
+    "A separate turn receipt is required"
+  ],
+  "cc.check.body.profilesNotRecorded": [
+    "Профили не записаны",
+    "Profiles not recorded"
+  ],
+  "cc.check.body.dynamicMethodsPoliciesGrantsAndFullConditions": [
+    "Динамические методы, политики, grants и полные условия",
+    "Dynamic methods, policies, grants and full conditions"
+  ],
+  "cc.check.body.scopePlanAndToolBindings": [
+    "Область, план и native-привязки",
+    "Scope, plan and tool bindings"
+  ],
+  "cc.check.body.checkScope": [
+    "Область проверки",
+    "Check scope"
+  ],
+  "cc.check.body.dynamicMethods": [
+    "Динамические методы",
+    "Dynamic methods"
+  ],
+  "cc.check.body.fixPlan": [
+    "План исправлений",
+    "Fix plan"
+  ],
+  "cc.check.body.implementationPlan": [
+    "План внедрения",
+    "Implementation plan"
+  ],
+  "cc.check.body.fixSpecifications": [
+    "Спецификации исправлений",
+    "Fix specifications"
+  ],
+  "cc.check.body.relatedImplementation": [
+    "Связанное внедрение",
+    "Related implementation"
+  ],
+  "cc.check.body.pendingWork": [
+    "Ожидающая работа",
+    "Pending work"
+  ],
+  "cc.check.body.pausedWork": [
+    "Приостановленная работа",
+    "Paused work"
+  ],
+  "cc.check.body.savedError": [
+    "Сохранённая ошибка",
+    "Saved error"
+  ],
+  "cc.check.body.code": [
+    "Код",
+    "Code"
+  ],
+  "cc.check.body.message": [
+    "Сообщение",
+    "Message"
+  ],
+  "cc.check.body.noCurrentErrorIsRecordedInTheSessionTheCompletenessOfTheHistoryIsNotConfirmed": [
+    "В сессии текущая ошибка не записана. Полнота истории этим не подтверждена.",
+    "No current error is recorded in the session. The completeness of the history is not confirmed."
+  ],
+  "cc.check.body.pendingWorkAndExactError": [
+    "Ожидающая работа и точная ошибка",
+    "Pending work and exact error"
+  ],
+  "cc.check.body.savedChangeRecordsAreNotACompleteFileDiff": [
+    "Сохранённые основания изменений не являются полным файловым diff.",
+    "Saved change records are not a complete file diff."
+  ],
+  "cc.check.body.generationAndApplication": [
+    "Поколение и применение",
+    "Generation and application"
+  ],
+  "cc.check.body.generation": [
+    "Поколение",
+    "Generation"
+  ],
+  "cc.check.body.applicationReceipt": [
+    "Квитанция применения",
+    "Application receipt"
+  ],
+  "cc.check.body.baselineApplicationRecheckAndPassLogs": [
+    "Baseline, применение, повторная проверка и журналы проходов",
+    "Baseline, application, recheck and pass logs"
+  ],
+  "cc.check.body.theSavedResultAppliesToTheSpecifiedScopeAndVersionTheCompletedPhaseAloneConfirmsNeitherTheCurrentFileStateNorUserAc": [
+    "Сохранённый итог относится к указанной области и версии. Текущие файлы и приёмка пользователем не подтверждаются одной фазой «Завершена».",
+    "The saved result applies to the specified scope and version. The “Completed” phase alone confirms neither the current file state nor user acceptance."
+  ],
+  "cc.check.body.sessionResult": [
+    "Итог сессии",
+    "Session result"
+  ],
+  "cc.check.body.phase": [
+    "Фаза",
+    "Phase"
+  ],
+  "cc.check.body.resultStatus": [
+    "Состояние результата",
+    "Result status"
+  ],
+  "cc.check.body.independentEvidenceAudit": [
+    "Независимый аудит доказательств",
+    "Independent evidence audit"
+  ],
+  "cc.check.body.recordedRecorded": [
+    "Зафиксирован",
+    "Recorded"
+  ],
+  "cc.check.body.notPerformed": [
+    "Не проводился",
+    "Not performed"
+  ],
+  "cc.check.body.notRecorded": [
+    "Не записан",
+    "Not recorded"
+  ],
+  "cc.check.body.savedReport": [
+    "Сохранённый отчёт",
+    "Saved report"
+  ],
+  "cc.check.body.reportUserDecisionsImplementationAndRecheckSubject": [
+    "Отчёт, решения пользователя, внедрение и предмет повторной проверки",
+    "Report, user decisions, implementation and recheck subject"
+  ],
+  "cc.check.aria.fixDetails": [
+    "Сведения исправления",
+    "Fix details"
+  ],
+  "cc.check.aria.sessionChecks": [
+    "Список проверок сессии",
+    "Session check list"
+  ],
+  "cc.check.aria.materials": [
+    "Материалы проверки",
+    "Check materials"
+  ],
+  "cc.check.aria.settings": [
+    "Условия проверки",
+    "Check settings"
+  ],
+  "cc.check.literal": [
+    "{value}",
+    "{value}"
+  ],
+  "cc.check.join": [
+    "{values}",
+    "{values}"
+  ],
+  "cc.check.labelCount": [
+    "{label} · {count}",
+    "{label} · {count}"
+  ],
+  "cc.checkExtra.quickPassText.passComplete": [
+    "Проход завершён",
+    "Pass complete"
+  ],
+  "cc.checkExtra.quickPassText.seriesComplete": [
+    "Серия завершена",
+    "Series complete"
+  ],
+  "cc.checkExtra.quickPassText.needsAttention": [
+    "Требует внимания",
+    "Needs attention"
+  ],
+  "cc.checkExtra.quickPassText.restriction": [
+    "Ограничение",
+    "Restriction"
+  ],
+  "cc.checkExtra.quickPassText.findingsPresent": [
+    "Есть находки",
+    "Findings present"
+  ],
+  "cc.checkExtra.quickPassText.decisionNeeded": [
+    "Нужно решение",
+    "Decision needed"
+  ],
+  "cc.checkExtra.quickPassText.identifyingConceptualSections": [
+    "Определяются смысловые части",
+    "Identifying conceptual sections"
+  ],
+  "cc.checkExtra.quickPassText.inProgress": [
+    "Выполняется",
+    "In progress"
+  ],
+  "cc.checkExtra.quickPassText.notStarted": [
+    "Не запущена",
+    "Not started"
+  ],
+  "cc.checkExtra.quickEvidenceButton.exactEvidenceBindingNotConfirmed": [
+    "Точная привязка доказательства не подтверждена",
+    "Exact evidence binding not confirmed"
+  ],
+  "cc.checkExtra.quickEvidenceButton.openEvidence": [
+    "Открыть доказательство",
+    "Open evidence"
+  ],
+  "cc.checkExtra.quickSeriesSummary.passesPerPartCountTotalToBeDeterminedAfterTheBreakdown": [
+    "Проходов на часть: {count} · Общее число определится после разбиения",
+    "Passes per part: {count} · Total to be determined after the breakdown"
+  ],
+  "cc.checkExtra.quickSeriesSummary.completedDoneOfTotal": [
+    "Выполнено: {done} из {total}",
+    "Completed: {done} of {total}"
+  ],
+  "cc.checkExtra.findingReviewSummary.yourDecisionIsNeededOnTheFindings": [
+    "Нужно ваше решение по находкам",
+    "Your decision is needed on the findings"
+  ],
+  "cc.checkExtra.findingReviewSummary.decisionsOnFindingsRecorded": [
+    "Решения по находкам зафиксированы",
+    "Decisions on findings recorded"
+  ],
+  "cc.checkExtra.findingReviewSummary.savedFindingsReview": [
+    "Сохранённый разбор находок",
+    "Saved findings review"
+  ],
+  "cc.checkExtra.findingReviewSummary.groupsToFixCount": [
+    "Групп к исправлению: {count}",
+    "Groups to fix: {count}"
+  ],
+  "cc.checkExtra.findingReviewSummary.groupsDeemedFalsePositivesCount": [
+    "Групп, признанных ложным срабатыванием: {count}",
+    "Groups deemed false positives: {count}"
+  ],
+  "cc.checkExtra.findingReviewSummary.deferredGroupsCount": [
+    "Отложенных групп: {count}",
+    "Deferred groups: {count}"
+  ],
+  "cc.checkExtra.findingReviewSummary.excludedGroupsCount": [
+    "Исключённых групп: {count}",
+    "Excluded groups: {count}"
+  ],
+  "cc.checkExtra.findingReviewSummary.groupsWithAcceptedRiskCount": [
+    "Принят риск по группам: {count}",
+    "Groups with accepted risk: {count}"
+  ],
+  "cc.checkExtra.findingReviewSummary.groupsWithNoDecisionCount": [
+    "Групп без решения: {count}",
+    "Groups with no decision: {count}"
+  ],
+  "cc.checkExtra.findingReviewSummary.groupsWithAnUnrecognizedDecisionCount": [
+    "Групп с нераспознанным решением: {count}",
+    "Groups with an unrecognized decision: {count}"
+  ],
+  "cc.checkExtra.findingReviewSummary.groupsCount": [
+    "Групп: {count}",
+    "Groups: {count}"
+  ],
+  "cc.checkExtra.findingReviewSummary.notRecorded": [
+    "Не записано",
+    "Not recorded"
+  ],
+  "cc.checkExtra.findingReviewSummary.manualReview": [
+    "Ручной разбор",
+    "Manual review"
+  ],
+  "cc.checkExtra.findingReviewSummary.automaticReview": [
+    "Автоматический разбор",
+    "Automatic review"
+  ],
+  "cc.checkExtra.findingReviewSummary.reviewProcedureNotRecorded": [
+    "Порядок разбора не записан",
+    "Review procedure not recorded"
+  ],
+  "cc.checkExtra.findingReviewSummary.showGroups": [
+    "Показать группы",
+    "Show groups"
+  ],
+  "cc.checkExtra.findingReviewSummary.proposedDecisionsHaveNotBeenActedOnViewingDoesNotAcceptFindingsOrStartFixes": [
+    "Предложенные решения ещё не запущены. Просмотр не принимает находки и не начинает исправления.",
+    "Proposed decisions have not been acted on. Viewing does not accept findings or start fixes."
+  ],
+  "cc.checkExtra.findingReviewSummary.acceptedDecisionsDoNotConfirmThatFindingsHaveBeenResolved": [
+    "Принятые решения не подтверждают устранение находок.",
+    "Accepted decisions do not confirm that findings have been resolved."
+  ],
+  "cc.checkExtra.findingReviewRecords.acceptedForFixing": [
+    "Принято исправить",
+    "Accepted for fixing"
+  ],
+  "cc.checkExtra.findingReviewRecords.proposedForFixing": [
+    "Предложено исправить",
+    "Proposed for fixing"
+  ],
+  "cc.checkExtra.findingReviewRecords.fixAcceptanceNotConfirmed": [
+    "Исправление: приёмка не подтверждена",
+    "Fix: acceptance not confirmed"
+  ],
+  "cc.checkExtra.findingReviewRecords.deferred": [
+    "Отложено",
+    "Deferred"
+  ],
+  "cc.checkExtra.findingReviewRecords.excluded": [
+    "Исключено",
+    "Excluded"
+  ],
+  "cc.checkExtra.findingReviewRecords.riskAccepted": [
+    "Риск принят",
+    "Risk accepted"
+  ],
+  "cc.checkExtra.findingReviewRecords.decisionNeeded": [
+    "Нужно решение",
+    "Decision needed"
+  ],
+  "cc.checkExtra.findingReviewRecords.groupWithNoSavedName": [
+    "Группа без сохранённого названия",
+    "Group with no saved name"
+  ],
+  "cc.checkExtra.findingReviewRecords.decisionNotRecognized": [
+    "Решение не распознано",
+    "Decision not recognized"
+  ],
+  "cc.checkExtra.findingReviewRecords.findings": [
+    "Находки",
+    "Findings"
+  ],
+  "cc.checkExtra.findingReviewRecords.paths": [
+    "Пути",
+    "Paths"
+  ],
+  "cc.checkExtra.findingReviewRecords.protectedPaths": [
+    "Защищённые пути",
+    "Protected paths"
+  ],
+  "cc.checkExtra.findingReviewRecords.severity": [
+    "Важность",
+    "Severity"
+  ],
+  "cc.checkExtra.findingReviewRecords.critical": [
+    "Критическая",
+    "Critical"
+  ],
+  "cc.checkExtra.findingReviewRecords.high": [
+    "Высокая",
+    "High"
+  ],
+  "cc.checkExtra.findingReviewRecords.medium": [
+    "Средняя",
+    "Medium"
+  ],
+  "cc.checkExtra.findingReviewRecords.low": [
+    "Низкая",
+    "Low"
+  ],
+  "cc.checkExtra.findingReviewRecords.information": [
+    "Информация",
+    "Information"
+  ],
+  "cc.checkExtra.findingReviewRecords.savedInTheExactRecord": [
+    "Сохранена в точной записи",
+    "Saved in the exact record"
+  ],
+  "cc.checkExtra.findingReviewRecords.priority": [
+    "Приоритет",
+    "Priority"
+  ],
+  "cc.checkExtra.findingReviewRecords.highRecorded": [
+    "Высокий",
+    "High"
+  ],
+  "cc.checkExtra.findingReviewRecords.normal": [
+    "Обычный",
+    "Normal"
+  ],
+  "cc.checkExtra.findingReviewRecords.lowRecorded": [
+    "Низкий",
+    "Low"
+  ],
+  "cc.checkExtra.findingReviewRecords.savedInTheExactRecordRecorded": [
+    "Сохранён в точной записи",
+    "Saved in the exact record"
+  ],
+  "cc.checkExtra.findingReviewRecords.unconfirmedBindings": [
+    "Неподтверждённых привязок",
+    "Unconfirmed bindings"
+  ],
+  "cc.checkExtra.findingReviewRecords.exactGroupAndSourceEvidence": [
+    "Точная группа и основания",
+    "Exact group and source evidence"
+  ],
+  "cc.checkExtra.findingReviewRecords.noReviewGroupsAreVisibleOnTheAvailablePageThisDoesNotConfirmThatThereAreNoFindings": [
+    "В доступной странице нет групп разбора. Это не подтверждает отсутствие находок.",
+    "No review groups are visible on the available page. This does not confirm that there are no findings."
+  ],
+  "cc.checkExtra.quickPassRecords.passPass": [
+    "Проход {pass}",
+    "Pass {pass}"
+  ],
+  "cc.checkExtra.quickPassRecords.noSavedResult": [
+    "Сохранённый итог отсутствует",
+    "No saved result"
+  ],
+  "cc.checkExtra.quickPassRecords.completed": [
+    "Завершён",
+    "Completed"
+  ],
+  "cc.checkExtra.quickPassRecords.findingsInPass": [
+    "Находок в проходе",
+    "Findings in pass"
+  ],
+  "cc.checkExtra.quickPassRecords.evidenceBinding": [
+    "Привязка доказательства",
+    "Evidence binding"
+  ],
+  "cc.checkExtra.quickPassRecords.confirmedForTheSavedSubject": [
+    "Подтверждена для сохранённого предмета",
+    "Confirmed for the recorded check target"
+  ],
+  "cc.checkExtra.quickPassRecords.notConfirmed": [
+    "Не подтверждена",
+    "Not confirmed"
+  ],
+  "cc.checkExtra.quickPassRecords.currentFiles": [
+    "Текущие файлы",
+    "Current files"
+  ],
+  "cc.checkExtra.quickPassRecords.notRecheckedInThisView": [
+    "Этим просмотром не перепроверены",
+    "Not rechecked in this view"
+  ],
+  "cc.checkExtra.quickPassRecords.exactSubjectAndSavedPass": [
+    "Точный предмет и сохранённый проход",
+    "Exact subject and saved pass"
+  ],
+  "cc.checkExtra.quickPassRecords.thereAreNoSavedPassesOnThisPage": [
+    "Сохранённых проходов в этой странице нет.",
+    "There are no saved passes on this page."
+  ],
+  "cc.checkExtra.findingReviewRecords.proposedFalsePositive": [
+    "Предложено: ложное срабатывание",
+    "Proposed: false positive"
+  ],
+  "cc.checkExtra.findingReviewRecords.acceptanceNotConfirmedFalsePositive": [
+    "Приёмка не подтверждена: ложное срабатывание",
+    "Acceptance not confirmed: false positive"
+  ],
+  "cc.checkExtra.findingReviewRecords.proposedDefer": [
+    "Предложено: отложить",
+    "Proposed: defer"
+  ],
+  "cc.checkExtra.findingReviewRecords.acceptanceNotConfirmedDefer": [
+    "Приёмка не подтверждена: отложить",
+    "Acceptance not confirmed: defer"
+  ],
+  "cc.checkExtra.findingReviewRecords.proposedExclude": [
+    "Предложено: исключить",
+    "Proposed: exclude"
+  ],
+  "cc.checkExtra.findingReviewRecords.acceptanceNotConfirmedExclude": [
+    "Приёмка не подтверждена: исключить",
+    "Acceptance not confirmed: exclude"
+  ],
+  "cc.checkExtra.findingReviewRecords.proposedAcceptTheRisk": [
+    "Предложено: принять риск",
+    "Proposed: accept the risk"
+  ],
+  "cc.checkExtra.findingReviewRecords.acceptanceNotConfirmedAcceptTheRisk": [
+    "Приёмка не подтверждена: принять риск",
+    "Acceptance not confirmed: accept the risk"
+  ],
+  "cc.checkExtra.findingReviewRecords.falsePositive": [
+    "ложное срабатывание",
+    "false positive"
+  ],
+  "cc.check.quickStopReason.blocked": [
+    "Проверка заблокирована",
+    "Blocked"
+  ],
+  "cc.check.quickStopReason.findings": [
+    "Зафиксированы находки",
+    "Findings recorded"
+  ],
+  "cc.check.quickStopReason.user-stopped": [
+    "Остановлено пользователем",
+    "Stopped by user"
+  ],
+  "cc.check.quickStopReason.canvas-scope-changed": [
+    "Область проверки в Canvas изменилась",
+    "Canvas scope changed"
+  ],
+  "cc.check.quickStopReason.needs-decision": [
+    "Требуется решение",
+    "Decision required"
+  ],
+  "cc.check.quickStopReason.high-risk-requires-structured": [
+    "Для высокого риска нужна структурированная проверка",
+    "High risk requires structured checking"
+  ],
+  "cc.check.quickStopReason.scope-delta-required": [
+    "Нужно согласовать расширение области проверки",
+    "Scope expansion needs review"
+  ],
+  "cc.check.quickStopReason.mutation-review": [
+    "Нужно проверить изменения",
+    "Changes need review"
+  ],
+  "cc.check.quickStopReason.mutated-needs-recheck": [
+    "После изменений нужна повторная проверка",
+    "Changes require rechecking"
+  ],
+  "cc.check.quickStopReason.unknown-outcome": [
+    "Результат неизвестен",
+    "Outcome unknown"
+  ]
+}

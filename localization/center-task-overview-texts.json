@@ -1,0 +1,266 @@
+{
+  "cc.taskOverview.untitledSource": [
+    "Источник без названия",
+    "Untitled source"
+  ],
+  "cc.taskOverview.showFullAssignmentCountCharacters": [
+    "Показать поручение полностью · {count} символов",
+    "Show full assignment · {count} characters"
+  ],
+  "cc.taskOverview.requirementsFromRevisionRevisionAreSavedInTheOriginalAssignmentAbove": [
+    "Требования версии {revision} сохранены в исходном поручении выше",
+    "Requirements from revision {revision} are saved in the original assignment above"
+  ],
+  "cc.taskOverview.theRequirementsAreSavedInTheOriginalAssignmentAboveNoVersionWasRecorded": [
+    "Требования сохранены в исходном поручении выше. Версия не записана.",
+    "The requirements are saved in the original assignment above. No version was recorded."
+  ],
+  "cc.taskOverview.acceptedBasis": [
+    "Принятое основание",
+    "Accepted basis"
+  ],
+  "cc.taskOverview.originalMessageId": [
+    "Исходное сообщение · {id}",
+    "Original message · {id}"
+  ],
+  "cc.taskOverview.notRecorded": [
+    "Не записано",
+    "Not recorded"
+  ],
+  "cc.taskOverview.originalAssignment": [
+    "Исходное поручение",
+    "Original assignment"
+  ],
+  "cc.taskOverview.showFullSavedRequirements": [
+    "Показать сохранённые требования полностью",
+    "Show full saved requirements"
+  ],
+  "cc.taskOverview.basis": [
+    "Основание",
+    "Basis"
+  ],
+  "cc.taskOverview.relatedFiles": [
+    "Связанные файлы",
+    "Related files"
+  ],
+  "cc.taskOverview.noSeparateSourcesWereSaved": [
+    "Отдельные источники не сохранены",
+    "No separate sources were saved"
+  ],
+  "cc.taskOverview.confirmedActivity": [
+    "Подтверждённая активность",
+    "Confirmed activity"
+  ],
+  "cc.taskOverview.notRunningNow": [
+    "Сейчас не выполняется",
+    "Not running now"
+  ],
+  "cc.taskOverview.nativeActivityNotConfirmed": [
+    "Native активность не подтверждена",
+    "Native activity not confirmed"
+  ],
+  "cc.taskOverview.currentStatusAndReasonForWaiting": [
+    "Сейчас и причина ожидания",
+    "Current status and reason for waiting"
+  ],
+  "cc.taskOverview.currentStatus": [
+    "Сейчас",
+    "Current status"
+  ],
+  "cc.taskOverview.reasonForWaiting": [
+    "Почему / что ждём",
+    "Reason for waiting"
+  ],
+  "cc.taskOverview.lastRecordedEvent": [
+    "Последний сохранённый факт",
+    "Last recorded event"
+  ],
+  "cc.taskOverview.plan": [
+    "План",
+    "Plan"
+  ],
+  "cc.taskOverview.noPlan": [
+    "Без плана",
+    "No plan"
+  ],
+  "cc.taskOverview.preparedPlan": [
+    "Подготовленный план",
+    "Prepared plan"
+  ],
+  "cc.taskOverview.acceptedPlan": [
+    "Принятый план",
+    "Accepted plan"
+  ],
+  "cc.taskOverview.planRevisionRevision": [
+    "{plan} · версия {revision}",
+    "{plan} · revision {revision}"
+  ],
+  "cc.taskOverview.allAtOnce": [
+    "Весь объём",
+    "All at once"
+  ],
+  "cc.taskOverview.stepByStep": [
+    "По шагам",
+    "Step by step"
+  ],
+  "cc.taskOverview.withAPlan": [
+    "С планом",
+    "With a plan"
+  ],
+  "cc.taskOverview.acceptedCheckPlan": [
+    "Принятая программа проверок",
+    "Accepted check plan"
+  ],
+  "cc.taskOverview.noSeparateCheckPlan": [
+    "Без отдельной программы проверок",
+    "No separate check plan"
+  ],
+  "cc.taskOverview.revisionRevisionSource": [
+    "Версия {revision} · {source}",
+    "Revision {revision} · {source}"
+  ],
+  "cc.taskOverview.currentAssignment": [
+    "текущая выдача",
+    "current assignment"
+  ],
+  "cc.taskOverview.lastSavedAssignment": [
+    "последняя сохранённая выдача",
+    "last saved assignment"
+  ],
+  "cc.taskOverview.assignmentSnapshot": [
+    "снимок выдачи",
+    "assignment snapshot"
+  ],
+  "cc.taskOverview.ambiguousHistory": [
+    "неоднозначная история",
+    "ambiguous history"
+  ],
+  "cc.taskOverview.snapshotNotSaved": [
+    "снимок не сохранён",
+    "snapshot not saved"
+  ],
+  "cc.taskOverview.appAppProjectProjectTaskTask": [
+    "Программа: {app} · проект: {project} · задача: {task}",
+    "App: {app} · project: {project} · task: {task}"
+  ],
+  "cc.taskOverview.paused": [
+    "пауза",
+    "paused"
+  ],
+  "cc.taskOverview.no": [
+    "нет",
+    "no"
+  ],
+  "cc.taskOverview.notConfirmed": [
+    "не подтверждено",
+    "not confirmed"
+  ],
+  "cc.taskOverview.noSeparateRecord": [
+    "нет отдельной записи",
+    "no separate record"
+  ],
+  "cc.taskOverview.savedPause": [
+    "Сохранена пауза",
+    "Saved pause"
+  ],
+  "cc.taskOverview.pauseRequested": [
+    "Пауза запрошена",
+    "Pause requested"
+  ],
+  "cc.taskOverview.noSeparatePauseFlagWasSaved": [
+    "Отдельный флаг не сохранён",
+    "No separate pause flag was saved"
+  ],
+  "cc.taskOverview.modelTurnTurnId": [
+    "{model} · ход {turnId}",
+    "{model} · turn {turnId}"
+  ],
+  "cc.taskOverview.notConfirmedForThisTurn": [
+    "Не подтверждена для этого хода",
+    "Not confirmed for this turn"
+  ],
+  "cc.taskOverview.issuedConditions": [
+    "Выданные условия",
+    "Issued conditions"
+  ],
+  "cc.taskOverview.howToCarryItOut": [
+    "Как выполнять",
+    "How to carry it out"
+  ],
+  "cc.taskOverview.checkPlan": [
+    "Программа проверок",
+    "Check plan"
+  ],
+  "cc.taskOverview.userInvolvement": [
+    "Участие пользователя",
+    "User involvement"
+  ],
+  "cc.taskOverview.aiReviews": [
+    "Проверяет ИИ",
+    "AI reviews"
+  ],
+  "cc.taskOverview.userAndAI": [
+    "Пользователь и ИИ",
+    "User and AI"
+  ],
+  "cc.taskOverview.agentMode": [
+    "Режим агентов",
+    "Agent mode"
+  ],
+  "cc.taskOverview.oneRoleAtATime": [
+    "Одна роль за раз",
+    "One role at a time"
+  ],
+  "cc.taskOverview.additionalAgentsAllowed": [
+    "Дополнительные агенты разрешены",
+    "Additional agents allowed"
+  ],
+  "cc.taskOverview.accessForThisAssignment": [
+    "Доступ этой выдачи",
+    "Access for this assignment"
+  ],
+  "cc.taskOverview.readOnly": [
+    "Только чтение",
+    "Read-only"
+  ],
+  "cc.taskOverview.writeAccessToProject": [
+    "Изменения в проекте",
+    "Write access to project"
+  ],
+  "cc.taskOverview.executionDocumentsOnly": [
+    "Только документы выполнения",
+    "Execution documents only"
+  ],
+  "cc.taskOverview.fullAccess": [
+    "Полный доступ",
+    "Full access"
+  ],
+  "cc.taskOverview.settingsSnapshot": [
+    "Снимок настроек",
+    "Settings snapshot"
+  ],
+  "cc.taskOverview.assignedModel": [
+    "Назначенная модель",
+    "Assigned model"
+  ],
+  "cc.taskOverview.actualModel": [
+    "Фактическая модель",
+    "Actual model"
+  ],
+  "cc.taskOverview.pausesByScope": [
+    "Паузы по уровням",
+    "Pauses by scope"
+  ],
+  "cc.taskOverview.savedAssignment": [
+    "Сохранённая выдача",
+    "Saved assignment"
+  ],
+  "cc.taskOverview.assignmentGeneration": [
+    "выдача {generation}",
+    "Assignment {generation}"
+  ],
+  "cc.taskOverview.savedTaskAndVersionInformation": [
+    "Сохранённые сведения о поручении и версиях",
+    "Saved task and version information"
+  ]
+}

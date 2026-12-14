@@ -1,0 +1,311 @@
+{
+ "checks.settings.staleRevision": [
+  "Проверка уже изменилась. Черновик сохранён; откройте форму заново.",
+  "This review has changed. Your draft is still in the form. Reopen settings to see the latest values."
+ ],
+ "checks.settings.invalidRevision": ["Версия настроек проверки некорректна.", "The review settings revision is invalid."],
+ "checks.settings.saveFailure": ["Настройки не сохранены.", "Settings were not saved."],
+ "checks.settings.saveFailureDetail": ["{detail}", "Settings were not saved: {detail}"],
+ "checks.settings.savedNewEdits": ["Сохранено. В форме есть новые несохранённые изменения.", "Saved. The form contains newer unsaved edits."],
+ "checks.settings.importFailure": ["Текст не импортирован.", "The text was not imported."],
+ "checks.settings.title": [
+  "Настройки проверки",
+  "Review settings"
+ ],
+ "checks.settings.roleTooltip": [
+  "{description}\n{scope}\n{description}",
+  "{description}\n{scope}\n{description}"
+ ],
+ "checks.settings.roleAccessible": [
+  "{description} {scope} {description}",
+  "{description} {scope} {description}"
+ ],
+ "checks.settings.editable": [
+  "Для подготавливаемой проверки",
+  "For the review being prepared"
+ ],
+ "checks.settings.readonly": [
+  "Параметры текущего запуска · только чтение",
+  "Current run settings · read-only"
+ ],
+ "checks.settings.sections": [
+  "Разделы настроек",
+  "Settings sections"
+ ],
+ "checks.settings.tab.models": [
+  "Модели",
+  "Models"
+ ],
+ "checks.settings.tab.prompts": [
+  "Инструкции",
+  "Instructions"
+ ],
+ "checks.settings.tab.checkers": [
+  "Проверяющие",
+  "Reviewers"
+ ],
+ "checks.settings.tab.methods": [
+  "Методы и доступ",
+  "Methods and access"
+ ],
+ "checks.settings.tab.environment": [
+  "Параметры среды",
+  "Environment settings"
+ ],
+ "checks.settings.modelsHelp": [
+  "Модель и глубина рассуждения для каждой роли. Вариант «Модель приложения» использует общую настройку.",
+  "Model and reasoning level for each role. “Application model” uses the shared setting."
+ ],
+ "checks.settings.promptsHelp": [
+  "Выберите шаблон и при желании добавьте пожелания конкретной роли. Само задание проверки задаётся слева или обсуждается с Ассистентом. Дополнения сохраняются кнопкой «Сохранить».",
+  "Select a template and optionally add guidance for a particular role. Set the review task on the left or discuss it with the Assistant. Click “Save” to save additions."
+ ],
+ "checks.settings.environmentHelp": [
+  "Дополнительные параметры для исполняемых методов. Меняйте только для используемого способа проверки.",
+  "Additional settings for executable methods. Change only the settings for the review method you use."
+ ],
+ "checks.settings.template": [
+  "Шаблон инструкции",
+  "Instruction template"
+ ],
+ "checks.settings.addition": [
+  "Дополнение к инструкции",
+  "Additional instructions"
+ ],
+ "checks.settings.importText": [
+  "Импорт TXT / MD",
+  "Import TXT / MD"
+ ],
+ "checks.settings.standard": [
+  "Стандартная",
+  "Standard"
+ ],
+ "checks.settings.evidence-first": [
+  "С акцентом на доказательства",
+  "Evidence-focused"
+ ],
+ "checks.settings.policy.forbidden": [
+  "Запрещено",
+  "Forbidden"
+ ],
+ "checks.settings.policy.allowed-if-needed": [
+  "При необходимости",
+  "When needed"
+ ],
+ "checks.settings.policy.required": [
+  "Обязательно",
+  "Required"
+ ],
+ "checks.settings.network": [
+  "Сеть",
+  "Network"
+ ],
+ "checks.settings.visual": [
+  "Интерфейс",
+  "Interface"
+ ],
+ "checks.settings.copy": [
+  "Создать копию",
+  "Create copy"
+ ],
+ "checks.settings.import": [
+  "Импортировать шаблон…",
+  "Import template…"
+ ],
+ "checks.settings.methods": [
+  "Разрешённые способы проверки",
+  "Allowed review methods"
+ ],
+ "checks.settings.method.static-read": [
+  "Чтение кода",
+  "Code reading"
+ ],
+ "checks.settings.method.command": [
+  "Команды",
+  "Commands"
+ ],
+ "checks.settings.method.http": [
+  "HTTP-запросы",
+  "HTTP requests"
+ ],
+ "checks.settings.method.visual": [
+  "Визуальная проверка",
+  "Visual review"
+ ],
+ "checks.settings.methodUnavailable": [
+  "{method} · недоступно",
+  "{method} · unavailable"
+ ],
+ "checks.settings.field.retryBudget": [
+  "Повторов исправления шага",
+  "Step correction retries"
+ ],
+ "checks.settings.field.endpoints": [
+  "Разрешённые адреса · по одному на строку",
+  "Allowed addresses · one per line"
+ ],
+ "checks.settings.field.dataClasses": [
+  "Классы данных",
+  "Data classes"
+ ],
+ "checks.settings.field.workspace": [
+  "Рабочая среда",
+  "Execution workspace"
+ ],
+ "checks.settings.field.profile": [
+  "Профиль среды",
+  "Environment profile"
+ ],
+ "checks.settings.field.class": [
+  "Тип среды",
+  "Environment type"
+ ],
+ "checks.settings.field.environment": [
+  "Переменные · ИМЯ=значение",
+  "Variables · NAME=value"
+ ],
+ "checks.settings.field.services": [
+  "Службы · JSON-массив",
+  "Services · JSON array"
+ ],
+ "checks.settings.field.cleanup": [
+  "Завершение служб · JSON-массив",
+  "Service shutdown · JSON array"
+ ],
+ "checks.settings.field.sideEffects": [
+  "Побочные эффекты · по одному на строку",
+  "Side effects · one per line"
+ ],
+ "checks.settings.field.commandExecutable": [
+  "Исполняемый файл",
+  "Executable file"
+ ],
+ "checks.settings.field.commandArguments": [
+  "Аргументы · по одному на строку, без кавычек",
+  "Arguments · one per line, without quotation marks"
+ ],
+ "checks.settings.field.commandCwd": [
+  "Рабочий каталог",
+  "Working directory"
+ ],
+ "checks.settings.field.timeout": [
+  "Ожидание, мс",
+  "Timeout, ms"
+ ],
+ "checks.settings.field.httpUrl": [
+  "Адрес",
+  "Address"
+ ],
+ "checks.settings.field.httpMethod": [
+  "Метод",
+  "Method"
+ ],
+ "checks.settings.field.httpHeaders": [
+  "Заголовки · Имя: значение",
+  "Headers · Name: value"
+ ],
+ "checks.settings.field.httpBody": [
+  "Тело запроса",
+  "Request body"
+ ],
+ "checks.settings.field.visualUrl": [
+  "Адрес страницы",
+  "Page address"
+ ],
+ "checks.settings.field.visualHtmlPath": [
+  "Локальная HTML-страница",
+  "Local HTML page"
+ ],
+ "checks.settings.field.visualViewports": [
+  "Размеры окон · ширина × высота",
+  "Window sizes · width × height"
+ ],
+ "checks.settings.field.visualStates": [
+  "Состояния · по одному на строку",
+  "States · one per line"
+ ],
+ "checks.settings.field.visualStateSelectors": [
+  "Селекторы · состояние: селектор",
+  "Selectors · state: selector"
+ ],
+ "checks.settings.group.environment": [
+  "Окружение и службы",
+  "Environment and services"
+ ],
+ "checks.settings.group.command": [
+  "Команды",
+  "Commands"
+ ],
+ "checks.settings.group.http": [
+  "HTTP",
+  "HTTP"
+ ],
+ "checks.settings.group.visual": [
+  "Интерфейс",
+  "Interface"
+ ],
+ "checks.role.advisor.title": [
+  "Ассистент проверки",
+  "Review assistant"
+ ],
+ "checks.role.advisor.description": [
+  "Обсуждение задания и согласование находок",
+  "Task discussion and agreement on findings"
+ ],
+ "checks.role.checkers.title": [
+  "Проверяющие",
+  "Reviewers"
+ ],
+ "checks.role.checkers.description": [
+  "Поиск проблем и быстрые проходы",
+  "Finding problems and running quick passes"
+ ],
+ "checks.role.analysis.title": [
+  "Анализ и планирование",
+  "Analysis and planning"
+ ],
+ "checks.role.analysis.description": [
+  "Охват, группировка причин и план исправлений",
+  "Scope, grouping causes and correction planning"
+ ],
+ "checks.role.specAuthor.title": [
+  "Автор спецификаций",
+  "Specification author"
+ ],
+ "checks.role.specAuthor.description": [
+  "Подробное задание исполнителю для каждого шага",
+  "Detailed executor instructions for each step"
+ ],
+ "checks.role.specAnalyzer.title": [
+  "Анализ спецификаций",
+  "Specification analysis"
+ ],
+ "checks.role.specAnalyzer.description": [
+  "Поиск пересечений в полном наборе SPEC",
+  "Finding overlaps in the complete SPEC set"
+ ],
+ "checks.role.specEditor.title": [
+  "Редактор спецификаций",
+  "Specification editor"
+ ],
+ "checks.role.specEditor.description": [
+  "Адресное устранение найденных противоречий",
+  "Targeted correction of identified contradictions"
+ ],
+ "checks.role.executor.title": [
+  "Исполнитель исправлений",
+  "Correction executor"
+ ],
+ "checks.role.executor.description": [
+  "Внесение изменений",
+  "Applying changes"
+ ],
+ "checks.role.control.title": [
+  "Контроль результата",
+  "Result verification"
+ ],
+ "checks.role.control.description": [
+  "Проверка SPEC и выполненных шагов",
+  "Reviewing SPEC and completed steps"
+ ]
+}

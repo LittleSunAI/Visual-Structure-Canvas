@@ -1,0 +1,10 @@
+'use strict';
+const path = require('node:path');
+const {spawnSync} = require('node:child_process');
+const env = {...process.env};
+delete env.ELECTRON_RUN_AS_NODE;
+const root = path.resolve(__dirname, '..');
+env.VSC_CANVAS_ROOT ||= path.join(env.LOCALAPPDATA || require('node:os').homedir(), 'LittleSunAI','CanvasSource');
+const result = spawnSync(require('electron'), [root], {cwd:root,env,stdio:'inherit'});
+if (result.error) throw result.error;
+process.exitCode = result.status ?? 1;

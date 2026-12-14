@@ -1,0 +1,18 @@
+/* Shared interaction policy for application controls, including nested captions.
+   Keep document text and editable fields selectable; do not cancel pointer events. */
+:is(button, input[type="button"], input[type="submit"], input[type="reset"],
+    [role="button"], [role="tab"], [role="menuitem"], summary, .shared-chat-role-label),
+:is(button, [role="button"], [role="tab"], [role="menuitem"], summary, .shared-chat-role-label) * {
+  -webkit-user-select: none !important;
+  user-select: none !important;
+}
+
+/* Composite controls may contain a real editor (for example, a rename field). */
+:is([role="button"], [role="tab"], [role="menuitem"], summary)
+  :is(input:not([type="button"]):not([type="submit"]):not([type="reset"]),
+      textarea, [contenteditable="true"], [contenteditable="plaintext-only"]),
+:is([role="button"], [role="tab"], [role="menuitem"], summary)
+  :is([contenteditable="true"], [contenteditable="plaintext-only"]) * {
+  -webkit-user-select: text !important;
+  user-select: text !important;
+}

@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://visual-structure-canvas.local/schemas/canvas-addressed/portable-project.v1.schema.json",
+  "title": "Visual Structure Canvas portable project manifest v1",
+  "type": "object",
+  "required": ["format", "schemaVersion", "packageId", "createdAt", "source", "schemas", "counts", "logicalGroupPaths", "files"],
+  "properties": {
+    "format": {"const": "vsc.canvas.portable-project"},
+    "schemaVersion": {"const": 1},
+    "packageId": {"$ref": "#/$defs/id"},
+    "createdAt": {"$ref": "#/$defs/timestamp"},
+    "source": {
+      "type": "object",
+      "required": ["projectId", "revision", "indexSha256"],
+      "properties": {"projectId": {"$ref": "#/$defs/id"}, "revision": {"type": "integer", "minimum": 0}, "indexSha256": {"$ref": "#/$defs/sha256"}},
+      "additionalProperties": false
+    },
+    "schemas": {
+      "type": "object",
+      "required": ["canvasIndex", "capsule", "group", "trashEntry", "documentsIndex"],
+      "properties": {"canvasIndex": {"enum": [1, 2]}, "capsule": {"const": 1}, "group": {"const": 1}, "trashEntry": {"const": 1}, "documentsIndex": {"const": 1}},
+      "additionalProperties": false
+    },
+    "counts": {
+      "type": "object",
+      "required": ["capsules", "groups", "trash", "documentBindings", "uniqueBlobs"],
+      "properties": {"capsules": {"$ref": "#/$defs/count"}, "groups": {"$ref": "#/$defs/count"}, "trash": {"$ref": "#/$defs/count"}, "documentBindings": {"$ref": "#/$defs/count"}, "uniqueBlobs": {"$ref": "#/$defs/count"}},
+      "additionalProperties": false
+    },
+    "logicalGroupPaths": {"type": "object", "additionalProperties": {"type": "array", "items": {"type": "array", "items": {"$ref": "#/$defs/id"}}}},
+    "files": {"type": "array", "items": {"$ref": "#/$defs/file"}}
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "count": {"type": "integer", "minimum": 0},
+    "id": {"type": "string", "minLength": 1, "maxLength": 256, "not": {"anyOf": [{"pattern": "[\\u0000/\\\\]"}, {"enum": [".", ".."]}]}},
+    "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "timestamp": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}T.*Z$"},
+    "path": {"type": "string", "minLength": 1, "pattern": "^(?![A-Za-z]:)(?!/)(?!.*(?:^|/)\\.{1,2}(?:/|$))(?!.*//)(?!.*\\\\).+$"},
+    "file": {
+      "type": "object",
+      "required": ["path", "role", "bytes", "sha256"],
+      "properties": {"path": {"$ref": "#/$defs/path"}, "role": {"enum": ["capsule_body", "group_body", "trash_entry", "attachment_blob", "documents_index", "canvas_index", "readme"]}, "bytes": {"type": "integer", "minimum": 0}, "sha256": {"$ref": "#/$defs/sha256"}},
+      "additionalProperties": false
+    }
+  }
+}

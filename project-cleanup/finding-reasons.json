@@ -1,0 +1,58 @@
+{
+  "generated-or-temporary": {
+    "key": "cc.cleanup.finding.generated-or-temporary",
+    "source": "Путь или расширение похоже на воспроизводимый либо временный результат."
+  },
+  "empty-file": {
+    "key": "cc.cleanup.finding.empty-file",
+    "source": "Пустой файл может быть значимым маркером; перед удалением нужны проверка использования и подтверждение."
+  },
+  "unreferenced-resource": {
+    "key": "cc.cleanup.finding.unreferenced-resource",
+    "source": "Имя ресурса не найдено в текстовой части выбранной области."
+  },
+  "empty-style": {
+    "key": "cc.cleanup.finding.empty-style",
+    "source": "Пустой файл стилей может использоваться как точка подключения; требуется проверка ссылок."
+  },
+  "empty-localization": {
+    "key": "cc.cleanup.finding.empty-localization",
+    "source": "Пустой файл локализации может требоваться загрузчику; требуется проверка ссылок."
+  },
+  "unreferenced-source-file": {
+    "key": "cc.cleanup.finding.unreferenced-source-file",
+    "source": "Имя исходного модуля не найдено за пределами самого файла."
+  },
+  "test-leftover": {
+    "key": "cc.cleanup.finding.test-leftover",
+    "source": "Файл похож на устаревший тестовый остаток; требуется доказать, что он не входит в актуальный набор проверок."
+  },
+  "legacy-adapter-file": {
+    "key": "cc.cleanup.finding.legacy-adapter-file",
+    "source": "Путь похож на переходный или устаревший адаптер; требуется проверить все точки вызова."
+  },
+  "feature-flag-review": {
+    "key": "cc.cleanup.finding.feature-flag-review",
+    "source": "В файле обнаружены признаки устаревших флагов. Нужна точечная правка, поэтому удаление всего файла запрещено."
+  },
+  "compatibility-file": {
+    "key": "cc.cleanup.finding.compatibility-file",
+    "source": "Файл похож на слой совместимости; удалять можно только после проверки поддерживаемых версий."
+  },
+  "public-contract-review": {
+    "key": "cc.cleanup.finding.public-contract-review",
+    "source": "Публичный контракт найден и по умолчанию защищён от автоматического удаления."
+  },
+  "migration-review": {
+    "key": "cc.cleanup.finding.migration-review",
+    "source": "Миграция найдена и по умолчанию защищена от автоматического удаления."
+  },
+  "configuration-review": {
+    "key": "cc.cleanup.finding.configuration-review",
+    "source": "Конфигурационный файл требует смыслового разбора; удаление всего файла не допускается автоматически."
+  },
+  "unused-dependencies": {
+    "key": "cc.cleanup.finding.unused-dependencies",
+    "source": "В манифесте есть зависимости без текстовых ссылок. Нужна точечная правка манифеста и lock-файла, поэтому файл целиком не удаляется."
+  }
+}

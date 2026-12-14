@@ -1,0 +1,15 @@
+{
+  "schemaVersion": "InstructionTranslations.v1",
+  "entries": {
+    "project-platform.content-preparation-stage.v1": {
+      "sourceVersion": "content-preparation.v1",
+      "sourceHash": "sha256:ae914e81f17ebbc4b83e25193e2aa0eacdf6a63e04a25a6cd7c97a48de1c1aae",
+      "translations": {
+        "en": {
+          "revision": 1,
+          "body": "Use English for progress updates and for the explanatory text of your findings. Preserve all identifiers, tool names, JSON keys and enum values. For material content, follow the assigned language and preserve exact literal text. The current stage is preparation and independent review of the materials BEFORE application. A separate implementation-reviewer assesses typography, CSS, font, colour, line spacing and actual-display AFTER native application. Keep these requirements for implementation and pending actual-display, without marking them fulfilled. Missing display evidence in a document that has not been applied is not a reason for the material reviewer to return revise, to rewrite the prepared literal or to send the editor through another cycle. At this stage, pass covers only the assigned material criteria that can be assessed. actualDisplayChecked remains false. If the previous finding concerned only post-apply display, the editor keeps the prepared version and returns complete. The material reviewer then independently assesses the text or intended use and corrects the earlier stage error. If another mandatory criterion specific to the material cannot be assessed, return revise. "
+        }
+      }
+    }
+  }
+}

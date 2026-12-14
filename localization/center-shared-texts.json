@@ -1,0 +1,474 @@
+{
+  "cc.shared.recordNumber": [
+    "Запись {number}",
+    "Record {number}"
+  ],
+  "cc.shared.savedSectionDataNeedsUpdating": [
+    "Сохранённые данные раздела требуют обновления.",
+    "Saved section data needs updating."
+  ],
+  "cc.shared.previouslyRetrievedDataThePageCouldNotBeRefreshedTheDataIsNotConfirmedToBeUpToDate": [
+    "Ранее полученные данные: обновить эту страницу не удалось, актуальность не подтверждена.",
+    "Previously retrieved data: the page could not be refreshed. The data is not confirmed to be up to date."
+  ],
+  "cc.shared.dataRetrievedFromANativeSource": [
+    "Данные получены из native-источника.",
+    "Data retrieved from a native source."
+  ],
+  "cc.shared.dataIsPartialMissingInformationDoesNotCountAsASuccessfulResult": [
+    "Данные получены частично. Отсутствующие сведения не считаются успешным результатом.",
+    "Data is partial. Missing information does not count as a successful result."
+  ],
+  "cc.shared.whyTheDataIsIncompleteCount": [
+    "Причины неполноты ({count})",
+    "Why the data is incomplete ({count})"
+  ],
+  "cc.shared.pause": [
+    "Пауза",
+    "Pause"
+  ],
+  "cc.shared.notSet": [
+    "Не установлена",
+    "Not set"
+  ],
+  "cc.shared.noSeparateTaskRecord": [
+    "Нет отдельной записи задачи",
+    "No separate task record"
+  ],
+  "cc.shared.manualPauses": [
+    "Ручные паузы",
+    "Manual pauses"
+  ],
+  "cc.shared.application": [
+    "Программа",
+    "Application"
+  ],
+  "cc.shared.project": [
+    "Проект",
+    "Project"
+  ],
+  "cc.shared.task": [
+    "Задача",
+    "Task"
+  ],
+  "cc.shared.sharedAccessAndSlots": [
+    "Общий доступ и слоты",
+    "Shared access and slots"
+  ],
+  "cc.shared.acceptingRequests": [
+    "Приём запросов",
+    "Accepting requests"
+  ],
+  "cc.shared.waitingForProvider": [
+    "Ожидание провайдера",
+    "Waiting for provider"
+  ],
+  "cc.shared.slotsInUse": [
+    "Занято слотов",
+    "Slots in use"
+  ],
+  "cc.shared.availableSlots": [
+    "Доступно слотов",
+    "Available slots"
+  ],
+  "cc.shared.concurrencyLimit": [
+    "Предел параллельности",
+    "Concurrency limit"
+  ],
+  "cc.shared.pauseLevelsAreIndependentTheOwningComponentConfirmsAccessAndCompletionOfAStopViewingDoesNotLiftBlock": [
+    "Уровни пауз независимы. Доступ и завершение остановки подтверждаются владельцем; просмотр не снимает блокировки или удержания.",
+    "Pause levels are independent. The owning component confirms access and completion of a stop; viewing does not lift blocks or holds."
+  ],
+  "cc.shared.hold": [
+    "Удержание",
+    "Hold"
+  ],
+  "cc.shared.reason": [
+    "Причина",
+    "Reason"
+  ],
+  "cc.shared.start": [
+    "Начало",
+    "Start"
+  ],
+  "cc.shared.modelRequired": [
+    "Модель нужна",
+    "Model required"
+  ],
+  "cc.shared.accountGeneration": [
+    "Поколение аккаунта",
+    "Account generation"
+  ],
+  "cc.shared.noSeparateResourceRequestsAppearOnTheAvailablePageThisDoesNotProveThatUnknownHoldsHaveBeenReleased": [
+    "В доступной странице нет отдельных запросов ресурсов. Это не доказательство освобождения неизвестных удержаний.",
+    "No separate resource requests appear on the available page. This does not prove that unknown holds have been released."
+  ],
+  "cc.shared.queueRootsAndStateSource": [
+    "Очередь, roots и источник состояния",
+    "Queue, roots and state source"
+  ],
+  "cc.shared.theSourceOfSharedAccountLimitsIsUnavailable": [
+    "Источник общих лимитов аккаунта недоступен.",
+    "The source of shared account limits is unavailable."
+  ],
+  "cc.shared.planPreparation": [
+    "Подготовка плана",
+    "Plan preparation"
+  ],
+  "cc.shared.ideaOperation": [
+    "Операция идеи",
+    "Idea operation"
+  ],
+  "cc.shared.serviceOperation": [
+    "Служебная операция",
+    "Service operation"
+  ],
+  "cc.shared.unknownTool": [
+    "Неизвестный инструмент",
+    "Unknown tool"
+  ],
+  "cc.shared.savedTestRun": [
+    "Сохранённый запуск проб",
+    "Saved test run"
+  ],
+  "cc.shared.savedAnalysis": [
+    "Сохранённый анализ",
+    "Saved analysis"
+  ],
+  "cc.shared.savedChange": [
+    "Сохранённое изменение",
+    "Saved change"
+  ],
+  "cc.shared.backToProgress": [
+    "К ходу",
+    "Back to progress"
+  ],
+  "cc.shared.returnToThisRunSParts": [
+    "Вернуться к частям этого запуска",
+    "Return to this run’s parts"
+  ],
+  "cc.shared.toSection": [
+    "К разделу",
+    "To section"
+  ],
+  "cc.shared.returnToSection": [
+    "← Вернуться к разделу",
+    "← Return to section"
+  ],
+  "cc.shared.returnToTheSameSection": [
+    "Вернуться к тому же разделу",
+    "Return to the same section"
+  ],
+  "cc.shared.toTask": [
+    "К задаче",
+    "To task"
+  ],
+  "cc.shared.returnFromTheSavedOperationToTheTask": [
+    "Вернуться от сохранённой операции к задаче",
+    "Return from the saved operation to the task"
+  ],
+  "cc.shared.fromStart": [
+    "Сначала",
+    "From start"
+  ],
+  "cc.shared.firstPage": [
+    "Первая страница",
+    "First page"
+  ],
+  "cc.shared.toTheFirstPageOfThisSection": [
+    "К первой странице этого раздела",
+    "To the first page of this section"
+  ],
+  "cc.shared.archived": [
+    "В архиве",
+    "Archived"
+  ],
+  "cc.shared.movingToTrash": [
+    "Перемещается в корзину",
+    "Moving to trash"
+  ],
+  "cc.shared.inTrash": [
+    "В корзине",
+    "In trash"
+  ],
+  "cc.shared.selectedRun": [
+    "Выбранный запуск",
+    "Selected run"
+  ],
+  "cc.shared.roleHistory": [
+    "История ролей",
+    "Role history"
+  ],
+  "cc.shared.planDraft": [
+    "Черновик плана",
+    "Plan draft"
+  ],
+  "cc.shared.planDraftingStageSaved": [
+    "Сохранён этап составления плана",
+    "Plan drafting stage saved"
+  ],
+  "cc.shared.structureReviewStageSaved": [
+    "Сохранён этап проверки структуры",
+    "Structure review stage saved"
+  ],
+  "cc.shared.groupPreparationStageSaved": [
+    "Сохранён этап подготовки групп",
+    "Group preparation stage saved"
+  ],
+  "cc.shared.planReviewStageSaved": [
+    "Сохранён этап проверки плана",
+    "Plan review stage saved"
+  ],
+  "cc.shared.checkPreparationStageSaved": [
+    "Сохранён этап подготовки проверок",
+    "Check preparation stage saved"
+  ],
+  "cc.shared.planReady": [
+    "План готов",
+    "Plan ready"
+  ],
+  "cc.shared.planOutdated": [
+    "План устарел",
+    "Plan outdated"
+  ],
+  "cc.shared.preparationBlocked": [
+    "Подготовка заблокирована",
+    "Preparation blocked"
+  ],
+  "cc.shared.savedStop": [
+    "Сохранённая остановка",
+    "Saved stop"
+  ],
+  "cc.shared.savedPause": [
+    "Сохранённая пауза",
+    "Saved pause"
+  ],
+  "cc.shared.savedResult": [
+    "Сохранённый результат",
+    "Saved result"
+  ],
+  "cc.shared.attentionNeeded": [
+    "Нужно внимание",
+    "Attention needed"
+  ],
+  "cc.shared.waiting": [
+    "Ожидание",
+    "Waiting"
+  ],
+  "cc.shared.runNotConfirmed": [
+    "Запуск не подтверждён",
+    "Run not confirmed"
+  ],
+  "cc.shared.checkDraft": [
+    "Черновик проверки",
+    "Check draft"
+  ],
+  "cc.shared.checkApproval": [
+    "Согласование проверки",
+    "Check approval"
+  ],
+  "cc.shared.awaitingFindingsReview": [
+    "Ожидает разбора находок",
+    "Awaiting findings review"
+  ],
+  "cc.shared.scopeApproval": [
+    "Согласование области",
+    "Scope approval"
+  ],
+  "cc.shared.planApproval": [
+    "Согласование плана",
+    "Plan approval"
+  ],
+  "cc.shared.resultsReconciliation": [
+    "Сверка результатов",
+    "Results reconciliation"
+  ],
+  "cc.shared.fixApproval": [
+    "Согласование исправлений",
+    "Fix approval"
+  ],
+  "cc.shared.awaitingAuthorization": [
+    "Ожидает разрешения",
+    "Awaiting authorization"
+  ],
+  "cc.shared.recoveryRequired": [
+    "Требует восстановления",
+    "Recovery required"
+  ],
+  "cc.shared.ideaBasis": [
+    "Основание идеи",
+    "Idea basis"
+  ],
+  "cc.shared.ideaDevelopment": [
+    "Проработка идеи",
+    "Idea development"
+  ],
+  "cc.shared.technicalSpecification": [
+    "Техническое задание",
+    "Technical specification"
+  ],
+  "cc.shared.applicationPaused": [
+    "Пауза программы",
+    "Application paused"
+  ],
+  "cc.shared.projectPaused": [
+    "Пауза проекта",
+    "Project paused"
+  ],
+  "cc.shared.taskPaused": [
+    "Пауза задачи",
+    "Task paused"
+  ],
+  "cc.shared.pausedAfterClosing": [
+    "Пауза после закрытия",
+    "Paused after closing"
+  ],
+  "cc.shared.activitySourceUnavailable": [
+    "Источник активности недоступен",
+    "Activity source unavailable"
+  ],
+  "cc.shared.detailsLoadWhenOpened": [
+    "Подробности загружаются при открытии",
+    "Details load when opened"
+  ],
+  "cc.shared.summaryDataUnavailable": [
+    "Краткие данные недоступны",
+    "Summary data unavailable"
+  ],
+  "cc.shared.savedRecoveryPoint": [
+    "Сохранённая точка восстановления",
+    "Saved recovery point"
+  ],
+  "cc.shared.modelAccessNotConfirmed": [
+    "Доступ модели не подтверждён",
+    "Model access not confirmed"
+  ],
+  "cc.shared.resourceBusy": [
+    "Ресурс занят",
+    "Resource busy"
+  ],
+  "cc.shared.taskDiscussion": [
+    "Обсуждение задания",
+    "Task discussion"
+  ],
+  "cc.shared.workCompleted": [
+    "Работа завершена",
+    "Work completed"
+  ],
+  "cc.shared.stageNeedsClarification": [
+    "Этап требует уточнения",
+    "Stage needs clarification"
+  ],
+  "cc.shared.roleOperationsSeparateFromTests": [
+    "Ролевые операции отдельно от тестов",
+    "Role operations separate from tests"
+  ],
+  "cc.shared.someTestsFailed": [
+    "Есть неуспешные тесты",
+    "Some tests failed"
+  ],
+  "cc.shared.individualElementDescriptionErrorsCount": [
+    "Ошибки описания отдельных элементов · {count}",
+    "Individual element description errors · {count}"
+  ],
+  "cc.shared.reviewFindingsCount": [
+    "Есть замечания проверки · {count}",
+    "Review findings · {count}"
+  ],
+  "cc.shared.reviewNeedsAttention": [
+    "Проверка требует внимания",
+    "Review needs attention"
+  ],
+  "cc.shared.partialAutomatedTestResult": [
+    "Частичный результат автотестов",
+    "Partial automated test result"
+  ],
+  "cc.shared.automatedTestResultIsOutdated": [
+    "Результат автотестов устарел",
+    "Automated test result is outdated"
+  ],
+  "cc.shared.reasonNeedsClarification": [
+    "Причина требует уточнения",
+    "Reason needs clarification"
+  ],
+  "cc.shared.ideaDiscussion": [
+    "Обсуждение идеи",
+    "Idea discussion"
+  ],
+  "cc.shared.noActiveStage": [
+    "Нет активного этапа",
+    "No active stage"
+  ],
+  "cc.shared.stageNotConfirmed": [
+    "Этап не подтверждён",
+    "Stage not confirmed"
+  ],
+  "cc.shared.runNumber": [
+    "Запуск {number}",
+    "Run {number}"
+  ],
+  "cc.shared.current": [
+    " · текущий",
+    " · current"
+  ],
+  "cc.shared.resume": [
+    "Продолжить",
+    "Resume"
+  ],
+  "cc.shared.stop": [
+    "Стоп",
+    "Stop"
+  ],
+  "cc.shared.archive": [
+    "В архив",
+    "Archive"
+  ],
+  "cc.shared.moveToTrash": [
+    "В корзину",
+    "Move to trash"
+  ],
+  "cc.shared.restore": [
+    "Восстановить",
+    "Restore"
+  ],
+  "cc.shared.pauseSelectedTask": [
+    "Пауза выбранной задачи",
+    "Pause selected task"
+  ],
+  "cc.shared.resumeSelectedTask": [
+    "Продолжить выбранной задачи",
+    "Resume selected task"
+  ],
+  "cc.shared.stopSelectedTask": [
+    "Стоп выбранной задачи",
+    "Stop selected task"
+  ],
+  "cc.shared.archiveSelectedTask": [
+    "В архив выбранной задачи",
+    "Archive selected task"
+  ],
+  "cc.shared.moveSelectedTaskToTrash": [
+    "В корзину выбранной задачи",
+    "Move selected task to trash"
+  ],
+  "cc.shared.restoreSelectedTask": [
+    "Восстановить выбранной задачи",
+    "Restore selected task"
+  ],
+  "cc.generatedTitle": [
+    "{title}{suffix}",
+    "{title}{suffix}"
+  ],
+  "cc.historyRun": [
+    "{run}{current}",
+    "{run}{current}"
+  ],
+  "cc.dateValue": [
+    "{value}",
+    "{value}"
+  ],
+  "cc.dateSuffix": [
+    " · {value}",
+    " · {value}"
+  ]
+}

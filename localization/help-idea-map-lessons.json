@@ -1,0 +1,58 @@
+{
+ "help.locale.lesson.tour.ideas.spaces.title": [
+  "Два пространства карты",
+  "Two map spaces"
+ ],
+ "help.locale.lesson.tour.ideas.spaces.text": [
+  "В «Моих идеях» находятся ваши обычные капсулы и материалы. «Реализация» показывает отдельную карту проекта. Переключение пространства не запускает внедрение.",
+  "My ideas contains your ordinary capsules and materials. Implementation map shows a separate project map. Switching spaces does not start implementation."
+ ],
+ "help.locale.lesson.tour.ideas.create.title": [
+  "Добавление элементов",
+  "Adding elements"
+ ],
+ "help.locale.lesson.tour.ideas.create.text": [
+  "В этой группе добавляются обычные элементы полотна. Для заметки, файла, изображения, музыки и ссылки есть свои формы. Обучение показывает команды без создания капсул.",
+  "This group adds ordinary canvas elements. Notes, files, images, music and links each have their own form. The tutorial shows the commands without creating capsules."
+ ],
+ "help.locale.lesson.tour.ideas.organize.title": [
+  "Группы и шаблоны",
+  "Groups and templates"
+ ],
+ "help.locale.lesson.tour.ideas.organize.text": [
+  "Группы объединяют связанные элементы, а шаблоны помогают добавлять повторяющиеся капсулы. Размещение можно упорядочить отдельной командой. Эти действия не заменяют редактирование документов.",
+  "Groups bring related elements together, while templates help add recurring capsules. A separate command can organize their arrangement. These actions do not replace document editing."
+ ],
+ "help.locale.lesson.tour.ideas.capsule.title": [
+  "Действия капсулы",
+  "Capsule actions"
+ ],
+ "help.locale.lesson.tour.ideas.capsule.text": [
+  "У выбранной капсулы доступны действия её типа: редактирование, чтение и другие штатные команды. Копия и шаблон имеют разное назначение. Удаление выполняется только вашим явным действием.",
+  "The selected capsule offers actions for its type: editing, reading and other standard commands. A copy and a template serve different purposes. Deletion happens only through your explicit action."
+ ],
+ "help.locale.lesson.tour.ideas.search.title": [
+  "Поиск капсул",
+  "Search capsules"
+ ],
+ "help.locale.lesson.tour.ideas.search.text": [
+  "Поиск находится справа и относится к активному пространству. Выберите найденную капсулу, чтобы перейти к ней. Слева остаются добавление элементов и управление.",
+  "Search is on the right and applies to the active space. Select a capsule in the results to navigate to it. Adding elements and other controls remain on the left."
+ ],
+ "help.locale.lesson.tour.realization.map.title": [
+  "Карта реализации",
+  "Implementation map"
+ ],
+ "help.locale.lesson.tour.realization.map.text": [
+  "Эта карта показывает капсулы реализации текущего проекта. Выбор капсулы открывает её сведения, документ и доступное оглавление. Данные обычных идей сюда не подставляются.",
+  "This map shows the current project’s implementation capsules. Selecting a capsule opens its details, document and available outline. Data from ordinary ideas is not substituted here."
+ ],
+ "help.locale.lesson.tour.realization.update.title": [
+  "Поиск и состав обновления",
+  "Search and update set"
+ ],
+ "help.locale.lesson.tour.realization.update.text": [
+  "Поиск помогает найти нужную капсулу реализации. Включение в состав обновления и запуск обновления выполняются отдельно. Перед запуском проверьте режим и область.",
+  "Search helps find the required implementation capsule. Including it in the update set and starting the update are separate actions. Check the mode and scope before starting."
+ ]
+}

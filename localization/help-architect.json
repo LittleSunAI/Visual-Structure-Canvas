@@ -1,0 +1,257 @@
+{
+  "schemaVersion": 1,
+  "entries": {
+    "architect.new": {
+      "label": [
+        "New idea"
+      ],
+      "text": [
+        "Opens creation of a new idea for development. Specify the concept and source materials in the form. Existing ideas remain available in the list."
+      ],
+      "sourceHash": "581fe1a4b5d04158a713e2b01293e556ba0c31cff5fbaad57ef1c62b7db1da14"
+    },
+    "architect.ideas": {
+      "label": [
+        "Ideas"
+      ],
+      "text": [
+        "Opens the selected idea and its saved materials. Documents and stages belong to this idea. Changing ideas does not automatically create a new document version."
+      ],
+      "sourceHash": "124102030513413cd488194f620f8c746b7ffc7b76a53e874cfe343da2e25762"
+    },
+    "architect.archive": {
+      "label": [
+        "Idea archive"
+      ],
+      "text": [
+        "Moves the selected idea to the archive using the standard command. Archived ideas are available in the corresponding list section. Archiving differs from permanent deletion."
+      ],
+      "sourceHash": "ecbe9d00764be6e8af7b27ac8bf1096637375ff0724d399c04c0ba8d63049590"
+    },
+    "architect.delete": {
+      "label": [
+        "Delete idea"
+      ],
+      "text": [
+        "Invokes standard deletion of the selected idea. Check its name and details in the confirmation. This command can also remove a record whose capsule is missing, if the standard validation permits it."
+      ],
+      "sourceHash": "3c32cc473cbd53ebf3c45cc2053aaf0cb8eb148d8c53c3dd5da8506bacac59b3"
+    },
+    "architect.stages": {
+      "label": [
+        "Development stages"
+      ],
+      "text": [
+        "Navigates to the selected stage of this idea. Its documents, messages and actions are available there. Viewing a stage does not start its preparation."
+      ],
+      "sourceHash": "6b5e23a051df7e3f4752f3bf51569c761afa310446fdaf49ff46b04a98ee67f8"
+    },
+    "architect.document": {
+      "label": [
+        "Stage document"
+      ],
+      "text": [
+        "Navigates to a specific document of the selected idea. Check the document’s stage and version. A missing document is not replaced with material from another idea."
+      ],
+      "sourceHash": "930826b4843fb3688aad03427fb59d09dfdaba78f392e66bd0572d60fe8bff73"
+    },
+    "architect.outline": {
+      "label": [
+        "Document outline"
+      ],
+      "text": [
+        "Opens the available document’s outline. Select a heading to navigate to that part. The outline belongs to the current document and its version."
+      ],
+      "sourceHash": "1b5b35a7f6a38d0e77b9265e8eb583144d30d94e354f0d121d0de9e62def668a"
+    },
+    "architect.compare": {
+      "label": [
+        "Compare document"
+      ],
+      "text": [
+        "Opens the supported document comparison. Check the selected versions and material owner. Comparing does not itself accept a new version."
+      ],
+      "sourceHash": "88180f7a9324a36d9ccbaf911bbfbbfb8a5fd1da61a9105b7e18611376ef7d6f"
+    },
+    "architect.plan": {
+      "label": [
+        "Create plan"
+      ],
+      "text": [
+        "Starts plan preparation in the selected idea development. Check current materials and accepted decisions. This plan is not a user-facing plan field for final implementation reviews."
+      ],
+      "sourceHash": "ecedf9ce4ec3f986971be3195e53c0fc905f004adcb1bc22e7662bcf2ad37931"
+    },
+    "architect.exchange": {
+      "label": [
+        "Document exchange"
+      ],
+      "text": [
+        "Opens the standard exchange window for idea development materials. Prepare an export or import and check its contents there. Opening the window does not confirm document replacement."
+      ],
+      "sourceHash": "9585bce1a781e43df1006fbd4f9220642e6a492f971734fdfd19d667c1d65b8f"
+    },
+    "architect.export": {
+      "label": [
+        "Prepare export"
+      ],
+      "text": [
+        "Prepares export of materials from the selected idea development. Check the included documents and their versions. Export preparation does not change the source documents."
+      ],
+      "sourceHash": "c9555f926d7e435480390f42f6e7ca4edb6e3e219fab91ba86375f7a6f5477f8"
+    },
+    "architect.import": {
+      "label": [
+        "Prepare import"
+      ],
+      "text": [
+        "Opens preparation for importing idea development materials. Check the source, mode and possible conflicts. Documents are replaced only after separate confirmation."
+      ],
+      "sourceHash": "6cbc7305e7166134f7ff22e0e51739c5ba3fd75ddd42b52a840433f5498e0243"
+    },
+    "architect.import-commit": {
+      "label": [
+        "Confirm import"
+      ],
+      "text": [
+        "Applies the prepared import to the specified idea development. Check the contents and conflict resolution before confirming. It changes the documents listed in the exchange window for the selected development."
+      ],
+      "sourceHash": "2e5107d3d85bba0caea52c2308e36f8cc4983d1cfc23f6c69ef6a67f87f1dd5b"
+    },
+    "architect.snapshot": {
+      "label": [
+        "Exchange snapshots"
+      ],
+      "text": [
+        "Shows snapshots of the materials selected for exchange. Compare them with current document versions. Exchange snapshots and emergency project drafts are different mechanisms."
+      ],
+      "sourceHash": "e3e1365b8f8252beca8744cfd91d157bc962d48fe8e96616490b22b2dd28312b"
+    },
+    "architect.context-menu": {
+      "label": [
+        "Right-click navigation"
+      ],
+      "text": [
+        "Opens a compact navigation menu for stages and documents. Nested lists appear beside the selected row, taking the window edge into account. The menu also works over a document unless the target is an input editor with its own menu."
+      ],
+      "sourceHash": "4632009e86d27faa4303ae76225f99387a4e78b45d97e3e26e923b5323bcb269"
+    },
+    "architect.foundation": {
+      "label": [
+        "Initial concept"
+      ],
+      "text": [
+        "Contains the initial description of the idea to develop. Describe the desired result and significant constraints. Documents are prepared through a separate command."
+      ],
+      "sourceHash": "76eab1e9859340c5691a69e8beabc988b3175b3d5ee34189daed42c364769f64"
+    },
+    "architect.material": {
+      "label": [
+        "Add material to idea"
+      ],
+      "text": [
+        "Adds source material to the selected idea. Check the set of materials before preparing documents. Each material should relate to this idea’s concept."
+      ],
+      "sourceHash": "36eec7c55241e4b5363c8d4f15016476a5747ce5570b40bdf8599ca8d1885070"
+    },
+    "architect.launch": {
+      "label": [
+        "Start idea development"
+      ],
+      "text": [
+        "Starts the supported development of the initial concept. Check the idea description, materials and access. Opening the idea page does not start this work automatically."
+      ],
+      "sourceHash": "7852fe6b3de698a93258a99a1b5d9b27cc7c5a0cf0a6e68ba2c1442229c996dc"
+    },
+    "architect.stop": {
+      "label": [
+        "Stop idea development"
+      ],
+      "text": [
+        "Stops the supported work on the initial concept. Check the selected idea’s state before stopping it. This command does not delete materials already saved."
+      ],
+      "sourceHash": "496b01b267038e9f2b87a385cf59427724a6972c9476b5209dbe820c07dfb2a0"
+    },
+    "architect.restore": {
+      "label": [
+        "Restore idea from archive"
+      ],
+      "text": [
+        "Returns the selected archived idea to the working list. Check the name before restoring it. Restoring a record does not repeat document preparation."
+      ],
+      "sourceHash": "6b1a1c21ade9a9a8fccd427726366056ad1ae266b6aa75363752d29354dc1347"
+    },
+    "architect.access": {
+      "label": [
+        "Idea development access"
+      ],
+      "text": [
+        "Determines permitted access during this idea development. Check the scope for reading and changing files. Granting access does not replace the assignment itself."
+      ],
+      "sourceHash": "015d761a042e7bc2c1fa620dcfbf2f0286b02e518dc2265052f9547b6ffb31ce"
+    },
+    "architect.participation": {
+      "label": [
+        "Development participation"
+      ],
+      "text": [
+        "Determines autonomy during idea development. Choose which decisions should be discussed with you. This parameter does not expand file access."
+      ],
+      "sourceHash": "b585f146758ff502efd7db1d4ea93fd3cf290d4b87348ae798aab423e4fc9e30"
+    },
+    "architect.exchange-conflict": {
+      "label": [
+        "Import conflict"
+      ],
+      "text": [
+        "Shows differences between imported material and current documents. Compare versions and choose a supported resolution. Opening the window does not mean the conflict is resolved."
+      ],
+      "sourceHash": "8fe8d57a1add5e68ac9b4a782ea8d7a5b5474b7058db31a09a737dbd0edfe79c"
+    },
+    "architect.exchange-merge": {
+      "label": [
+        "Merge materials"
+      ],
+      "text": [
+        "Opens preparation for merging exchange materials. Check the contents and differences before applying. Preparing a merge does not replace separate confirmation of the result."
+      ],
+      "sourceHash": "1b6743a59130fad0edbf4c9f649091b787fec9d27e1753652e82c8438b0fb28b"
+    },
+    "architect.exchange-replace": {
+      "label": [
+        "Replace material"
+      ],
+      "text": [
+        "Selects the supported replacement of a material during exchange. Check the document owner and version before confirming. Replacement differs from saving a separate copy."
+      ],
+      "sourceHash": "f72005beb0e64e4d7cb99a35bb07d9b3a55626e9e82768e9c7c1f13d48a6bd1c"
+    },
+    "architect.exchange-copy": {
+      "label": [
+        "Save copy"
+      ],
+      "text": [
+        "Saves the supported copy of an exchange material. Check the contents and destination in the standard form. A copy does not mean the imported version is accepted into the current idea."
+      ],
+      "sourceHash": "94b1215563943049ddc2e3fcf28ea8cbec2ee0745723fafe0db1427a8c1efaf6"
+    },
+    "architect.surface": {
+      "label": [
+        "Idea development canvas"
+      ],
+      "text": [
+        "Contains the selected idea’s stages and documents. Read materials in the context of their stage and version. If no idea is selected, the canvas shows its initial state without substituting documents from another idea."
+      ],
+      "sourceHash": "16b86a458686b544ccd0191a43bbe19bedc8c26e34afa4c46ff117093881b32b"
+    },
+    "architect.right-panel": {
+      "label": [
+        "Development details and search"
+      ],
+      "text": [
+        "The right panel shows details and search for the selected idea development. Documents and results belong to a specific idea. Missing material is not replaced with data from another idea."
+      ],
+      "sourceHash": "a642883f9137126b915ee3d11311dce07391bd9922636d56aa2aa41261b2d92c"
+    }
+  }
+}

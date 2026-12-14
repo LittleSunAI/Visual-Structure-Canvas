@@ -1,0 +1,1451 @@
+{
+  "codeMap.search.openProjectFirst": ["Сначала откройте проект.", "Open a project first."],
+  "codeMap.search.queryRequired": ["Введите название или слова из описания.", "Enter a name or words from the description."],
+  "codeMap.folder.crumbPathTitle": ["Показать полный путь", "Show full path"],
+  "codeMap.create.nameRequired": ["Введите имя нового объекта.", "Enter a name for the new item."],
+  "codeMap.create.nameInvalid": ["Введите корректное имя нового объекта.", "Enter a valid name for the new item."],
+  "codeMap.create.nameTooLong": ["Имя не должно быть длиннее 255 символов.", "The name must be 255 characters or fewer."],
+  "codeMap.create.nameCharacters": ["Имя содержит запрещённые символы.", "The name contains characters that are not allowed."],
+  "codeMap.create.nameEnding": ["Имя не может заканчиваться точкой или пробелом.", "The name cannot end with a period or a space."],
+  "codeMap.create.nameReserved": ["Это имя зарезервировано Windows.", "This name is reserved by Windows."],
+  "codeMap.create.alreadyExists": ["Объект «{name}» уже существует.", "An item named “{name}” already exists."],
+  "codeMap.create.failed": ["Не удалось создать объект.", "Could not create the item."],
+  "codeMap.create.failedDetail": ["{detail}", "Could not create the item: {detail}"],
+  "codeMap.work.openProject": ["Откройте папку проекта, чтобы построить карту кода.", "Open a project folder to build its code map."],
+  "codeMap.work.noProject": ["Проект не открыт", "No project is open"],
+  "codeMap.tree.notLoaded": ["Дерево файлов ещё не загружено.", "The project file tree has not been loaded."],
+  "codeMap.work.loading": ["Загружаем карту проекта…", "Loading the project map…"],
+  "codeMap.work.preparing": ["Проверяем и подготавливаем карту кода…", "Checking and preparing the code map…"],
+  "codeMap.work.invalidStorage": ["Не удалось построить карту кода: Существующее хранилище карты кода повреждено.", "Could not build the code map: its existing storage is damaged."],
+  "codeMap.work.buildFailed": ["Не удалось построить карту кода: {detail}", "Could not build the code map: {detail}"],
+  "codeMap.work.buildFailedUnknown": ["Не удалось построить карту кода: неизвестная ошибка", "Could not build the code map: unknown error"],
+  "codeMap.work.scanning": ["Сканируем исходный код и обновляем капсулы…", "Scanning source code and updating capsules…"],
+  "codeMap.work.scanCancelled": ["Сканирование отменено. Текущая карта не изменена.", "Scan cancelled. The current map is unchanged."],
+  "codeMap.work.scanCancelledNotice": ["Сканирование отменено — текущая карта сохранена", "Scan cancelled. The current map was kept."],
+  "codeMap.work.refreshingTree": ["Обновляем структуру папок и файлов без сканирования исходного кода…", "Refreshing folders and files without scanning source code…"],
+  "codeMap.work.refreshTreeFailed": ["Не удалось обновить папки: {detail}", "Could not refresh folders: {detail}"],
+  "codeMap.work.refreshTreeFailedUnknown": ["Не удалось обновить папки: ошибка", "Could not refresh folders: unknown error"],
+  "codeMap.work.refreshTreeNotice": ["Папки и файлы обновлены: {folders} · {files}", "Folders and files refreshed: {folders} · {files}"],
+  "codeMap.work.refreshTreeFeedback": ["Структура проекта перечитана: {folders} · {files}. Исходный код не сканировался.", "Project structure refreshed: {folders} · {files}. Source code was not scanned."],
+  "codeMap.work.descriptionCodeStarted": ["Расшифровка назначения кода запущена.", "Code purpose analysis started."],
+  "codeMap.work.descriptionFilesStarted": ["Расшифровка файлов и папок запущена.", "File and folder analysis started."],
+  "codeMap.work.descriptionInProgress": ["Расшифровка уже выполняется.", "Analysis is already running."],
+  "codeMap.work.descriptionFailed": ["Не удалось запустить расшифровку: {detail}", "Could not start analysis: {detail}"],
+  "codeMap.work.descriptionFailedUnknown": ["Не удалось запустить расшифровку: ошибка", "Could not start analysis: unknown error"],
+  "codeMap.work.deleteConfirmOpened": ["Открыто отдельное окно подтверждения удаления.", "The delete confirmation opened in a separate window."],
+  "codeMap.work.deletePrepareFailed": ["Не удалось подготовить удаление: {detail}", "Could not prepare the item for deletion: {detail}"],
+  "codeMap.work.deletePrepareFailedUnknown": ["Не удалось подготовить удаление: ошибка", "Could not prepare the item for deletion: unknown error"],
+  "codeMap.move.saveFirst": ["Сначала сохраните или отмените изменения открытого файла.", "Save or discard the changes to the open file first."],
+  "codeMap.move.destinationExists": ["В папке назначения уже существует «{name}».", "An item named “{name}” already exists in the destination folder."],
+  "codeMap.move.failed": ["{detail}", "Could not move the item: {detail}"],
+  "codeMap.move.fileAlreadyHere": ["Файл уже находится здесь.", "The file is already here."],
+  "codeMap.move.folderAlreadyHere": ["Папка уже находится здесь.", "The folder is already here."],
+  "codeMap.move.fileMoved": ["Файл перенесён: {path}", "File moved: {path}"],
+  "codeMap.move.folderMoved": ["Папка перенесена: {path}", "Folder moved: {path}"],
+  "codeMap.move.indexWarning": ["{result}. Не удалось обновить индекс: {detail}", "{result}. Could not update the index: {detail}"],
+  "codeMap.transition.switchView": ["Переключаем представление", "Switching views"],
+  "codeMap.transition.openCodeMap": ["Открываем карту кода", "Opening the code map"],
+  "codeMap.transition.returnIdeaMap": ["Возвращаем карту идей", "Returning to the idea map"],
+  "codeMap.transition.showSearch": ["Показываем результаты на карте папок", "Showing results on the folder map"],
+  "codeMap.transition.returnFolders": ["Возвращаем папки", "Returning to folders"],
+  "codeMap.transition.returnCode": ["Возвращаем представление кода", "Returning to the code view"],
+  "codeMap.transition.openFolder": ["Открываем папку", "Opening the folder"],
+  "codeMap.transition.returnProject": ["Возвращаем весь проект", "Returning to the full project"],
+  "codeMap.transition.openFileStructure": ["Открываем состав файла", "Opening the file structure"],
+  "codeMap.transition.openEditor": ["Открываем файл в редакторе", "Opening the file in the editor"],
+  "codeMap.transition.openFolderMap": ["Открываем карту папок", "Opening the folder map"],
+  "codeMap.transition.changeCodeView": ["Меняем способ просмотра кода", "Changing the code view"],
+  "codeMap.transition.returnMap": ["Возвращаемся к карте", "Returning to the map"],
+  "codeMap.canvas.structureProject": [
+    "Структура · проект",
+    "Structure · project"
+  ],
+  "codeMap.canvas.root": [
+    "Корень карты",
+    "Map root"
+  ],
+  "codeMap.canvas.level": [
+    "Уровень {level} · {name}",
+    "Level {level} · {name}"
+  ],
+  "codeMap.canvas.objects": [
+    "{count} объектов",
+    "Objects: {count}"
+  ],
+  "codeMap.canvas.project": [
+    "Проект",
+    "Project"
+  ],
+  "codeMap.canvas.callChains": [
+    "Цепочки функций",
+    "Function chains"
+  ],
+  "codeMap.canvas.fileSymbols": [
+    "{language} · {symbols}",
+    "{language} · {symbols}"
+  ],
+  "codeMap.canvas.findFile": [
+    "Поиск файла",
+    "Find a file"
+  ],
+  "codeMap.canvas.searchProject": [
+    "Поиск по проекту…",
+    "Search the project…"
+  ],
+  "codeMap.canvas.updated": [
+    "Карта кода обновлена · файлов: {files}, символов: {symbols}",
+    "Code map updated · files: {files}, symbols: {symbols}"
+  ],
+  "codeMap.canvas.built": [
+    "Карта кода построена · файлов: {files}, символов: {symbols}",
+    "Code map built · files: {files}, symbols: {symbols}"
+  ],
+  "codeMap.canvas.scanFailed": [
+    "Не удалось просканировать код: {detail}",
+    "Could not scan the code: {detail}"
+  ],
+  "codeMap.editor.title": [
+    "Редактор исходного кода",
+    "Source code editor"
+  ],
+  "codeMap.editor.choose": [
+    "Выберите исходный файл",
+    "Select a source file"
+  ],
+  "codeMap.editor.back": [
+    "← К карте",
+    "← Back to map"
+  ],
+  "codeMap.editor.revert": [
+    "Вернуть",
+    "Revert"
+  ],
+  "codeMap.editor.full": [
+    "На весь экран",
+    "Full screen"
+  ],
+  "codeMap.editor.panels": [
+    "Вернуть панели",
+    "Restore panels"
+  ],
+  "codeMap.editor.fullHelp": [
+    "Скрыть или показать боковые панели",
+    "Hide or show the side panels"
+  ],
+  "codeMap.editor.conflict": [
+    "Файл изменён вне приложения — черновик сохранён в редакторе.",
+    "The file changed outside the app. Your draft is still in the editor."
+  ],
+  "codeMap.editor.conflictStatus": [
+    "Внешнее изменение обнаружено. Выберите безопасное действие выше.",
+    "The file changed on disk. Choose how to proceed above."
+  ],
+  "codeMap.editor.conflictToast": [
+    "Файл изменился вне приложения — черновик не потерян",
+    "The file changed on disk. Your draft is still in the editor."
+  ],
+  "codeMap.editor.dirtyBeforeOpen": [
+    "Сначала сохраните или верните изменения открытого файла.",
+    "Save or revert changes to the open file first."
+  ],
+  "codeMap.editor.openFailed": [
+    "Не удалось открыть файл: {detail}",
+    "Could not open the file: {detail}"
+  ],
+  "codeMap.editor.saveFailed": [
+    "Не удалось сохранить файл: {detail}",
+    "Could not save the file: {detail}"
+  ],
+  "codeMap.editor.fileSaved": [
+    "Файл сохранён, карта обновлена",
+    "File saved and map updated"
+  ],
+  "codeMap.editor.compareReading": [
+    "Читаем…",
+    "Reading…"
+  ],
+  "codeMap.editor.comparisonExternal": [
+    "ВНЕШНЯЯ ВЕРСИЯ · {path}",
+    "VERSION ON DISK · {path}"
+  ],
+  "codeMap.editor.comparisonDraft": [
+    "ВАШ ЧЕРНОВИК",
+    "YOUR DRAFT"
+  ],
+  "codeMap.editor.externalReadFailed": [
+    "Не удалось прочитать внешнюю версию: {detail}",
+    "Could not read the version on disk: {detail}"
+  ],
+  "codeMap.editor.draftCopySaved": [
+    "Черновик сохранён отдельной копией",
+    "Draft saved as a separate copy"
+  ],
+  "codeMap.editor.draftCopyFailed": [
+    "Не удалось сохранить копию: {detail}",
+    "Could not save a copy: {detail}"
+  ],
+  "codeMap.editor.compare": [
+    "Сравнить",
+    "Compare"
+  ],
+  "codeMap.editor.reload": [
+    "Перечитать",
+    "Reload"
+  ],
+  "codeMap.editor.copy": [
+    "Сохранить копию",
+    "Save a copy"
+  ],
+  "codeMap.editor.overwrite": [
+    "Перезаписать",
+    "Overwrite"
+  ],
+  "codeMap.editor.versions": [
+    "Внешняя версия и черновик",
+    "External version and draft"
+  ],
+  "codeMap.editor.chooseInTree": [
+    "Выберите файл в дереве проекта",
+    "Select a file in the project tree"
+  ],
+  "codeMap.editor.chooseHint": [
+    "Код откроется здесь. Изменения сохраняются только по явной команде.",
+    "The code opens here. Use Save to write your changes."
+  ],
+  "codeMap.editor.unopened": [
+    "Файл не открыт",
+    "No file open"
+  ],
+  "codeMap.editor.dirty": [
+    "● Изменён",
+    "● Modified"
+  ],
+  "codeMap.editor.position": [
+    "Строка {line}, столбец {column}",
+    "Line {line}, column {column}"
+  ],
+  "codeMap.editor.opening": [
+    "Открываем файл…",
+    "Opening file…"
+  ],
+  "codeMap.editor.opened": [
+    "{language} · {size} байт · сохранение защищено хешем",
+    "{language} · bytes: {size} · saves verify the file hash"
+  ],
+  "codeMap.editor.saving": [
+    "Создаём ревизию и сохраняем…",
+    "Creating a revision and saving…"
+  ],
+  "codeMap.editor.indexing": [
+    "Сохранено · обновляем индекс…",
+    "Saved · updating index…"
+  ],
+  "codeMap.editor.saved": [
+    "Сохранено · ревизия: {revision}",
+    "Saved · revision: {revision}"
+  ],
+  "codeMap.editor.reverted": [
+    "Несохранённые изменения отменены",
+    "Unsaved changes reverted"
+  ],
+  "codeMap.editor.draftSaved": [
+    "Черновик сохранён отдельно: {path}",
+    "Draft saved separately: {path}"
+  ],
+  "codeMap.tree.navigation": [
+    "Навигация карты кода",
+    "Code map navigation"
+  ],
+  "codeMap.tree.accessible": [
+    "Дерево файлов проекта",
+    "Project file tree"
+  ],
+  "codeMap.tree.createFile": [
+    "Создать файл",
+    "Create a file"
+  ],
+  "codeMap.tree.createFolder": [
+    "Создать папку",
+    "Create a folder"
+  ],
+  "codeMap.tree.newFileInFolder": [
+    "Новый файл в выбранной папке",
+    "New file in the selected folder"
+  ],
+  "codeMap.tree.newFolderInFolder": [
+    "Новая папка в выбранной папке",
+    "New folder in the selected folder"
+  ],
+  "codeMap.tree.refresh": [
+    "Обновить структуру",
+    "Refresh the file tree"
+  ],
+  "codeMap.tree.collapseAll": [
+    "Свернуть все папки",
+    "Collapse all folders"
+  ],
+  "codeMap.tree.notOpen": [
+    "Проект не открыт",
+    "No project open"
+  ],
+  "codeMap.tree.unavailable": [
+    "Структура недоступна",
+    "File tree unavailable"
+  ],
+  "codeMap.tree.searchHelp": [
+    "Поиск физических папок и файлов по имени и пути",
+    "Search actual folders and files by name or path"
+  ],
+  "codeMap.tree.searchCount": [
+    "Найдено файлов: {total}",
+    "Files found: {total}"
+  ],
+  "codeMap.tree.searchLimited": [
+    "Найдено {total}. Показаны первые {count}; уточните запрос.",
+    "Found {total}. Showing the first {count}. Refine your search."
+  ],
+  "codeMap.tree.noMatches": [
+    "Совпадений нет.",
+    "No matches."
+  ],
+  "codeMap.tree.empty": [
+    "В выбранном проекте нет доступных файлов.",
+    "The selected project has no accessible files."
+  ],
+  "codeMap.tree.readFailed": [
+    "Не удалось прочитать дерево: {error}",
+    "Could not read the file tree: {error}"
+  ],
+  "codeMap.tree.dragDirectory": [
+    "{path}\nПеретащите на полотно, чтобы создать отдельную область",
+    "{path}\nDrag onto the canvas to create a separate area"
+  ],
+  "codeMap.tree.dragFile": [
+    "{path}\nУдерживайте левую кнопку мыши, чтобы перенести файл в папку",
+    "{path}\nHold the left mouse button to move the file to a folder"
+  ],
+  "codeMap.tree.collapseBranch": [
+    "Свернуть ветку",
+    "Collapse branch"
+  ],
+  "codeMap.tree.expandBranch": [
+    "Раскрыть ветку",
+    "Expand branch"
+  ],
+  "codeMap.tree.firstSymbols": [
+    "Показаны первые 160 символов. Используйте поиск по проекту.",
+    "Showing the first 160 symbols. Use project search to find more."
+  ],
+  "codeMap.tree.cancelCreation": [
+    "Отменить",
+    "Cancel"
+  ],
+  "codeMap.create.newFile": [
+    "Новый файл",
+    "New file"
+  ],
+  "codeMap.create.newFolder": [
+    "Новая папка",
+    "New folder"
+  ],
+  "codeMap.create.fileName": [
+    "Имя нового файла",
+    "New file name"
+  ],
+  "codeMap.create.folderName": [
+    "Имя новой папки",
+    "New folder name"
+  ],
+  "codeMap.create.itemName": [
+    "Имя нового объекта",
+    "New item name"
+  ],
+  "codeMap.create.filePlaceholder": [
+    "Имя файла.ext",
+    "filename.ext"
+  ],
+  "codeMap.create.fileExtension": [
+    "Имя файла с расширением",
+    "File name with extension"
+  ],
+  "codeMap.create.folderPlaceholder": [
+    "Имя папки",
+    "Folder name"
+  ],
+  "codeMap.create.destination": [
+    "Создать в: {path}",
+    "Create in: {path}"
+  ],
+  "codeMap.create.fileCreated": [
+    "Файл создан: {path}",
+    "File created: {path}"
+  ],
+  "codeMap.create.folderCreated": [
+    "Папка создана: {path}",
+    "Folder created: {path}"
+  ],
+  "codeMap.tree.kind.file": [
+    "file",
+    "File"
+  ],
+  "codeMap.tree.kind.function": [
+    "function",
+    "Function"
+  ],
+  "codeMap.tree.kind.method": [
+    "method",
+    "Method"
+  ],
+  "codeMap.tree.kind.class": [
+    "class",
+    "Class"
+  ],
+  "codeMap.tree.kind.interface": [
+    "interface",
+    "Interface"
+  ],
+  "codeMap.tree.kind.variable": [
+    "variable",
+    "Variable"
+  ],
+  "codeMap.canvas.legacyCategory": [
+    "{kind} · {path}",
+    "{kind} · {path}"
+  ],
+  "codeMap.canvas.legacyInside": [
+    "внутри: {count}",
+    "contains: {count}"
+  ],
+  "codeMap.canvas.legacyProject": [
+    "Кодовая карта проекта",
+    "Project code map"
+  ],
+  "codeMap.canvas.legacyExpand": [
+    "Показать следующий уровень",
+    "Show the next level"
+  ],
+  "codeMap.canvas.legacyCollapse": [
+    "Свернуть следующий уровень",
+    "Collapse the next level"
+  ],
+  "codeMap.canvas.legacyShowSource": [
+    "Показать код этой капсулы",
+    "Show the code in this capsule"
+  ],
+  "codeMap.canvas.legacyHideSource": [
+    "Скрыть код этой капсулы",
+    "Hide the code in this capsule"
+  ],
+  "codeMap.canvas.legacyLoading": [
+    "Загружаем исходный код…",
+    "Loading source code…"
+  ],
+  "codeMap.canvas.legacyRun": [
+    "Запустить функцию",
+    "Run function"
+  ],
+  "codeMap.tree.kind.project": [
+    "project",
+    "Project"
+  ],
+  "codeMap.tree.kind.folder": [
+    "folder",
+    "Folder"
+  ],
+  "codeMap.tree.kind.namespace": [
+    "namespace",
+    "Namespace"
+  ],
+  "codeMap.tree.kind.module": [
+    "module",
+    "Module"
+  ],
+  "codeMap.tree.kind.constructor": [
+    "constructor",
+    "Constructor"
+  ],
+  "codeMap.detail.folderMissing": [
+    "Папка больше не существует в структуре проекта.",
+    "The folder no longer exists in the project tree."
+  ],
+  "codeMap.detail.noSelection": [
+    "Выберите капсулу карты или файл проекта.",
+    "Select a map capsule or a project file."
+  ],
+  "codeMap.detail.noDescription": [
+    "Описание ещё не создано.",
+    "No description yet."
+  ],
+  "codeMap.detail.folder": [
+    "Папка",
+    "Folder"
+  ],
+  "codeMap.detail.code": [
+    "Код",
+    "Code"
+  ],
+  "codeMap.detail.document": [
+    "Документ",
+    "Document"
+  ],
+  "codeMap.detail.image": [
+    "Изображение",
+    "Image"
+  ],
+  "codeMap.detail.media": [
+    "Медиа",
+    "Media"
+  ],
+  "codeMap.detail.other": [
+    "Файл",
+    "File"
+  ],
+  "codeMap.detail.totalSize": [
+    "Общий размер",
+    "Total size"
+  ],
+  "codeMap.detail.fileCount": [
+    "Файлов внутри",
+    "Files in folder"
+  ],
+  "codeMap.detail.subfolders": [
+    "Вложенных папок",
+    "Subfolders"
+  ],
+  "codeMap.detail.functions": [
+    "Функций",
+    "Functions"
+  ],
+  "codeMap.detail.codeFiles": [
+    "Файлов кода",
+    "Source files"
+  ],
+  "codeMap.detail.lastModified": [
+    "Последнее изменение",
+    "Last modified"
+  ],
+  "codeMap.detail.contents": [
+    "Состав",
+    "Contents"
+  ],
+  "codeMap.detail.technical": [
+    "Технические данные",
+    "Technical details"
+  ],
+  "codeMap.detail.exactPath": [
+    "Точный путь",
+    "Exact path"
+  ],
+  "codeMap.detail.parent": [
+    "Родитель",
+    "Parent folder"
+  ],
+  "codeMap.detail.directContents": [
+    "Непосредственно",
+    "Direct contents"
+  ],
+  "codeMap.detail.description": [
+    "Описание",
+    "Description"
+  ],
+  "codeMap.detail.openContents": [
+    "Открыть содержимое",
+    "Open contents"
+  ],
+  "codeMap.detail.refreshDescription": [
+    "Обновить описание",
+    "Update description"
+  ],
+  "codeMap.detail.size": [
+    "Размер",
+    "Size"
+  ],
+  "codeMap.detail.language": [
+    "Язык",
+    "Language"
+  ],
+  "codeMap.detail.symbols": [
+    "Символов",
+    "Symbols"
+  ],
+  "codeMap.detail.classes": [
+    "Классов и модулей",
+    "Classes and modules"
+  ],
+  "codeMap.detail.relations": [
+    "Связей",
+    "Relationships"
+  ],
+  "codeMap.detail.warnings": [
+    "Предупреждения",
+    "Warnings"
+  ],
+  "codeMap.detail.scannerWarning": [
+    "Предупреждение сканера",
+    "Scanner warning"
+  ],
+  "codeMap.detail.languageUnknown": [
+    "Не определяется",
+    "Unknown"
+  ],
+  "codeMap.detail.noExtension": [
+    "без расширения",
+    "No extension"
+  ],
+  "codeMap.detail.filename": [
+    "Имя файла",
+    "File name"
+  ],
+  "codeMap.detail.extension": [
+    "Расширение",
+    "Extension"
+  ],
+  "codeMap.detail.modified": [
+    "Изменён",
+    "Modified"
+  ],
+  "codeMap.detail.index": [
+    "Индекс",
+    "Index"
+  ],
+  "codeMap.detail.inIndex": [
+    "В индексе карты",
+    "Indexed on the map"
+  ],
+  "codeMap.detail.unsupported": [
+    "Не поддерживается индексатором",
+    "Not supported by the indexer"
+  ],
+  "codeMap.detail.revision": [
+    "Ревизия",
+    "Revision"
+  ],
+  "codeMap.detail.openFile": [
+    "Открыть файл",
+    "Open file"
+  ],
+  "codeMap.detail.showOnMap": [
+    "Показать на карте",
+    "Show on map"
+  ],
+  "codeMap.detail.showRelations": [
+    "Показать связи",
+    "Show relationships"
+  ],
+  "codeMap.detail.openCode": [
+    "Открыть код в центре",
+    "Open code in the center"
+  ],
+  "codeMap.detail.codeSnippet": [
+    "Фрагмент кода",
+    "Code snippet"
+  ],
+  "codeMap.detail.showSnippet": [
+    "Показать фрагмент кода",
+    "Show code snippet"
+  ],
+  "codeMap.detail.lines": [
+    "Строки",
+    "Lines"
+  ],
+  "codeMap.detail.role": [
+    "Роль",
+    "Role"
+  ],
+  "codeMap.detail.significance": [
+    "Значимость",
+    "Significance"
+  ],
+  "codeMap.detail.operations": [
+    "Операций",
+    "Operations"
+  ],
+  "codeMap.detail.calls": [
+    "Вызовов",
+    "Calls"
+  ],
+  "codeMap.detail.signature": [
+    "Сигнатура",
+    "Signature"
+  ],
+  "codeMap.detail.parameters": [
+    "Параметры",
+    "Parameters"
+  ],
+  "codeMap.run.prepare": [
+    "Подготовить запуск",
+    "Prepare to run"
+  ],
+  "codeMap.run.result": [
+    "Последний результат",
+    "Last result"
+  ],
+  "codeMap.run.unavailable": [
+    "Для текущего выбора безопасный запуск недоступен. Выберите экспортируемую JavaScript- или Python-функцию.",
+    "Isolated execution is unavailable for this selection. Select an exported JavaScript or Python function."
+  ],
+  "codeMap.run.explicit": [
+    "Запуск только по явной команде в изолированном процессе.",
+    "Runs in an isolated process only when you request it."
+  ],
+  "codeMap.run.ready": [
+    "Параметры будут сформированы из сигнатуры функции. Код не запускается при выборе или сканировании.",
+    "Parameters come from the function signature. Selecting or scanning the function does not run it."
+  ],
+  "codeMap.relation.folder": [
+    "Связи папки",
+    "Folder relationships"
+  ],
+  "codeMap.relation.file": [
+    "Связи файла",
+    "File relationships"
+  ],
+  "codeMap.relation.indexContext": [
+    "по индексу кода, без линий на полотне",
+    "from the code index, without lines on the canvas"
+  ],
+  "codeMap.relation.throughFiles": [
+    "Через какие файлы",
+    "Files involved"
+  ],
+  "codeMap.relation.uses": [
+    "Использует",
+    "Uses"
+  ],
+  "codeMap.relation.usedIn": [
+    "Используется в",
+    "Used in"
+  ],
+  "codeMap.relation.libraries": [
+    "Внешние библиотеки",
+    "External libraries"
+  ],
+  "codeMap.relation.outgoing": [
+    "Исходящих",
+    "Outgoing"
+  ],
+  "codeMap.relation.incoming": [
+    "Входящих",
+    "Incoming"
+  ],
+  "codeMap.relation.external": [
+    "Внешних",
+    "External"
+  ],
+  "codeMap.relation.noExternal": [
+    "Для выбранного объекта внешних связей не найдено.",
+    "No external relationships found for this selection."
+  ],
+  "codeMap.relation.choose": [
+    "Выберите файл или капсулу, чтобы увидеть связи.",
+    "Select a file or capsule to see its relationships."
+  ],
+  "codeMap.relation.none": [
+    "Для выбранного элемента связей не найдено.",
+    "No relationships found for the selected item."
+  ],
+  "codeMap.relation.heading": [
+    "Связи",
+    "Relationships"
+  ],
+  "codeMap.relation.navigation": [
+    "Переход подсвечивает существующую капсулу, не создавая второй граф.",
+    "Selecting a relationship highlights the existing capsule on the map."
+  ],
+  "codeMap.relation.first300": [
+    "Показаны первые 300 связей.",
+    "Showing the first 300 relationships."
+  ],
+  "codeMap.relation.groupCalls": [
+    "Вызывает",
+    "Calls"
+  ],
+  "codeMap.relation.groupImports": [
+    "Импортирует",
+    "Imports"
+  ],
+  "codeMap.relation.groupInherits": [
+    "Наследует",
+    "Inherits from"
+  ],
+  "codeMap.relation.groupImplements": [
+    "Реализует",
+    "Implements"
+  ],
+  "codeMap.relation.groupReferences": [
+    "Ссылки",
+    "References"
+  ],
+  "codeMap.relation.groupUsedBy": [
+    "Используется из",
+    "Used by"
+  ],
+  "codeMap.relation.mutual": [
+    "Взаимных зависимостей: {count}. Они отмечены знаком ↔.",
+    "Mutual dependencies: {count}. They are marked ↔."
+  ],
+  "codeMap.relation.count.one": [
+    "{count} связь",
+    "{count} relationship"
+  ],
+  "codeMap.relation.count.other": [
+    "{count} связей",
+    "{count} relationships"
+  ],
+  "codeMap.relation.type.calls": [
+    "вызовы",
+    "calls"
+  ],
+  "codeMap.relation.type.imports": [
+    "импорты",
+    "imports"
+  ],
+  "codeMap.relation.type.re-exports": [
+    "реэкспорт",
+    "re-exports"
+  ],
+  "codeMap.relation.type.exports": [
+    "экспорт",
+    "exports"
+  ],
+  "codeMap.relation.type.inherits": [
+    "наследование",
+    "inheritance"
+  ],
+  "codeMap.relation.type.implements": [
+    "реализация",
+    "implementation"
+  ],
+  "codeMap.relation.type.references": [
+    "ссылки",
+    "references"
+  ],
+  "codeMap.run.title": [
+    "Запустить: {name}",
+    "Run: {name}"
+  ],
+  "codeMap.run.confirm": [
+    "Запустить",
+    "Run"
+  ],
+  "codeMap.run.parametersHelp": [
+    "Поля взяты из сигнатуры функции. Значения понимают JSON: 12, true, [1,2], {\"key\":\"value\"}; обычный текст можно вводить без кавычек.",
+    "Fields come from the function signature. They accept JSON such as 12, true, [1,2] or {\"key\":\"value\"}. Enter plain text without quotes."
+  ],
+  "codeMap.run.optional": [
+    "можно не заполнять",
+    "optional"
+  ],
+  "codeMap.run.required": [
+    "обязательное значение",
+    "required value"
+  ],
+  "codeMap.run.value": [
+    "значение",
+    "value"
+  ],
+  "codeMap.run.array": [
+    "массив значений",
+    "array of values"
+  ],
+  "codeMap.run.keyword": [
+    "именованный параметр",
+    "named parameter"
+  ],
+  "codeMap.run.missing": [
+    "Заполните параметр «{name}» или укажите его значение по умолчанию.",
+    "Enter a value for “{name}” or specify a default value."
+  ],
+  "codeMap.run.arrayRequired": [
+    "Для параметра с многими значениями нужен JSON-массив.",
+    "A parameter that takes multiple values requires a JSON array."
+  ],
+  "codeMap.run.executing": [
+    "Выполняем в изолированном процессе…",
+    "Running in an isolated process…"
+  ],
+  "codeMap.run.succeeded": [
+    "Функция «{name}» выполнена",
+    "“{name}” completed"
+  ],
+  "codeMap.run.failure": [
+    "Не удалось выполнить функцию: {error}",
+    "Could not run the function: {error}"
+  ],
+  "codeMap.folder.areaFallback": [
+    "Структура папки",
+    "Folder structure"
+  ],
+  "codeMap.folder.areaSearch": [
+    "Результаты поиска",
+    "Search results"
+  ],
+  "codeMap.folder.areaMove": [
+    "Перемещать область",
+    "Move this area"
+  ],
+  "codeMap.folder.removeTitle": [
+    "Убрать область с полотна — файлы останутся на месте",
+    "Remove the area from the canvas and keep the files"
+  ],
+  "codeMap.folder.removeAria": [
+    "Убрать область с полотна, не удаляя файлы",
+    "Remove the area from the canvas without deleting files"
+  ],
+  "codeMap.folder.resizeLeft": [
+    "Изменить ширину области слева",
+    "Resize area from the left"
+  ],
+  "codeMap.folder.resizeRight": [
+    "Изменить ширину области справа",
+    "Resize area from the right"
+  ],
+  "codeMap.folder.resizeTop": [
+    "Изменить высоту области сверху",
+    "Resize area from the top"
+  ],
+  "codeMap.folder.resizeBottom": [
+    "Изменить высоту области снизу",
+    "Resize area from the bottom"
+  ],
+  "codeMap.folder.resize": [
+    "Изменить размер области",
+    "Resize area"
+  ],
+  "codeMap.folder.addIn": [
+    "{kind} — создать внутри: {path}",
+    "{kind} in {path}"
+  ],
+  "codeMap.folder.rootPath": [
+    "корень проекта",
+    "project root"
+  ],
+  "codeMap.folder.statusTitle": [
+    "Состояние описания",
+    "Description status"
+  ],
+  "codeMap.folder.status.ready": [
+    "актуально",
+    "up to date"
+  ],
+  "codeMap.folder.status.modified": [
+    "изменено",
+    "changed"
+  ],
+  "codeMap.folder.status.missing": [
+    "отсутствует",
+    "missing"
+  ],
+  "codeMap.folder.status.unanalysed": [
+    "не проверено",
+    "not reviewed"
+  ],
+  "codeMap.folder.status.analysing": [
+    "анализ",
+    "analyzing"
+  ],
+  "codeMap.folder.status.pausing": [
+    "пауза",
+    "pausing"
+  ],
+  "codeMap.folder.status.stopping": [
+    "остановка",
+    "stopping"
+  ],
+  "codeMap.folder.status.paused": [
+    "на паузе",
+    "paused"
+  ],
+  "codeMap.folder.status.stopped": [
+    "остановлено",
+    "stopped"
+  ],
+  "codeMap.folder.status.failed": [
+    "ошибка",
+    "error"
+  ],
+  "codeMap.folder.badge.folder": [
+    "folder",
+    "folder"
+  ],
+  "codeMap.folder.badge.search": [
+    "поиск",
+    "search"
+  ],
+  "codeMap.folder.badge.group": [
+    "group",
+    "group"
+  ],
+  "codeMap.folder.badge.code": [
+    "code",
+    "code"
+  ],
+  "codeMap.folder.badge.document": [
+    "document",
+    "document"
+  ],
+  "codeMap.folder.badge.image": [
+    "image",
+    "image"
+  ],
+  "codeMap.folder.badge.media": [
+    "media",
+    "media"
+  ],
+  "codeMap.folder.badge.other": [
+    "other",
+    "other"
+  ],
+  "codeMap.folder.decode": [
+    "Расшифровать",
+    "Describe"
+  ],
+  "codeMap.folder.collapse": [
+    "Свернуть",
+    "Collapse"
+  ],
+  "codeMap.folder.expand": [
+    "Раскрыть",
+    "Expand"
+  ],
+  "codeMap.folder.inside": [
+    "Внутри",
+    "Contents"
+  ],
+  "codeMap.folder.links": [
+    "Связи",
+    "Relationships"
+  ],
+  "codeMap.folder.closeSearch": [
+    "× Закрыть поиск",
+    "× Close search"
+  ],
+  "codeMap.folder.trash": [
+    "Отправить в корзину",
+    "Move to trash"
+  ],
+  "codeMap.folder.total": [
+    "всего",
+    "total"
+  ],
+  "codeMap.folder.file": [
+    "файл",
+    "file"
+  ],
+  "codeMap.folder.code": [
+    "код",
+    "code"
+  ],
+  "codeMap.folder.fileGroup": [
+    "группа файлов",
+    "file group"
+  ],
+  "codeMap.folder.functions.one": [
+    "{count} функций",
+    "{count} function"
+  ],
+  "codeMap.folder.functions.other": [
+    "{count} функций",
+    "{count} functions"
+  ],
+  "codeMap.folder.size": [
+    "{count} КБ",
+    "{count} KiB"
+  ],
+  "codeMap.folder.metrics": [
+    "{text}",
+    "{text}"
+  ],
+  "codeMap.folder.groupTitle": [
+    "{kind} · {count}",
+    "{kind} · {count}"
+  ],
+  "codeMap.folder.searchSummary": [
+    "По запросу «{query}» найдено {total} объектов в разделе «{domain}».",
+    "Search for “{query}” found {total} items in “{domain}”."
+  ],
+  "codeMap.folder.found": [
+    "{total} найдено",
+    "{total} found"
+  ],
+  "codeMap.folder.foundLimited": [
+    "{total} найдено · показаны первые {count}",
+    "{total} found · first {count} shown"
+  ],
+  "codeMap.folder.badge.root": [
+    "папка",
+    "folder"
+  ],
+  "codeMap.detail.state.ready": [
+    "Актуально",
+    "Up to date"
+  ],
+  "codeMap.detail.state.modified": [
+    "Нужно обновить",
+    "Needs an update"
+  ],
+  "codeMap.detail.state.missing": [
+    "Объект не найден",
+    "Item not found"
+  ],
+  "codeMap.detail.state.unanalysed": [
+    "Не анализировалось",
+    "Not analyzed"
+  ],
+  "codeMap.detail.state.analysing": [
+    "Анализируется",
+    "Analyzing"
+  ],
+  "codeMap.detail.state.pausing": [
+    "Ставится на паузу",
+    "Pausing"
+  ],
+  "codeMap.detail.state.paused": [
+    "На паузе",
+    "Paused"
+  ],
+  "codeMap.detail.state.stopping": [
+    "Останавливается",
+    "Stopping"
+  ],
+  "codeMap.detail.state.stopped": [
+    "Остановлено",
+    "Stopped"
+  ],
+  "codeMap.detail.state.failed": [
+    "Ошибка анализа",
+    "Analysis error"
+  ],
+  "codeMap.detail.projectRoot": [
+    "Корень проекта",
+    "Project root"
+  ],
+  "codeMap.detail.raw": [
+    "{value}",
+    "{value}"
+  ],
+  "codeMap.detail.directCounts": [
+    "{folders} · {files}",
+    "{folders} · {files}"
+  ],
+  "codeMap.graph.fileView": [
+    "Состав файла",
+    "File contents"
+  ],
+  "codeMap.graph.chooseFile": [
+    "Сначала выберите файл в дереве проекта справа",
+    "Select a file in the project tree on the right"
+  ],
+  "codeMap.graph.fileTitle": [
+    "Файл · {name}",
+    "File · {name}"
+  ],
+  "codeMap.graph.fileElements": [
+    "Основные элементы файла",
+    "Main file elements"
+  ],
+  "codeMap.graph.fileInside": [
+    "Внутри · {name}",
+    "Inside · {name}"
+  ],
+  "codeMap.graph.fileCount": [
+    "{count} элементов кода",
+    "Code elements: {count}"
+  ],
+  "codeMap.graph.nestedCount": [
+    "{count} вложенных элементов",
+    "Nested elements: {count}"
+  ],
+  "codeMap.graph.noIndexedDeclarations": [
+    "Индекс не нашёл классов, интерфейсов или функций",
+    "No classes, interfaces or functions indexed"
+  ],
+  "codeMap.graph.noFile": [
+    "Файл не выбран",
+    "No file selected"
+  ],
+  "codeMap.graph.noFileHint": [
+    "Выберите нужный файл справа — здесь появится только его внутреннее устройство.",
+    "Select a file on the right to see its internal structure here."
+  ],
+  "codeMap.graph.noFileElements": [
+    "Внутренних элементов не найдено",
+    "No internal elements found"
+  ],
+  "codeMap.graph.noFileElementsHint": [
+    "Возможно, формат файла пока не поддерживается или файл не содержит объявлений кода.",
+    "The file may contain no declarations or use an unsupported format."
+  ],
+  "codeMap.graph.fileFunctions": [
+    "Значимые функции файла",
+    "Significant functions"
+  ],
+  "codeMap.graph.callChains": [
+    "Цепочки функций",
+    "Function call chains"
+  ],
+  "codeMap.graph.chooseFunction": [
+    "Выберите функцию справа",
+    "Select a function on the right"
+  ],
+  "codeMap.graph.selectFunction": [
+    "Выберите функцию",
+    "Select a function"
+  ],
+  "codeMap.graph.selectFunctionHint": [
+    "Затем раскройте её вызовы",
+    "Then expand its calls"
+  ],
+  "codeMap.graph.calledBy": [
+    "Вызывается из",
+    "Called by"
+  ],
+  "codeMap.graph.calls": [
+    "Вызывает",
+    "Calls"
+  ],
+  "codeMap.graph.targetCalledBy": [
+    "Цель · вызывается из",
+    "Target · called by"
+  ],
+  "codeMap.graph.targetCalls": [
+    "Цель · вызывает",
+    "Target · calls"
+  ],
+  "codeMap.graph.selectedFunction": [
+    "Выбранная функция",
+    "Selected function"
+  ],
+  "codeMap.graph.relatedCount": [
+    "{count} связанных функций",
+    "Related functions: {count}"
+  ],
+  "codeMap.graph.noCallers": [
+    "Вызывающие функции не найдены",
+    "No callers found"
+  ],
+  "codeMap.graph.noCallees": [
+    "Вызываемые функции не найдены",
+    "No callees found"
+  ],
+  "codeMap.graph.noStaticLinks": [
+    "Статический индекс не нашёл связей.",
+    "The static index found no links."
+  ],
+  "codeMap.graph.noRelated": [
+    "Связанных функций не найдено",
+    "No related functions found"
+  ],
+  "codeMap.graph.noRelatedHint": [
+    "Для выбранного направления статический индекс не нашёл вызовов.",
+    "The static index found no calls in this direction."
+  ],
+  "codeMap.graph.dependencies": [
+    "Зависимости",
+    "Dependencies"
+  ],
+  "codeMap.graph.chooseObject": [
+    "Выберите файл или папку",
+    "Select a file or folder"
+  ],
+  "codeMap.graph.selectObject": [
+    "Выберите объект",
+    "Select an object"
+  ],
+  "codeMap.graph.selectObjectHint": [
+    "Покажем ближайшие зависимости",
+    "See its immediate dependencies"
+  ],
+  "codeMap.graph.usedBy": [
+    "Используется из",
+    "Used by"
+  ],
+  "codeMap.graph.uses": [
+    "Использует",
+    "Uses"
+  ],
+  "codeMap.graph.currentObject": [
+    "Текущий объект",
+    "Current object"
+  ],
+  "codeMap.graph.objects": [
+    "{count} объектов",
+    "Objects: {count}"
+  ],
+  "codeMap.graph.impact": [
+    "Влияние изменения",
+    "Change impact"
+  ],
+  "codeMap.graph.noObject": [
+    "Объект не выбран",
+    "No object selected"
+  ],
+  "codeMap.graph.noImpactHint": [
+    "Выберите объект справа — карта покажет, что от него зависит.",
+    "Select an object on the right to see what depends on it."
+  ],
+  "codeMap.graph.changedObject": [
+    "Изменяемый объект",
+    "Object being changed"
+  ],
+  "codeMap.graph.dependentObjects": [
+    "Зависимые объекты",
+    "Dependent objects"
+  ],
+  "codeMap.graph.noLinks": [
+    "Связей не найдено",
+    "No links found"
+  ],
+  "codeMap.graph.isolatedObject": [
+    "Ничего не зависит от объекта",
+    "No objects depend on this one"
+  ],
+  "codeMap.graph.isolatedHint": [
+    "По статическому индексу изменение изолировано.",
+    "The static index indicates an isolated change."
+  ],
+  "codeMap.graph.directImpact": [
+    "Затронется напрямую",
+    "Directly affected"
+  ],
+  "codeMap.graph.indirectImpact": [
+    "Затронется через {depth} шага",
+    "Affected after {depth} steps"
+  ],
+  "codeMap.graph.cycles": [
+    "Циклы зависимостей",
+    "Dependency cycles"
+  ],
+  "codeMap.graph.noProblems": [
+    "Проблем не найдено",
+    "No problems found"
+  ],
+  "codeMap.graph.noCycles": [
+    "Замкнутых зависимостей нет",
+    "No circular dependencies"
+  ],
+  "codeMap.graph.noCyclesHint": [
+    "Файлы и области не импортируют друг друга по кругу.",
+    "Files and areas have no circular imports."
+  ],
+  "codeMap.graph.cycleNumber": [
+    "Цикл {number}",
+    "Cycle {number}"
+  ],
+  "codeMap.graph.cycleCount": [
+    "{count} объектов образуют замкнутую связь",
+    "Objects in the cycle: {count}"
+  ],
+  "codeMap.graph.projectRoot": [
+    "Корень проекта",
+    "Project root"
+  ],
+  "codeMap.graph.library": [
+    "Библиотека · {name}",
+    "Library · {name}"
+  ],
+  "codeMap.graph.kind.dependency": [
+    "dependency",
+    "Dependency"
+  ],
+  "codeMap.graph.kind.impact": [
+    "impact",
+    "Impact"
+  ],
+  "codeMap.graph.kind.cycle": [
+    "cycle",
+    "Cycle"
+  ],
+  "codeMap.graph.value": [
+    "{value}",
+    "{value}"
+  ],
+  "codeMap.graph.category": [
+    "{kind} · {path}",
+    "{kind} · {path}"
+  ],
+  "codeMap.graph.moreItems": [
+    "Показать ещё {count}",
+    "Show {count} more"
+  ],
+  "codeMap.graph.totalItems": [
+    "Всего на уровне: {count}",
+    "Total on this level: {count}"
+  ],
+  "codeMap.graph.moreElements": [
+    "Ещё {count} элементов",
+    "More elements: {count}"
+  ],
+  "codeMap.graph.otherElements": [
+    "Остальные элементы доступны в дереве проекта справа",
+    "Find the other elements in the project tree on the right"
+  ],
+  "codeMap.graph.collapse": [
+    "Свернуть следующий уровень",
+    "Collapse next level"
+  ],
+  "codeMap.graph.expand": [
+    "Показать следующий уровень",
+    "Show next level"
+  ],
+  "codeMap.graph.openEditor": [
+    "Открыть код в редакторе",
+    "Open code in editor"
+  ],
+  "codeMap.graph.showCallers": [
+    "Показать функции, которые вызывают эту",
+    "Show functions that call this one"
+  ],
+  "codeMap.graph.showCallees": [
+    "Показать функции, вызываемые этой",
+    "Show functions called by this one"
+  ],
+  "codeMap.graph.viaFunction": [
+    "через {count} служебн. функцию",
+    "via {count} helper function"
+  ],
+  "codeMap.graph.viaFunctions": [
+    "через {count} служебн. функции",
+    "via {count} helper functions"
+  ],
+  "codeMap.graph.returnStructure": [
+    "← К структуре",
+    "← To structure"
+  ],
+  "codeMap.graph.returnStructureHint": [
+    "Вернуться к исходной карточке в структуре проекта",
+    "Return to the original card in the project structure"
+  ],
+  "codeMap.graph.returnFileHint": [
+    "Вернуться к этой ветви в структуре проекта",
+    "Return to this branch in the project structure"
+  ],
+  "codeMap.graph.back": [
+    "← Назад",
+    "← Back"
+  ],
+  "codeMap.graph.backFileHint": [
+    "Вернуться на один уровень внутри файла",
+    "Go back one level within the file"
+  ],
+  "codeMap.graph.fileMode": [
+    "Состав файла:",
+    "File contents:"
+  ],
+  "codeMap.graph.fullPath": [
+    "Полный путь",
+    "Full path"
+  ],
+  "codeMap.graph.significance.primary": [
+    "primary",
+    "Primary"
+  ],
+  "codeMap.graph.significance.supporting": [
+    "supporting",
+    "Supporting"
+  ],
+  "codeMap.graph.significance.technical": [
+    "technical",
+    "Technical"
+  ]
+}

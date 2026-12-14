@@ -1,0 +1,886 @@
+{
+  "cc.contentCenter.roleNames.assistant": [
+    "Ассистент",
+    "Assistant"
+  ],
+  "cc.contentCenter.roleNames.analyst": [
+    "Аналитик",
+    "Analyst"
+  ],
+  "cc.contentCenter.roleNames.contentEditor": [
+    "Редактор материалов",
+    "Content editor"
+  ],
+  "cc.contentCenter.roleNames.contentReview": [
+    "Проверка материалов",
+    "Content review"
+  ],
+  "cc.contentCenter.roleNames.implementationReview": [
+    "Проверка внедрения",
+    "Implementation review"
+  ],
+  "cc.contentCenter.roleNames.linkedImplementationRun": [
+    "Дочернее Внедрение",
+    "Linked Implementation run"
+  ],
+  "cc.contentCenter.kinds.discussion": [
+    "Обсуждение",
+    "Discussion"
+  ],
+  "cc.contentCenter.kinds.findMaterials": [
+    "Поиск материалов",
+    "Find materials"
+  ],
+  "cc.contentCenter.kinds.evaluation": [
+    "Оценка",
+    "Evaluation"
+  ],
+  "cc.contentCenter.kinds.contentPreparation": [
+    "Подготовка материалов",
+    "Content preparation"
+  ],
+  "cc.contentCenter.kinds.preparationAndImplementation": [
+    "Подготовка и внедрение",
+    "Preparation and implementation"
+  ],
+  "cc.contentCenter.kinds.implementation": [
+    "Внедрение",
+    "Implementation"
+  ],
+  "cc.contentCenter.kinds.import": [
+    "Импорт",
+    "Import"
+  ],
+  "cc.contentCenter.kinds.retrieveMaterials": [
+    "Получение материалов",
+    "Retrieve materials"
+  ],
+  "cc.contentCenter.states.created": [
+    "Создана",
+    "Created"
+  ],
+  "cc.contentCenter.states.queued": [
+    "В очереди",
+    "Queued"
+  ],
+  "cc.contentCenter.states.inProgress": [
+    "Выполняется",
+    "In progress"
+  ],
+  "cc.contentCenter.states.waiting": [
+    "Ожидает",
+    "Waiting"
+  ],
+  "cc.contentCenter.states.paused": [
+    "На паузе",
+    "Paused"
+  ],
+  "cc.contentCenter.states.stopping": [
+    "Останавливается",
+    "Stopping"
+  ],
+  "cc.contentCenter.states.canceled": [
+    "Отменена",
+    "Canceled"
+  ],
+  "cc.contentCenter.states.completed": [
+    "Завершена",
+    "Completed"
+  ],
+  "cc.contentCenter.states.error": [
+    "Ошибка",
+    "Error"
+  ],
+  "cc.contentCenter.states.notConfirmed": [
+    "Не подтверждена",
+    "Not confirmed"
+  ],
+  "cc.contentCenter.settingsNames.contentTypes": [
+    "Виды материалов",
+    "Content types"
+  ],
+  "cc.contentCenter.settingsNames.evaluationScope": [
+    "Область оценки",
+    "Evaluation scope"
+  ],
+  "cc.contentCenter.settingsNames.evaluationType": [
+    "Вид оценки",
+    "Evaluation type"
+  ],
+  "cc.contentCenter.settingsNames.evaluationCriteria": [
+    "Критерии оценки",
+    "Evaluation criteria"
+  ],
+  "cc.contentCenter.settingsNames.orderOfFixes": [
+    "Порядок исправлений",
+    "Order of fixes"
+  ],
+  "cc.contentCenter.settingsNames.savedModel": [
+    "Сохранённая модель",
+    "Saved model"
+  ],
+  "cc.contentCenter.settingsNames.reasoningEffort": [
+    "Усилие",
+    "Reasoning effort"
+  ],
+  "cc.contentCenter.settingsNames.language": [
+    "Язык",
+    "Language"
+  ],
+  "cc.contentCenter.settingsNames.style": [
+    "Стиль",
+    "Style"
+  ],
+  "cc.contentCenter.settingsNames.structure": [
+    "Структура",
+    "Structure"
+  ],
+  "cc.contentCenter.settingsNames.topic": [
+    "Тема",
+    "Topic"
+  ],
+  "cc.contentCenter.settingsNames.visualRequirements": [
+    "Визуальные требования",
+    "Visual requirements"
+  ],
+  "cc.contentCenter.settingsNames.length": [
+    "Объём",
+    "Length"
+  ],
+  "cc.contentCenter.settingsNames.minimum": [
+    "Минимум",
+    "Minimum"
+  ],
+  "cc.contentCenter.settingsNames.maximum": [
+    "Максимум",
+    "Maximum"
+  ],
+  "cc.contentCenter.settingsNames.units": [
+    "Единицы",
+    "Units"
+  ],
+  "cc.contentCenter.settingsNames.textRequirements": [
+    "Текстовые требования",
+    "Text requirements"
+  ],
+  "cc.contentCenter.names.texts": [
+    "Тексты",
+    "Texts"
+  ],
+  "cc.contentCenter.names.images": [
+    "Изображения",
+    "Images"
+  ],
+  "cc.contentCenter.names.video": [
+    "Видео",
+    "Video"
+  ],
+  "cc.contentCenter.names.audio": [
+    "Аудио",
+    "Audio"
+  ],
+  "cc.contentCenter.names.entireProject": [
+    "Весь проект",
+    "Entire project"
+  ],
+  "cc.contentCenter.names.selectedMaterials": [
+    "Отобранные материалы",
+    "Selected materials"
+  ],
+  "cc.contentCenter.names.errors": [
+    "Ошибки",
+    "Errors"
+  ],
+  "cc.contentCenter.names.quality": [
+    "Качество",
+    "Quality"
+  ],
+  "cc.contentCenter.names.topicBalance": [
+    "Тематический баланс",
+    "Topic balance"
+  ],
+  "cc.contentCenter.names.collectFindingsFirst": [
+    "Сначала собрать замечания",
+    "Collect findings first"
+  ],
+  "cc.contentCenter.names.fixDuringReview": [
+    "Исправлять по мере проверки",
+    "Fix during review"
+  ],
+  "cc.contentCenter.names.characters": [
+    "Символы",
+    "Characters"
+  ],
+  "cc.contentCenter.names.words": [
+    "Слова",
+    "Words"
+  ],
+  "cc.contentCenter.names.paragraphs": [
+    "Абзацы",
+    "Paragraphs"
+  ],
+  "cc.contentCenter.requirements.notRecorded": [
+    "Не записано",
+    "Not recorded"
+  ],
+  "cc.contentCenter.requirements.additionalSavedConditions": [
+    "Дополнительные сохранённые условия",
+    "Additional saved conditions"
+  ],
+  "cc.contentCenter.requirements.noSeparateRequirementsRecorded": [
+    "Отдельных требований не записано",
+    "No separate requirements recorded"
+  ],
+  "cc.contentCenter.changesBody.preparingAndHandingOffChanges": [
+    "Подготовка и передача изменений",
+    "Preparing and handing off changes"
+  ],
+  "cc.contentCenter.changesBody.task": [
+    "Задача",
+    "Task"
+  ],
+  "cc.contentCenter.changesBody.operationMode": [
+    "Режим операции",
+    "Operation mode"
+  ],
+  "cc.contentCenter.changesBody.handoffToImplementationIndex": [
+    "Передача во Внедрение · {index}",
+    "Handoff to Implementation · {index}"
+  ],
+  "cc.contentCenter.changesBody.handoff": [
+    "Передача",
+    "Handoff"
+  ],
+  "cc.contentCenter.changesBody.handoffReceiptRecorded": [
+    "Подтверждение передачи записано",
+    "Handoff receipt recorded"
+  ],
+  "cc.contentCenter.changesBody.preparedHandoffReceiptNotRecorded": [
+    "Подготовлена; подтверждение передачи не записано",
+    "Prepared; handoff receipt not recorded"
+  ],
+  "cc.contentCenter.changesBody.linkedRunStatus": [
+    "Состояние связанного запуска",
+    "Linked run status"
+  ],
+  "cc.contentCenter.changesBody.cancelled": [
+    "Отменено",
+    "Cancelled"
+  ],
+  "cc.contentCenter.changesBody.linkedRunStage": [
+    "Этап связанного запуска",
+    "Linked run stage"
+  ],
+  "cc.contentCenter.changesBody.lastRecordedImplementationEvent": [
+    "Последний факт внедрения",
+    "Last recorded Implementation event"
+  ],
+  "cc.contentCenter.changesBody.linkedRun": [
+    "Связанный запуск",
+    "Linked run"
+  ],
+  "cc.contentCenter.changesBody.linkedRunStatusUnverified": [
+    "Состояние связанного запуска не подтверждено",
+    "Linked run status unverified"
+  ],
+  "cc.contentCenter.changesBody.exactChildTaskRunAndAcceptedBundle": [
+    "Точная дочерняя задача, запуск и принятый комплект",
+    "Exact child task, run and accepted bundle"
+  ],
+  "cc.contentCenter.changesBody.noLinkedHandoffToImplementationWasRecordedForThisOperation": [
+    "Связанная передача во Внедрение для этой операции не записана.",
+    "No linked handoff to Implementation was recorded for this operation."
+  ],
+  "cc.contentCenter.changesBody.handoffDetailsAreUnavailable": [
+    "Сведения о передачах недоступны.",
+    "Handoff details are unavailable."
+  ],
+  "cc.contentCenter.changesBody.aHandoffReceiptDoesNotConfirmThatTheLinkedRunFinishedItsSavedStatusDoesNotVerifyTheCurrentSourceFilesDiff": [
+    "Подтверждение передачи не означает завершение дочернего запуска. Сохранённое состояние связанного запуска не подтверждает нынешние исходники, diff или полную приёмку.",
+    "A handoff receipt does not confirm that the linked run finished. Its saved status does not verify the current source files, diff or full acceptance."
+  ],
+  "cc.contentCenter.changesBody.exactOperationAndSavedApplicationScope": [
+    "Точная операция и сохранённый состав применения",
+    "Exact operation and saved application scope"
+  ],
+  "cc.contentCenter.operation.operation": [
+    "Операция",
+    "Operation"
+  ],
+  "cc.contentCenter.operation.savedStatus": [
+    "Сохранённое состояние",
+    "Saved status"
+  ],
+  "cc.contentCenter.operation.operationCreated": [
+    "Операция создана",
+    "Operation created"
+  ],
+  "cc.contentCenter.operation.lastRecordedEvent": [
+    "Последний факт",
+    "Last recorded event"
+  ],
+  "cc.contentCenter.operation.completed": [
+    "Завершена",
+    "Completed"
+  ],
+  "cc.contentCenter.operation.savedTurnRole": [
+    "Роль сохранённого хода",
+    "Saved turn role"
+  ],
+  "cc.contentCenter.operation.turnNumber": [
+    "Порядковый номер хода",
+    "Turn number"
+  ],
+  "cc.contentCenter.operation.theTaskHasNoSavedOperationDraftSettingsAreNotExecutionConditions": [
+    "У задачи нет сохранённой операции. Настройки черновика не являются условиями выполнения.",
+    "The task has no saved operation. Draft settings are not execution conditions."
+  ],
+  "cc.contentCenter.overviewBody.savedOperationRequest": [
+    "Сохранённый запрос операции",
+    "Saved operation request"
+  ],
+  "cc.contentCenter.overviewBody.theOriginalRequestTextWasNotSavedAsASeparateFieldForThisOperationTheTaskTitleDoesNotReplaceIt": [
+    "Текст исходного запроса отдельным полем этой операции не сохранён. Название задачи его не заменяет.",
+    "The original request text was not saved as a separate field for this operation. The task title does not replace it."
+  ],
+  "cc.contentCenter.overviewBody.taskAndSelectedOperation": [
+    "Задача и выбранная операция",
+    "Task and selected operation"
+  ],
+  "cc.contentCenter.overviewBody.taskVersion": [
+    "Версия задачи",
+    "Task version"
+  ],
+  "cc.contentCenter.overviewBody.taskCreated": [
+    "Задача создана",
+    "Task created"
+  ],
+  "cc.contentCenter.overviewBody.titleWhenIssued": [
+    "Название при выдаче",
+    "Title when issued"
+  ],
+  "cc.contentCenter.overviewBody.pinnedScopeAndRequirements": [
+    "Закреплённая область и требования",
+    "Pinned scope and requirements"
+  ],
+  "cc.contentCenter.overviewBody.materialsInTheSelection": [
+    "Материалы в отборе",
+    "Materials in the selection"
+  ],
+  "cc.contentCenter.overviewBody.instructions": [
+    "Инструкции",
+    "Instructions"
+  ],
+  "cc.contentCenter.overviewBody.groups": [
+    "Группы",
+    "Groups"
+  ],
+  "cc.contentCenter.overviewBody.exactRequestAcceptedInputAndOperationLink": [
+    "Точный запрос, принятый вход и привязка операции",
+    "Exact request, accepted input and operation link"
+  ],
+  "cc.contentCenter.settingsBody.settingsSection": [
+    "Раздел настроек",
+    "Settings section"
+  ],
+  "cc.contentCenter.settingsBody.conditions": [
+    "Условия",
+    "Conditions"
+  ],
+  "cc.contentCenter.settingsBody.operationAsIssued": [
+    "Выданная операция",
+    "Operation as issued"
+  ],
+  "cc.contentCenter.settingsBody.futureOperations": [
+    "Будущие операции",
+    "Future operations"
+  ],
+  "cc.contentCenter.settingsBody.resourcesAndPauses": [
+    "Ресурсы и паузы",
+    "Resources and pauses"
+  ],
+  "cc.contentCenter.settingsBody.openTaskSettingsInContent": [
+    "Настроить задачу в родном Контенте",
+    "Open task settings in Content"
+  ],
+  "cc.contentCenter.settingsBody.contentConditionsUnavailableTheNativeSourceReturnedNoConfirmedData": [
+    "Условия Контента недоступны: native-источник не вернул подтверждённые данные.",
+    "Content conditions unavailable: the native source returned no confirmed data."
+  ],
+  "cc.contentCenter.settingsBody.noSnapshotOfTheIssuedOperationFutureConditionsAreNotAppliedToHistory": [
+    "Нет снимка выданной операции. Будущие условия не подставляются в историю.",
+    "No snapshot of the issued operation. Future conditions are not applied to history."
+  ],
+  "cc.contentCenter.settingsBody.conditionsFromTheVerifiedImmutableInputOfTheSelectedOperation": [
+    "Условия из проверенного неизменяемого входа выбранной операции.",
+    "Conditions from the verified, immutable input of the selected operation."
+  ],
+  "cc.contentCenter.settingsBody.currentTaskConditionsForFutureOperationsIssuedOperationsAreUnchanged": [
+    "Текущие условия задачи для следующих операций; выданные операции не меняются.",
+    "Current task conditions for future operations; issued operations are unchanged."
+  ],
+  "cc.contentCenter.settingsBody.processingSettings": [
+    "Параметры обработки",
+    "Processing settings"
+  ],
+  "cc.contentCenter.settingsBody.taskRequirements": [
+    "Требования задачи",
+    "Task requirements"
+  ],
+  "cc.contentCenter.settingsBody.rolesModelsAndPinnedInstructions": [
+    "Роли, модели и закреплённые инструкции",
+    "Roles, models and pinned instructions"
+  ],
+  "cc.contentCenter.settingsBody.recordedModel": [
+    "Записанная модель",
+    "Recorded model"
+  ],
+  "cc.contentCenter.settingsBody.notConfirmedByThisAssignment": [
+    "Не подтверждена этим назначением",
+    "Not confirmed by this assignment"
+  ],
+  "cc.contentCenter.settingsBody.turnStatus": [
+    "Состояние хода",
+    "Turn status"
+  ],
+  "cc.contentCenter.settingsBody.completed": [
+    "Завершён",
+    "Completed"
+  ],
+  "cc.contentCenter.settingsBody.interrupted": [
+    "Прерван",
+    "Interrupted"
+  ],
+  "cc.contentCenter.settingsBody.error": [
+    "Ошибка",
+    "Error"
+  ],
+  "cc.contentCenter.settingsBody.notStarted": [
+    "Не запускался",
+    "Not started"
+  ],
+  "cc.contentCenter.settingsBody.openPinnedInstruction": [
+    "Открыть закреплённую инструкцию",
+    "Open pinned instruction"
+  ],
+  "cc.contentCenter.settingsBody.assignmentAndExactBinding": [
+    "Назначение и точная привязка",
+    "Assignment and exact binding"
+  ],
+  "cc.contentCenter.settingsBody.noRoleAssignmentsWereRecordedForThisOperationFutureProfilesDoNotSupplyMissingModelSettings": [
+    "Назначения ролей для этой выдачи не записаны; параметры модели не восстанавливаются из будущего профиля.",
+    "No role assignments were recorded for this operation. Future profiles do not supply missing model settings."
+  ],
+  "cc.contentCenter.settingsBody.futureModelAssignmentsAndRoleInstructionsAreNotConfirmedByThisSourceOpenTheNativeRoleChannel": [
+    "Будущие назначения моделей и инструкций ролей этим источником не подтверждены; откройте родной канал роли.",
+    "Future model assignments and role instructions are not confirmed by this source; open the native role channel."
+  ],
+  "cc.contentCenter.settingsBody.groupsAndIndividualMaterialRequirements": [
+    "Группы и индивидуальные требования материалов",
+    "Groups and individual material requirements"
+  ],
+  "cc.contentCenter.settingsBody.fullSavedConditionsSnapshot": [
+    "Полный сохранённый снимок условий",
+    "Full saved conditions snapshot"
+  ],
+  "cc.contentCenter.materialsBody.contentMaterialsList": [
+    "Список материалов Контента",
+    "Content materials list"
+  ],
+  "cc.contentCenter.materialsBody.materials": [
+    "Материалы",
+    "Materials"
+  ],
+  "cc.contentCenter.materialsBody.selectedMaterials": [
+    "Отобранные материалы",
+    "Selected materials"
+  ],
+  "cc.contentCenter.materialsBody.instructions": [
+    "Инструкции",
+    "Instructions"
+  ],
+  "cc.contentCenter.materialsBody.groups": [
+    "Группы",
+    "Groups"
+  ],
+  "cc.contentCenter.materialsBody.selectionPinnedInTheOperationInput": [
+    "Состав, закреплённый во входе операции.",
+    "Selection pinned in the operation input."
+  ],
+  "cc.contentCenter.materialsBody.currentTaskSelection": [
+    "Текущий отбор задачи.",
+    "Current task selection."
+  ],
+  "cc.contentCenter.materialsBody.aSavedSelectionIDDoesNotProveTheFilesContentsThatItWasSentToTheModelOrThatItWasUsed": [
+    "ID сохранённого отбора не доказывает содержимое файла, его передачу модели или применение.",
+    "A saved selection ID does not prove the file’s contents, that it was sent to the model, or that it was used."
+  ],
+  "cc.contentCenter.materialsBody.savedInstruction": [
+    "Сохранённая инструкция",
+    "Saved instruction"
+  ],
+  "cc.contentCenter.materialsBody.exactRecordOfASelectionInstructionOrGroup": [
+    "Точная запись отбора, инструкции или группы",
+    "Exact record of a selection, instruction, or group"
+  ],
+  "cc.contentCenter.materialsBody.thereAreNoRecordsInThisSavedList": [
+    "В этом сохранённом списке записей нет.",
+    "There are no records in this saved list."
+  ],
+  "cc.contentCenter.materialsBody.importAssignmentsAndIndividualRequirements": [
+    "Назначения импорта и индивидуальные требования",
+    "Import assignments and individual requirements"
+  ],
+  "cc.contentCenter.acceptedViewer.nextPart": [
+    "Следующая часть",
+    "Next part"
+  ],
+  "cc.contentCenter.acceptedViewer.acceptedBundle": [
+    "Принятый комплект",
+    "Accepted bundle"
+  ],
+  "cc.contentCenter.acceptedViewer.materials": [
+    "Материалы",
+    "Materials"
+  ],
+  "cc.contentCenter.acceptedViewer.shownOfTotal": [
+    "{shown} из {total}",
+    "{shown} of {total}"
+  ],
+  "cc.contentCenter.acceptedViewer.exactSnapshotOfTheAcceptedAssignmentTheInstructionsDescribeTheWorkThisViewDoesNotVerifyItsExecutionOrTheC": [
+    "Точный снимок принятого задания. Его инструкции описывают поручение; исполнение и нынешние исходники этим просмотром не приняты.",
+    "Exact snapshot of the accepted assignment. The instructions describe the work. This view does not verify its execution or the current source files."
+  ],
+  "cc.contentCenter.acceptedViewer.exactVersionOfTheAcceptedBundleAndSourceReferences": [
+    "Точная версия принятого комплекта и исходные ссылки",
+    "Exact version of the accepted bundle and source references"
+  ],
+  "cc.contentCenter.artifactsBody.bundleVerified": [
+    "Комплект проверен",
+    "Bundle verified"
+  ],
+  "cc.contentCenter.artifactsBody.statusNotRecorded": [
+    "Состояние не записано",
+    "Status not recorded"
+  ],
+  "cc.contentCenter.artifactsBody.operationResult": [
+    "Итог операции",
+    "Operation result"
+  ],
+  "cc.contentCenter.artifactsBody.preparationBasis": [
+    "Основание подготовки",
+    "Preparation basis"
+  ],
+  "cc.contentCenter.artifactsBody.materialVerification": [
+    "Проверка материалов",
+    "Material verification"
+  ],
+  "cc.contentCenter.artifactsBody.implementationVerification": [
+    "Проверка внедрения",
+    "Implementation verification"
+  ],
+  "cc.contentCenter.artifactsBody.savedState": [
+    "Сохранено: {state}",
+    "Saved: {state}"
+  ],
+  "cc.contentCenter.artifactsBody.savedOutcome": [
+    "Сохранённый итог",
+    "Saved outcome"
+  ],
+  "cc.contentCenter.artifactsBody.openDocument": [
+    "Открыть документ",
+    "Open document"
+  ],
+  "cc.contentCenter.artifactsBody.conclusion": [
+    "Заключение",
+    "Conclusion"
+  ],
+  "cc.contentCenter.artifactsBody.materialsApplied": [
+    "Материалы применены",
+    "Materials applied"
+  ],
+  "cc.contentCenter.artifactsBody.linkedRunsCompleted": [
+    "Дочерние запуски завершены",
+    "Linked runs completed"
+  ],
+  "cc.contentCenter.artifactsBody.savedResultHashAndExactSubject": [
+    "Сохранённый результат, хеш и точный предмет",
+    "Saved result, hash, and exact subject"
+  ],
+  "cc.contentCenter.artifactsBody.noLinkedOutcomesOrChecksWereSavedForThisOperationACompletedTurnAloneDoesNotMeanAcceptance": [
+    "Связанные результаты или проверки этой операции не сохранены. Завершённый ход сам по себе не означает приёмку.",
+    "No linked outcomes or checks were saved for this operation. A completed turn alone does not mean acceptance."
+  ],
+  "cc.contentCenter.artifactsBody.acceptedBundle": [
+    "Принятый комплект",
+    "Accepted bundle"
+  ],
+  "cc.contentCenter.artifactsBody.linkRecorded": [
+    "Ссылка записана",
+    "Link recorded"
+  ],
+  "cc.contentCenter.artifactsBody.openBundle": [
+    "Открыть комплект",
+    "Open bundle"
+  ],
+  "cc.contentCenter.artifactsBody.linkRecordedVersionUnverified": [
+    "Ссылка записана · версия не подтверждена",
+    "Link recorded · version unverified"
+  ],
+  "cc.contentCenter.artifactsBody.noAcceptedBundleWasRecordedForThisOperation": [
+    "Принятый комплект в этой операции не записан.",
+    "No accepted bundle was recorded for this operation."
+  ],
+  "cc.contentCenter.artifactsBody.checksApplyToTheSavedInputAndCandidate": [
+    "Проверки относятся к сохранённому входу и кандидату.",
+    "Checks apply to the saved input and candidate."
+  ],
+  "cc.contentCenter.artifactsBody.outcomeAndHandoffForTheSelectedOperation": [
+    "Итог и передача выбранной операции.",
+    "Outcome and handoff for the selected operation."
+  ],
+  "cc.contentCenter.artifactsBody.currentSourceFilesWereNotCheckedInThisView": [
+    "Текущие исходники этим просмотром не проверялись.",
+    "Current source files were not checked in this view."
+  ],
+  "cc.contentCenter.artifactsBody.status": [
+    "Состояние",
+    "Status"
+  ],
+  "cc.contentCenter.artifactsBody.completed": [
+    "Завершена",
+    "Completed"
+  ],
+  "cc.contentCenter.artifactsBody.lastRecordedEvent": [
+    "Последний сохранённый факт",
+    "Last recorded event"
+  ],
+  "cc.contentCenter.artifactsBody.handoffsToImplementation": [
+    "Передач во Внедрение",
+    "Handoffs to Implementation"
+  ],
+  "cc.contentCenter.artifactsBody.evidenceAndLinksForIndependentChecks": [
+    "Основания и ссылки независимых проверок",
+    "Evidence and links for independent checks"
+  ],
+  "cc.contentCenter.artifactsBody.handoffsAcceptedBundleAndExactReferences": [
+    "Передачи, принятый комплект и точные ссылки",
+    "Handoffs, accepted bundle and exact references"
+  ],
+  "cc.contentCenter.preparationJobs.sizeCharacters": [
+    "{size} символов",
+    "{size} characters"
+  ],
+  "cc.contentCenter.preparationJobs.sizeWords": [
+    "{size} слов",
+    "{size} words"
+  ],
+  "cc.contentCenter.preparationJobs.sizeParagraphs": [
+    "{size} абзацев",
+    "{size} paragraphs"
+  ],
+  "cc.contentCenter.preparationJobs.materialIndex": [
+    "Материал · {index}",
+    "Material · {index}"
+  ],
+  "cc.contentCenter.preparationJobs.purpose": [
+    "Назначение",
+    "Purpose"
+  ],
+  "cc.contentCenter.preparationJobs.materialType": [
+    "Вид материала",
+    "Material type"
+  ],
+  "cc.contentCenter.preparationJobs.specifiedLength": [
+    "Заданный объём",
+    "Specified length"
+  ],
+  "cc.contentCenter.preparationJobs.acceptedText": [
+    "Принятый текст",
+    "Accepted text"
+  ],
+  "cc.contentCenter.preparationJobs.showingTheFirst32768CharactersOfTheAcceptedTextTheToolRetainsTheFullMaterial": [
+    "Показаны первые {limit} символов принятого текста. Полный материал сохранён у владельца.",
+    "Showing the first {limit} characters of the accepted text. The tool retains the full material."
+  ],
+  "cc.contentCenter.preparationJobs.theMaterialTextWasNotSavedInThisRecord": [
+    "Текст материала в этой записи не сохранён.",
+    "The material text was not saved in this record."
+  ],
+  "cc.contentCenter.preparationJobs.specifiedLiteralText": [
+    "Заданный буквальный текст",
+    "Specified literal text"
+  ],
+  "cc.contentCenter.preparationJobs.instruction": [
+    "Инструкция",
+    "Instruction"
+  ],
+  "cc.contentCenter.preparationJobs.exactSourceInstructionsRequirementsAndMaterialLinks": [
+    "Точные исходные инструкции, требования и ссылки материала",
+    "Exact source instructions, requirements, and material links"
+  ],
+  "cc.contentCenter.workBody.savedOperation": [
+    "Сохранённая операция",
+    "Saved operation"
+  ],
+  "cc.contentCenter.workBody.assignment": [
+    "Поручение",
+    "Assignment"
+  ],
+  "cc.contentCenter.workBody.beforeRequest": [
+    "До запроса",
+    "Before request"
+  ],
+  "cc.contentCenter.workBody.latest": [
+    "Последняя",
+    "Latest"
+  ],
+  "cc.contentCenter.workBody.operationBeforeThisRequest": [
+    "Операция перед этим запросом",
+    "Operation before this request"
+  ],
+  "cc.contentCenter.workBody.latestTaskOperation": [
+    "Последняя операция задачи",
+    "Latest task operation"
+  ],
+  "cc.contentCenter.workBody.navigationViaASavedLinkThisIsNotACompleteOperationLog": [
+    "Переход по сохранённой ссылке; это не полный журнал операций",
+    "Navigation via a saved link; this is not a complete operation log"
+  ],
+  "cc.contentCenter.workBody.preparationAndHandoffConditionsForImplementation": [
+    "Условия подготовки и передачи во Внедрение",
+    "Preparation and handoff conditions for Implementation"
+  ],
+  "cc.contentCenter.workBody.analysisBasisAndAssessmentScope": [
+    "Основание анализа и область оценки",
+    "Analysis basis and assessment scope"
+  ],
+  "cc.contentCenter.workBody.theSavedStateDoesNotConfirmCurrentActivityTheLinkedRunBelongsToImplementation": [
+    "Сохранённое состояние не подтверждает текущий процесс. Дочернее исполнение остаётся во владельце Workflow.",
+    "The saved state does not confirm current activity. The linked run belongs to Implementation."
+  ],
+  "cc.contentCenter.eventsBody.operationCreated": [
+    "Создана операция",
+    "Operation created"
+  ],
+  "cc.contentCenter.eventsBody.operationVersionSaved": [
+    "Сохранена версия операции",
+    "Operation version saved"
+  ],
+  "cc.contentCenter.eventsBody.turnResultFromTheTool": [
+    "Native-итог хода",
+    "Turn result from the tool"
+  ],
+  "cc.contentCenter.eventsBody.turnCompleted": [
+    "Ход завершён",
+    "Turn completed"
+  ],
+  "cc.contentCenter.eventsBody.turnInterrupted": [
+    "Ход прерван",
+    "Turn interrupted"
+  ],
+  "cc.contentCenter.eventsBody.turnError": [
+    "Ошибка хода",
+    "Turn error"
+  ],
+  "cc.contentCenter.eventsBody.turnNotStarted": [
+    "Ход не запускался",
+    "Turn not started"
+  ],
+  "cc.contentCenter.eventsBody.factsAboutTheSelectedOperationFromItsSavedRecordAndTheExactTurnReceiptTheFullTransitionHistoryWasNotSaved": [
+    "Факты выбранной операции из её сохранённой записи и точной квитанции хода. Полная история переходов не сохранена; итог хода не заменяет итог операции или приёмку проекта.",
+    "Facts about the selected operation from its saved record and the exact turn receipt. The full transition history was not saved; the turn result does not replace the operation result or project acceptance."
+  ],
+  "cc.contentCenter.eventsBody.turnTimeNotRecorded": [
+    "Время хода не записано",
+    "Turn time not recorded"
+  ],
+  "cc.contentCenter.eventsBody.operation": [
+    "Операция",
+    "Operation"
+  ],
+  "cc.contentCenter.eventsBody.workType": [
+    "Тип работы",
+    "Work type"
+  ],
+  "cc.contentCenter.eventsBody.recordVersion": [
+    "Версия записи",
+    "Record version"
+  ],
+  "cc.contentCenter.eventsBody.stateInThisRecord": [
+    "Состояние в этой записи",
+    "State in this record"
+  ],
+  "cc.contentCenter.eventsBody.outcomeRecordedByTheTool": [
+    "Сохранённый native-исход",
+    "Outcome recorded by the tool"
+  ],
+  "cc.contentCenter.eventsBody.chat": [
+    "Чат",
+    "Chat"
+  ],
+  "cc.contentCenter.eventsBody.turn": [
+    "Ход",
+    "Turn"
+  ],
+  "cc.contentCenter.eventsBody.modelInTheToolRecord": [
+    "Модель native-записи",
+    "Model in the tool record"
+  ],
+  "cc.contentCenter.eventsBody.bindingAndHash": [
+    "Привязка и хеш",
+    "Binding and hash"
+  ],
+  "cc.contentCenter.eventsBody.verifiedByTheTool": [
+    "Проверены native-владельцем",
+    "Verified by the tool"
+  ],
+  "cc.contentCenter.eventsBody.notConfirmed": [
+    "Не подтверждены",
+    "Not confirmed"
+  ],
+  "cc.contentCenter.eventsBody.exactSourceAndSavedDetails": [
+    "Точный источник и сохранённые сведения",
+    "Exact source and saved details"
+  ],
+  "cc.contentCenter.eventsBody.noSavedOperationExistsForThisTaskTheExecutionHistoryIsNotConfirmedByThisSource": [
+    "У задачи нет сохранённой операции. История выполнения этим источником не подтверждена.",
+    "No saved operation exists for this task. The execution history is not confirmed by this source."
+  ],
+  "cc.contentCenter.errorsBody.savedOperationState": [
+    "Сохранённое состояние операции",
+    "Saved operation state"
+  ],
+  "cc.contentCenter.errorsBody.state": [
+    "Состояние",
+    "State"
+  ],
+  "cc.contentCenter.errorsBody.error": [
+    "Ошибка",
+    "Error"
+  ],
+  "cc.contentCenter.errorsBody.code": [
+    "Код",
+    "Code"
+  ],
+  "cc.contentCenter.errorsBody.recoveryStopAndExactTurn": [
+    "Восстановление, остановка и точный ход",
+    "Recovery, stop and exact turn"
+  ],
+  "cc.contentCenter.errorsBody.noErrorInThisRecordDoesNotConfirmThatTheHistoryIsCompleteReadingItDoesNotRerunTheModelRestoreTheProcessOr": [
+    "Отсутствие ошибки в этой записи не подтверждает полноту истории. Чтение не повторяет модель, не восстанавливает процесс и не снимает паузы.",
+    "No error in this record does not confirm that the history is complete. Reading it does not rerun the model, restore the process, or resume it from a pause."
+  ],
+  "cc.contentCenter.materials.countedOption": [
+    "{label} · {count}",
+    "{label} · {count}"
+  ],
+  "cc.contentCenter.preparationJobs.range": [
+    "{min}–{max}",
+    "{min}–{max}"
+  ],
+  "cc.contentCenter.preparationJobs.sizeAndUnit": [
+    "{size} {unit}",
+    "{size} {unit}"
+  ]
+}

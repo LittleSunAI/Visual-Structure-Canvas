@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "resources": {
+    "index": {
+      "source": "677112a1d37c37c8731e335e2f40c79b310698720a468245b15b63f00fad58ea",
+      "en": "aed338553dfe3ff385c0802d2ae8d1417c5f86eb72b19f43d3189e8718d9eabc"
+    },
+    "common": {
+      "source": "b7d7df17a938076c3e55cee382afc4524b9f77551cdd778633ca46ab735213bb",
+      "en": "8b291724bae559466a924509d02bc3834b0ee7afe7976f97bc21bb7a8ddeae6c"
+    },
+    "assistant": {
+      "source": "b045fa985a24ff437f4e4614387ddd076475fda9cfadc3bd843183207f1156c3",
+      "en": "1cb484383bad51fc5624bc48878d5926b6da9b7aa946e4935e36793097d8fb64"
+    },
+    "voice": {
+      "source": "c593bceb5f0da3c9fa7acd773fb1ccb248c39d0e4aafbe9367dfa4ccefb28cf9",
+      "en": "399515e7675b5dcb28299159fd02faeaed325f1b92e84a3e0a678e6748ab7af3"
+    },
+    "time": {
+      "source": "d8ce232e1b6c4af9b6085a20e7f03b2f1957bb699c9f660f3509147bb3a16cce",
+      "en": "5e2f49c14eaec77e9f827d0ae68b013a29881da02e39ffbee6410d6f24637c7a"
+    },
+    "model-api": {
+      "source": "cae8200a4b76389d199a3be53befdf099cd77f733dabf0f30a0cdb1328a38a86",
+      "en": "0083df97550b0f8f9c5cd9e5934b5e01a5968236c46c1a5b2ea865df357380e4"
+    },
+    "native-api": {
+      "source": "b1f0b11b5cdd08ba23cb9f04d3fb3e30a2b2c5726eb33e74a1e477ab6a8f6f6f",
+      "en": "31a564338b045c833b4fe33623b172d99c4adf4acce3339a5acc5ed9b44172df"
+    },
+    "control-center": {
+      "source": "d3601c05ab84300ac7ebc5e3cab32f68e95eb7892d8083327a77033efbb67dca",
+      "en": "71460530e7559fe7cac8395d5524498a08293eb8be8ba9a5261d334cb4067665"
+    },
+    "ui-design": {
+      "source": "1c34a86cb8d142f8a649b55138638f91992df6c99922977a27a343ae86ebed07",
+      "en": "9662c3b51367fc1430d69c8f75bef5ba645d1aa09fde795dfc3abac109bdf1b2"
+    },
+    "idea-architect": {
+      "source": "72b8b85e86c13c96df7448582fdb411e5df0f42e1860088ffae7d77124e0d76f",
+      "en": "74e5035ec3e1af721a525e8c73f2199f3103751e9e9b7a665f48ae61f5155fb1"
+    },
+    "smart-memory": {
+      "source": "f2da7da9bf96c6318c6cac9b66592c181c60d8d6b2bc53c28eb3c9db82d97cb4",
+      "en": "a6efacf7a763afaacca677c095ce3373d9d9aa3708aa20cb8695071f0c009c69"
+    },
+    "project-check": {
+      "source": "cebe0016cbca0fb0cc681bf6e740ad5b41183e4ab6202538dde47c7ba6a637d8",
+      "en": "9a545d94481b89cfa05a557f631bfe8d75acaa5c19251337c5813a9c99678f53"
+    },
+    "project-autotests": {
+      "source": "ea94c50f9339bf9d5358b81baa72b6a0413fd899d68ed436a2748e57c46c6a12",
+      "en": "2ce57a4de78ca4fb897102d82909a0e3c27f727740490afd63be9f842595e1d2"
+    },
+    "project-logging": {
+      "source": "5f98a1ee2f0782e3e15f482cb39c026bde26ccdf85014a86ec575dd09b42d9f2",
+      "en": "6159cb46457bff1b5848036648ea87817381e177303c1006b724ad8c9fa1c2ea"
+    },
+    "experimental-testing": {
+      "source": "5a8c9223b26b838ac6f2269f18ba9f7971dd05e5a5137d3e9a186081272bf4e3",
+      "en": "e43307c2c145c62b53bd96ed7e4d6d511563a9656535c6bc08e815fb8d26b47d"
+    },
+    "project-cleanup": {
+      "source": "ff383c65adb615d99312c88a2e1fe4c66a523253f153825def8dceafe5f36f68",
+      "en": "49fe1008dbdedfe48610b379aee5cd28f9b8ca9d0273f2914409d98930e6a31c"
+    },
+    "project-content": {
+      "source": "ce821a81fde1fe019e8c4f899252590dc8f158b55d0330a51de9c0227c941997",
+      "en": "391747c012772341c2e69bb00f5bc7a3b9d91d8225fd63de5a7172a233c67de9"
+    },
+    "ordinary-chat": {
+      "source": "535faf4e2a5ff7e45c1636f8c29302c8b04f65b7233a86998fdd83fb27a3be84",
+      "en": "f3d0eb904c7a7b7de8c1a1d4f736b13ea9e8781baef2b9a69bf83d9f9da12cb8"
+    },
+    "code-map": {
+      "source": "098f03d8a00ef66a4ac956699da119b078d40e0accbd79ed6576e46715a7c950",
+      "en": "e3615b4c4f641f73a5a26f98ea7b176c6222e849fbe9231699dcc189b109260d"
+    },
+    "implementation-map": {
+      "source": "f489e5b94176b26a18d4f826524e9301f4c33ffa3287ca65c70966901e135949",
+      "en": "f16c778f4052b13c8ab324669dd1163418ef7c9c748568e12438575a97cb2b38"
+    },
+    "project-workflow": {
+      "source": "11836dfda2f641924490d32e753937a25f53d0968389f760ab5b738deb71d4dd",
+      "en": "480c6150b2af39883e40f71c6dd72e10b181fe7e4e76447be63c20833f44247a"
+    }
+  }
+}

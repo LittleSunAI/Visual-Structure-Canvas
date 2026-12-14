@@ -1,0 +1,6 @@
+'use strict';
+// Only the native reducer's existing safe DISPATCH_FAILED boundary. This does
+// not reconcile unknown model results or clear a child's USER pause/STOP.
+function contentNativeDispatchRetry(run){return run?.executionParent?.ownerType==='project-content'&&run.status==='NEEDS_ATTENTION'&&run.activeIncident?.status==='OPEN'&&run.activeIncident.kind==='DISPATCH_FAILED'&&/^dispatch-error:(?:CYCLE_LEASE_REQUIRED|PROJECT_SCHEDULER_ADMISSION_CLOSED|PROJECT_SCHEDULER_TRANSIENT_ADMISSION_CLOSED|PROVIDER_ACCESS_BLOCKED):/u.test(run.activeIncident.evidenceRef||'')&&Array.isArray(run.activeWorkItemIds)&&run.activeWorkItemIds.length===0&&!run.mutationLease&&(!run.controlIntent||run.controlIntent.action==='PAUSE'&&run.controlIntent.source!=='USER');}
+function confirmedUnstartedContentThread(run,continuation){return run?.executionParent?.ownerType==='project-content'&&typeof continuation?.threadId==='string'&&continuation.threadId.length>0&&continuation.firstTurnStarted===false&&continuation.startUnconfirmed===false&&!continuation.turnId&&!continuation.lastTurnId&&!continuation.startRequestedAt&&['thread-selected','dispatch-preparing'].includes(continuation.phase);}
+module.exports={contentNativeDispatchRetry,confirmedUnstartedContentThread};

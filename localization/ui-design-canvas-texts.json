@@ -1,0 +1,262 @@
+{
+  "design.canvas.materialAlt": [
+    "Вариант интерфейса",
+    "Interface variant"
+  ],
+  "design.canvas.spreadsheetFallback": [
+    "Табличный материал XLSX",
+    "XLSX spreadsheet"
+  ],
+  "design.canvas.screen": [
+    "Экран",
+    "Screen"
+  ],
+  "design.canvas.preview": [
+    "Предпросмотр",
+    "Preview"
+  ],
+  "design.canvas.previewTitle": [
+    "Предпросмотр текущей сборки",
+    "Preview current assembly"
+  ],
+  "design.canvas.library": [
+    "Демонстрации",
+    "Demonstrations"
+  ],
+  "design.canvas.libraryTitle": [
+    "Библиотека демонстраций",
+    "Demonstration library"
+  ],
+  "design.canvas.compare": [
+    "Сравнить",
+    "Compare"
+  ],
+  "design.canvas.compareTitle": [
+    "Сравнить выбранные картинки",
+    "Compare selected images"
+  ],
+  "design.canvas.needTask": [
+    "Сначала создайте или выберите задачу UI-дизайна",
+    "Create or select a UI Design task first"
+  ],
+  "design.canvas.needTwo": [
+    "Выберите минимум два пригодных материала для сравнения",
+    "Select at least two suitable materials to compare"
+  ],
+  "design.canvas.functions": [
+    "Основные функции",
+    "Main actions"
+  ],
+  "design.canvas.view": [
+    "Вид",
+    "View"
+  ],
+  "design.canvas.incoming": [
+    "Входящие материалы",
+    "Incoming materials"
+  ],
+  "design.canvas.compact": [
+    "Компактно",
+    "Compact"
+  ],
+  "design.canvas.detailed": [
+    "Подробно",
+    "Detailed"
+  ],
+  "design.canvas.createHint": [
+    "Создайте задачу слева и обсудите с ассистентом, что хотите сделать.",
+    "Create a task on the left and discuss your goal with the Assistant."
+  ],
+  "design.canvas.referencesHint": [
+    "Ассистент поможет разобрать материалы и выделить экраны.",
+    "The Assistant will help organize materials and identify screens."
+  ],
+  "design.canvas.noBase": [
+    "Основа не выбрана",
+    "No base selected"
+  ],
+  "design.canvas.chooseBase": [
+    "Выберите вариант или работающий образец",
+    "Select a variant or working preview"
+  ],
+  "design.canvas.baseUnavailable": [
+    "Выбранная основа недоступна",
+    "Selected base is unavailable"
+  ],
+  "design.canvas.unavailable": [
+    "Материал недоступен",
+    "Material is unavailable"
+  ],
+  "design.canvas.materialOpenFailed": [
+    "Не удалось открыть материал: {detail}",
+    "Could not open the material: {detail}"
+  ],
+  "design.canvas.noMaterials": [
+    "Для этой области пока нет материалов",
+    "No materials for this area yet"
+  ],
+  "design.canvas.noBaseMaterials": [
+    "Материалов основы пока нет",
+    "No base materials yet"
+  ],
+  "design.canvas.whole": [
+    "Общий вид и стиль",
+    "Overall appearance and style"
+  ],
+  "design.canvas.collapse": [
+    "Свернуть",
+    "Collapse"
+  ],
+  "design.canvas.allVariants": [
+    "Все варианты",
+    "All variants"
+  ],
+  "design.canvas.selected": [
+    "Выбрано",
+    "Selected"
+  ],
+  "design.canvas.usePreview": [
+    "В предпросмотр",
+    "Use in preview"
+  ],
+  "design.canvas.noScenes": [
+    "Для этой области сцен пока нет",
+    "No scenes for this area yet"
+  ],
+  "design.canvas.zeroScenes": [
+    "Сцены · 0",
+    "Scenes · 0"
+  ],
+  "design.canvas.sceneThemeUnavailable": [
+    "Сцена недоступна в текущей теме",
+    "Scene is unavailable in this theme"
+  ],
+  "design.canvas.saving": [
+    "Сохранение…",
+    "Saving…"
+  ],
+  "design.canvas.invalidScenes": [
+    "Есть недоступные выбранные сцены",
+    "Some selected scenes are unavailable"
+  ],
+  "design.canvas.readOnlyDemo": [
+    "Сохранённая демонстрация · только просмотр",
+    "Saved demonstration · read-only"
+  ],
+  "design.canvas.taskSample": [
+    "Для задачи · Для экранов без собственного образца",
+    "For the task · Screens without their own preview"
+  ],
+  "design.canvas.screenUnavailable": [
+    "Экран ещё недоступен",
+    "Screen is not available yet"
+  ],
+  "design.canvas.open": [
+    "Открыть",
+    "Open"
+  ],
+  "design.canvas.details": [
+    "Подробнее",
+    "Details"
+  ],
+  "design.canvas.info": [
+    "Сведения",
+    "Details"
+  ],
+  "design.canvas.chooseMaterial": [
+    "Выберите картинку или материал на полотне.",
+    "Select an image or material on the canvas."
+  ],
+  "design.canvas.documents": [
+    "Документы",
+    "Documents"
+  ],
+  "design.canvas.assign": [
+    "Назначить область",
+    "Assign area"
+  ],
+  "design.canvas.saveComment": [
+    "Сохранить комментарий",
+    "Save comment"
+  ],
+  "design.canvas.answer": [
+    "Ответить",
+    "Answer"
+  ],
+  "design.canvas.implement": [
+    "Внедрить дизайн",
+    "Implement design"
+  ],
+  "design.canvas.implementTitle": [
+    "Передать принятый дизайн в штатное Внедрение",
+    "Transfer accepted design to native Implementation"
+  ],
+  "design.canvas.composer": [
+    "Обсудите задачу или выбранный материал…",
+    "Discuss the task or selected material…"
+  ],
+  "design.canvas.amend": [
+    "Уточнить текущую работу",
+    "Clarify current work"
+  ],
+  "design.canvas.amendTitle": [
+    "Текст будет дослан текущему поручению; документы остаются следующим сообщением",
+    "Text is added to the current assignment; documents remain a subsequent message"
+  ],
+  "design.canvas.you": [
+    "Вы",
+    "You"
+  ],
+  "design.canvas.questions": [
+    "Вопросы ({count})",
+    "Questions ({count})"
+  ],
+  "design.canvas.jobs": [
+    "Поручения · {count} текущих",
+    "Assignments · {count} current"
+  ],
+  "design.canvas.history": [
+    "История · {count}",
+    "History · {count}"
+  ],
+  "design.canvas.scenes": [
+    "Сцены · включено {checked} / доступно {available}",
+    "Scenes · {checked} enabled / {available} available"
+  ],
+  "design.canvas.otherThemes": [
+    "Другие темы · {count}",
+    "Other themes · {count}"
+  ],
+  "design.canvas.more": [
+    "Показать остальные ({count})",
+    "Show remaining ({count})"
+  ],
+  "design.canvas.baseSamples": [
+    "Картинок основы нет · работающие образцы: {count}",
+    "No base images · working previews: {count}"
+  ],
+  "design.canvas.related": [
+    "Открывает: ",
+    "Opens: "
+  ],
+  "design.canvas.theme": [
+    "HTML · Тема: {theme}",
+    "HTML · Theme: {theme}"
+  ],
+  "design.canvas.taskSelector": [
+    "Задача UI-дизайна",
+    "UI Design task"
+  ],
+  "design.canvas.createTask": [
+    "Новая задача UI-дизайна",
+    "New UI Design task"
+  ],
+  "design.canvas.recordVoice": [
+    "Записать голосом",
+    "Record voice"
+  ],
+  "design.canvas.applyInTheme": [
+    "Применение доступно в теме {theme}",
+    "Available for use in theme {theme}"
+  ]
+}

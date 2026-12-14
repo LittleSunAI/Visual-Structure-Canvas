@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "entries": {
+    "journal.source": {
+      "sourceHash": "77254cf8348fa9f5c4d8219ee96b6f57f4daf557011e6bbc7baa59f35961bfd9",
+      "label": [
+        "Journal source"
+      ],
+      "text": [
+        "Selects the Canvas journal or the current project’s product journal. These sources have different events and available actions. Check the selected source before searching."
+      ]
+    },
+    "journal.enabled": {
+      "sourceHash": "bbd8a50a7d2d6cd11162d88d8f76e3356619639bcb1d670438ae4fc2f4274e8c",
+      "label": [
+        "Enable journal"
+      ],
+      "text": [
+        "Enables the supported recording of Canvas events. Writing to a file can be allowed separately. This switch does not start project tasks."
+      ]
+    },
+    "journal.persist": {
+      "sourceHash": "5353d58bc3c63692f5190a31206e38d9f83d1404361aacea7832fe22aa93a983",
+      "label": [
+        "Write to file"
+      ],
+      "text": [
+        "Allows journal events to be saved to a file. Save status and path are shown in the bottom bar. Enabling file recording does not export old entries to a separate JSON file."
+      ]
+    },
+    "journal.level": {
+      "sourceHash": "48d1deea3780a023bb73107d7ff174295a053321d1df4033e3ff914a99e70d7f",
+      "label": [
+        "Journal detail level"
+      ],
+      "text": [
+        "Sets the detail level of collected Canvas events. A more detailed mode produces more diagnostic entries. The viewing level filter is set separately."
+      ]
+    },
+    "journal.search": {
+      "sourceHash": "01aad01d6e39aef19bfb6f3b7a154a05306f26fc9555e430e87e03d5ff6cdb98",
+      "label": [
+        "Search journal"
+      ],
+      "text": [
+        "Searches journal messages and available data for matches. Combine the query with level and section filters. An entry hidden by search is not deleted."
+      ]
+    },
+    "journal.filter-level": {
+      "sourceHash": "b0464da2816ee055da0072f055f7dc755ff77ef3431cd77986930945f53a2b93",
+      "label": [
+        "Level filter"
+      ],
+      "text": [
+        "Limits displayed events by level. This is a viewing filter for an already available journal. It does not change how much detail is collected for new events."
+      ]
+    },
+    "journal.filter-category": {
+      "sourceHash": "f86a5a60f2a5359fbefd1fca6aa3f8434d8f6446adcfe9cb3c5e815772673952",
+      "label": [
+        "Section filter"
+      ],
+      "text": [
+        "Shows events from the selected section. It helps separate project, interface and other application events. Selecting a section does not run related actions again."
+      ]
+    },
+    "journal.view": {
+      "sourceHash": "2228205e6d704a76b8dced2e017d34b78035f7f93598dbb290cca24b69e009ff",
+      "label": [
+        "Product event view"
+      ],
+      "text": [
+        "Switches between normal and detailed product event views. The detailed view helps inspect available entry values. Changing the view does not change event data."
+      ]
+    },
+    "journal.refresh": {
+      "sourceHash": "935654ba348be8aab7aa364419686ac06a87133a2b99c3e9b21fb05123affbc7",
+      "label": [
+        "Refresh journal"
+      ],
+      "text": [
+        "Reloads available entries from the selected source. Use it after changing filters or when new events appear. Refreshing does not repeat recorded actions."
+      ]
+    },
+    "journal.sample": {
+      "sourceHash": "3b1860b0606e0887a83afa53ea372b474d178cf6ac2dce8fadc1c765b7711a3e",
+      "label": [
+        "Test recording"
+      ],
+      "text": [
+        "Creates the journal’s supported test entry. This command helps verify Canvas event recording. It runs only when you explicitly click it, not during a tutorial presentation."
+      ]
+    },
+    "journal.export": {
+      "sourceHash": "8f9502db55d5bf0f8e12586ffde7c4f1b03a72db1964e35c39c4a7df954146ae",
+      "label": [
+        "Export journal"
+      ],
+      "text": [
+        "Saves available journal entries using the standard JSON export. Check the selected source and data set before sharing the file. Exporting the journal is not exporting the Canvas project."
+      ]
+    },
+    "journal.clear": {
+      "sourceHash": "89f5ed729a714af0a509877cd8c88d6c11541161a59767e900b99ab99e52a84a",
+      "label": [
+        "Clear session memory"
+      ],
+      "text": [
+        "Runs the standard journal session memory cleanup. This differs from deleting a project or its documents. Check the command’s purpose before confirming."
+      ]
+    },
+    "journal.diagnostics": {
+      "sourceHash": "5031d3bddfd927d900275cc0a93139cd3455aa8310385723e57268817a6a27e0",
+      "label": [
+        "Run diagnostics"
+      ],
+      "text": [
+        "Runs the selected diagnostic checks. Progress and results appear in the appropriate area and in the journal. Opening help alone does not start diagnostics."
+      ]
+    }
+  }
+}

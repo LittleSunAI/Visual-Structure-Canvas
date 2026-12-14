@@ -1,0 +1,18 @@
+{
+ "help.locale.lesson.tour.logging.setup.title": [
+  "Настройка логирования",
+  "Logging setup"
+ ],
+ "help.locale.lesson.tour.logging.setup.text": [
+  "Подготовка логирования задаёт изменения в проекте. Категории, уровни и область проверяются до запуска. Преобразование существующих записей и разбор перед применением настраиваются отдельно.",
+  "Preparing logging defines changes to the project. Check categories, levels and scope before starting. Conversion of existing entries and review before applying are configured separately."
+ ],
+ "help.locale.lesson.tour.logging.observe.title": [
+  "Действующий сбор и просмотр",
+  "Active collection and viewing"
+ ],
+ "help.locale.lesson.tour.logging.observe.text": [
+  "Действующий сбор событий отличается от новой задачи изменения кода. Каталог показывает точки, журнал — собранные события. Удаление логирования не является фильтром списка.",
+  "Active event collection differs from a new code modification task. The catalog shows points; the journal shows collected events. Removing logging is not a list filter."
+ ]
+}

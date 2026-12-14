@@ -1,0 +1,282 @@
+{
+  "nativeDialog.ideaFoundation": [
+    "Материалы основания идеи",
+    "Idea foundation materials"
+  ],
+  "nativeDialog.supportedMaterials": [
+    "Поддерживаемые материалы",
+    "Supported materials"
+  ],
+  "nativeDialog.allFiles": [
+    "Все файлы",
+    "All files"
+  ],
+  "nativeDialog.snapshotAddFolder": [
+    "Добавить папку в ZIP",
+    "Add folder to ZIP"
+  ],
+  "nativeDialog.snapshotAddFiles": [
+    "Добавить файлы в ZIP",
+    "Add files to ZIP"
+  ],
+  "nativeDialog.exchangeSaveCopy": [
+    "Сохранить копию ZIP",
+    "Save ZIP copy"
+  ],
+  "nativeDialog.zipArchive": [
+    "ZIP-архив",
+    "ZIP archive"
+  ],
+  "nativeDialog.advisorMaterials": [
+    "Прикрепить материалы советнику",
+    "Attach materials to the assistant"
+  ],
+  "nativeDialog.advisorFolder": [
+    "Подключить папку к глобальному советнику",
+    "Connect a folder to the global assistant"
+  ],
+  "nativeDialog.advisorHistory": [
+    "Экспорт истории глобального советника",
+    "Export global assistant history"
+  ],
+  "nativeDialog.exchangeImport": [
+    "Импорт идеи из ChatGPT",
+    "Import an idea from ChatGPT"
+  ],
+  "nativeDialog.capsuleSelectFolder": [
+    "Выберите папку для файл-капсулы",
+    "Choose a folder for the file capsule"
+  ],
+  "nativeDialog.capsuleSelectFiles": [
+    "Выберите файлы для файл-капсулы",
+    "Choose files for the file capsule"
+  ],
+  "nativeDialog.portableParent": [
+    "Выберите родительскую папку для новой переносимой копии",
+    "Choose a parent folder for the new portable copy"
+  ],
+  "nativeDialog.portableTitle": [
+    "Экспорт проекта",
+    "Export project"
+  ],
+  "nativeDialog.portableConfirm": [
+    "Создать новую переносимую копию?",
+    "Create a new portable copy?"
+  ],
+  "nativeDialog.portableDetail": [
+    "Капсул с документами: {capsules}\nГрупп: {groups}\nДокументов: {documents}\nФайловых копий: {copies}\nНедоступно: {missing}\n\nОткрытый проект и исходные документы не изменятся.",
+    "Capsules with documents: {capsules}\nGroups: {groups}\nDocuments: {documents}\nFile copies: {copies}\nUnavailable: {missing}\n\nThe open project and original documents will remain unchanged."
+  ],
+  "nativeDialog.portableExportAvailable": [
+    "Экспортировать доступные",
+    "Export available items"
+  ],
+  "nativeDialog.export": [
+    "Экспортировать",
+    "Export"
+  ],
+  "nativeDialog.cancel": [
+    "Отмена",
+    "Cancel"
+  ],
+  "nativeDialog.testingAttachments": [
+    "Прикрепить материалы к задаче тестирования",
+    "Attach materials to the testing task"
+  ],
+  "nativeDialog.autotestAdvisorAttachments": [
+    "Прикрепить материалы к Советчику автотестов",
+    "Attach materials to the Autotest Advisor"
+  ],
+  "nativeDialog.voicePackFolder": [
+    "Выберите папку проверенного комплекта озвучки Canvas",
+    "Choose the folder containing the verified Canvas voice pack"
+  ],
+  "nativeDialog.supportSave": [
+    "Сохранить пакет диагностики",
+    "Save diagnostic package"
+  ],
+  "nativeDialog.journalExport": [
+    "Экспорт журнала",
+    "Export journal"
+  ],
+  "nativeDialog.checkGrantTitle": [
+    "Разрешение для проверки проекта",
+    "Project check permission"
+  ],
+  "nativeDialog.checkGrantProceed": [
+    "Разрешить",
+    "Allow"
+  ],
+  "nativeDialog.checkGrantQuestion": [
+    "Разрешить показанный план?",
+    "Allow the plan shown below?"
+  ],
+  "nativeDialog.checkCancelTitle": [
+    "Полная отмена проверки",
+    "Cancel the entire check"
+  ],
+  "nativeDialog.checkCancelAction": [
+    "Отменить всю проверку",
+    "Cancel entire check"
+  ],
+  "nativeDialog.checkCancelQuestion": [
+    "Восстановить проект и удалить данные сессии?",
+    "Restore the project and delete the session data?"
+  ],
+  "nativeDialog.checkCancelDetail": [
+    "Будет восстановлено путей: {changes}. Конфликтов: {conflicts}.\n{paths}",
+    "Paths to restore: {changes}. Conflicts: {conflicts}.\n{paths}"
+  ],
+  "nativeDialog.checkRestoreTitle": [
+    "Восстановление baseline",
+    "Restore baseline"
+  ],
+  "nativeDialog.checkRestoreAction": [
+    "Восстановить baseline",
+    "Restore baseline"
+  ],
+  "nativeDialog.checkRestoreQuestion": [
+    "Восстановить состояние проекта до кампании?",
+    "Restore the project to its state before the campaign?"
+  ],
+  "nativeDialog.checkRestoreDetail": [
+    "Будет изменено путей: {changes}. Конфликтов: {conflicts}.\n{paths}",
+    "Paths to change: {changes}. Conflicts: {conflicts}.\n{paths}"
+  ],
+  "nativeDialog.checkEvidenceTitle": [
+    "Раннее удаление evidence",
+    "Early evidence deletion"
+  ],
+  "nativeDialog.checkEvidenceAction": [
+    "Удалить evidence",
+    "Delete evidence"
+  ],
+  "nativeDialog.checkEvidenceQuestion": [
+    "Удалить исходные доказательства этой проверки?",
+    "Delete the original evidence for this check?"
+  ],
+  "nativeDialog.checkEvidenceDetail": [
+    "Будет удалено записей: {available}. В отчёте сохранятся tombstone и hash. Исходное содержимое восстановить нельзя.",
+    "Records to delete: {available}. The report will retain a deletion marker and hash. The original contents cannot be recovered."
+  ],
+  "nativeDialog.checkExportTitle": [
+    "Экспорт отчёта проверки",
+    "Export check report"
+  ],
+  "nativeDialog.checkExportAction": [
+    "Экспортировать JSON",
+    "Export JSON"
+  ],
+  "nativeDialog.checkExportQuestion": [
+    "Экспортировать проверенный отчёт?",
+    "Export the reviewed report?"
+  ],
+  "nativeDialog.checkExportDetail": [
+    "Сессия: {title}\nНаходок: {findings}. Пробелов выполнения: {gaps}. Перед выдачей JSON применяется redaction.",
+    "Session: {title}\nFindings: {findings}. Execution gaps: {gaps}. Sensitive details are redacted before the JSON is released."
+  ],
+  "nativeDialog.checkPermissionSession": [
+    "Проектная проверка: {title}",
+    "Project check: {title}"
+  ],
+  "nativeDialog.checkPermissionUnnamed": [
+    "Без названия",
+    "Untitled"
+  ],
+  "nativeDialog.checkPermissionCapabilities": [
+    "Действия: {capabilities}",
+    "Actions: {capabilities}"
+  ],
+  "nativeDialog.checkPermissionNoCapabilities": [
+    "не требуются",
+    "none required"
+  ],
+  "nativeDialog.checkPermissionQuickWrite": [
+    "Запись локальных правок",
+    "Write local changes"
+  ],
+  "nativeDialog.checkPermissionFixCampaign": [
+    "Пошаговое исправление проекта",
+    "Apply project fixes step by step"
+  ],
+  "nativeDialog.checkPermissionCommand": [
+    "Запуск команд",
+    "Run commands"
+  ],
+  "nativeDialog.checkPermissionHttp": [
+    "HTTP-запросы",
+    "HTTP requests"
+  ],
+  "nativeDialog.checkPermissionVisual": [
+    "Просмотр и снимки интерфейса",
+    "View and capture the interface"
+  ],
+  "nativeDialog.checkPermissionStaticRead": [
+    "Чтение исходников",
+    "Read source files"
+  ],
+  "nativeDialog.checkPermissionDelete": [
+    "Удалить: {path}",
+    "Delete: {path}"
+  ],
+  "nativeDialog.checkPermissionCreate": [
+    "Создать: {path}",
+    "Create: {path}"
+  ],
+  "nativeDialog.checkPermissionModify": [
+    "Изменить: {path}",
+    "Modify: {path}"
+  ],
+  "nativeDialog.checkPermissionStep": [
+    "Шаг: {title}",
+    "Step: {title}"
+  ],
+  "nativeDialog.checkPermissionWriteFiles": [
+    "Файлы записи: {paths}",
+    "Files to write: {paths}"
+  ],
+  "nativeDialog.checkPermissionNoWriteFiles": [
+    "не запрошены",
+    "none requested"
+  ],
+  "nativeDialog.checkPermissionMethod": [
+    "Проверка: {title}",
+    "Check: {title}"
+  ],
+  "nativeDialog.checkPermissionRunCommand": [
+    "Команда: {executable} {args}",
+    "Command: {executable} {args}"
+  ],
+  "nativeDialog.checkPermissionUnspecified": [
+    "не указана",
+    "unspecified"
+  ],
+  "nativeDialog.checkPermissionWorkingFolder": [
+    "Рабочая папка: {path}",
+    "Working folder: {path}"
+  ],
+  "nativeDialog.checkPermissionProjectFolder": [
+    "папка проекта",
+    "project folder"
+  ],
+  "nativeDialog.checkPermissionTimeout": [
+    "Тайм-аут: {milliseconds} мс",
+    "Timeout: {milliseconds} ms"
+  ],
+  "nativeDialog.checkPermissionAddresses": [
+    "Адреса: {endpoints}",
+    "Addresses: {endpoints}"
+  ],
+  "nativeDialog.checkPermissionNoNetwork": [
+    "сеть не запрошена",
+    "network access not requested"
+  ],
+  "nativeDialog.checkPermissionSideEffects": [
+    "Дополнительные действия: {actions}",
+    "Additional actions: {actions}"
+  ],
+  "nativeDialog.checkPermissionDisclaimer": [
+    "Разрешение действует только для показанного плана этой проверки. Изменение плана потребует нового разрешения.",
+    "This permission applies only to the displayed plan for this check. Changing the plan requires a new permission."
+  ]
+}

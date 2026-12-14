@@ -1,0 +1,74 @@
+{
+ "help.locale.lesson.tour.shell.panels.title": [
+  "Показать и скрыть панели",
+  "Show and hide panels"
+ ],
+ "help.locale.lesson.tour.shell.panels.text": [
+  "Панели можно скрыть, чтобы оставить больше места для полотна. Вернуть нужную область можно её штатной кнопкой. Скрытие не удаляет документы и не отменяет задачи.",
+  "You can hide panels to leave more room for the canvas. Restore the required area using its standard button. Hiding panels does not delete documents or cancel tasks."
+ ],
+ "help.locale.lesson.tour.settings.interface.title": [
+  "Общий интерфейс",
+  "General interface"
+ ],
+ "help.locale.lesson.tour.settings.interface.text": [
+  "Масштаб, текст и плотность помогают настроить интерфейс. Подробные подсказки можно отключить общим переключателем. Это не закрывает обучение и энциклопедию.",
+  "Scale, text size and density help you adjust the interface. Detailed tooltips can be disabled with the shared switch. This does not close the tutorial or encyclopedia."
+ ],
+ "help.locale.lesson.tour.settings.services.title": [
+  "Службы и сохранение",
+  "Services and saving"
+ ],
+ "help.locale.lesson.tour.settings.services.text": [
+  "Подключения и голосовые службы настраиваются в отдельных вкладках. Просмотр формы не проверяет подключение автоматически. Перед сохранением проверьте выбранные значения.",
+  "Connections and voice services are configured in separate tabs. Viewing the form does not automatically test a connection. Check the selected values before saving."
+ ],
+ "help.locale.lesson.tour.settings.connections-details.title": [
+  "Ключи и модель анализа",
+  "Keys and analysis model"
+ ],
+ "help.locale.lesson.tour.settings.connections-details.text": [
+  "Ключи сохраняются только предназначенной для них командой. Модель анализа реализации связана с разрешением для проекта. Показ обучения не сохраняет ключи и не выдаёт доступ.",
+  "Keys are saved only by their dedicated command. The implementation analysis model is tied to project permission. Presenting the tutorial does not save keys or grant access."
+ ],
+ "help.locale.lesson.tour.settings.speech.title": [
+  "Перевод речи в текст",
+  "Speech to text"
+ ],
+ "help.locale.lesson.tour.settings.speech.text": [
+  "Выберите службу, микрофон и модель распознавания речи. Словарь помогает учитывать важные слова, но не обучает обращение OpenWakeWord. Проверку записи запускайте отдельно.",
+  "Select the speech recognition service, microphone and model. The glossary helps account for important words but does not train an OpenWakeWord wake phrase. Start a recording test separately."
+ ],
+ "help.locale.lesson.tour.settings.dismiss.title": [
+  "Сохранение и отмена",
+  "Save and cancel"
+ ],
+ "help.locale.lesson.tour.settings.dismiss.text": [
+  "Сохранение применяет выбранные параметры. Отмена отказывается от несохранённого набора. Закрытие использует штатные правила формы.",
+  "Saving applies the selected settings. Cancel discards the unsaved set. Closing follows the form’s standard rules."
+ ],
+ "help.locale.lesson.tour.settings.roles.title": [
+  "Повторяемые настройки работников",
+  "Recurring worker settings"
+ ],
+ "help.locale.lesson.tour.settings.roles.text": [
+  "Модель, рассуждение, указания и доступ относятся к указанной роли. Не все инструменты имеют одинаковый набор полей. Обучение показывает только существующие параметры этой формы.",
+  "The model, reasoning level, instructions and access apply to the specified role. Tools do not all have the same set of fields. The tutorial shows only settings that exist in this form."
+ ],
+ "help.locale.lesson.tour.help.sections.title": [
+  "Три раздела помощи",
+  "Three help sections"
+ ],
+ "help.locale.lesson.tour.help.sections.text": [
+  "Обзор объясняет назначение программы. Обучение показывает настоящий интерфейс. Энциклопедия помогает найти подробное описание возможности или настройки.",
+  "The overview explains the application’s purpose. The tutorial shows the actual interface. The encyclopedia helps you find a detailed description of a feature or setting."
+ ],
+ "help.locale.lesson.tour.help.controls.title": [
+  "Маршруты и управление обучением",
+  "Tutorial routes and controls"
+ ],
+ "help.locale.lesson.tour.help.controls.text": [
+  "Можно пройти всю программу или выбрать текущий экран. Продолжение возвращает к сохранённой теме. Поиск статей и закрытие помощи не меняют рабочие задачи.",
+  "You can explore the whole application or choose the current screen. Continue returns to the saved topic. Searching articles and closing help do not change work tasks."
+ ]
+}

@@ -1,0 +1,230 @@
+{
+ "capsule.structure.title": [
+  "Структура документа",
+  "Document structure"
+ ],
+ "capsule.structure.hide": [
+  "Скрыть структуру",
+  "Hide structure"
+ ],
+ "capsule.structure.toggle": [
+  "Показать или скрыть структуру",
+  "Show or hide structure"
+ ],
+ "capsule.structure.search": [
+  "Поиск по содержанию капсулы",
+  "Search capsule content"
+ ],
+ "capsule.structure.searchPlaceholder": [
+  "Поиск по капсулам…",
+  "Search capsules…"
+ ],
+ "capsule.structure.tree": [
+  "Полная структура капсулы",
+  "Full capsule structure"
+ ],
+ "capsule.structure.empty": [
+  "Капсул пока нет.",
+  "No capsules yet."
+ ],
+ "capsule.structure.createFirst": [
+  "+ Создать первую капсулу",
+  "+ Create first capsule"
+ ],
+ "capsule.structure.append": [
+  "+ Добавить в конец",
+  "+ Add at end"
+ ],
+ "capsule.structure.appendTitle": [
+  "Добавить верхнюю капсулу в конец документа",
+  "Add a top-level capsule at the end of the document"
+ ],
+ "capsule.structure.resize": [
+  "Изменить ширину структуры",
+  "Resize structure panel"
+ ],
+ "capsule.structure.path": [
+  "Путь в структуре",
+  "Path in structure"
+ ],
+ "capsule.structure.undo": [
+  "↶ Отменить",
+  "↶ Undo"
+ ],
+ "capsule.structure.undoTitle": [
+  "Отменить последнее изменение",
+  "Undo last change"
+ ],
+ "capsule.structure.counts": [
+  "Верхних: {roots} · вложенных: {nested} · всего: {total}",
+  "Top-level: {roots} · nested: {nested} · total: {total}"
+ ],
+ "capsule.structure.notCreated": [
+  "Структура не создана",
+  "No structure created"
+ ],
+ "capsule.structure.notFound": [
+  "Капсулы с таким текстом не найдены.",
+  "No capsules match this text."
+ ],
+ "capsule.structure.addFirst": [
+  "Добавьте первую капсулу — здесь появятся её название и содержание.",
+  "Add the first capsule to see its name and content here."
+ ],
+ "capsule.structure.treeNotFound": [
+  "Капсулы не найдены.",
+  "No capsules found."
+ ],
+ "capsule.structure.treeAddFirst": [
+  "Добавьте первую капсулу.",
+  "Add the first capsule."
+ ],
+ "capsule.structure.collapse": [
+  "Свернуть капсулу",
+  "Collapse capsule"
+ ],
+ "capsule.structure.expand": [
+  "Раскрыть капсулу",
+  "Expand capsule"
+ ],
+ "capsule.structure.collapseNamed": [
+  "Свернуть {title}",
+  "Collapse {title}"
+ ],
+ "capsule.structure.expandNamed": [
+  "Раскрыть {title}",
+  "Expand {title}"
+ ],
+ "capsule.structure.name": [
+  "Название капсулы",
+  "Capsule name"
+ ],
+ "capsule.structure.inside": [
+  "{count} внутри",
+  "{count} inside"
+ ],
+ "capsule.structure.nested": [
+  "Вложенные капсулы",
+  "Nested capsules"
+ ],
+ "capsule.structure.nestedCount": [
+  "Вложенные капсулы · {count}",
+  "Nested capsules · {count}"
+ ],
+ "capsule.structure.explanation": [
+  "Краткое пояснение",
+  "Brief explanation"
+ ],
+ "capsule.structure.content": [
+  "Содержание",
+  "Content"
+ ],
+ "capsule.structure.explanationPlaceholder": [
+  "Коротко объясните назначение этой капсулы.",
+  "Briefly explain the purpose of this capsule."
+ ],
+ "capsule.structure.contentPlaceholder": [
+  "Введите содержание капсулы.",
+  "Enter capsule content."
+ ],
+ "capsule.structure.openText": [
+  "Открыть текст капсулы",
+  "Open capsule text"
+ ],
+ "capsule.structure.text": [
+  "Текст",
+  "Text"
+ ],
+ "capsule.structure.emptyText": [
+  "Пустой — нажмите, чтобы заполнить",
+  "Empty — click to add content"
+ ],
+ "capsule.structure.dragRow": [
+  "Тяните строку, чтобы переместить капсулу",
+  "Drag the row to move the capsule"
+ ],
+ "capsule.structure.drag": [
+  "Перетащить капсулу",
+  "Drag capsule"
+ ],
+ "capsule.structure.dragNamed": [
+  "Перетащить {title}",
+  "Drag {title}"
+ ],
+ "capsule.structure.open": [
+  "Открыть капсулу",
+  "Open capsule"
+ ],
+ "capsule.structure.appendNested": [
+  "Добавить вложенную капсулу в конец",
+  "Add a nested capsule at the end"
+ ],
+ "capsule.structure.addInside": [
+  "Добавить капсулу внутрь {title}",
+  "Add capsule inside {title}"
+ ],
+ "capsule.structure.actions": [
+  "Действия капсулы",
+  "Capsule actions"
+ ],
+ "capsule.structure.duplicate": [
+  "Дублировать",
+  "Duplicate"
+ ],
+ "capsule.structure.deleteNested": [
+  "Удалить капсулу и все вложенные капсулы ({count})?",
+  "Delete the capsule and all nested capsules ({count})?"
+ ],
+ "capsule.structure.deleteSingle": [
+  "Удалить эту капсулу?",
+  "Delete this capsule?"
+ ],
+ "capsule.structure.nameRequired": [
+  "Введите название капсулы.",
+  "Enter a capsule name."
+ ],
+ "capsule.editor.discard": [
+  "Закрыть редактор и потерять несохранённые изменения?",
+  "Close the editor and discard unsaved changes?"
+ ],
+ "capsule.editor.nameRequired": [
+  "Введите название",
+  "Enter a name"
+ ],
+ "capsule.editor.created": [
+  "Капсула и технический документ созданы",
+  "Capsule and technical document created"
+ ],
+ "capsule.editor.updated": [
+  "Капсула и технический документ обновлены",
+  "Capsule and technical document updated"
+ ],
+ "capsule.editor.saveFailed": [
+  "Не удалось сохранить капсулу: {error}",
+  "Could not save the capsule: {error}"
+ ],
+ "capsule.structure.invalidList": [
+  "Структура капсулы должна быть списком карточек.",
+  "The capsule structure must be a list of cards."
+ ],
+ "capsule.structure.invalidCard": [
+  "Повреждена карточка структуры капсулы.",
+  "A card in the capsule structure is invalid."
+ ],
+ "capsule.structure.invalidField": [
+  "Поле «{field}» должно содержать текст.",
+  "The {field} field must contain text."
+ ],
+ "capsule.structure.missingCardName": [
+  "У каждой капсулы должно быть название.",
+  "Every capsule needs a name."
+ ],
+ "capsule.structure.invalidChildren": [
+  "У капсулы «{name}» повреждён список вложений.",
+  "The list of nested capsules in “{name}” is invalid."
+ ],
+ "capsule.structure.migrationFailed": [
+  "Не удалось перенести старую структуру.",
+  "Could not migrate the legacy structure."
+ ]
+}

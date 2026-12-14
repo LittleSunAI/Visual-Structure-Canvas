@@ -1,0 +1,378 @@
+{
+ "im.roleSettingsAccessible": ["Модели реализации", "Implementation map models"],
+ "im.roleSettingsTitle": ["Настройки · Реализация", "Settings · Implementation map"],
+ "im.roleModels": ["Модели ролей", "Role models"],
+ "im.roleSettingsAction": ["Настройки реализации", "Implementation map settings"],
+ "im.tools": [
+  "Инструменты реализации",
+  "Implementation map tools"
+ ],
+ "im.update": [
+  "Обновление",
+  "Update"
+ ],
+ "im.what": [
+  "Что обновить",
+  "What to update"
+ ],
+ "im.full": [
+  "Всю реализацию",
+  "Entire implementation map"
+ ],
+ "im.missing": [
+  "Только недостающее",
+  "Missing only"
+ ],
+ "im.fullHint": [
+  "Обновит состав и содержание по коду",
+  "Updates structure and content from code"
+ ],
+ "im.missingHint": [
+  "Добавит недостающее, сохранив существующее",
+  "Adds missing items while keeping existing ones"
+ ],
+ "im.scope": [
+  "Область",
+  "Scope"
+ ],
+ "im.all": [
+  "Все",
+  "All"
+ ],
+ "im.selected": [
+  "Выбранные ({count})",
+  "Selected ({count})"
+ ],
+ "im.depth": [
+  "Проработка",
+  "Depth"
+ ],
+ "im.deep": [
+  "Глубоко",
+  "Deep"
+ ],
+ "im.quick": [
+  "Быстро",
+  "Quick"
+ ],
+ "im.pause": [
+  "Пауза",
+  "Pause"
+ ],
+ "im.stop": [
+  "Остановить",
+  "Stop"
+ ],
+ "im.start": [
+  "Обновить реализацию",
+  "Update implementation map"
+ ],
+ "im.resume": [
+  "Продолжить прежний запуск",
+  "Resume previous run"
+ ],
+ "im.models": [
+  "Модели и проверки",
+  "Models and checks"
+ ],
+ "im.checkOutline": [
+  "Проверка состава",
+  "Structure review"
+ ],
+ "im.checkChapters": [
+  "Проверка плана глав",
+  "Chapter plan review"
+ ],
+ "im.auditTechnical": [
+  "Технический аудит каждого документа",
+  "Technical audit of each document"
+ ],
+ "im.attemptsTechnical": [
+  "Попытки технического аудита",
+  "Technical audit attempts"
+ ],
+ "im.auditEditorial": [
+  "Редакторский аудит каждого документа",
+  "Editorial audit of each document"
+ ],
+ "im.attemptsEditorial": [
+  "Попытки редакторского аудита",
+  "Editorial audit attempts"
+ ],
+ "im.searchFilters": [
+  "Поиск и фильтры",
+  "Search and filters"
+ ],
+ "im.search": [
+  "Поиск капсул",
+  "Search capsules"
+ ],
+ "im.contextMenu": [
+  "Реализация идей",
+  "Idea realization"
+ ],
+ "im.searchAccessible": [
+  "Поиск по реализации",
+  "Search implementation map"
+ ],
+ "im.state": [
+  "Состояние",
+  "State"
+ ],
+ "im.newPlural": [
+  "Новые",
+  "New"
+ ],
+ "im.oldPlural": [
+  "Старые",
+  "Old"
+ ],
+ "im.allDomains": [
+  "Все области",
+  "All domains"
+ ],
+ "im.layout": [
+  "Расположение",
+  "Layout"
+ ],
+ "im.arrange": [
+  "Упорядочить",
+  "Arrange"
+ ],
+ "im.byDomains": [
+  "По областям",
+  "By domain"
+ ],
+ "im.byDependencies": [
+  "По зависимостям",
+  "By dependency"
+ ],
+ "im.compact": [
+  "Компактно",
+  "Compact"
+ ],
+ "im.advanced": [
+  "Дополнительно",
+  "Advanced"
+ ],
+ "im.rebuild": [
+  "Пересобрать реализацию",
+  "Rebuild implementation map"
+ ],
+ "im.rebuildHint": [
+  "Заново сформирует все описания по коду",
+  "Regenerates all descriptions from code"
+ ],
+ "im.releaseUnavailable": [
+  "Обновление станет доступно после проверок выпуска",
+  "Updating will be available after release checks"
+ ],
+ "im.details": [
+  "Подробности",
+  "Details"
+ ],
+ "im.searchTab": [
+  "Поиск",
+  "Search"
+ ],
+ "im.detailsAccessible": [
+  "Подробности реализации",
+  "Implementation map details"
+ ],
+ "im.tabsAccessible": [
+  "Панель реализации",
+  "Implementation map panel"
+ ],
+ "im.model": [
+  "Модель",
+  "Model"
+ ],
+ "im.reasoning": [
+  "Reasoning",
+  "Reasoning"
+ ],
+ "im.currentModel": [
+  "Текущая модель Codex",
+  "Current Codex model"
+ ],
+ "im.currentReasoning": [
+  "Текущий Reasoning Codex",
+  "Current Codex reasoning"
+ ],
+ "im.untilAccepted": [
+  "До принятия (∞)",
+  "Until accepted (∞)"
+ ],
+ "im.role.outlineAuthor": [
+  "Составитель капсул",
+  "Capsule structure author"
+ ],
+ "im.role.outlineReviewer": [
+  "Проверяющий состава",
+  "Structure reviewer"
+ ],
+ "im.role.matcher": [
+  "Сверка старой карты",
+  "Existing map reconciliation"
+ ],
+ "im.role.chapterAuthor": [
+  "План глав",
+  "Chapter plan"
+ ],
+ "im.role.chapterReviewer": [
+  "Проверяющий плана",
+  "Plan reviewer"
+ ],
+ "im.role.documentAuthor": [
+  "Автор документа",
+  "Document author"
+ ],
+ "im.role.technicalAuditor": [
+  "Технический аудитор",
+  "Technical auditor"
+ ],
+ "im.role.editorialAuditor": [
+  "Редакторский аудитор",
+  "Editorial auditor"
+ ],
+ "im.roleModel": [
+  "{role}: модель",
+  "{role}: model"
+ ],
+ "im.roleReasoning": [
+  "{role}: Reasoning",
+  "{role}: reasoning"
+ ],
+ "im.marker.new": [
+  "Новая",
+  "New"
+ ],
+ "im.marker.old": [
+  "Старая",
+  "Old"
+ ],
+ "im.marker.changed": [
+  "Изменена",
+  "Changed"
+ ],
+ "im.marker.attention": [
+  "Требует внимания",
+  "Needs attention"
+ ],
+ "im.read": [
+  "Читать",
+  "Read"
+ ],
+ "im.readAccessible": [
+  "Читать документ: {title}",
+  "Read document: {title}"
+ ],
+ "im.outline": [
+  "Оглавление",
+  "Outline"
+ ],
+ "im.outlineAccessible": [
+  "Оглавление: {title}",
+  "Outline: {title}"
+ ],
+ "im.canvasAbsent": [
+  "Реализация ещё не обновлялась",
+  "Implementation map has not been updated yet"
+ ],
+ "im.canvasEmpty": [
+  "На полотне нет капсул",
+  "No capsules on the canvas"
+ ],
+ "im.selectCapsule": [
+  "Выберите капсулу на полотне.",
+  "Select a capsule on the canvas."
+ ],
+ "im.detailsAbsent": [
+  "Реализация ещё не обновлялась.",
+  "Implementation map has not been updated yet."
+ ],
+ "im.detailsEmpty": [
+  "На полотне пока нет капсул.",
+  "There are no capsules on the canvas yet."
+ ],
+ "im.ownership": [
+  "Описание по коду · только чтение",
+  "Description from code · read-only"
+ ],
+ "im.readTechnical": [
+  "Читать TECHNICAL.md",
+  "Read TECHNICAL.md"
+ ],
+ "im.include": [
+  "Включить в обновление",
+  "Include in update"
+ ],
+ "im.exclude": [
+  "Убрать из обновления",
+  "Remove from update"
+ ],
+ "im.documentChanged": [
+  "Документ изменился. Откройте карту снова.",
+  "The document changed. Reopen the map."
+ ],
+ "im.documentUpdated": [
+  "Документ обновился. Откройте карту снова.",
+  "The document was updated. Reopen the map."
+ ],
+ "im.detailsFailed": [
+  "Не удалось прочитать подробности.",
+  "Could not read the details."
+ ],
+ "im.outlineLoading": [
+  "Загрузка оглавления…",
+  "Loading outline…"
+ ],
+ "im.outlineUnavailable": [
+  "Оглавление недоступно. Полный документ можно открыть кнопкой «Читать».",
+  "The outline is unavailable. Use Read to open the full document."
+ ],
+ "im.headingSearch": [
+  "Найти заголовок",
+  "Find heading"
+ ],
+ "im.headingSearchAccessible": [
+  "Поиск по заголовкам",
+  "Search headings"
+ ],
+ "im.found": [
+  "Найдено капсул: {count}",
+  "Capsules found: {count}"
+ ],
+ "im.shown": [
+  "Показано капсул: {count}",
+  "Capsules shown: {count}"
+ ],
+ "im.searchHint": [
+  "Введите запрос или выберите фильтр.",
+  "Enter a query or select a filter."
+ ],
+ "im.notFound": [
+  "Ничего не найдено.",
+  "Nothing found."
+ ],
+ "im.resetFilters": [
+  "Сбросить фильтры",
+  "Reset filters"
+ ],
+ "im.more": [
+  "Показать ещё",
+  "Show more"
+ ],
+ "im.ungrouped": [
+  "Без области",
+  "No domain"
+ ],
+ "im.groupCount": [
+  "{title} · {count}",
+  "{title} · {count}"
+ ],
+ "im.literal": [
+  "{value}",
+  "{value}"
+ ]
+}

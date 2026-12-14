@@ -1,0 +1,92 @@
+{
+ "advisor": [
+  [
+   "Discussing the idea",
+   "Discusses the user’s wishes and maintains the Assistant’s documents. Passes agreed materials to the Thinker."
+  ]
+ ],
+ "thinker": [
+  [
+   "Technical development",
+   "Refines the architecture and prepares technical documents and a plan, if planning is enabled in settings."
+  ]
+ ],
+ "specAuthor": [
+  [
+   "Preparing a step for execution",
+   "Studies the current code, TECH and the next plan step, then prepares a concise executable specification."
+  ]
+ ],
+ "specAnalyzer": [
+  [
+   "Specification overlaps",
+   "After the complete set is prepared, identifies contradictions and overlapping changes."
+  ]
+ ],
+ "specEditor": [
+  [
+   "Aligning the specification set",
+   "Makes targeted specification corrections based on the analysis, without changing the product or the original plan."
+  ]
+ ],
+ "executor": [
+  [
+   "Implementing changes",
+   "Changes code according to the supplied technical specification, as a whole or step by step according to settings."
+  ]
+ ],
+ "supervisor": [
+  [
+   "Execution supervision",
+   "Monitors task execution and handles situations that require intervention during work."
+  ]
+ ],
+ "mapBuilder": [
+  [
+   "Map update",
+   "Updates the project map when updating is enabled in settings."
+  ]
+ ],
+ "documentChecker": [
+  [
+   "Document review",
+   "Checks prepared documents before they are used further in the workflow."
+  ]
+ ],
+ "stepVerifier": [
+  [
+   "Current step verification",
+   "Checks the completed step before moving to the next one. This is not a final check of the entire project."
+  ]
+ ],
+ "finalSpec": [
+  [
+   "Requirements compliance",
+   "Checks the implementation result against the agreed requirements when final checks are enabled."
+  ]
+ ],
+ "finalFunctional": [
+  [
+   "Functionality",
+   "Checks result functionality last in the series of enabled final checks."
+  ]
+ ],
+ "finalUiQuality": [
+  [
+   "Interface quality",
+   "Checks the interface using the selected final-review instruction."
+  ]
+ ],
+ "finalSafety": [
+  [
+   "Security",
+   "Performs the enabled final security check using the selected instruction."
+  ]
+ ],
+ "finalPerformance": [
+  [
+   "Performance",
+   "Performs the enabled final performance check using the selected instruction."
+  ]
+ ]
+}

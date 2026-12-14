@@ -1,0 +1,434 @@
+{
+ "testing.view.document.changed": [
+  "Документ изменился во время редактирования. Ваш черновик сохранён; сравните его с новой записью.",
+  "The document changed while you were editing. Your draft is kept. Compare it with the saved text."
+ ],
+ "testing.view.document.saveFailed": [
+  "{detail}",
+  "Could not save the document. {detail}"
+ ],
+  "testing.view.sandbox": [
+    "Полигон",
+    "Sandbox"
+  ],
+  "testing.view.workingCopy": [
+    "Рабочая копия",
+    "Working copy"
+  ],
+  "testing.view.stage": [
+    "Стадия",
+    "Stage"
+  ],
+  "testing.view.assistant": [
+    "Ассистент",
+    "Assistant"
+  ],
+  "testing.view.profile": [
+    "Профиль",
+    "Profile"
+  ],
+  "testing.view.analysis": [
+    "Анализ",
+    "Analysis"
+  ],
+  "testing.view.archived": [
+    "В архиве",
+    "Archived"
+  ],
+  "testing.view.results": [
+    "Результаты · {count}",
+    "Results · {count}"
+  ],
+  "testing.view.analyses": [
+    "Анализы · {count}",
+    "Analyses · {count}"
+  ],
+  "testing.view.applications": [
+    "Применение · {count}",
+    "Applications · {count}"
+  ],
+  "testing.view.materials": [
+    "Материалы и доступ · {count}",
+    "Materials and access · {count}"
+  ],
+  "testing.view.storage": [
+    "История и хранение",
+    "History and storage"
+  ],
+  "testing.view.noRuns": [
+    "Запусков пока нет.",
+    "No runs yet."
+  ],
+  "testing.view.noAnalysis": [
+    "Сравнительного анализа пока нет.",
+    "No comparative analysis yet."
+  ],
+  "testing.view.chooseResult": [
+    "Выберите результат и подготовьте применение.",
+    "Choose a result and prepare its application."
+  ],
+  "testing.view.observations": [
+    "{observations} наблюдений · {changes} изменений",
+    "Observations: {observations} · changes: {changes}"
+  ],
+  "testing.view.proposals": [
+    "{results} результатов · {proposals} предложений",
+    "Results: {results} · proposals: {proposals}"
+  ],
+  "testing.view.lastChange": [
+    "Последнее изменение: {summary} · {status}",
+    "Latest change: {summary} · {status}"
+  ],
+  "testing.view.candidate": [
+    "{files} файлов · {status}",
+    "Files: {files} · {status}"
+  ],
+  "testing.view.latest": [
+    "Последнее: {status}",
+    "Latest: {status}"
+  ],
+  "testing.view.materialHelp": [
+    "Прикрепите референс, входные данные или изображение кнопкой ＋ в чате.",
+    "Use the ＋ button in the chat to attach a reference file, input data, or an image."
+  ],
+  "testing.view.missing": [
+    "Недоступен",
+    "Unavailable"
+  ],
+  "testing.view.transferReady": [
+    "Готов к передаче",
+    "Ready to transfer"
+  ],
+  "testing.view.removeMaterial": [
+    "Убрать материал",
+    "Remove material"
+  ],
+  "testing.view.applySandbox": [
+    "Внести изменения в полигон",
+    "Apply changes to sandbox"
+  ],
+  "testing.view.applyProject": [
+    "Применить в основном проекте",
+    "Apply to main project"
+  ],
+  "testing.view.revert": [
+    "Отменить применение",
+    "Revert application"
+  ],
+  "testing.view.archive": [
+    "В архив",
+    "Archive"
+  ],
+  "testing.view.restore": [
+    "Восстановить",
+    "Restore"
+  ],
+  "testing.view.selectTask": [
+    "Выберите задачу.",
+    "Choose a task."
+  ],
+  "testing.view.allRoles": [
+    "Все роли",
+    "All roles"
+  ],
+  "testing.view.allOutcomes": [
+    "Все исходы",
+    "All outcomes"
+  ],
+  "testing.view.historySearch": [
+    "Поиск в истории",
+    "Search history"
+  ],
+  "testing.view.refresh": [
+    "Обновить",
+    "Refresh"
+  ],
+  "testing.view.loading": [
+    "Загрузка…",
+    "Loading…"
+  ],
+  "testing.view.role.advisor": [
+    "Ассистент",
+    "Assistant"
+  ],
+  "testing.view.role.collector": [
+    "Сбор проб",
+    "Trial collection"
+  ],
+  "testing.view.role.analyst": [
+    "Аналитик",
+    "Analyst"
+  ],
+  "testing.view.role.executor": [
+    "Исполнитель",
+    "Executor"
+  ],
+  "testing.view.role.candidate": [
+    "Кандидат",
+    "Candidate"
+  ],
+  "testing.view.role.application": [
+    "Применение",
+    "Application"
+  ],
+  "testing.view.tab.results": [
+    "Результаты",
+    "Results"
+  ],
+  "testing.view.tab.compare": [
+    "Сравнить",
+    "Compare"
+  ],
+  "testing.view.document.notebook": [
+    "Блокнот",
+    "Notebook"
+  ],
+  "testing.view.document.queue": [
+    "Список проб",
+    "Trial list"
+  ],
+  "testing.view.document.saved": [
+    "Сохранено",
+    "Saved"
+  ],
+  "testing.view.document.dirty": [
+    "Есть несохранённые изменения",
+    "Unsaved changes"
+  ],
+  "testing.view.document.saving": [
+    "Сохранение…",
+    "Saving…"
+  ],
+  "testing.view.document.readonly": [
+    "Только чтение",
+    "Read only"
+  ],
+  "testing.view.document.current": [
+    "Показать сохранённый текст",
+    "Show saved text"
+  ],
+  "testing.view.selectOrCreate": [
+    "Выберите или создайте задачу",
+    "Choose or create a task"
+  ],
+  "testing.view.createHelp": [
+    "Настройки и создание находятся слева.",
+    "Settings and creation are on the left."
+  ],
+  "testing.view.noGroup": [
+    "Без группы",
+    "Ungrouped"
+  ],
+  "testing.view.groupArchive": [
+    "Убрать группу; задачи останутся",
+    "Remove group; tasks will remain"
+  ],
+  "testing.view.chatPlaceholder": [
+    "Обсудить задачу…",
+    "Discuss the task…"
+  ],
+  "testing.view.chatArchived": [
+    "Задача в архиве.",
+    "The task is archived."
+  ],
+  "testing.view.chatEmpty": [
+    "Обсудите задачу или заполните Список проб.",
+    "Discuss the task or fill in the trial list."
+  ],
+  "testing.view.chatAfterCreate": [
+    "После создания задачи здесь появится её чат.",
+    "The task chat will appear here after you create a task."
+  ],
+  "testing.view.startTrials": [
+    "Запустить пробы",
+    "Start trials"
+  ],
+  "testing.view.resumeTrials": [
+    "Продолжить пробы",
+    "Resume trials"
+  ],
+  "testing.view.stopDiscussion": [
+    "Остановить обсуждение",
+    "Stop discussion"
+  ],
+  "testing.view.addMaterial": [
+    "Прикрепить файл",
+    "Attach file"
+  ],
+  "testing.view.navigation": [
+    "Задачи Полигона",
+    "Sandbox tasks"
+  ],
+  "testing.view.noTaskSelected": [
+    "Задача не выбрана",
+    "No task selected"
+  ],
+  "testing.view.materialFallback": [
+    "Прикреплённый материал",
+    "Attached material"
+  ],
+  "testing.view.you": [
+    "Вы",
+    "You"
+  ],
+  "testing.view.system": [
+    "Система",
+    "System"
+  ],
+  "testing.view.documentProposal": [
+    "Правка документа сохранена как предложение; ваш новый текст оставлен.",
+    "The document edit was saved as a proposal; your new text was retained."
+  ],
+  "testing.view.noResults": [
+    "Результатов пока нет",
+    "No results yet"
+  ],
+  "testing.view.firstTrial": [
+    "Запустите первую фактическую пробу.",
+    "Start the first actual trial."
+  ],
+  "testing.view.addComparison": [
+    "Добавьте 2–3 результата к сравнению",
+    "Add 2–3 results to compare"
+  ],
+  "testing.view.comparisonHelp": [
+    "Отметьте карточки на вкладке «Результаты».",
+    "Select cards on the Results tab."
+  ],
+  "testing.view.selectedCount": [
+    "Выбрано: {count}",
+    "Selected: {count}"
+  ],
+  "testing.view.analyzeSelected": [
+    "Проанализировать выбранное",
+    "Analyze selected"
+  ],
+  "testing.view.compareCheck": [
+    " Сравнить",
+    " Compare"
+  ],
+  "testing.view.trial": [
+    "Проба",
+    "Trial"
+  ],
+  "testing.view.model": [
+    "Модель",
+    "Model"
+  ],
+  "testing.view.observationLabel": [
+    "Наблюдений",
+    "Observations"
+  ],
+  "testing.view.changedFiles": [
+    "Изменённых файлов",
+    "Changed files"
+  ],
+  "testing.view.currentVariant": [
+    "Сейчас в полигоне",
+    "Currently in sandbox"
+  ],
+  "testing.view.loadVariant": [
+    "Загрузить в полигон",
+    "Load into sandbox"
+  ],
+  "testing.view.prepareApplication": [
+    "Подготовить применение",
+    "Prepare application"
+  ],
+  "testing.view.showObservations": [
+    "Показать наблюдения",
+    "Show observations"
+  ],
+  "testing.view.noObservations": [
+    "Фактических наблюдений нет.",
+    "No actual observations."
+  ],
+  "testing.view.shown": [
+    "Показано {count} из {total}",
+    "Showing {count} of {total}"
+  ],
+  "testing.view.graph": [
+    "График",
+    "Chart"
+  ],
+  "testing.view.hideGraph": [
+    "Скрыть график",
+    "Hide chart"
+  ],
+  "testing.view.more": [
+    "Показать ещё",
+    "Show more"
+  ],
+  "testing.view.older": [
+    "Предыдущие сообщения",
+    "Previous messages"
+  ],
+  "testing.view.noReply": [
+    "Ответ ещё не получен.",
+    "No reply received yet."
+  ],
+  "testing.view.noTextReply": [
+    "Нет текстового ответа.",
+    "No text reply."
+  ],
+  "testing.view.noRecords": [
+    "Записей пока нет.",
+    "No records yet."
+  ],
+  "testing.view.backChats": [
+    "← Список чатов",
+    "← Chat list"
+  ],
+  "testing.view.backHistory": [
+    "← История",
+    "← History"
+  ],
+  "testing.view.openChat": [
+    "Открыть чат",
+    "Open chat"
+  ],
+  "testing.view.sourceReply": [
+    "Исходный ответ",
+    "Original reply"
+  ],
+  "testing.view.showResult": [
+    "Показать результат",
+    "Show result"
+  ],
+  "testing.view.latestRuns": [
+    "Показаны последние 50 проб. Более ранние доступны в истории справа.",
+    "The latest 50 trials are shown. Earlier trials are available in the history on the right."
+  ],
+  "testing.view.change.added": [
+    "Добавление",
+    "Addition"
+  ],
+  "testing.view.change.deleted": [
+    "Удаление",
+    "Deletion"
+  ],
+  "testing.view.change.modified": [
+    "Изменение",
+    "Modification"
+  ],
+  "testing.view.showChanges": [
+    "Показать изменения",
+    "Show changes"
+  ],
+  "testing.view.saveFileSelection": [
+    "Сохранить выбор файлов",
+    "Save file selection"
+  ],
+  "testing.view.before": [
+    "До",
+    "Before"
+  ],
+  "testing.view.after": [
+    "После",
+    "After"
+  ],
+  "testing.view.binary": [
+    "Двоичный файл",
+    "Binary file"
+  ]
+}

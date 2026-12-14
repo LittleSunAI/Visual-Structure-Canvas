@@ -1,0 +1,203 @@
+{
+  "schemaVersion": 1,
+  "entries": {
+    "testing.new": {
+      "sourceHash": "f8d744ef5dc775b076a64a37abcf5a30f84d90448a90b2ed4ec0a61c1e7d5271",
+      "label": [
+        "New testing task"
+      ],
+      "text": [
+        "Creates a task for preparing experiments and comparing results. Enter its name and source materials in the supported form. Preparation and experiment execution are separate actions."
+      ]
+    },
+    "testing.group": {
+      "sourceHash": "5700a246e542b278b4d6e2760605ed1770bcc3ceed8bffe95f87bc67238da948",
+      "label": [
+        "Experiment group"
+      ],
+      "text": [
+        "Creates a group for related experiments. It helps compare variants in a shared context. A group does not mean all experiments have already started."
+      ]
+    },
+    "testing.profile": {
+      "sourceHash": "15f94b84eb6fc298af431a612abbf57c29381fa8c1db4ca34c7540ac4815022a",
+      "label": [
+        "Testing profile"
+      ],
+      "text": [
+        "Selects an existing set of testing settings. After choosing it, check models and analysis method. A profile does not replace the results of completed experiments."
+      ]
+    },
+    "testing.models": {
+      "sourceHash": "3621361c9358fbef44e8bc7f8d81af8754431cd8501fe23e793fa448bd2d844e",
+      "label": [
+        "Testing models"
+      ],
+      "text": [
+        "Sets the model for the specified testing function. The form has separate assistant, collection, analysis and execution models. Selecting them does not mean there are four separate reasoning levels."
+      ]
+    },
+    "testing.reasoning": {
+      "sourceHash": "2fb46b9dcb0fb8170a68d3152337cd3dd7f02a957d5d6fa0718846ee8ebdf744",
+      "label": [
+        "Shared reasoning level"
+      ],
+      "text": [
+        "Sets a shared reasoning level for the testing models. The selected value applies to four functions with separate models. Consider those models’ capabilities when choosing a level."
+      ]
+    },
+    "testing.materials": {
+      "sourceHash": "07571ed237134ca9f2274c95cb5daa8fc436b48c4012871e6a300d088b0425b5",
+      "label": [
+        "Experiment materials"
+      ],
+      "text": [
+        "Adds material to the selected testing task. Provide the data needed to prepare and analyze the experiment. Removing material from the set and deleting its source file are separate actions."
+      ]
+    },
+    "testing.prepare": {
+      "sourceHash": "ee3e485bf50dda359245a5c2711aa29a9f052fb90a26d8656e711faa7113dfba",
+      "label": [
+        "Prepare"
+      ],
+      "text": [
+        "Starts preparation of the selected experiment. Check materials and settings before starting. Preparation is not the same as applying the best variant to the project."
+      ]
+    },
+    "testing.start": {
+      "sourceHash": "43a6165ace7ffec1b606612d9bc761dbad7c7ef985079f32345ecf85c3772891",
+      "label": [
+        "Start"
+      ],
+      "text": [
+        "Starts the supported work for the selected experiment. Monitor run status and emerging results. You do not need to press again while the run is already in progress."
+      ]
+    },
+    "testing.analysis": {
+      "sourceHash": "42742efc11877ac71f08fb9230e9e3e9ce7e7d2a136e559b6856b388b5d8f94c",
+      "label": [
+        "Result analysis"
+      ],
+      "text": [
+        "Starts analysis of available experiment results. Check which series and observations are selected. Analysis does not apply variant files to the project automatically."
+      ]
+    },
+    "testing.views": {
+      "sourceHash": "28c9927cabe5ce8c1e0991826523e0bf47c5675da3acbc6c898abf194d502fdf",
+      "label": [
+        "Work, results and comparison"
+      ],
+      "text": [
+        "Switches the view of the current testing task. Workflow, collected results and variant comparison are shown separately. Switching views does not start a new series."
+      ]
+    },
+    "testing.compare": {
+      "sourceHash": "aa005ec9c34f6be4ee0ade28a3c730e60aa5cd31b1daadaf4dc210037c28075b",
+      "label": [
+        "Compare variants"
+      ],
+      "text": [
+        "Opens comparison of the selected experiment variants. Evaluate results using saved observations and metrics. Comparison does not change the project’s active variant."
+      ]
+    },
+    "testing.metrics": {
+      "sourceHash": "03b5082bbec256900264690c79e39d740de5b55fd7a38feaaeee008e66ff2a96",
+      "label": [
+        "Metric"
+      ],
+      "text": [
+        "Selects a measure for viewing results. Compare values of the same metric for the required variants. A missing observation should not be treated as a zero result."
+      ]
+    },
+    "testing.promote": {
+      "sourceHash": "2c3bec507528012d753eef95e3c91c0eaed8c83b2dc54a9bac70177a4208f38a",
+      "label": [
+        "Prepare variant application"
+      ],
+      "text": [
+        "Prepares application of the selected variant to the project. Check proposed files and differences before confirming. Before confirmation, preparation is not considered completed application."
+      ]
+    },
+    "testing.confirm": {
+      "sourceHash": "ee962fad13b39cd606dca82b71f925418d8492247400adb624d460f8f01ccef2",
+      "label": [
+        "Confirm application"
+      ],
+      "text": [
+        "Confirms the prepared application of the selected variant. First check the file set and displayed changes. The action applies to the selected variant of the current task."
+      ]
+    },
+    "testing.revert": {
+      "sourceHash": "c9f24e451e5638c5e0ed052781f18b83e7529ee5cf371b8227994211a07f6e8f",
+      "label": [
+        "Revert application"
+      ],
+      "text": [
+        "Starts the standard rollback of variant application. Check which variant and set of changes will be affected. Rollback uses saved recovery data."
+      ]
+    },
+    "testing.recover": {
+      "sourceHash": "5e8d26445e083e0c14fdb01370afafdaf39354c6a69b3fcdd2e5a05fc953bf8d",
+      "label": [
+        "Recover files"
+      ],
+      "text": [
+        "Opens standard file recovery after an unfinished application. First check operation status details. Preparing the experiment again does not replace file recovery."
+      ]
+    },
+    "testing.archive": {
+      "sourceHash": "d71dc7c0a6d707d2dd083e97938bbeb85e40a8dc3cffc16e0f96f1f121f3021f",
+      "label": [
+        "Archive"
+      ],
+      "text": [
+        "Shows or hides archived testing tasks. The archive helps remove completed entries from the main list. Archiving does not mean the experiment passed."
+      ]
+    },
+    "testing.right": {
+      "sourceHash": "3d3b1cc7f4d681726d6899f86b29b2b63faf693444db8c26f4d6a229da0ae39a",
+      "label": [
+        "Right panel"
+      ],
+      "text": [
+        "Shows information about the selected testing task. Work, internal chats and history belong to the same selected owner. Switching tabs does not change task models or settings."
+      ]
+    },
+    "testing.analysis-mode": {
+      "sourceHash": "725298cc922cc198db5e084a3994b230528b3a5448a849dd9bb0773f7ab194ac",
+      "label": [
+        "When to analyze"
+      ],
+      "text": [
+        "Defines when series results are analyzed. You can use the supported on-demand or after-series analysis mode. This setting does not change the selected models."
+      ]
+    },
+    "testing.candidate-path": {
+      "sourceHash": "24b8310c98e1ff6f3f3781e00229cea8a86ea642886f69c8fda4fd8b5e4a65ba",
+      "label": [
+        "Variant path"
+      ],
+      "text": [
+        "Specifies the path to the selected variant’s files. Check it before comparing and applying the result. The variant path and project working files may differ."
+      ]
+    },
+    "testing.save": {
+      "sourceHash": "54b9ac6fc0db929894be1bf1d0be7effa33d1aa80953964ec12feadb13368d6d",
+      "label": [
+        "Save testing settings"
+      ],
+      "text": [
+        "Saves the settings of the selected testing form. Check models, shared reasoning level and worker instructions. Saving settings does not start an experiment."
+      ]
+    },
+    "testing.surface": {
+      "sourceHash": "a7dc60f5278fba8571fa8298a692c71252a08cb5a7269fdeb4b7a41568aa5821",
+      "label": [
+        "Experiment canvas"
+      ],
+      "text": [
+        "Switch between work, results and variant comparison here. Materials and observations belong to the selected testing task. Switching views does not start a new series."
+      ]
+    }
+  }
+}

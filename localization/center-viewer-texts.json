@@ -1,0 +1,610 @@
+{
+  "cc.viewer.savedSpecForThisTaskThisIsNotTheResultOfCarryingOutTheStep": [
+    "Сохранённая SPEC этого задания. Это не результат выполнения шага.",
+    "Saved SPEC for this task. This is not the result of carrying out the step."
+  ],
+  "cc.viewer.savedSpecForAPreviousTaskItsLinkToTheCurrentStepHasChanged": [
+    "Сохранённая SPEC прежнего задания. Связь с нынешним шагом изменилась.",
+    "Saved SPEC for a previous task. Its link to the current step has changed."
+  ],
+  "cc.viewer.savedSpecNoLinkToTheCurrentTaskIsRecorded": [
+    "Сохранённая SPEC. Связь с нынешним заданием не записана.",
+    "Saved SPEC. No link to the current task is recorded."
+  ],
+  "cc.viewer.specTextUnavailable": [
+    "Текст SPEC недоступен.",
+    "SPEC text unavailable."
+  ],
+  "cc.viewer.exactSpecAndLinkVerification": [
+    "Точная SPEC и проверка связи",
+    "Exact SPEC and link verification"
+  ],
+  "cc.viewer.savedResultOfThisAttemptTheCurrentFileIsNotSubstitutedTheVersionBeforeTheAttemptAndHistoricalDiffAre": [
+    "Сохранённый результат этой попытки. Текущий файл не подставляется; версия до попытки и исторический diff не подтверждены.",
+    "Saved result of this attempt. The current file is not substituted; the version before the attempt and historical diff are unconfirmed."
+  ],
+  "cc.viewer.file": [
+    "Файл",
+    "File"
+  ],
+  "cc.viewer.attempt": [
+    "Попытка",
+    "Attempt"
+  ],
+  "cc.viewer.resultVersion": [
+    "Версия результата",
+    "Result version"
+  ],
+  "cc.viewer.binaryResultTextPreviewUnavailable": [
+    "Бинарный результат; текстовый просмотр недоступен.",
+    "Binary result; text preview unavailable."
+  ],
+  "cc.viewer.exactVersionAndReference": [
+    "Точная версия и привязка",
+    "Exact version and reference"
+  ],
+  "cc.viewer.savedVersionBeforeTheChangeTheCurrentFileAndContentsAfterTheChangeAreNotSubstituted": [
+    "Сохранённая версия до изменения. Текущий файл и содержимое после изменения не подставляются.",
+    "Saved version before the change. The current file and contents after the change are not substituted."
+  ],
+  "cc.viewer.pass": [
+    "Проход",
+    "Pass"
+  ],
+  "cc.viewer.binaryVersionSavedTextPreviewUnavailable": [
+    "Бинарная версия сохранена; текстовый просмотр недоступен.",
+    "Binary version saved; text preview unavailable."
+  ],
+  "cc.viewer.frozenSourceMaterial": [
+    "Замороженный материал основания",
+    "Frozen source material"
+  ],
+  "cc.viewer.name": [
+    "Название",
+    "Name"
+  ],
+  "cc.viewer.version": [
+    "Версия",
+    "Version"
+  ],
+  "cc.viewer.matchesTheSavedStartCopy": [
+    "Совпадает с копией сохранённого старта",
+    "Matches the saved start copy"
+  ],
+  "cc.viewer.unconfirmed": [
+    "Не подтверждена",
+    "Unconfirmed"
+  ],
+  "cc.viewer.currentSourceFiles": [
+    "Текущие исходники",
+    "Current source files"
+  ],
+  "cc.viewer.notRecheckedInThisView": [
+    "Этим просмотром не перепроверены",
+    "Not rechecked in this view"
+  ],
+  "cc.viewer.theCurrentSourceFileIsNotSubstitutedTheCopyAttachedToTheSavedStartIsShown": [
+    "Текущий исходный файл не подставляется. Показана собственная копия,закреплённая за сохранённым стартом.",
+    "The current source file is not substituted. The copy attached to the saved start is shown."
+  ],
+  "cc.viewer.binaryMaterialSavedItsTextRepresentationIsNotConfirmedByThisViewer": [
+    "Бинарный материал сохранён;его текстовое представление этим просмотрщиком не подтверждено.",
+    "Binary material saved; its text representation is not confirmed by this viewer."
+  ],
+  "cc.viewer.exactRunCopyAndHashes": [
+    "Точный запуск,копия и хеши",
+    "Exact run, copy, and hashes"
+  ],
+  "cc.viewer.savedStartingBasis": [
+    "Основание сохранённого старта",
+    "Basis for the saved run"
+  ],
+  "cc.viewer.implementationAtStart": [
+    "Реализация при старте",
+    "Implementation at start"
+  ],
+  "cc.viewer.wasIncluded": [
+    "Учитывалась",
+    "Was included"
+  ],
+  "cc.viewer.wasNotIncluded": [
+    "Не учитывалась",
+    "Was not included"
+  ],
+  "cc.viewer.wasUnavailable": [
+    "Была недоступна",
+    "Was unavailable"
+  ],
+  "cc.viewer.saved": [
+    "Сохранено",
+    "Saved"
+  ],
+  "cc.viewer.theRecordedBaselineBelongsToThisNativeStartCurrentSettingsAndFilesDoNotReplaceIt": [
+    "Зафиксированное основание относится к этому native-старту. Текущие настройки и файлы его не заменяют.",
+    "The recorded baseline belongs to this native start. Current settings and files do not replace it."
+  ],
+  "cc.viewer.exactScopeMaterialsAndSnapshotVersion": [
+    "Точная область,материалы и версия снимка",
+    "Exact scope, materials, and snapshot version"
+  ],
+  "cc.viewer.savedCriterionObservation": [
+    "Сохранённое наблюдение критерия",
+    "Saved criterion observation"
+  ],
+  "cc.viewer.criterion": [
+    "Критерий",
+    "Criterion"
+  ],
+  "cc.viewer.method": [
+    "Метод",
+    "Method"
+  ],
+  "cc.viewer.savedFinding": [
+    "Сохранённый вывод",
+    "Saved finding"
+  ],
+  "cc.viewer.filesObserved": [
+    "Наблюдавшихся файлов",
+    "Files observed"
+  ],
+  "cc.viewer.fileSize": [
+    "Размер файла",
+    "File size"
+  ],
+  "cc.viewer.countBytes": [
+    "{count} байт",
+    "{count} bytes"
+  ],
+  "cc.viewer.line": [
+    "Строка",
+    "Line"
+  ],
+  "cc.viewer.savedResponse": [
+    "Сохранённый ответ",
+    "Saved response"
+  ],
+  "cc.viewer.filesInTheSavedObservation": [
+    "Файлы в сохранённом наблюдении",
+    "Files in the saved observation"
+  ],
+  "cc.viewer.pathsOfTheObservedFilesAreNotSavedInThisRecord": [
+    "Пути наблюдавшихся файлов в этой записи не сохранены.",
+    "Paths of the observed files are not saved in this record."
+  ],
+  "cc.viewer.savedExcerpt": [
+    "Сохранённый фрагмент",
+    "Saved excerpt"
+  ],
+  "cc.viewer.sensitiveExcerptsWereHiddenByTheNativeAnalyzerInTheSavedRecord": [
+    "Чувствительные фрагменты скрыты native-анализатором в сохранённой записи.",
+    "Sensitive excerpts were hidden by the native analyzer in the saved record."
+  ],
+  "cc.viewer.observationFromANativeSessionNotASeparateFileReportTheSavedObservationDoesNotReplaceProjectAcceptanc": [
+    "Наблюдение из native-сессии, а не отдельный файловый отчёт. Сохранённое наблюдение не заменяет приёмку проекта.",
+    "Observation from a native session, not a separate file report. The saved observation does not replace project acceptance."
+  ],
+  "cc.viewer.exactObservationGenerationAndHashes": [
+    "Точное наблюдение, поколение и хеши",
+    "Exact observation, generation, and hashes"
+  ],
+  "cc.viewer.savedVerificationPass": [
+    "Сохранённый проход проверки",
+    "Saved verification pass"
+  ],
+  "cc.viewer.nativeRecordModel": [
+    "Модель native-записи",
+    "Native record model"
+  ],
+  "cc.viewer.generation": [
+    "Поколение",
+    "Generation"
+  ],
+  "cc.viewer.hashOfSavedBytes": [
+    "Хеш сохранённых байтов",
+    "Hash of saved bytes"
+  ],
+  "cc.viewer.matchesTheNativeRecord": [
+    "Совпадает с native-записью",
+    "Matches the native record"
+  ],
+  "cc.viewer.notConfirmed": [
+    "Не подтверждён",
+    "Not confirmed"
+  ],
+  "cc.viewer.issuedAssignment": [
+    "Переданное поручение",
+    "Issued assignment"
+  ],
+  "cc.viewer.savedResult": [
+    "Сохранённый итог",
+    "Saved result"
+  ],
+  "cc.viewer.fullResponseNotRecorded": [
+    "Полный ответ не записан",
+    "Full response not recorded"
+  ],
+  "cc.viewer.hashExactSubjectAndSourceRecord": [
+    "Хеш, точный предмет и исходная запись",
+    "Hash, exact subject and source record"
+  ],
+  "cc.viewer.materialsIssuedForThisTurn": [
+    "Выданные материалы хода",
+    "Materials issued for this turn"
+  ],
+  "cc.viewer.role": [
+    "Роль",
+    "Role"
+  ],
+  "cc.viewer.attachmentHash": [
+    "Хеш вложения",
+    "Attachment hash"
+  ],
+  "cc.viewer.matchesTheReceipt": [
+    "Совпадает с квитанцией",
+    "Matches the receipt"
+  ],
+  "cc.viewer.bytesRead": [
+    "Прочитано байт",
+    "Bytes read"
+  ],
+  "cc.viewer.theIssuedNativeBootstrapAndTurnStartInputAreSavedTheProviderSInternalInstructionsAreNotDisclosedByTh": [
+    "Сохранены выданный native bootstrap и вход turn/start. Внутренние инструкции провайдера этим источником не раскрываются; текущие настройки не подставляются.",
+    "The issued native bootstrap and turn/start input are saved. The provider’s internal instructions are not disclosed by this source; current settings are not substituted."
+  ],
+  "cc.viewer.theSavedAttachmentIsLinkedToTheSelectedTurnTheFullModelRequestAndSystemInstructionsCouldNotBeReconst": [
+    "Сохранённое вложение закреплено за выбранным ходом. Полный текст модельного запроса и системных инструкций этим источником не восстановлен; текущие настройки не подставляются.",
+    "The saved attachment is linked to the selected turn. The full model request and system instructions could not be reconstructed from this source; current settings are not substituted."
+  ],
+  "cc.viewer.issuedNativeBootstrapInstructions": [
+    "Выданные инструкции native bootstrap",
+    "Issued native bootstrap instructions"
+  ],
+  "cc.viewer.savedTurnStartInput": [
+    "Сохранённый вход turn/start",
+    "Saved turn/start input"
+  ],
+  "cc.viewer.otherInput": [
+    "Иной вход",
+    "Other input"
+  ],
+  "cc.viewer.issuedMessage": [
+    "Выданное сообщение",
+    "Issued message"
+  ],
+  "cc.viewer.conditionsWhenIssued": [
+    "Условия на момент выдачи",
+    "Conditions when issued"
+  ],
+  "cc.viewer.issuedCandidatesCount": [
+    "Выданные кандидаты · {count}",
+    "Issued candidates · {count}"
+  ],
+  "cc.viewer.sourceProjectCommands": [
+    "Команды исходного проекта",
+    "Source project commands"
+  ],
+  "cc.viewer.issuedRoleInstruction": [
+    "Выданная инструкция роли",
+    "Issued role instruction"
+  ],
+  "cc.viewer.exactReferencesHashesAndSavedContext": [
+    "Точные привязки, хеши и сохранённый контекст",
+    "Exact references, hashes and saved context"
+  ],
+  "cc.viewer.beforeChangeSavedText": [
+    "До изменения · сохранённый текст",
+    "Before change · saved text"
+  ],
+  "cc.viewer.afterChangeSavedText": [
+    "После изменения · сохранённый текст",
+    "After change · saved text"
+  ],
+  "cc.viewer.size": [
+    "Размер",
+    "Size"
+  ],
+  "cc.viewer.versionHash": [
+    "Хеш версии",
+    "Version hash"
+  ],
+  "cc.viewer.matchesTheLog": [
+    "Совпадает с журналом",
+    "Matches the log"
+  ],
+  "cc.viewer.hashAndExactVersionReference": [
+    "Хеш и точная привязка версии",
+    "Hash and exact version reference"
+  ],
+  "cc.viewer.pinnedRoleInstructions": [
+    "Закреплённая инструкция роли",
+    "Pinned role instructions"
+  ],
+  "cc.viewer.instructionVersion": [
+    "Версия инструкции",
+    "Instruction version"
+  ],
+  "cc.viewer.identityAndHash": [
+    "Идентичность и хеш",
+    "Identity and hash"
+  ],
+  "cc.viewer.checkedByTheNativeOwner": [
+    "Проверены native-владельцем",
+    "Checked by the native owner"
+  ],
+  "cc.viewer.notConfirmedInstruction": [
+    "Не подтверждены",
+    "Not confirmed"
+  ],
+  "cc.viewer.theTextIsLinkedToTheSelectedOperationCurrentSettingsAreNotSubstitutedTheInstructionItselfDoesNotProv": [
+    "Текст закреплён за выбранной операцией. Текущие настройки не подставляются; сама инструкция не доказывает её доставку или полную приёмку.",
+    "The text is linked to the selected operation. Current settings are not substituted; the instruction itself does not prove delivery or full acceptance."
+  ],
+  "cc.viewer.exactIdHashAndSavedRecord": [
+    "Точный ID, хеш и сохранённая запись",
+    "Exact ID, hash and saved record"
+  ],
+  "cc.viewer.documentPublishedInThisSessionHashConfirmedTheCurrentSourceFilesHaveNotBeenCheckedInThisView": [
+    "Опубликованный документ этой сессии · хеш подтверждён. Текущие исходники этим просмотром не проверены.",
+    "Document published in this session · hash confirmed. The current source files have not been checked in this view."
+  ],
+  "cc.viewer.exactCapsuleVersionAndDocumentHash": [
+    "Точная капсула, версия и хеш документа",
+    "Exact capsule, version and document hash"
+  ],
+  "cc.viewer.documentFromTheAcceptedTransaction": [
+    "Документ принятой транзакции",
+    "Document from the accepted transaction"
+  ],
+  "cc.viewer.ideaVersion": [
+    "Версия идеи",
+    "Idea version"
+  ],
+  "cc.viewer.recorded": [
+    "Зафиксировано",
+    "Recorded"
+  ],
+  "cc.viewer.documentHash": [
+    "Хеш документа",
+    "Document hash"
+  ],
+  "cc.viewer.matchesTheNativeTransaction": [
+    "Совпадает с native-транзакцией",
+    "Matches the native transaction"
+  ],
+  "cc.viewer.textSource": [
+    "Источник текста",
+    "Text source"
+  ],
+  "cc.viewer.nativeDocumentArchive": [
+    "Архив native-документов",
+    "Native document archive"
+  ],
+  "cc.viewer.currentNativeDocumentWithTheSameHash": [
+    "Текущий native-документ с тем же хешем",
+    "Current native document with the same hash"
+  ],
+  "cc.viewer.theBytesMatchTheAcceptedDocumentForThisTransactionThisDoesNotConstituteAcceptanceOfTheIdeaSourceFile": [
+    "Байты совпадают с принятым документом этой транзакции. Это не приёмка идеи, исходников или последующего внедрения.",
+    "The bytes match the accepted document for this transaction. This does not constitute acceptance of the idea, source files, or subsequent implementation."
+  ],
+  "cc.viewer.exactHashAndNativeTransactionLink": [
+    "Точный хеш и привязка native-транзакции",
+    "Exact hash and native transaction link"
+  ],
+  "cc.viewer.savedBasisForTheIdea": [
+    "Сохранённое основание идеи",
+    "Saved basis for the idea"
+  ],
+  "cc.viewer.subject": [
+    "Предмет",
+    "Subject"
+  ],
+  "cc.viewer.canvasVersion": [
+    "Версия Canvas",
+    "Canvas version"
+  ],
+  "cc.viewer.snapshotHash": [
+    "Хеш снимка",
+    "Snapshot hash"
+  ],
+  "cc.viewer.matchesTheNativeBasis": [
+    "Совпадает с native-основанием",
+    "Matches the native basis"
+  ],
+  "cc.viewer.snapshotOfTheSubjectWhenRecordedItContainsNeitherTheFullConversationNorVerificationOfTheCurrentCapsu": [
+    "Снимок предмета при фиксации. Это не полная переписка и не проверка нынешней капсулы.",
+    "Snapshot of the subject when recorded. It contains neither the full conversation nor verification of the current capsule."
+  ],
+  "cc.viewer.savedSubjectData": [
+    "Сохранённые данные предмета",
+    "Saved subject data"
+  ],
+  "cc.viewer.snapshotContentsWereNotRecorded": [
+    "Содержимое снимка не записано.",
+    "Snapshot contents were not recorded."
+  ],
+  "cc.viewer.exactHashSubjectAndSavedBinding": [
+    "Точный хеш, предмет и сохранённая привязка",
+    "Exact hash, subject and saved binding"
+  ],
+  "cc.viewer.theReadDocumentMatchesTheSavedAcceptedHash": [
+    "Прочитанный документ совпадает с сохранённым принятым хешем.",
+    "The read document matches the saved accepted hash."
+  ],
+  "cc.viewer.theDocumentHasChangedSinceTheAcceptedVersion": [
+    "Документ изменён относительно принятой версии.",
+    "The document has changed since the accepted version."
+  ],
+  "cc.viewer.savedDocumentAcceptedHashNotRecorded": [
+    "Сохранённый документ; принятый хеш не записан.",
+    "Saved document; accepted hash not recorded."
+  ],
+  "cc.viewer.thisViewDoesNotEstablishAcceptanceOfAllCurrentSourcesOrOfTheFullOperationResult": [
+    " Все нынешние исходники и полный результат операции этим просмотром не приняты.",
+    " This view does not establish acceptance of all current sources or of the full operation result."
+  ],
+  "cc.viewer.fileSizeAndVersionCheck": [
+    "Файл, размер и проверка версии",
+    "File, size, and version check"
+  ],
+  "cc.viewer.document": [
+    "Документ",
+    "Document"
+  ],
+  "cc.viewer.hashOfTheReadBytes": [
+    "Хеш прочитанных байтов",
+    "Hash of the read bytes"
+  ],
+  "cc.viewer.acceptedHash": [
+    "Принятый хеш",
+    "Accepted hash"
+  ],
+  "cc.viewer.savedCandidateVersion": [
+    "Сохранённая версия кандидата",
+    "Saved candidate version"
+  ],
+  "cc.viewer.savedAppliedVersion": [
+    "Сохранённая версия применения",
+    "Saved applied version"
+  ],
+  "cc.viewer.savedTestbedFileVersion": [
+    "Сохранённая версия файла полигона",
+    "Saved testbed file version"
+  ],
+  "cc.viewer.beforeChange": [
+    "До изменения",
+    "Before change"
+  ],
+  "cc.viewer.afterChange": [
+    "После изменения",
+    "After change"
+  ],
+  "cc.viewer.matchesTheSavedReceipt": [
+    "Совпадает с сохранённой квитанцией",
+    "Matches the saved receipt"
+  ],
+  "cc.viewer.matchesTheNativeVariant": [
+    "Совпадает с native-вариантом",
+    "Matches the native variant"
+  ],
+  "cc.viewer.textFromTheSavedObjectThisViewDoesNotRecheckTheMainProjectOrTheCurrentWorkingCopy": [
+    "Текст из сохранённого объекта. Основной проект и текущая рабочая копия этим просмотром не перепроверены.",
+    "Text from the saved object. This view does not recheck the main project or the current working copy."
+  ],
+  "cc.viewer.exactVariantOperationAndHash": [
+    "Точный вариант, операция и хеш",
+    "Exact variant, operation, and hash"
+  ],
+  "cc.viewer.savedRoleResponse": [
+    "Сохранённый ответ роли",
+    "Saved role response"
+  ],
+  "cc.viewer.assistant": [
+    "Ассистент",
+    "Assistant"
+  ],
+  "cc.viewer.dataCollector": [
+    "Сборщик данных",
+    "Data collector"
+  ],
+  "cc.viewer.analyst": [
+    "Аналитик",
+    "Analyst"
+  ],
+  "cc.viewer.executor": [
+    "Исполнитель",
+    "Executor"
+  ],
+  "cc.viewer.providerModel": [
+    "Модель провайдера",
+    "Provider model"
+  ],
+  "cc.viewer.notConfirmedByThisSource": [
+    "Не подтверждена этим источником",
+    "Not confirmed by this source"
+  ],
+  "cc.viewer.theFullResponseWasNotSaved": [
+    "Полный ответ не сохранён.",
+    "The full response was not saved."
+  ],
+  "cc.viewer.thisSourceDoesNotConfirmTheFullRequestTheSavedResponseDoesNotReplaceProjectAcceptance": [
+    "Полный запрос этим источником не подтверждён. Сохранённый ответ не заменяет приёмку проекта.",
+    "This source does not confirm the full request. The saved response does not replace project acceptance."
+  ],
+  "cc.viewer.exactOutputAssignmentAndBinding": [
+    "Точный выход, назначение и привязка",
+    "Exact output, assignment and binding"
+  ],
+  "cc.viewer.savedVersionAndLink": [
+    "Сохранённая версия и привязка",
+    "Saved version and link"
+  ],
+  "cc.viewer.hashOfTheSavedStructure": [
+    "Хеш сохранённой структуры",
+    "Hash of the saved structure"
+  ],
+  "cc.viewer.fileVersion": [
+    "Версия файла",
+    "File version"
+  ],
+  "cc.viewer.savedLogText": [
+    "Сохранённый текст журнала",
+    "Saved log text"
+  ],
+  "cc.viewer.currentFile": [
+    "Текущий файл",
+    "Current file"
+  ],
+  "cc.viewer.hashOfTheReadText": [
+    "Хеш прочитанного текста",
+    "Hash of the read text"
+  ],
+  "cc.viewer.matchesTheRecordedHash": [
+    "Совпадает с записанным хешем",
+    "Matches the recorded hash"
+  ],
+  "cc.viewer.sizeOfTheReadFile": [
+    "Размер прочитанного файла",
+    "Size of the read file"
+  ],
+  "cc.viewer.changed": [
+    "Изменён",
+    "Changed"
+  ],
+  "cc.viewer.versionBasis": [
+    "Основание версии",
+    "Version basis"
+  ],
+  "cc.viewer.currentFileViaTheNativeBinding": [
+    "Текущий файл по native-привязке",
+    "Current file via the native binding"
+  ],
+  "cc.viewer.currentFileFromTheNativeLogEntryThisIsNotHistoricalContentAsOfTheTimeItWasRecorded": [
+    "Текущий файл по записи native-журнала; это не историческое содержимое на момент записи.",
+    "Current file from the native log entry; this is not historical content as of the time it was recorded."
+  ],
+  "cc.viewer.currentFileTextFromTheSavedBindingThisIsNotASnapshotOfTheContentAtTheTimeTheMessageWasSent": [
+    "Текущий текст файла по сохранённой привязке. Это не снимок содержимого на момент отправки сообщения.",
+    "Current file text from the saved binding. This is not a snapshot of the content at the time the message was sent."
+  ],
+  "cc.viewer.snapshotProvidedVersionRevisionDate": [
+    "Выданный снимок · версия {revision} · {date}",
+    "Snapshot provided · version {revision} · {date}"
+  ],
+  "cc.viewer.documentNotSavedInThisRun": [
+    "Документ не сохранён в этом запуске.",
+    "Document not saved in this run."
+  ],
+  "cc.viewer.currentLocalCopyThisViewDoesNotConfirmTheAcceptedHistoricalVersion": [
+    "Текущая собственная копия. Принятая историческая версия этим просмотром не подтверждена.",
+    "Current local copy. This view does not confirm the accepted historical version."
+  ],
+  "cc.viewer.savedImage": [
+    "Сохранённое изображение",
+    "Saved image"
+  ],
+  "cc.viewer.originalHtmlOfTheWorkingSceneInteractiveDisplayIsHandledByASeparateNativeViewer": [
+    "Исходный HTML рабочей сцены. Интерактивный показ выполняется отдельным родным просмотрщиком.",
+    "Original HTML of the working scene. Interactive display is handled by a separate native viewer."
+  ]
+}

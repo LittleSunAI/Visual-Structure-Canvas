@@ -1,0 +1,411 @@
+{
+  "roles": {
+    "advisor": [
+      "Project assistant"
+    ],
+    "thinker": [
+      "Thinker"
+    ],
+    "specAuthor": [
+      "Specification author"
+    ],
+    "specAnalyzer": [
+      "Overlap analysis"
+    ],
+    "specEditor": [
+      "Specification editor"
+    ],
+    "documentChecker": [
+      "Document review"
+    ],
+    "executor": [
+      "Executor"
+    ],
+    "stepVerifier": [
+      "Step verification"
+    ],
+    "finalSpec": [
+      "Requirements compliance"
+    ],
+    "finalFunctional": [
+      "Functionality"
+    ],
+    "finalUiQuality": [
+      "Interface quality"
+    ],
+    "finalSafety": [
+      "Security"
+    ],
+    "finalPerformance": [
+      "Performance"
+    ],
+    "supervisor": [
+      "Supervisor"
+    ],
+    "mapBuilder": [
+      "Map update"
+    ]
+  },
+  "values": {
+    "DIRECT_ORDER": [
+      "Direct assignment"
+    ],
+    "NEEDS_ATTENTION": [
+      "Needs attention"
+    ],
+    "BLOCKED": [
+      "Clarification needed"
+    ],
+    "RECOVERY": [
+      "Recovery"
+    ],
+    "CHECKING": [
+      "Being checked"
+    ],
+    "REVISING": [
+      "Revision"
+    ],
+    "PASS": [
+      "Passed"
+    ],
+    "FAIL": [
+      "Issues found"
+    ],
+    "PASSED": [
+      "Passed"
+    ],
+    "STALE": [
+      "Need updating"
+    ],
+    "FIXED": [
+      "Fixed"
+    ],
+    "true": [
+      "Enabled"
+    ],
+    "false": [
+      "Disabled"
+    ],
+    "none": [
+      "No plan"
+    ],
+    "reuseAccepted": [
+      "Use accepted plan"
+    ],
+    "generate": [
+      "Create new"
+    ],
+    "whole": [
+      "As a whole"
+    ],
+    "semantic-parts": [
+      "By semantic parts"
+    ],
+    "steps": [
+      "Step by step"
+    ],
+    "items": [
+      "Item by item"
+    ],
+    "standard": [
+      "Standard"
+    ],
+    "highGuidance": [
+      "Detailed"
+    ],
+    "high_guidance": [
+      "Detailed"
+    ],
+    "fast": [
+      "Fast"
+    ],
+    "balanced": [
+      "Balanced"
+    ],
+    "deep": [
+      "Deep"
+    ],
+    "custom": [
+      "Custom"
+    ],
+    "USER_LEADS": [
+      "I decide"
+    ],
+    "COLLABORATIVE": [
+      "We decide together"
+    ],
+    "AI_LEADS": [
+      "AI proposes"
+    ],
+    "AUTONOMOUS": [
+      "Autonomous"
+    ],
+    "user-led": [
+      "User-led"
+    ],
+    "collaborative": [
+      "Together"
+    ],
+    "automatic": [
+      "Automatically"
+    ],
+    "independent_audit": [
+      "Check and report findings"
+    ],
+    "check_and_fix": [
+      "Check and fix immediately"
+    ],
+    "ai": [
+      "AI only"
+    ],
+    "userAndAi": [
+      "AI and user"
+    ],
+    "forbidden": [
+      "Forbidden"
+    ],
+    "allowed-if-needed": [
+      "If needed"
+    ],
+    "allowed": [
+      "Allowed"
+    ],
+    "projectWrite": [
+      "Project only"
+    ],
+    "fullComputer": [
+      "Full computer access"
+    ],
+    "off": [
+      "Disabled"
+    ],
+    "relevant": [
+      "If needed"
+    ],
+    "required": [
+      "Required"
+    ],
+    "critical": [
+      "Critical"
+    ],
+    "info": [
+      "Information"
+    ],
+    "all": [
+      "All"
+    ],
+    "active": [
+      "Active"
+    ],
+    "unverified": [
+      "Unconfirmed"
+    ],
+    "fixed-needs-recheck": [
+      "Fixed, needs recheck"
+    ],
+    "verified": [
+      "Confirmed"
+    ],
+    "false-positive": [
+      "False positive"
+    ],
+    "deferred": [
+      "Deferred"
+    ],
+    "excluded": [
+      "Excluded"
+    ],
+    "accepted-risk": [
+      "Risk accepted"
+    ],
+    "needs-decision": [
+      "Decision needed"
+    ],
+    "confirmed": [
+      "Confirmed"
+    ],
+    "hypothesis": [
+      "Hypothesis"
+    ],
+    "mapped": [
+      "On the map"
+    ],
+    "unmapped": [
+      "Not matched"
+    ],
+    "stale": [
+      "Outdated"
+    ],
+    "eligible": [
+      "Ready for planning"
+    ],
+    "manual": [
+      "Decision required"
+    ],
+    "static-read": [
+      "Code reading"
+    ],
+    "command": [
+      "Command"
+    ],
+    "http": [
+      "HTTP"
+    ],
+    "visual": [
+      "Interface"
+    ],
+    "low": [
+      "Low"
+    ],
+    "medium": [
+      "Medium"
+    ],
+    "high": [
+      "High"
+    ],
+    "xhigh": [
+      "Very high"
+    ],
+    "max": [
+      "Maximum"
+    ],
+    "ultra": [
+      "Ultra"
+    ],
+    "SPEC": [
+      "Requirements compliance"
+    ],
+    "UI_QUALITY": [
+      "Interface quality"
+    ],
+    "SAFETY": [
+      "Security"
+    ],
+    "PERFORMANCE": [
+      "Performance"
+    ],
+    "FUNCTIONAL": [
+      "Functionality"
+    ],
+    "DISCUSSION": [
+      "Discussion"
+    ],
+    "ACTIVE": [
+      "Active"
+    ],
+    "IDLE": [
+      "Not started"
+    ],
+    "RUNNING": [
+      "Running"
+    ],
+    "QUEUED": [
+      "Queued"
+    ],
+    "PENDING": [
+      "Pending"
+    ],
+    "PAUSED": [
+      "Paused"
+    ],
+    "COMPLETED": [
+      "Completed"
+    ],
+    "COMPLETE": [
+      "Completed"
+    ],
+    "DONE": [
+      "Done"
+    ],
+    "CANCELLED": [
+      "Cancelled"
+    ],
+    "STOPPED": [
+      "Stopped"
+    ],
+    "FAILED": [
+      "Error"
+    ],
+    "WAITING": [
+      "Waiting"
+    ],
+    "USER": [
+      "User response"
+    ],
+    "CAPACITY": [
+      "Model availability"
+    ],
+    "SOURCE_IDEA_CHECK": [
+      "Source material review"
+    ],
+    "TECH": [
+      "Technical specification"
+    ],
+    "TECH_CHECKS": [
+      "Technical specification review"
+    ],
+    "PLAN": [
+      "Implementation plan"
+    ],
+    "PLAN_CHECKS": [
+      "Plan review"
+    ],
+    "EXECUTION": [
+      "Implementation"
+    ],
+    "VERIFICATION_PLAN": [
+      "Verification plan"
+    ],
+    "VERIFICATION_PLAN_CHECKS": [
+      "Acceptance plan review"
+    ],
+    "FINAL_CHECKS": [
+      "Final checks"
+    ],
+    "running": [
+      "Running"
+    ],
+    "draft": [
+      "Preparation"
+    ],
+    "paused": [
+      "Paused"
+    ],
+    "stopped": [
+      "Stopped"
+    ],
+    "complete": [
+      "Completed"
+    ],
+    "attention": [
+      "Needs attention"
+    ],
+    "series-complete": [
+      "All passes completed"
+    ],
+    "series-running": [
+      "Series running"
+    ],
+    "waiting-permission": [
+      "Waiting for permission"
+    ],
+    "analyzing": [
+      "Analysis"
+    ],
+    "BUILDING": [
+      "Preparing specifications"
+    ],
+    "ANALYZING": [
+      "Overlap analysis"
+    ],
+    "EDITING": [
+      "Specification alignment"
+    ],
+    "REVIEWING": [
+      "Set review"
+    ],
+    "READY": [
+      "Ready for implementation"
+    ]
+  }
+}

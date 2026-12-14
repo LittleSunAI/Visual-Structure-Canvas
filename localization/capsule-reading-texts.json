@@ -1,0 +1,158 @@
+{
+ "capsule.reading.document": [
+  "Технический документ",
+  "Technical document"
+ ],
+ "capsule.reading.close": [
+  "Закрыть полноэкранное чтение",
+  "Close full-screen reading"
+ ],
+ "capsule.reading.path": [
+  "Путь документа",
+  "Document path"
+ ],
+ "capsule.reading.ideas": [
+  "Мои идеи",
+  "My ideas"
+ ],
+ "capsule.reading.implementation": [
+  "Реализация",
+  "Implementation"
+ ],
+ "capsule.reading.findHeading": [
+  "Найти заголовок",
+  "Find a heading"
+ ],
+ "capsule.reading.findDocument": [
+  "Поиск в документе",
+  "Search document"
+ ],
+ "capsule.reading.findHeadings": [
+  "Поиск по заголовкам",
+  "Search headings"
+ ],
+ "capsule.reading.searchOutline": [
+  "Поиск по оглавлению",
+  "Search table of contents"
+ ],
+ "capsule.reading.previousMatch": [
+  "Предыдущее совпадение",
+  "Previous match"
+ ],
+ "capsule.reading.nextMatch": [
+  "Следующее совпадение",
+  "Next match"
+ ],
+ "capsule.reading.closeSearch": [
+  "Закрыть поиск",
+  "Close search"
+ ],
+ "capsule.reading.notFound": [
+  "Не найдено",
+  "No matches"
+ ],
+ "capsule.reading.reader": [
+  "Чтение документа",
+  "Document reading"
+ ],
+ "capsule.reading.documentOutline": [
+  "Оглавление документа",
+  "Document outline"
+ ],
+ "capsule.reading.noDocumentHeadings": [
+  "В выбранном документе нет доступных заголовков.",
+  "The selected document has no headings."
+ ],
+ "capsule.reading.controls": [
+  "Чтение",
+  "Reading"
+ ],
+ "capsule.reading.brighten": [
+  "Сделать текст ярче",
+  "Brighten text"
+ ],
+ "capsule.reading.findInSelectedDocument": [
+  "Найти в выбранном документе",
+  "Find in the selected document"
+ ],
+ "capsule.reading.enterSearch": [
+  "Введите текст",
+  "Enter search text"
+ ],
+ "capsule.reading.foundInSelectedDocument": [
+  "Найдено в выбранном документе",
+  "Found in the selected document"
+ ],
+ "capsule.reading.textSize": [
+  "Размер текста",
+  "Text size"
+ ],
+ "capsule.reading.textBrightness": [
+  "Яркость текста",
+  "Text brightness"
+ ],
+ "capsule.reading.fontUp": [
+  "Увеличить текст",
+  "Increase text size"
+ ],
+ "capsule.reading.fontDown": [
+  "Уменьшить текст",
+  "Decrease text size"
+ ],
+ "capsule.reading.brighter": [
+  "Ярче текст",
+  "Brighten text"
+ ],
+ "capsule.reading.dimmer": [
+  "Приглушить текст",
+  "Dim text"
+ ],
+ "capsule.reading.full": [
+  "Показать полный документ",
+  "Show full document"
+ ],
+ "capsule.reading.outline": [
+  "Показать только заголовки",
+  "Show headings only"
+ ],
+ "capsule.reading.edit": [
+  "Редактировать документ",
+  "Edit document"
+ ],
+ "capsule.reading.editTitle": [
+  "Редактирование Markdown",
+  "Editing Markdown"
+ ],
+ "capsule.reading.editFile": [
+  "Редактировать {name}",
+  "Edit {name}"
+ ],
+ "capsule.reading.saving": [
+  "Сохраняем документ…",
+  "Saving document…"
+ ],
+ "capsule.reading.saved": [
+  "Документ сохранён",
+  "Document saved"
+ ],
+ "capsule.reading.saveFailed": [
+  "Не удалось сохранить: {message}",
+  "Could not save: {message}"
+ ],
+ "capsule.reading.sectionChanged": [
+  "Раздел изменился. Открыто начало документа.",
+  "The section has changed. The document is open at the beginning."
+ ],
+ "capsule.reading.openSection": [
+  "Открыть раздел: {title}",
+  "Open section: {title}"
+ ],
+ "capsule.reading.loading": [
+  "Загрузка документа…",
+  "Loading document…"
+ ],
+ "capsule.reading.readFailed": [
+  "Не удалось прочитать документ.",
+  "Could not read the document."
+ ]
+}

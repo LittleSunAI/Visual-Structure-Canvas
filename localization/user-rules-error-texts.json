@@ -1,0 +1,158 @@
+{
+  "rules.error.schemaVersion": [
+    "Неизвестная или повреждённая версия правил. Исходные данные сохранены.",
+    "The rules file version is unknown or damaged. The original data has been kept."
+  ],
+  "rules.error.schemaEntry": [
+    "Повреждена запись правил.",
+    "A rule record is damaged."
+  ],
+  "rules.error.missing": [
+    "Файл сохранённых правил недоступен. Восстановите данные из резервной копии.",
+    "The saved rules file is unavailable. Restore the data from a backup."
+  ],
+  "rules.error.text": [
+    "Введите правило длиной до 200 000 символов.",
+    "Enter a rule of up to 200 000 characters."
+  ],
+  "rules.error.projectMissing": [
+    "Проект правил не найден. Получатель не был заменён текущим проектом.",
+    "The rule’s project was not found. The current project was not substituted as the recipient."
+  ],
+  "rules.error.projectAddress": [
+    "Не найден сохранённый адрес проекта для правил.",
+    "No saved project address was found for the rules."
+  ],
+  "rules.error.operationId": [
+    "Некорректный номер операции.",
+    "The operation ID is invalid."
+  ],
+  "rules.error.operationConflict": [
+    "Этот номер операции уже относится к другому действию.",
+    "This operation ID already belongs to another action."
+  ],
+  "rules.error.staleDraft": [
+    "Правила изменились. Обновите список; ваш текст не потерян.",
+    "The rules have changed. Refresh the list. Your text is still available."
+  ],
+  "rules.error.sourceMissing": [
+    "Не указан источник правила.",
+    "The rule source is missing."
+  ],
+  "rules.error.builtinDisable": [
+    "Встроенное ограничение нельзя выключить.",
+    "A built-in restriction cannot be disabled."
+  ],
+  "rules.error.exceptionScope": [
+    "Исключение должно относиться к более узкому месту.",
+    "The exception must apply to a narrower scope."
+  ],
+  "rules.error.sectionMissing": [
+    "Правило не найдено в выбранном разделе.",
+    "The rule was not found in the selected section."
+  ],
+  "rules.error.staleEntry": [
+    "Это правило уже изменилось.",
+    "This rule has already changed."
+  ],
+  "rules.error.rulesAction": [
+    "Неизвестное действие правил.",
+    "Unknown rules action."
+  ],
+  "rules.error.operationInvalid": [
+    "Некорректная операция.",
+    "The operation is invalid."
+  ],
+  "rules.error.assistantMissing": [
+    "Правило Ассистента не найдено.",
+    "The Assistant rule was not found."
+  ],
+  "rules.error.sourceUnavailable": [
+    "Источник правила недоступен: часть хранилищ повреждена. Остальные исходные файлы сохранены.",
+    "The rule source is unavailable because some stores are damaged. The other original files have been kept."
+  ],
+  "rules.error.ruleMissing": [
+    "Правило не найдено.",
+    "The rule was not found."
+  ],
+  "rules.error.assistantTarget": [
+    "Правило Ассистента принадлежит другому разделу.",
+    "The Assistant rule belongs to another section."
+  ],
+  "rules.error.builtin": [
+    "Это встроенное ограничение приложения.",
+    "This is a built-in application restriction."
+  ],
+  "rules.error.assistantUnavailable": [
+    "Сервис Ассистента ещё недоступен.",
+    "The Assistant service is not available yet."
+  ],
+  "rules.error.action": [
+    "Неизвестное действие.",
+    "Unknown action."
+  ],
+  "rules.error.recipient": [
+    "Выберите получателя и повторите действие.",
+    "Choose a recipient and try again."
+  ],
+  "rules.error.staleSource": [
+    "Исходное правило изменилось. Обновите список.",
+    "The source rule has changed. Refresh the list."
+  ],
+  "rules.error.moveRecipient": [
+    "Для исходных правил Ассистента используйте копию; перенос имеет одного получателя.",
+    "Copy original Assistant rules. A move can have only one recipient."
+  ],
+  "rules.error.moveExceptions": [
+    "У правила есть местные исключения. Подтвердите их удаление при переносе или создайте копию.",
+    "This rule has local exceptions. Confirm their removal when moving the rule, or create a copy."
+  ],
+  "rules.error.moveConflict": [
+    "Копия сохранена, но оригинал изменён. Удаление оригинала не выполнено.",
+    "The copy was saved, but the original has changed. The original was not deleted."
+  ],
+  "rules.error.undo": [
+    "Это действие нельзя восстановить этой командой.",
+    "This command cannot undo that action."
+  ],
+  "rules.error.undoExists": [
+    "Правило уже существует; свежие данные не изменены.",
+    "The rule already exists. The current data has not been changed."
+  ],
+  "rules.error.viewRead": [
+    "Не удалось прочитать избранные проекты и ширину списка. Файл сохранён.",
+    "Could not read the favorite projects and list width. The file has been kept."
+  ],
+  "rules.error.viewSchema": [
+    "Неизвестная или повреждённая версия настроек окна правил. Файл сохранён.",
+    "The rules window settings version is unknown or damaged. The file has been kept."
+  ],
+  "rules.error.viewRequest": [
+    "Некорректная настройка окна правил.",
+    "The rules window setting is invalid."
+  ],
+  "rules.error.viewFavorite": [
+    "Нужен точный проект для отметки избранного.",
+    "Select a specific project to mark as a favorite."
+  ],
+  "rules.error.viewFilter": [
+    "Некорректный фильтр избранного.",
+    "The favorites filter is invalid."
+  ],
+  "rules.error.viewWidth": [
+    "Недопустимая ширина списка проектов.",
+    "The project list width is out of range."
+  ],
+  "rules.error.instrument": [
+    "Неизвестный инструмент правил.",
+    "Unknown tool for rules."
+  ],
+  "rules.error.role": [
+    "Неизвестная роль выбранного инструмента.",
+    "Unknown role for the selected tool."
+  ],
+  "rules.error.project": [
+    "Некорректный проект правил.",
+    "The rules project is invalid."
+  ]
+}

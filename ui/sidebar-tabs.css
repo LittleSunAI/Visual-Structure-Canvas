@@ -1,0 +1,233 @@
+/* The approved connected-tab design. Only sidebar navigation is styled here. */
+#appShell {
+  --sidebar-tab-surface: var(--panel);
+  --sidebar-tab-inactive: color-mix(in srgb, var(--bg) 65%, var(--panel));
+  --sidebar-tab-line: color-mix(in srgb, var(--muted) 28%, var(--line));
+  --sidebar-tab-selected-line: color-mix(in srgb, var(--muted) 55%, var(--line));
+}
+
+#appShell :is(#leftSidebar, #inspector) .canvas-sidebar-tabs {
+  gap: 2px;
+  padding: 4px 0 0;
+  margin: 0 0 6px;
+  min-height: 35px;
+  box-sizing: border-box;
+  align-items: stretch;
+  border: 0;
+  border-bottom: 1px solid var(--sidebar-tab-line);
+  border-radius: 0;
+  background: var(--sidebar-tab-inactive);
+  flex: none;
+}
+
+#appShell #leftSidebar > .sidebar-tabs {
+  gap: 2px;
+  padding: 4px 4px 0;
+  min-height: 35px;
+  border-bottom: 1px solid var(--sidebar-tab-line);
+  background: var(--sidebar-tab-inactive);
+}
+
+#appShell #leftSidebar > .sidebar-tabs:has(#leftSidebarImplementationTab:not([hidden])) {
+  grid-template-columns: minmax(0, 0.8fr) minmax(min-content, 1.2fr) 29px;
+}
+
+#appShell #leftSidebar > .sidebar-tabs > :is(#leftSidebarElementsTab, #leftSidebarImplementationTab) {
+  white-space: normal;
+  overflow-wrap: normal;
+}
+
+#appShell :is(#leftSidebar, #inspector) :is(.canvas-sidebar-tabs, .sidebar-tabs) > button:not(.sidebar-gear) {
+  position: relative;
+  flex: 1 1 0;
+  min-width: 0;
+  min-height: max(30px, calc(30px + var(--ui-font-adjust, 0px)));
+  height: auto;
+  padding: 4px 5px;
+  margin: 0;
+  border: 1px solid transparent !important;
+  border-bottom: 0 !important;
+  border-radius: 7px 7px 0 0;
+  background: transparent !important;
+  box-shadow: none !important;
+  transition: none !important;
+  animation: none !important;
+  transform: none !important;
+  filter: none !important;
+  color: var(--muted) !important;
+  font: 500 calc(12px + var(--ui-font-adjust, 0px))/1.25 "Segoe UI", sans-serif;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+#appShell :is(#leftSidebar, #inspector) :is(.canvas-sidebar-tabs, .sidebar-tabs) > button:not(.sidebar-gear):not([aria-selected="true"]):hover:not(:disabled) {
+  background: color-mix(in srgb, var(--sidebar-tab-surface) 97%, var(--muted)) !important;
+  color: var(--text) !important;
+}
+
+#appShell :is(#leftSidebar, #inspector) :is(.canvas-sidebar-tabs, .sidebar-tabs) > button[aria-selected="true"]:not(.sidebar-gear) {
+  z-index: 1;
+  margin-bottom: -1px;
+  border-color: var(--sidebar-tab-selected-line) !important;
+  border-bottom: 1px solid var(--sidebar-tab-surface) !important;
+  background: var(--sidebar-tab-surface) !important;
+  color: var(--text) !important;
+  box-shadow: none !important;
+}
+
+#appShell :is(#leftSidebar, #inspector) .canvas-sidebar-tabs > .sidebar-gear {
+  flex: 0 0 29px;
+  align-self: center;
+  width: 29px;
+  max-width: 29px;
+  min-height: 28px;
+  height: 28px;
+  padding: 3px;
+  margin: 0 0 2px 2px;
+  border: 1px solid transparent !important;
+  border-radius: 5px;
+  background: transparent !important;
+  color: var(--muted) !important;
+  box-shadow: none !important;
+}
+
+#appShell :is(#leftSidebar, #inspector) .canvas-sidebar-tabs > .sidebar-gear:hover:not(:disabled) {
+  background: var(--sidebar-tab-surface) !important;
+  color: var(--text) !important;
+}
+
+#appShell #leftSidebar > .sidebar-tabs > .canvas-map-actions > summary {
+  height: 29px;
+  margin-top: 1px;
+}
+
+#appShell #inspector .canvas-sidebar-tabs > button:not(.sidebar-gear) {
+  font-size: calc(11px + var(--ui-font-adjust, 0px));
+  padding-inline: 3px;
+}
+
+#appShell #inspector .canvas-sidebar-tabs {
+  padding-inline: 6px;
+}
+
+#appShell #inspector > .inspector-head:has(> #ideaInspectorTabs) {
+  padding-top: 0;
+}
+
+/* The strip belongs to the complete header, including its outer padding.
+   Painting just the inner nav leaves a dark rectangle clipped at the edge. */
+#appShell :is(#leftSidebar, #inspector) :is(header, .inspector-head):has(> .canvas-sidebar-tabs) {
+  padding: 4px 6px 0;
+  gap: 0;
+  background: var(--sidebar-tab-inactive);
+  border-bottom: 1px solid var(--sidebar-tab-line);
+}
+
+#appShell :is(#leftSidebar, #inspector) :is(header, .inspector-head) > .canvas-sidebar-tabs {
+  padding: 0;
+  margin: 0;
+  min-height: 30px;
+  border-bottom: 0;
+  background: transparent;
+}
+
+#appShell[data-workspace-function="project-workflow"] #leftSidebar > .workspace-mode-left-slot {
+  padding-top: 0;
+}
+
+#appShell[data-workspace-function="project-workflow"] #leftSidebar > .workspace-mode-left-slot > .canvas-sidebar-tabs {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  width: calc(100% + 16px);
+  margin-inline: -8px;
+  padding-inline: 6px;
+}
+
+#appShell :is(#leftSidebar, #inspector) :is(.ui-design-left, .ui-design-right):has(> .canvas-sidebar-tabs) {
+  padding-top: 0;
+}
+
+#appShell :is(#leftSidebar, #inspector) :is(.ui-design-left, .ui-design-right) > .canvas-sidebar-tabs {
+  width: calc(100% + 20px);
+  margin-inline: -10px;
+  padding-inline: 6px;
+}
+
+/* These native tools put their navigation inside an 8px content wrapper.
+   Extend the actual band to the wrapper edges, preserving body spacing. */
+#appShell :is(#leftSidebar, #inspector) :is(.ia-library-panel, .ia-sidebar-right, .cleanup-stack, .logging-pane, .content-panel-scroll, .autotests-pane, .testing-scroll):has(> .canvas-sidebar-tabs) {
+  padding-top: 0;
+  overflow-x: hidden;
+}
+
+#appShell :is(#leftSidebar, #inspector) :is(.ia-library-panel, .ia-sidebar-right, .cleanup-stack, .logging-pane, .content-panel-scroll, .testing-scroll) > .canvas-sidebar-tabs {
+  width: calc(100% + 16px);
+  margin-inline: -8px;
+  padding-inline: 6px;
+}
+
+#appShell :is(#leftSidebar, #inspector) .autotests-pane > .canvas-sidebar-tabs {
+  width: calc(100% + 20px);
+  margin-inline: -10px;
+  padding-inline: 6px;
+}
+
+#appShell #inspector > .inspector-head:has(> #ideaInspectorTabs) {
+  background: var(--sidebar-tab-surface);
+  padding-top: 0;
+}
+
+#appShell #inspector > .inspector-head > #ideaInspectorTabs {
+  width: calc(100% + 12px);
+  margin-inline: -6px;
+  padding: 4px 6px 0;
+  background: var(--sidebar-tab-inactive);
+  border-bottom: 1px solid var(--sidebar-tab-line);
+}
+
+#appShell #palette,
+#appShell #implementationLeftPanel {
+  padding-top: 6px;
+}
+
+/* Keep navigation and its separator within the complete sidebar width. */
+#appShell :is(#leftSidebar, #inspector) {
+  overflow-x: hidden;
+}
+
+#appShell :is(#leftSidebar, #inspector) :is(.workspace-mode-left-slot, .workspace-mode-right-slot, .project-mode-left, .project-mode-right, .ui-design-left, .ui-design-right, .testing-scroll, .ia-sidebar-right, .code-map-sidebar, .code-map-right-panel) {
+  overflow-x: hidden;
+  box-sizing: border-box;
+  min-width: 0;
+}
+
+#appShell :is(#leftSidebar, #inspector) .canvas-sidebar-tabs {
+  max-width: none;
+}
+
+#appShell :is(#leftSidebar, #inspector) .canvas-sidebar-tabs > button:focus-visible,
+#appShell #leftSidebar > .sidebar-tabs > button:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: -3px;
+}
+
+@media (pointer: coarse) {
+  #appShell #leftSidebar > .sidebar-tabs {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) 44px;
+  }
+  #appShell #leftSidebar > .sidebar-tabs:has(#leftSidebarImplementationTab:not([hidden])) {
+    grid-template-columns: minmax(0, 0.8fr) minmax(min-content, 1.2fr) 44px;
+  }
+  #appShell :is(#leftSidebar, #inspector) :is(.canvas-sidebar-tabs, .sidebar-tabs) > button,
+  #appShell #leftSidebar > .sidebar-tabs > .canvas-map-actions > summary {
+    min-height: 44px;
+    height: auto;
+  }
+  #appShell :is(#leftSidebar, #inspector) .canvas-sidebar-tabs > .sidebar-gear {
+    flex-basis: 44px;
+    width: 44px;
+    max-width: 44px;
+  }
+}

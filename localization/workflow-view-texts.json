@@ -1,0 +1,1138 @@
+{
+  "workflow.settings.toolPreferences.changed": [
+    "Настройки уже изменились. Черновик сохранён; откройте форму заново для актуальной версии.",
+    "Settings changed. Your draft is still in the form. Reopen settings to load the latest values."
+  ],
+  "workflow.settings.toolPreferences.invalid": [
+    "Версия настроек некорректна. Откройте форму заново.",
+    "The settings revision is invalid. Reopen settings."
+  ],
+  "workflow.settings.toolPreferences.ownerChanged": [
+    "Проект сменился. Откройте настройки заново.",
+    "The selected project changed. Reopen settings."
+  ],
+  "workflow.settings.toolPreferences.selectProject": [
+    "Сначала выберите проект.",
+    "Select a project first."
+  ],
+  "workflow.view.document.technicalSection": [
+    "Раздел технического задания.",
+    "Technical specification section."
+  ],
+  "workflow.view.document.planPart": [
+    "Часть плана внедрения.",
+    "Part of the implementation plan."
+  ],
+  "workflow.view.document.planGroup": [
+    "Группа плана {number}",
+    "Plan group {number}"
+  ],
+  "workflow.view.document.document": [
+    "Документ",
+    "Document"
+  ],
+  "workflow.view.document.taskDocument": [
+    "Документ текущей задачи.",
+    "Document for the current task."
+  ],
+  "workflow.view.trash.confirm": [
+    "Удалить задачу «{title}» в корзину? Чат и документы сохранятся; работа остановится.",
+    "Move “{title}” to the Trash? Its chat and documents will be kept. Work on the task will stop."
+  ],
+  "workflow.view.error.generic": [
+    "Действие не выполнено.",
+    "The action could not be completed."
+  ],
+  "workflow.view.error.taskRestore": [
+    "Задача не восстановлена.",
+    "Could not restore the task."
+  ],
+  "workflow.view.error.fileUnavailable": [
+    "Файл недоступен.",
+    "The file is unavailable."
+  ],
+  "workflow.view.error.acceptanceCommentRequired": [
+    "Напишите замечание перед отправкой.",
+    "Enter a comment before sending."
+  ],
+  "workflow.view.error.acceptanceCommentFailed": [
+    "Замечание не передано.",
+    "Could not send the comment."
+  ],
+  "workflow.view.error.acceptanceDecisionFailed": [
+    "Решение не сохранено.",
+    "Could not save the decision."
+  ],
+  "workflow.view.error.evidenceOpenFailed": [
+    "Evidence не открыто.",
+    "Could not open the evidence."
+  ],
+  "workflow.view.error.projectCommandFailed": [
+    "Команда проекта не выполнена.",
+    "The project command could not be completed."
+  ],
+  "workflow.view.error.settingsUnavailable": [
+    "Настройки недоступны.",
+    "Settings are unavailable."
+  ],
+  "workflow.view.error.transferFailed": [
+    "Задача не передана в работу.",
+    "Could not hand off the task for implementation."
+  ],
+  "workflow.view.error.checkDraftFailed": [
+    "Черновик проверки не создан.",
+    "Could not create the check draft."
+  ],
+  "workflow.view.error.quickModeSave": [
+    "Быстрый режим не сохранён.",
+    "Could not save the quick mode."
+  ],
+  "workflow.view.error.findingGroupSplit": [
+    "Группа не разделена.",
+    "Could not split the group."
+  ],
+  "workflow.view.error.findingGroupsMerge": [
+    "Группы не объединены.",
+    "Could not merge the groups."
+  ],
+  "workflow.view.error.documentSave": [
+    "Документ не сохранён.",
+    "Could not save the document."
+  ],
+  "workflow.view.error.addendumSave": [
+    "Дополнение не сохранено.",
+    "Could not save the addendum."
+  ],
+  "workflow.view.error.checkerCopySave": [
+    "Копия checker не сохранена.",
+    "Could not save the checker copy."
+  ],
+  "workflow.view.error.checkDirectionsSave": [
+    "Направления проверок не сохранены.",
+    "Could not save the review areas."
+  ],
+  "workflow.view.error.taskCreate": [
+    "Новая задача не создана.",
+    "Could not create the task."
+  ],
+  "workflow.view.error.fixProposalCreate": [
+    "Предложение исправления не создано.",
+    "Could not create the fix proposal."
+  ],
+  "workflow.view.error.profileSave": [
+    "Профиль не сохранён.",
+    "Could not save the profile."
+  ],
+  "workflow.view.error.findingGroupDecisionSave": [
+    "Решение группы не сохранено.",
+    "Could not save the group decision."
+  ],
+  "workflow.view.error.addendumDecisionSave": [
+    "Решение по дополнению не сохранено.",
+    "Could not save the decision on the addendum."
+  ],
+  "workflow.view.error.instructionFileImport": [
+    "Файл prompt не принят.",
+    "Could not import the instruction file."
+  ],
+  "workflow.view.error.checkerImport": [
+    "Checker не импортирован.",
+    "Could not import the checker."
+  ],
+  "workflow.view.error.instructionSave": [
+    "Prompt не сохранён.",
+    "Could not save the instruction."
+  ],
+  "workflow.view.bootstrap.workspace": [
+    "Проект {project}",
+    "Project {project}"
+  ],
+  "workflow.view.bootstrap.task": [
+    "Основная задача проекта",
+    "Main project task"
+  ],
+  "workflow.view.bootstrap.intent": [
+    "Подготовить явную передачу задачи в работу",
+    "Prepare an explicit handoff for implementation"
+  ],
+  "workflow.view.bootstrap.userContext": [
+    "Устойчивые цели, предпочтения и ограничения пользователя фиксируются здесь.",
+    "Record the user's ongoing goals, preferences, and constraints here."
+  ],
+  "workflow.view.bootstrap.agreements": [
+    "Активные договорённости текущего обсуждения фиксируются здесь.",
+    "Record the current discussion's active agreements here."
+  ],
+  "workflow.view.rightPanel": [
+    "Правая панель внедрения",
+    "Implementation right panel"
+  ],
+  "workflow.view.rightPanelSettings": [
+    "Настройки внедрения",
+    "Implementation settings"
+  ],
+  "workflow.view.draftCanvasHint": [
+    "Создайте задачу слева или выберите существующую",
+    "Create a task on the left or select an existing one"
+  ],
+  "workflow.view.draftChatHint": [
+    "Сначала создайте задачу",
+    "Create a task first"
+  ],
+  "workflow.view.load.shellUnavailable": [
+    "Данные временно недоступны",
+    "Data temporarily unavailable"
+  ],
+  "workflow.view.load.shellLoading": [
+    "Загрузка…",
+    "Loading…"
+  ],
+  "workflow.view.load.projectData": [
+    "Загружаются данные проекта…",
+    "Loading project data…"
+  ],
+  "workflow.view.load.background": [
+    "Работа проекта продолжается в фоне.",
+    "Project work continues in the background."
+  ],
+  "workflow.view.load.shellWaiting": [
+    "Ожидается завершение запроса…",
+    "Waiting for the request to finish…"
+  ],
+  "workflow.view.load.shellRetry": [
+    "Повторить загрузку",
+    "Retry loading"
+  ],
+  "workflow.view.load.chatUnavailable": [
+    "Данные чата временно недоступны.",
+    "Chat data is temporarily unavailable."
+  ],
+  "workflow.view.load.checkSessionChat": [
+    "Загрузка выбранной проверки…",
+    "Loading the selected check…"
+  ],
+  "workflow.view.load.timeout": [
+    "Превышено время загрузки. Другие разделы доступны.",
+    "Loading timed out. Other sections are available."
+  ],
+  "workflow.view.load.cancelled": [
+    "Чтение закрыто.",
+    "Reading was closed."
+  ],
+  "workflow.view.tasksTitle": [
+    "Задачи внедрения",
+    "Implementation tasks"
+  ],
+  "workflow.view.taskQuery": [
+    "Поиск задач…",
+    "Search tasks…"
+  ],
+  "workflow.view.taskQueryAria": [
+    "Поиск задач",
+    "Search tasks"
+  ],
+  "workflow.view.filter.all": [
+    "Все",
+    "All"
+  ],
+  "workflow.view.filter.active": [
+    "В работе",
+    "In progress"
+  ],
+  "workflow.view.filter.completed": [
+    "Завершены",
+    "Completed"
+  ],
+  "workflow.view.taskCounts": [
+    "{running} в работе · {waiting} ждут · {paused} на паузе",
+    "{running} in progress · {waiting} waiting · {paused} paused"
+  ],
+  "workflow.view.taskCountsAttention": [
+    "{running} в работе · {waiting} ждут · {paused} на паузе · {attention} требуют внимания",
+    "{running} in progress · {waiting} waiting · {paused} paused · {attention} need attention"
+  ],
+  "workflow.view.noFreshData": [
+    "Нет свежих данных",
+    "No current data"
+  ],
+  "workflow.view.noTasks": [
+    "Задачи не найдены.",
+    "No tasks found."
+  ],
+  "workflow.view.selectedSettings": [
+    "Настройки выбранной задачи",
+    "Selected task settings"
+  ],
+  "workflow.view.nextSettings": [
+    "Настройки следующих запусков",
+    "Settings for future runs"
+  ],
+  "workflow.view.ready": [
+    "Готова к запуску",
+    "Ready to start"
+  ],
+  "workflow.view.readyShort": [
+    "Готова",
+    "Ready"
+  ],
+  "workflow.view.opening": [
+    "Открываем…",
+    "Opening…"
+  ],
+  "workflow.view.unavailable": [
+    "Состояние недоступно",
+    "Status unavailable"
+  ],
+  "workflow.view.starting": [
+    "Запускаем…",
+    "Starting…"
+  ],
+  "workflow.view.deleting": [
+    "Удаляется…",
+    "Deleting…"
+  ],
+  "workflow.view.start": [
+    "Запустить",
+    "Start"
+  ],
+  "workflow.view.resume": [
+    "Продолжить",
+    "Resume"
+  ],
+  "workflow.view.pause": [
+    "Пауза",
+    "Pause"
+  ],
+  "workflow.view.stop": [
+    "Стоп",
+    "Stop"
+  ],
+  "workflow.view.refreshMap": [
+    "Обновить карту",
+    "Refresh map"
+  ],
+  "workflow.view.openMap": [
+    "Открыть карту",
+    "Open map"
+  ],
+  "workflow.view.canvasActions": [
+    "Управление внедрением",
+    "Implementation controls"
+  ],
+  "workflow.view.stopAction": [
+    "Остановить",
+    "Stop"
+  ],
+  "workflow.view.openTask": [
+    "Перейти в задачу",
+    "Go to task"
+  ],
+  "workflow.view.openTaskNamed": [
+    "Перейти: {title}",
+    "Go to: {title}"
+  ],
+  "workflow.view.actionNamed": [
+    "{action}: {title}",
+    "{action}: {title}"
+  ],
+  "workflow.view.taskDetails": [
+    "Подробнее о задаче",
+    "Task details"
+  ],
+  "workflow.view.taskDetailsNamed": [
+    "Подробнее: {title}",
+    "Details: {title}"
+  ],
+  "workflow.view.created": [
+    "Создана",
+    "Created"
+  ],
+  "workflow.view.updated": [
+    "Последнее обновление",
+    "Last updated"
+  ],
+  "workflow.view.deleteTask": [
+    "Удалить задачу",
+    "Delete task"
+  ],
+  "workflow.view.taskTrash": [
+    "Корзина задач",
+    "Task trash"
+  ],
+  "workflow.view.trash": [
+    "Корзина",
+    "Trash"
+  ],
+  "workflow.view.trashEmpty": [
+    "Корзина пуста",
+    "Trash is empty"
+  ],
+  "workflow.view.inTrash": [
+    "В корзине",
+    "In trash"
+  ],
+  "workflow.view.stopping": [
+    "Останавливается",
+    "Stopping"
+  ],
+  "workflow.view.open": [
+    "Открыть",
+    "Open"
+  ],
+  "workflow.view.restore": [
+    "Восстановить",
+    "Restore"
+  ],
+  "workflow.view.control.COMPLETED": [
+    "Завершена",
+    "Completed"
+  ],
+  "workflow.view.control.STOPPED": [
+    "Остановлена",
+    "Stopped"
+  ],
+  "workflow.view.control.RESUMING": [
+    "Продолжаем…",
+    "Resuming…"
+  ],
+  "workflow.view.control.STOPPING": [
+    "Останавливается…",
+    "Stopping…"
+  ],
+  "workflow.view.control.PAUSE_PENDING": [
+    "Пауза после текущего шага",
+    "Pause after the current step"
+  ],
+  "workflow.view.control.PAUSED": [
+    "На паузе",
+    "Paused"
+  ],
+  "workflow.view.control.RUNNING": [
+    "Выполняется",
+    "Running"
+  ],
+  "workflow.view.control.WAITING": [
+    "Ожидает",
+    "Waiting"
+  ],
+  "workflow.view.control.NEEDS_ATTENTION": [
+    "Требуется внимание",
+    "Needs attention"
+  ],
+  "workflow.view.control.waitConnection": [
+    "Ожидает связь",
+    "Waiting for connection"
+  ],
+  "workflow.view.docQuery": [
+    "Поиск по документам…",
+    "Search documents…"
+  ],
+  "workflow.view.docArea": [
+    "Техническая область",
+    "Technical area"
+  ],
+  "workflow.view.area.all": [
+    "Все области",
+    "All areas"
+  ],
+  "workflow.view.area.attachment": [
+    "Переданные",
+    "Received"
+  ],
+  "workflow.view.area.advisor": [
+    "Ассистент",
+    "Assistant"
+  ],
+  "workflow.view.area.tech": [
+    "Техзадание",
+    "Technical specification"
+  ],
+  "workflow.view.area.plan": [
+    "План",
+    "Plan"
+  ],
+  "workflow.view.area.verification": [
+    "Проверки",
+    "Checks"
+  ],
+  "workflow.view.area.source": [
+    "Исходные снимки",
+    "Source snapshots"
+  ],
+  "workflow.view.area.other": [
+    "Прочее",
+    "Other"
+  ],
+  "workflow.view.serviceMaterials": [
+    "Служебные материалы",
+    "Supporting materials"
+  ],
+  "workflow.view.noDocuments": [
+    "Документы не найдены.",
+    "No documents found."
+  ],
+  "workflow.view.docEmpty": [
+    "Документ ещё не заполнен",
+    "Document has not been filled in yet"
+  ],
+  "workflow.view.docEmptyHint": [
+    "Появится после обсуждения или подготовки этого этапа.",
+    "It will appear after discussion or preparation of this stage."
+  ],
+  "workflow.view.edit": [
+    "Изменить",
+    "Edit"
+  ],
+  "workflow.view.cancel": [
+    "Отмена",
+    "Cancel"
+  ],
+  "workflow.view.saveDocument": [
+    "Сохранить документ",
+    "Save document"
+  ],
+  "workflow.view.readOnly": [
+    "только чтение",
+    "read-only"
+  ],
+  "workflow.view.systemCreated": [
+    "создано системой",
+    "created by the system"
+  ],
+  "workflow.view.editable": [
+    "редактирование",
+    "editable"
+  ],
+  "workflow.view.fileDetails": [
+    "Сведения о файле",
+    "File details"
+  ],
+  "workflow.view.owner": [
+    "Владелец",
+    "Owner"
+  ],
+  "workflow.view.path": [
+    "Путь",
+    "Path"
+  ],
+  "workflow.view.revision": [
+    "Ревизия",
+    "Revision"
+  ],
+  "workflow.view.access": [
+    "Доступ",
+    "Access"
+  ],
+  "workflow.view.notCreated": [
+    "не создана",
+    "not created"
+  ],
+  "workflow.view.lane.attachment": [
+    "Переданные документы",
+    "Received documents"
+  ],
+  "workflow.view.lane.advisor": [
+    "Документы Ассистента",
+    "Assistant documents"
+  ],
+  "workflow.view.lane.thinker": [
+    "Документы Мыслителя",
+    "Thinker documents"
+  ],
+  "workflow.view.documentCount": [
+    "{count} документов",
+    "Documents: {count}"
+  ],
+  "workflow.view.emptyLane": [
+    "В этой секции нет документов по текущему фильтру.",
+    "No documents in this section match the current filter."
+  ],
+  "workflow.view.noTaskDocuments": [
+    "У выбранной проектной задачи пока нет доступных документов.",
+    "No documents are available for the selected project task yet."
+  ],
+  "workflow.view.chat.assistant": [
+    "Ассистент",
+    "Assistant"
+  ],
+  "workflow.view.chat.thinker": [
+    "Мыслитель",
+    "Thinker"
+  ],
+  "workflow.view.chat.discussion": [
+    "Обсуждение замысла и подготовка передачи",
+    "Discuss the idea and prepare the handoff"
+  ],
+  "workflow.view.chat.technical": [
+    "Техническое обсуждение активированной работы",
+    "Technical discussion of the accepted work"
+  ],
+  "workflow.view.chat.notActivated": [
+    "Станет доступен после явной передачи в работу",
+    "Available after explicitly handing the task over for execution"
+  ],
+  "workflow.view.chat.archived": [
+    "История доступна для просмотра. Восстановите задачу, чтобы продолжить.",
+    "History is available to read. Restore the task to continue."
+  ],
+  "workflow.view.chat.discussPlaceholder": [
+    "Обсудите замысел и подготовьте передачу…",
+    "Discuss the idea and prepare the handoff…"
+  ],
+  "workflow.view.chat.technicalPlaceholder": [
+    "Технический вопрос по активированной работе…",
+    "Technical question about the accepted work…"
+  ],
+  "workflow.view.chat.transfer": [
+    "Передать Мыслителю",
+    "Send to Thinker"
+  ],
+  "workflow.view.chat.resend": [
+    "Дослать Мыслителю",
+    "Send more to Thinker"
+  ],
+  "workflow.view.chat.startImplementation": [
+    "Начать внедрение",
+    "Start implementation"
+  ],
+  "workflow.view.chat.selectTask": [
+    "Выберите задачу",
+    "Select a task"
+  ],
+  "workflow.view.chat.taskAria": [
+    "Задача Внедрения",
+    "Implementation task"
+  ],
+  "workflow.view.chat.chooseTask": [
+    "Выбрать обсуждаемую задачу",
+    "Select the task to discuss"
+  ],
+  "workflow.view.chat.newTask": [
+    "Новая задача Внедрения",
+    "New implementation task"
+  ],
+  "workflow.view.chat.stopReply": [
+    "Остановить ответ этого чата",
+    "Stop this chat’s reply"
+  ],
+  "workflow.view.chat.channels": [
+    "Канал проработки проекта",
+    "Project discussion channel"
+  ],
+  "workflow.view.chat.attachment": [
+    "Прикрепить файлы",
+    "Attach files"
+  ],
+  "workflow.view.chat.voice": [
+    "Записать голос",
+    "Record voice"
+  ],
+  "workflow.view.chat.cancelVoice": [
+    "Отмена записи",
+    "Cancel recording"
+  ],
+  "workflow.view.chat.retryVoice": [
+    "Повторить распознавание",
+    "Retry transcription"
+  ],
+  "workflow.view.currentRun": [
+    "Порядок текущего запуска",
+    "Current run workflow"
+  ],
+  "workflow.view.nextRun": [
+    "При следующей передаче",
+    "At the next handoff"
+  ],
+  "workflow.view.process.implementation": [
+    "Внедрение",
+    "Implementation"
+  ],
+  "workflow.view.process.stepsChecked": [
+    "По шагам с проверкой каждого",
+    "Step by step, checking each step"
+  ],
+  "workflow.view.process.steps": [
+    "По шагам",
+    "Step by step"
+  ],
+  "workflow.view.process.whole": [
+    "По плану целиком",
+    "Entire plan at once"
+  ],
+  "workflow.view.process.noPlan": [
+    "Техзадание без плана",
+    "Technical specification without a plan"
+  ],
+  "workflow.view.process.final": [
+    "Финальные проверки",
+    "Final checks"
+  ],
+  "workflow.view.process.decisions": [
+    "Решения",
+    "Decisions"
+  ],
+  "workflow.view.process.off": [
+    "Выключены",
+    "Disabled"
+  ],
+  "workflow.view.detailsTask": [
+    "Ход задачи",
+    "Task progress"
+  ],
+  "workflow.view.discussion": [
+    "Обсуждение",
+    "Discussion"
+  ],
+  "project.document.USER_CONTEXT.md.title": [
+    "Замысел и пожелания",
+    "Idea and preferences"
+  ],
+  "project.document.USER_CONTEXT.md.description": [
+    "Что вы хотите создать, для кого и с какими ограничениями.",
+    "What you want to create, for whom, and under which constraints."
+  ],
+  "project.document.AGREEMENTS.md.title": [
+    "Принятые решения",
+    "Accepted decisions"
+  ],
+  "project.document.AGREEMENTS.md.description": [
+    "Договорённости с Ассистентом, которые нужно учесть при внедрении.",
+    "Agreements with the Assistant to consider during implementation."
+  ],
+  "project.document.CURRENT_TASK.json.title": [
+    "Задание для Мыслителя",
+    "Assignment for the Thinker"
+  ],
+  "project.document.CURRENT_TASK.json.description": [
+    "Подготовленное поручение: цель, материалы и ожидаемый результат.",
+    "A prepared assignment: goal, materials, and expected result."
+  ],
+  "project.document.TECH_MANIFEST.json.title": [
+    "Состав технического задания",
+    "Technical specification contents"
+  ],
+  "project.document.TECH_MANIFEST.json.description": [
+    "Служебный указатель на принятые технические документы.",
+    "An internal index of accepted technical documents."
+  ],
+  "project.document.PLAN_MANIFEST.json.title": [
+    "Состав плана",
+    "Plan contents"
+  ],
+  "project.document.PLAN_MANIFEST.json.description": [
+    "Служебный указатель на принятые части плана.",
+    "An internal index of accepted plan sections."
+  ],
+  "project.document.PLAN.json.title": [
+    "План внедрения",
+    "Implementation plan"
+  ],
+  "project.document.PLAN.json.description": [
+    "Группы и шаги реализации проекта.",
+    "Groups and steps for implementing the project."
+  ],
+  "project.document.TECH.md.title": [
+    "Техническое задание",
+    "Technical specification"
+  ],
+  "project.document.TECH.md.description": [
+    "Принятые требования и технические решения.",
+    "Accepted requirements and technical decisions."
+  ],
+  "project.document.VERIFICATION_PLAN.md.title": [
+    "План проверок",
+    "Verification plan"
+  ],
+  "project.document.VERIFICATION_PLAN.md.description": [
+    "Что проверить в готовом проекте.",
+    "What to verify in the completed project."
+  ],
+  "project.document.SOURCE_IDEA.md.title": [
+    "Исходная идея",
+    "Original idea"
+  ],
+  "project.document.SOURCE_IDEA.md.description": [
+    "Материалы, с которых началось внедрение.",
+    "The materials from which implementation began."
+  ],
+  "project.document.VERIFICATION_PLAN.json.title": [
+    "План проверок",
+    "Verification plan"
+  ],
+  "project.document.VERIFICATION_PLAN.json.description": [
+    "Пункты проверки готового результата.",
+    "Verification items for the completed result."
+  ],
+  "project.document.advisorHandoff.title": [
+    "Передача Ассистента",
+    "Assistant handoff"
+  ],
+  "project.document.advisorHandoff.description": [
+    "Принятый снимок поручения и договорённостей.",
+    "An accepted snapshot of the assignment and agreements."
+  ],
+  "project.document.planManifest.title": [
+    "Состав принятого плана",
+    "Accepted plan contents"
+  ],
+  "project.document.planManifest.description": [
+    "Служебный снимок состава плана.",
+    "An internal snapshot of the plan contents."
+  ],
+  "project.document.techManifest.title": [
+    "Состав принятого техзадания",
+    "Accepted specification contents"
+  ],
+  "project.document.techManifest.description": [
+    "Служебный снимок технических документов.",
+    "An internal snapshot of the technical documents."
+  ],
+  "project.document.verificationPlan.title": [
+    "Принятый план проверок",
+    "Accepted verification plan"
+  ],
+  "project.document.verificationPlan.description": [
+    "Снимок плана проверки результата.",
+    "A snapshot of the result verification plan."
+  ],
+  "project.document.sourceIdea.title": [
+    "Принятая исходная идея",
+    "Accepted original idea"
+  ],
+  "project.document.sourceIdea.description": [
+    "Исходный материал текущего запуска.",
+    "Source material for the current run."
+  ],
+  "project.document.executionEvidence.title": [
+    "Результаты выполнения",
+    "Execution results"
+  ],
+  "project.document.executionEvidence.description": [
+    "Служебные подтверждения выполненной работы.",
+    "Internal evidence of the work performed."
+  ],
+  "workflow.activity.spec.AUTHOR": [
+    "Подготовка SPEC{unit}",
+    "Prepare SPEC{unit}"
+  ],
+  "workflow.activity.spec.CHECK": [
+    "Проверка SPEC{unit}",
+    "Review SPEC{unit}"
+  ],
+  "workflow.activity.spec.ANALYZE": [
+    "Анализ пересечений SPEC{unit}",
+    "Analyze SPEC overlaps{unit}"
+  ],
+  "workflow.activity.spec.EDIT": [
+    "Исправление SPEC{unit}",
+    "Revise SPEC{unit}"
+  ],
+  "workflow.activity.spec.SET_CHECK": [
+    "Проверка набора SPEC{unit}",
+    "Review the SPEC set{unit}"
+  ],
+  "workflow.activity.spec.EXECUTE": [
+    "Внедрение{unit}",
+    "Implement{unit}"
+  ],
+  "workflow.activity.spec.RESULT_CHECK": [
+    "Проверка шага{unit}",
+    "Check the step{unit}"
+  ],
+  "workflow.activity.stepCheck": [
+    "Проверка · шаг {step}",
+    "Check · step {step}"
+  ],
+  "workflow.activity.stepImplement": [
+    "Внедрение · шаг {step}",
+    "Implementation · step {step}"
+  ],
+  "workflow.activity.finalFix": [
+    "Проверка и исправление · {check}",
+    "Check and fix · {check}"
+  ],
+  "workflow.activity.finalCheck": [
+    "Финальная проверка · {check}",
+    "Final check · {check}"
+  ],
+  "workflow.activity.finalFixGroup": [
+    "Проверка и исправление · {check} · группа {group}",
+    "Check and fix · {check} · group {group}"
+  ],
+  "workflow.activity.finalCheckGroup": [
+    "Финальная проверка · {check} · группа {group}",
+    "Final check · {check} · group {group}"
+  ],
+  "workflow.activity.specCheck": [
+    "Проверка SPEC · {unit}",
+    "Review SPEC · {unit}"
+  ],
+  "workflow.activity.specPrepare": [
+    "Подготовка SPEC · {unit}",
+    "Prepare SPEC · {unit}"
+  ],
+  "workflow.activity.programItem": [
+    "Проверка по программе · пункт {item}",
+    "Plan-based check · item {item}"
+  ],
+  "workflow.activity.userFix": [
+    "Исправление по замечанию пользователя · пункт {item}",
+    "Address user feedback · item {item}"
+  ],
+  "workflow.activity.programCheck": [
+    "Проверка программы проверок",
+    "Review the verification plan"
+  ],
+  "workflow.activity.programPrepare": [
+    "Подготовка программы проверок",
+    "Prepare the verification plan"
+  ],
+  "workflow.activity.program": [
+    "Проверка по программе",
+    "Plan-based verification"
+  ],
+  "workflow.activity.mapCheck": [
+    "Проверка карты плана",
+    "Review the plan map"
+  ],
+  "workflow.activity.mapPrepare": [
+    "Подготовка карты плана",
+    "Prepare the plan map"
+  ],
+  "workflow.activity.groupCheck": [
+    "Проверка группы плана · {group}",
+    "Review plan group · {group}"
+  ],
+  "workflow.activity.groupPrepare": [
+    "Подготовка группы плана · {group}",
+    "Prepare plan group · {group}"
+  ],
+  "workflow.activity.planWhole": [
+    "Проверка всего плана",
+    "Review the entire plan"
+  ],
+  "workflow.activity.planCheck": [
+    "Проверка плана",
+    "Review the plan"
+  ],
+  "workflow.activity.planPrepare": [
+    "Подготовка плана",
+    "Prepare the plan"
+  ],
+  "workflow.activity.techCheck": [
+    "Проверка техзадания",
+    "Review the technical specification"
+  ],
+  "workflow.activity.techPrepare": [
+    "Подготовка техзадания",
+    "Prepare the technical specification"
+  ],
+  "workflow.activity.sourceCheck": [
+    "Проверка исходных материалов",
+    "Review source materials"
+  ],
+  "workflow.activity.sourcePrepare": [
+    "Подготовка исходных материалов",
+    "Prepare source materials"
+  ],
+  "workflow.activity.whole": [
+    "Внедрение целиком",
+    "Implement as a whole"
+  ],
+  "workflow.view.attempt": [
+    "попытка №{count}",
+    "attempt {count}"
+  ],
+  "workflow.view.executionJobs": [
+    "работ {count}",
+    "jobs {count}"
+  ],
+  "workflow.view.checkJobs": [
+    "проверок {count}",
+    "checks {count}"
+  ],
+  "workflow.view.docSource": [
+    "Источник документов",
+    "Document source"
+  ],
+  "workflow.view.document": [
+    "Документ",
+    "Document"
+  ],
+  "workflow.view.sourceMaterials": [
+    "Исходные материалы",
+    "Source materials"
+  ],
+  "workflow.view.taskName": [
+    "Название задачи",
+    "Task name"
+  ],
+  "workflow.view.creating": [
+    "Создаём…",
+    "Creating…"
+  ],
+  "workflow.view.createTask": [
+    "Создать задачу",
+    "Create task"
+  ],
+  "workflow.view.draftInfo": [
+    "Подготовка · ещё не создана",
+    "Preparing · not created yet"
+  ],
+  "workflow.view.load.title.settings": [
+    "Настройки",
+    "Settings"
+  ],
+  "workflow.view.load.title.primary": [
+    "Обзор",
+    "Overview"
+  ],
+  "workflow.view.load.title.task": [
+    "Состояние задачи",
+    "Task status"
+  ],
+  "workflow.view.load.title.documents": [
+    "Документы",
+    "Documents"
+  ],
+  "workflow.view.load.title.channels": [
+    "Чат",
+    "Chat"
+  ],
+  "workflow.view.load.pending": [
+    "загрузка…",
+    "loading…"
+  ],
+  "workflow.view.load.requestPending": [
+    "Запрос ещё выполняется",
+    "Request is still running"
+  ],
+  "workflow.view.load.selectedTasks": [
+    "Настройки выбранной задачи. Список задач загружается…",
+    "Selected task settings. Loading the task list…"
+  ],
+  "workflow.view.load.futureTasks": [
+    "Настройки проекта. Список задач загружается…",
+    "Project settings. Loading the task list…"
+  ],
+  "workflow.view.load.checkList": [
+    "Список проверок",
+    "Checks"
+  ],
+  "workflow.view.load.checkSession": [
+    "Выбранная проверка",
+    "Selected check"
+  ],
+  "workflow.view.error.checkBackendUnavailable": [
+    "Контур проверки проекта недоступен.",
+    "Project Review is unavailable."
+  ],
+  "workflow.view.error.workflowBackendUnavailable": [
+    "Проектный контур недоступен.",
+    "The project workflow is unavailable."
+  ],
+  "workflow.view.error.workflowNotReady": [
+    "Проектное выполнение пока недоступно. Откройте задачу и проверьте состояние восстановления.",
+    "Project execution is unavailable for now. Open the task to check its recovery status."
+  ],
+  "workflow.view.error.replyStopUnconfirmed": [
+    "Остановка ответа пока не подтверждена. Другие задачи не затронуты.",
+    "Stopping this reply has not been confirmed. Other tasks are unaffected."
+  ],
+  "workflow.view.error.replyNotSent": [
+    "Сообщение не отправлено.",
+    "The message was not sent."
+  ],
+  "workflow.view.transfer.defaultResult": [
+    "Проект внедрён и проверен",
+    "The project is implemented and verified"
+  ],
+  "workflow.view.transfer.prepared": [
+    "Заполнено из текущего CURRENT_TASK. ",
+    "Filled from the current CURRENT_TASK. "
+  ],
+  "workflow.view.transfer.next": [
+    "Canvas зафиксирует текущие документы Ассистента и создаст следующую ревизию работы.",
+    "Canvas will capture the current Assistant documents and create the next work revision."
+  ],
+  "workflow.view.transfer.first": [
+    "Canvas зафиксирует текущие документы Ассистента и создаст первую ревизию работы.",
+    "Canvas will capture the current Assistant documents and create the first work revision."
+  ],
+  "workflow.view.transfer.route": [
+    "Маршрут",
+    "Route"
+  ],
+  "workflow.view.transfer.result": [
+    "Ожидаемый результат",
+    "Expected result"
+  ],
+  "workflow.view.transfer.title": [
+    "Название задачи",
+    "Task name"
+  ],
+  "workflow.view.transfer.instruction": [
+    "Что требуется выполнить",
+    "What needs to be done"
+  ],
+  "workflow.view.transfer.details": [
+    "Материалы и защищаемые ограничения",
+    "Materials and protected constraints"
+  ],
+  "workflow.view.transfer.materials": [
+    "Материалы, по одному пути или идентификатору на строку",
+    "Materials, one path or ID per line"
+  ],
+  "workflow.view.transfer.protect": [
+    "Что необходимо защитить, по одному пункту на строку",
+    "What to protect, one item per line"
+  ],
+  "workflow.view.transfer.route.PROJECT": [
+    "Проектный",
+    "Project workflow"
+  ],
+  "workflow.view.transfer.route.DIRECT": [
+    "Напрямую",
+    "Direct execution"
+  ],
+  "workflow.view.transfer.projectHelp": [
+    "Мыслитель использует принятые документы либо готовит недостающие TECH/PLAN строго по текущим настройкам.",
+    "The Thinker uses accepted documents or prepares missing TECH and PLAN documents according to the current settings."
+  ],
+  "workflow.view.transfer.directHelp": [
+    "Короткая передача Исполнителю без TECH/PLAN. Если финальный контур выключен, после внедрения проверок не будет.",
+    "Send directly to the Executor without TECH or PLAN. If final checks are disabled, implementation ends without them."
+  ],
+  "workflow.view.transfer.ownerChanged": [
+    "Выбор задачи изменился. Откройте передачу заново.",
+    "The selected task changed. Reopen the transfer form."
+  ],
+  "workflow.view.transfer.unavailable": [
+    "Запуск недоступен",
+    "Launch unavailable"
+  ],
+  "workflow.view.transfer.checkMaterials": [
+    "Проверьте материалы задачи.",
+    "Check the task materials."
+  ],
+  "workflow.view.transfer.stage.execution": [
+    "сразу Исполнитель",
+    "Directly to the Executor"
+  ],
+  "workflow.view.transfer.stage.plan": [
+    "создание плана",
+    "Prepare the plan"
+  ],
+  "workflow.view.transfer.stage.technical": [
+    "техническая подготовка",
+    "Prepare the technical specification"
+  ],
+  "workflow.view.transfer.startOwnerChanged": [
+    "Выбор задачи изменился. Запустите нужную задачу из её капсулы.",
+    "The selected task changed. Start the intended task from its card."
+  ],
+  "workflow.view.transfer.routeChanged": [
+    "Маршрут запуска изменился. Обновите задачу и повторите запуск.",
+    "The launch route changed. Refresh the task and try again."
+  ]
+}

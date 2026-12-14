@@ -1,0 +1,84 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://visual-structure-canvas.local/schemas/canvas-addressed/capsule.v1.schema.json",
+  "title": "Visual Structure Canvas capsule body v1",
+  "type": "object",
+  "required": ["format", "schemaVersion", "kind", "id", "objectVersion", "content"],
+  "properties": {
+    "format": {"const": "vsc.canvas.capsule"},
+    "schemaVersion": {"const": 1},
+    "kind": {"const": "capsule"},
+    "id": {"$ref": "#/$defs/entityId"},
+    "objectVersion": {"type": "integer", "minimum": 1},
+    "content": {"$ref": "#/$defs/content"}
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "entityId": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 256,
+      "not": {
+        "anyOf": [
+          {"pattern": "[\\u0000/\\\\]"},
+          {"enum": [".", ".."]}
+        ]
+      }
+    },
+    "attachment": {
+      "type": "object",
+      "required": ["id"],
+      "properties": {
+        "id": {"$ref": "#/$defs/entityId"},
+        "name": {"type": "string"},
+        "relativePath": {"type": "string"},
+        "mediaType": {"type": "string"},
+        "source": false,
+        "originalSource": false,
+        "sourcePath": false,
+        "projectCopyPath": false,
+        "managedObjectId": false,
+        "absolutePath": false,
+        "available": false
+      },
+      "additionalProperties": true
+    },
+    "content": {
+      "type": "object",
+      "required": ["title", "type", "category"],
+      "properties": {
+        "title": {"type": "string"},
+        "type": {"type": "string"},
+        "category": {"type": "string"},
+        "description": {"type": "string"},
+        "descriptionHtml": {"type": "string"},
+        "catalogTitle": {"type": "string"},
+        "url": {"type": "string"},
+        "color": {"type": "string"},
+        "details": {"type": "array", "items": {"type": "string"}},
+        "jsonChildren": {"type": "array"},
+        "attachments": {"type": "array", "items": {"$ref": "#/$defs/attachment"}},
+        "expanded": {"type": "boolean"},
+        "compact": {"type": "boolean"},
+        "fileCapsule": {"type": "boolean"},
+        "fileTemplate": {"type": "boolean"},
+        "textCard": {"type": "boolean"},
+        "imageCard": {"type": "boolean"},
+        "musicCard": {"type": "boolean"},
+        "videoCard": {"type": "boolean"},
+        "linkCard": {"type": "boolean"},
+        "customTemplate": {"type": "boolean"},
+        "sidePortCount": {"type": "integer", "minimum": 0},
+        "jsonRaw": {},
+        "x": false,
+        "y": false,
+        "groupIds": false,
+        "visualParentGroupId": false,
+        "connections": false,
+        "parentGroupId": false,
+        "parentGroupIds": false
+      },
+      "additionalProperties": true
+    }
+  }
+}

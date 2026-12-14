@@ -1,0 +1,930 @@
+{
+  "cc.autotestCenter.states.queued": [
+    "В очереди",
+    "Queued"
+  ],
+  "cc.autotestCenter.states.running": [
+    "Выполняется",
+    "Running"
+  ],
+  "cc.autotestCenter.states.paused": [
+    "На паузе",
+    "Paused"
+  ],
+  "cc.autotestCenter.states.completed": [
+    "Завершён",
+    "Completed"
+  ],
+  "cc.autotestCenter.states.completedWithError": [
+    "Завершён с ошибкой",
+    "Completed with error"
+  ],
+  "cc.autotestCenter.states.error": [
+    "Ошибка",
+    "Error"
+  ],
+  "cc.autotestCenter.states.canceled": [
+    "Отменён",
+    "Canceled"
+  ],
+  "cc.autotestCenter.states.savedResultPass": [
+    "Сохранено: пройден",
+    "Saved result: pass"
+  ],
+  "cc.autotestCenter.states.skipped": [
+    "Пропущен",
+    "Skipped"
+  ],
+  "cc.autotestCenter.states.scheduled": [
+    "Запланирован",
+    "Scheduled"
+  ],
+  "cc.autotestCenter.states.blocked": [
+    "Заблокирован",
+    "Blocked"
+  ],
+  "cc.autotestCenter.runSummary.testFilesWillBeDeterminedAtLaunchNoTestsHaveBeenRunYet": [
+    "Набор файлов будет определён при запуске. Тесты ещё не выполнялись.",
+    "Test files will be determined at launch. No tests have been run yet."
+  ],
+  "cc.autotestCenter.summary.summaryNotRecorded": [
+    "Сводка не записана",
+    "Summary not recorded"
+  ],
+  "cc.autotestCenter.summary.filesSelected": [
+    "Выбрано файлов",
+    "Files selected"
+  ],
+  "cc.autotestCenter.summary.filesStarted": [
+    "Начато файлов",
+    "Files started"
+  ],
+  "cc.autotestCenter.summary.filesCompleted": [
+    "Закончено файлов",
+    "Files completed"
+  ],
+  "cc.autotestCenter.summary.passed": [
+    "Пройдено",
+    "Passed"
+  ],
+  "cc.autotestCenter.summary.failed": [
+    "Провалено",
+    "Failed"
+  ],
+  "cc.autotestCenter.summary.errors": [
+    "Ошибки",
+    "Errors"
+  ],
+  "cc.autotestCenter.summary.skipped": [
+    "Пропущено",
+    "Skipped"
+  ],
+  "cc.autotestCenter.summary.notStarted": [
+    "Не запущено",
+    "Not started"
+  ],
+  "cc.autotestCenter.summary.expectedFailures": [
+    "Ожидаемые отказы",
+    "Expected failures"
+  ],
+  "cc.autotestCenter.summary.blocked": [
+    "Заблокировано",
+    "Blocked"
+  ],
+  "cc.autotestCenter.summary.canceled": [
+    "Отменено",
+    "Canceled"
+  ],
+  "cc.autotestCenter.summary.total": [
+    "Всего",
+    "Total"
+  ],
+  "cc.autotestCenter.summary.exitCode": [
+    "Код завершения",
+    "Exit code"
+  ],
+  "cc.autotestCenter.summary.partialResult": [
+    "Частичный итог",
+    "Partial result"
+  ],
+  "cc.autotestCenter.summary.staleResult": [
+    "Устаревший результат",
+    "Stale result"
+  ],
+  "cc.autotestCenter.summary.files": [
+    "Файлы:",
+    "Files:"
+  ],
+  "cc.autotestCenter.summary.finishedOfSelected": [
+    "{finished} из {selected}",
+    "{finished} of {selected}"
+  ],
+  "cc.autotestCenter.summary.fileCountsDoNotMatch": [
+    "Счётчики файлов расходятся.",
+    "File counts do not match."
+  ],
+  "cc.autotestCenter.summary.partialResultRecorded": [
+    "Частичный итог.",
+    "Partial result."
+  ],
+  "cc.autotestCenter.summary.staleResultRecorded": [
+    "Устаревший результат.",
+    "Stale result."
+  ],
+  "cc.autotestCenter.summary.theRunnerEndedWithAnErrorTheCauseIsNotConfirmedByTheSavedCounters": [
+    "Исполнитель завершился с ошибкой. Причина не подтверждена сохранёнными счётчиками.",
+    "The runner ended with an error. The cause is not confirmed by the saved counters."
+  ],
+  "cc.autotestCenter.summary.completeCountersAndMeasurements": [
+    "Полные счётчики и измерения",
+    "Complete counters and measurements"
+  ],
+  "cc.autotestCenter.assertionText.passed": [
+    "Пройдено",
+    "Passed"
+  ],
+  "cc.autotestCenter.assertionText.failed": [
+    "Не пройдено",
+    "Failed"
+  ],
+  "cc.autotestCenter.assertionText.skipped": [
+    "Пропущено",
+    "Skipped"
+  ],
+  "cc.autotestCenter.assertionText.notRun": [
+    "Не запускалось",
+    "Not run"
+  ],
+  "cc.autotestCenter.assertionText.blocked": [
+    "Заблокировано",
+    "Blocked"
+  ],
+  "cc.autotestCenter.assertionText.canceled": [
+    "Отменено",
+    "Canceled"
+  ],
+  "cc.autotestCenter.assertionText.notConfirmed": [
+    "Не подтверждено",
+    "Not confirmed"
+  ],
+  "cc.autotestCenter.assertionText.executionError": [
+    "Ошибка выполнения",
+    "Execution error"
+  ],
+  "cc.autotestCenter.assertion.emptyString": [
+    "Пустая строка",
+    "Empty string"
+  ],
+  "cc.autotestCenter.assertion.assertion": [
+    "Утверждение",
+    "Assertion"
+  ],
+  "cc.autotestCenter.assertion.line": [
+    "Строка",
+    "Line"
+  ],
+  "cc.autotestCenter.assertion.expected": [
+    "Ожидалось",
+    "Expected"
+  ],
+  "cc.autotestCenter.assertion.actual": [
+    "Фактически",
+    "Actual"
+  ],
+  "cc.autotestCenter.assertion.diagnosticsAndExactAssertionRecord": [
+    "Диагностика и точная запись утверждения",
+    "Diagnostics and exact assertion record"
+  ],
+  "cc.autotestCenter.files.fileResult": [
+    "Файловый результат",
+    "File result"
+  ],
+  "cc.autotestCenter.files.staleResult": [
+    "Устаревший результат",
+    "Stale result"
+  ],
+  "cc.autotestCenter.files.error": [
+    "Ошибка",
+    "Error"
+  ],
+  "cc.autotestCenter.files.testResults": [
+    "Результаты тестов",
+    "Test results"
+  ],
+  "cc.autotestCenter.files.savedOutputOrEventsAreTruncatedCompletenessIsUnconfirmed": [
+    "Сохранённый вывод или события обрезаны. Полнота не подтверждена.",
+    "Saved output or events are truncated. Completeness is unconfirmed."
+  ],
+  "cc.autotestCenter.files.outputMeasurementsAndExactFileResult": [
+    "Вывод, измерения и точный файловый результат",
+    "Output, measurements, and exact file result"
+  ],
+  "cc.autotestCenter.files.testRunner": [
+    "Исполнитель теста",
+    "Test runner"
+  ],
+  "cc.autotestCenter.files.verifiedHash": [
+    "Проверенный хеш",
+    "Verified hash"
+  ],
+  "cc.autotestCenter.files.durationMs": [
+    "Длительность, мс",
+    "Duration, ms"
+  ],
+  "cc.autotestCenter.files.exitCode": [
+    "Код завершения",
+    "Exit code"
+  ],
+  "cc.autotestCenter.files.errorCode": [
+    "Код ошибки",
+    "Error code"
+  ],
+  "cc.autotestCenter.files.standardOutput": [
+    "Стандартный вывод",
+    "Standard output"
+  ],
+  "cc.autotestCenter.files.errorOutput": [
+    "Вывод ошибок",
+    "Error output"
+  ],
+  "cc.autotestCenter.files.streamTruncatedByNativeRunner": [
+    "{stream} · обрезан native runner",
+    "{stream} · truncated by native runner"
+  ],
+  "cc.autotestCenter.files.completeSavedRecord": [
+    "Полная сохранённая запись",
+    "Complete saved record"
+  ],
+  "cc.autotestCenter.files.thereAreNoFileResultsOnThisPageThisDoesNotConfirmSuccessfulExecution": [
+    "Файловых результатов на этой странице нет. Это не подтверждение успешного выполнения.",
+    "There are no file results on this page. This does not confirm successful execution."
+  ],
+  "cc.autotestCenter.selectionBody.recordedSelectionForThisAttempt": [
+    "Зафиксированный выбор попытки",
+    "Recorded selection for this attempt"
+  ],
+  "cc.autotestCenter.selectionBody.thisAttemptsSelectionWasNotRecordedGlobalFlagsAndCurrentFiltersCannotReplaceIt": [
+    "Выбор этой попытки не записан. Флаги общей схемы и текущие фильтры его не заменяют.",
+    "This attempt’s selection was not recorded. Global flags and current filters cannot replace it."
+  ],
+  "cc.autotestCenter.selectionBody.fastTestsOnly": [
+    "Только быстрые",
+    "Fast tests only"
+  ],
+  "cc.autotestCenter.selectionBody.failedTestsOnly": [
+    "Только упавшие",
+    "Failed tests only"
+  ],
+  "cc.autotestCenter.selectionBody.excludeSlowTests": [
+    "Без медленных",
+    "Exclude slow tests"
+  ],
+  "cc.autotestCenter.selectionBody.excludeUITests": [
+    "Без UI",
+    "Exclude UI tests"
+  ],
+  "cc.autotestCenter.selectionBody.excludeRealTests": [
+    "Без real",
+    "Exclude real tests"
+  ],
+  "cc.autotestCenter.selectionBody.suiteType": [
+    "Тип набора",
+    "Suite type"
+  ],
+  "cc.autotestCenter.selectionBody.unitTests": [
+    "Модульные",
+    "Unit tests"
+  ],
+  "cc.autotestCenter.selectionBody.integrationTests": [
+    "Интеграционные",
+    "Integration tests"
+  ],
+  "cc.autotestCenter.selectionBody.uiTests": [
+    "Интерфейс",
+    "UI tests"
+  ],
+  "cc.autotestCenter.selectionBody.smokeTests": [
+    "Дымовые",
+    "Smoke tests"
+  ],
+  "cc.autotestCenter.selectionBody.realTests": [
+    "Реальные",
+    "Real tests"
+  ],
+  "cc.autotestCenter.selectionBody.explicitlyMarkedPaths": [
+    "Явно отмечено путей",
+    "Explicitly marked paths"
+  ],
+  "cc.autotestCenter.selectionBody.resolvedFiles": [
+    "Получено файлов",
+    "Resolved files"
+  ],
+  "cc.autotestCenter.selectionBody.selectionIsStillBeingDetermined": [
+    "Выбор ещё определяется",
+    "Selection is still being determined"
+  ],
+  "cc.autotestCenter.selectionBody.selectionFlagsNotRecordedCount": [
+    "Не зафиксированы флаги выбора · {count}",
+    "Selection flags not recorded · {count}"
+  ],
+  "cc.autotestCenter.selectionBody.flagsNoRecordDoesNotMeanTheFilterIsOff": [
+    "{flags}. Отсутствие записи не означает выключенный фильтр.",
+    "{flags}. No record does not mean the filter is off."
+  ],
+  "cc.autotestCenter.settingsBody.autotestsConditions": [
+    "Условия автотестов",
+    "AutoTests conditions"
+  ],
+  "cc.autotestCenter.settingsBody.conditions": [
+    "Условия",
+    "Conditions"
+  ],
+  "cc.autotestCenter.settingsBody.issuedAttempt": [
+    "Выданная попытка",
+    "Issued attempt"
+  ],
+  "cc.autotestCenter.settingsBody.futureRuns": [
+    "Будущие запуски",
+    "Future runs"
+  ],
+  "cc.autotestCenter.settingsBody.resourcesAndPauses": [
+    "Ресурсы и паузы",
+    "Resources and pauses"
+  ],
+  "cc.autotestCenter.settingsBody.openAutoTests": [
+    "Открыть родные Автотесты",
+    "Open AutoTests"
+  ],
+  "cc.autotestCenter.settingsBody.theSettingsSnapshotForThisAttemptWasNotSavedFutureSettingsDoNotReplaceIt": [
+    "Снимок настроек этой попытки не сохранён. Будущие настройки его не заменяют.",
+    "The settings snapshot for this attempt was not saved. Future settings do not replace it."
+  ],
+  "cc.autotestCenter.settingsBody.savedSettingsForFutureRunsAreUnavailable": [
+    "Сохранённые настройки будущих запусков недоступны.",
+    "Saved settings for future runs are unavailable."
+  ],
+  "cc.autotestCenter.settingsBody.fastTestThresholdS": [
+    "Граница быстрых тестов, с",
+    "Fast-test threshold, s"
+  ],
+  "cc.autotestCenter.settingsBody.slowTestThresholdS": [
+    "Граница медленных тестов, с",
+    "Slow-test threshold, s"
+  ],
+  "cc.autotestCenter.settingsBody.historyQueryLimit": [
+    "Предел выборки истории",
+    "History query limit"
+  ],
+  "cc.autotestCenter.settingsBody.settingsVersion": [
+    "Версия настроек",
+    "Settings version"
+  ],
+  "cc.autotestCenter.settingsBody.globalRecordUIMarker": [
+    "UI-пометка общей записи",
+    "Global-record UI marker"
+  ],
+  "cc.autotestCenter.settingsBody.realTestMarkerInTheGlobalRecord": [
+    "Real-пометка общей записи",
+    "Real-test marker in the global record"
+  ],
+  "cc.autotestCenter.settingsBody.networkMarkerInTheGlobalRecord": [
+    "Сетевая пометка общей записи",
+    "Network marker in the global record"
+  ],
+  "cc.autotestCenter.settingsBody.historyRetentionInTheOriginalSchemaDays": [
+    "Срок истории в исходной схеме, дней",
+    "History retention in the original schema, days"
+  ],
+  "cc.autotestCenter.settingsBody.settingsSavedWhenTheAttemptStarted": [
+    "Настройки, сохранённые на старте попытки.",
+    "Settings saved when the attempt started."
+  ],
+  "cc.autotestCenter.settingsBody.selectTheNextRunsFiltersInAutoTestsTheSettingsBelowDoNotChangeTheIssuedAttempt": [
+    "Фильтры следующего запуска выбираются в родном наборе Автотестов; параметры ниже не меняют выданную попытку.",
+    "Select the next run’s filters in AutoTests. The settings below do not change the issued attempt."
+  ],
+  "cc.autotestCenter.settingsBody.selectionThresholdsAndHistory": [
+    "Пороги выбора и история",
+    "Selection thresholds and history"
+  ],
+  "cc.autotestCenter.settingsBody.selectionFiltersUseTheseTimeThresholdsTheyDoNotSetTestProcessTimeouts": [
+    "Пороги времени используются фильтрами выбора; это не таймауты исполнения тестовых процессов.",
+    "Selection filters use these time thresholds. They do not set test process timeouts."
+  ],
+  "cc.autotestCenter.settingsBody.assignedRoles": [
+    "Назначенные роли",
+    "Assigned roles"
+  ],
+  "cc.autotestCenter.settingsBody.testAuthor": [
+    "Автор тестов",
+    "Test author"
+  ],
+  "cc.autotestCenter.settingsBody.testReviewer": [
+    "Проверяющий тесты",
+    "Test reviewer"
+  ],
+  "cc.autotestCenter.settingsBody.diagnostician": [
+    "Диагност",
+    "Diagnostician"
+  ],
+  "cc.autotestCenter.settingsBody.noSeparateInstructionWasRecorded": [
+    "Отдельная инструкция не записана.",
+    "No separate instruction was recorded."
+  ],
+  "cc.autotestCenter.settingsBody.actualModel": [
+    "Фактическая модель",
+    "Actual model"
+  ],
+  "cc.autotestCenter.settingsBody.aReceiptForTheExactTurnIsRequired": [
+    "Нужна квитанция конкретного хода",
+    "A receipt for the exact turn is required"
+  ],
+  "cc.autotestCenter.settingsBody.roleAssignmentsAreNotSavedInThisSnapshot": [
+    "Назначения ролей не сохранены в этом снимке.",
+    "Role assignments are not saved in this snapshot."
+  ],
+  "cc.autotestCenter.settingsBody.originalSchemaMetadataFields": [
+    "Служебные поля исходной схемы",
+    "Original-schema metadata fields"
+  ],
+  "cc.autotestCenter.settingsBody.theseRecordedValuesDoNotConfirmThatFiltersWereAppliedThisAttemptsSelectionIsShownSeparatelyANetworkMarker": [
+    "Эти сохранённые значения не подтверждают применение фильтров. Выбор попытки показан отдельно; сетевая пометка не подтверждает ограничение сети.",
+    "These recorded values do not confirm that filters were applied. This attempt’s selection is shown separately. A network marker does not confirm a network restriction."
+  ],
+  "cc.autotestCenter.settingsBody.fullSavedSnapshot": [
+    "Полный сохранённый снимок",
+    "Full saved snapshot"
+  ],
+  "cc.autotestCenter.deliveryButton.deliveredContext": [
+    "Переданный контекст",
+    "Delivered context"
+  ],
+  "cc.autotestCenter.deliveryViewer.contextDeliveredToTheRole": [
+    "Переданный контекст роли",
+    "Context delivered to the role"
+  ],
+  "cc.autotestCenter.deliveryViewer.role": [
+    "Роль",
+    "Role"
+  ],
+  "cc.autotestCenter.deliveryViewer.testAuthor": [
+    "Автор тестов",
+    "Test author"
+  ],
+  "cc.autotestCenter.deliveryViewer.diagnostician": [
+    "Диагност",
+    "Diagnostician"
+  ],
+  "cc.autotestCenter.deliveryViewer.testReviewer": [
+    "Проверяющий тесты",
+    "Test reviewer"
+  ],
+  "cc.autotestCenter.deliveryViewer.hashOfSavedBytes": [
+    "Хеш сохранённых байтов",
+    "Hash of saved bytes"
+  ],
+  "cc.autotestCenter.deliveryViewer.matchesTheReceipt": [
+    "Совпадает с квитанцией",
+    "Matches the receipt"
+  ],
+  "cc.autotestCenter.deliveryViewer.notConfirmed": [
+    "Не подтверждён",
+    "Not confirmed"
+  ],
+  "cc.autotestCenter.deliveryViewer.linkToTheSelectedRun": [
+    "Связь с выбранным запуском",
+    "Link to the selected run"
+  ],
+  "cc.autotestCenter.deliveryViewer.notConfirmedRecorded": [
+    "Не подтверждена",
+    "Not confirmed"
+  ],
+  "cc.autotestCenter.deliveryViewer.savedContextAttachmentForThisTurnWithTheFileCatalogAndHistoryTheFileDoesNotConfirmTheCompleteInstructions": [
+    "Сохранённое вложение этого хода: каталог и история. Полные инструкции и текущее состояние проекта этим файлом не подтверждены.",
+    "Saved context attachment for this turn, with the file catalog and history. The file does not confirm the complete instructions or the current project state."
+  ],
+  "cc.autotestCenter.deliveryViewer.deliveredMessage": [
+    "Переданное сообщение",
+    "Delivered message"
+  ],
+  "cc.autotestCenter.deliveryViewer.contextFiles": [
+    "Файлы контекста",
+    "Context files"
+  ],
+  "cc.autotestCenter.deliveryViewer.historyInContext": [
+    "История в контексте",
+    "History in context"
+  ],
+  "cc.autotestCenter.deliveryViewer.deliveredFiles": [
+    "Переданные файлы",
+    "Delivered files"
+  ],
+  "cc.autotestCenter.deliveryViewer.deliveredHistory": [
+    "Переданная история",
+    "Delivered history"
+  ],
+  "cc.autotestCenter.deliveryViewer.file": [
+    "Файл",
+    "File"
+  ],
+  "cc.autotestCenter.deliveryViewer.executableTests": [
+    "Исполняемых тестов",
+    "Executable tests"
+  ],
+  "cc.autotestCenter.deliveryViewer.previousState": [
+    "Прошлое состояние",
+    "Previous state"
+  ],
+  "cc.autotestCenter.deliveryViewer.previousExitCode": [
+    "Прошлый код завершения",
+    "Previous exit code"
+  ],
+  "cc.autotestCenter.deliveryViewer.previousDurationMs": [
+    "Прошлая длительность, мс",
+    "Previous duration, ms"
+  ],
+  "cc.autotestCenter.deliveryViewer.test": [
+    "Тест",
+    "Test"
+  ],
+  "cc.autotestCenter.deliveryViewer.line": [
+    "Строка",
+    "Line"
+  ],
+  "cc.autotestCenter.deliveryViewer.savedErrorOutput": [
+    "Сохранённый вывод ошибок",
+    "Saved error output"
+  ],
+  "cc.autotestCenter.deliveryViewer.assertionsInTheSavedResult": [
+    "Утверждения в сохранённом результате",
+    "Assertions in the saved result"
+  ],
+  "cc.autotestCenter.deliveryViewer.previousOutcome": [
+    "Прошлый исход",
+    "Previous outcome"
+  ],
+  "cc.autotestCenter.deliveryViewer.error": [
+    "Ошибка",
+    "Error"
+  ],
+  "cc.autotestCenter.deliveryViewer.message": [
+    "Сообщение",
+    "Message"
+  ],
+  "cc.autotestCenter.deliveryViewer.theCurrentMessageIsAlsoIncludedInTheDeliveredHistory": [
+    "Текущее сообщение также включено в переданную историю.",
+    "The current message is also included in the delivered history."
+  ],
+  "cc.autotestCenter.deliveryViewer.noTextRecorded": [
+    "Текст не записан",
+    "No text recorded"
+  ],
+  "cc.autotestCenter.deliveryViewer.noRecordsOfThisTypeInTheSavedContext": [
+    "В сохранённом контексте нет записей этого типа.",
+    "No records of this type in the saved context."
+  ],
+  "cc.autotestCenter.deliveryViewer.nextContextPage": [
+    "Следующая страница контекста",
+    "Next context page"
+  ],
+  "cc.autotestCenter.deliveryViewer.exactTurnHashAndSourceContextRecords": [
+    "Точный ход, хеш и исходные записи контекста",
+    "Exact turn, hash and source context records"
+  ],
+  "cc.autotestCenter.turnProfile.conditionsForThisTurn": [
+    "Условия этого хода",
+    "Conditions for this turn"
+  ],
+  "cc.autotestCenter.turnProfile.requestedProfile": [
+    "Запрошенный профиль",
+    "Requested profile"
+  ],
+  "cc.autotestCenter.turnProfile.notRecorded": [
+    "Не записан",
+    "Not recorded"
+  ],
+  "cc.autotestCenter.turnProfile.appliedProfile": [
+    "Применённый профиль",
+    "Applied profile"
+  ],
+  "cc.autotestCenter.turnProfile.modelForTheSavedResponse": [
+    "Модель сохранённого ответа",
+    "Model for the saved response"
+  ],
+  "cc.autotestCenter.turnProfile.notRecordedRecorded": [
+    "Не записана",
+    "Not recorded"
+  ],
+  "cc.autotestCenter.turnProfile.settingsRevision": [
+    "Ревизия настроек",
+    "Settings revision"
+  ],
+  "cc.autotestCenter.turnProfile.access": [
+    "Доступ",
+    "Access"
+  ],
+  "cc.autotestCenter.turnProfile.readOnly": [
+    "Только чтение",
+    "Read-only"
+  ],
+  "cc.autotestCenter.turnProfile.turnCompletion": [
+    "Завершение хода",
+    "Turn completion"
+  ],
+  "cc.autotestCenter.turnProfile.notConfirmed": [
+    "Не подтверждено",
+    "Not confirmed"
+  ],
+  "cc.autotestCenter.turnProfile.additionalRoleInstruction": [
+    "Дополнительная инструкция роли",
+    "Additional role instruction"
+  ],
+  "cc.autotestCenter.turnProfile.theSeparateInstructionInTheAssignmentIsEmpty": [
+    "Отдельная инструкция в назначении пуста.",
+    "The separate instruction in the assignment is empty."
+  ],
+  "cc.autotestCenter.turnProfile.theFullRoleAssignmentWasNotSavedCurrentSettingsDoNotReplaceIt": [
+    "Полное назначение роли не сохранено. Текущие настройки его не заменяют.",
+    "The full role assignment was not saved. Current settings do not replace it."
+  ],
+  "cc.autotestCenter.turnProfile.completionOfRelatedProcessesIsUnconfirmedTheResponseWasSavedTheOperationIsStillUnconfirmed": [
+    "Завершение связанных процессов не подтверждено. Ответ сохранён, операция ещё не подтверждена.",
+    "Completion of related processes is unconfirmed. The response was saved; the operation is still unconfirmed."
+  ],
+  "cc.autotestCenter.turnProfile.thisSourceDidNotSaveTheFullRequestThatWasIssuedTurnCompletionDoesNotConfirmThatTestsPassedOrThatTheProjec": [
+    "Полный выданный запрос этим источником не сохранён. Завершение хода не подтверждает прохождение тестов или приёмку проекта.",
+    "This source did not save the full request that was issued. Turn completion does not confirm that tests passed or that the project was accepted."
+  ],
+  "cc.autotestCenter.roleHistoryBody.projectRoleOperationsAreShownSeparatelyFromTestRunsARoleResponseDoesNotConfirmThatTestsPassedOrThatThePro": [
+    "Ролевые операции проекта показаны отдельно от запусков тестов. Ответ роли не подтверждает прохождение тестов или приёмку проекта.",
+    "Project role operations are shown separately from test runs. A role response does not confirm that tests passed or that the project was accepted."
+  ],
+  "cc.autotestCenter.roleHistoryBody.savedOperations": [
+    "Сохранённых операций",
+    "Saved operations"
+  ],
+  "cc.autotestCenter.roleHistoryBody.messages": [
+    "Сообщений",
+    "Messages"
+  ],
+  "cc.autotestCenter.roleHistoryBody.roles": [
+    "Роли",
+    "Roles"
+  ],
+  "cc.autotestCenter.roleHistoryBody.testAuthor": [
+    "Автор тестов",
+    "Test author"
+  ],
+  "cc.autotestCenter.roleHistoryBody.diagnostician": [
+    "Диагност",
+    "Diagnostician"
+  ],
+  "cc.autotestCenter.roleHistoryBody.testReviewer": [
+    "Проверяющий тесты",
+    "Test reviewer"
+  ],
+  "cc.autotestCenter.roleHistoryBody.notRecorded": [
+    "Не записаны",
+    "Not recorded"
+  ],
+  "cc.autotestCenter.roleHistoryBody.roleResponsesAreSeparateFromTestResultsFileResultsAndChecksBelongToTheExactAutoTestsRun": [
+    "Ответы ролей не являются результатами тестов. Файловые результаты и проверки находятся в точном запуске Автотестов.",
+    "Role responses are separate from test results. File results and checks belong to the exact AutoTests run."
+  ],
+  "cc.autotestCenter.roleHistoryBody.latestSavedOperationStatesTheFullTransitionLogCouldNotBeReconstructedFromThisSource": [
+    "Последние сохранённые состояния операций. Полный журнал переходов этим источником не восстановлен.",
+    "Latest saved operation states. The full transition log could not be reconstructed from this source."
+  ],
+  "cc.autotestCenter.roleHistoryBody.roleOperation": [
+    "Операция роли",
+    "Role operation"
+  ],
+  "cc.autotestCenter.roleHistoryBody.operation": [
+    "Операция",
+    "Operation"
+  ],
+  "cc.autotestCenter.roleHistoryBody.tokens": [
+    "Токены",
+    "Tokens"
+  ],
+  "cc.autotestCenter.roleHistoryBody.notConfirmedForThisHistory": [
+    "Не подтверждены для этой истории",
+    "Not confirmed for this history"
+  ],
+  "cc.autotestCenter.roleHistoryBody.cost": [
+    "Стоимость",
+    "Cost"
+  ],
+  "cc.autotestCenter.roleHistoryBody.notConfirmed": [
+    "Не подтверждена",
+    "Not confirmed"
+  ],
+  "cc.autotestCenter.roleHistoryBody.roleMessage": [
+    "Сообщение роли",
+    "Role message"
+  ],
+  "cc.autotestCenter.roleHistoryBody.conditionsAndTheResponseReceiptWereNotSaved": [
+    "Условия и квитанция ответа не сохранены.",
+    "Conditions and the response receipt were not saved."
+  ],
+  "cc.autotestCenter.roleHistoryBody.recordedTestChanges": [
+    "Записанные изменения тестов",
+    "Recorded test changes"
+  ],
+  "cc.autotestCenter.roleHistoryBody.theResponseDoesNotRecordAnyChangedTestFiles": [
+    "В ответе не зафиксированы изменённые тестовые файлы.",
+    "The response does not record any changed test files."
+  ],
+  "cc.autotestCenter.roleHistoryBody.savedError": [
+    "Сохранённая ошибка",
+    "Saved error"
+  ],
+  "cc.autotestCenter.roleHistoryBody.exactOperationAndNativeRecord": [
+    "Точная операция и native-запись",
+    "Exact operation and native record"
+  ],
+  "cc.autotestCenter.roleHistoryBody.thereAreNoSavedOperationsInThisPartOfTheHistoryTheAbsenceOfARecordDoesNotConfirmASuccessfulResult": [
+    "В этой части истории нет сохранённых операций. Отсутствие записи не подтверждает успешный результат.",
+    "There are no saved operations in this part of the history. The absence of a record does not confirm a successful result."
+  ],
+  "cc.autotestCenter.roleHistoryBody.autotestsConditions": [
+    "Условия автотестов",
+    "AutoTests conditions"
+  ],
+  "cc.autotestCenter.roleHistoryBody.conditions": [
+    "Условия",
+    "Conditions"
+  ],
+  "cc.autotestCenter.roleHistoryBody.issuedTurns": [
+    "Выданные ходы",
+    "Issued turns"
+  ],
+  "cc.autotestCenter.roleHistoryBody.futureRuns": [
+    "Будущие запуски",
+    "Future runs"
+  ],
+  "cc.autotestCenter.roleHistoryBody.resourcesAndPauses": [
+    "Ресурсы и паузы",
+    "Resources and pauses"
+  ],
+  "cc.autotestCenter.roleHistoryBody.pathsRecordedByTheNativeOwnerAfterApplicationThisViewHasNotRecheckedTheFilesCurrentContents": [
+    "Пути, записанные native-владельцем после применения. Текущее содержимое файлов этим просмотром не перепроверено.",
+    "Paths recorded by the native owner after application. This view has not rechecked the files’ current contents."
+  ],
+  "cc.autotestCenter.roleHistoryBody.contextAndAssignmentOfSavedRoleTurnsCurrentProjectSettingsAndFilesCannotReplaceThem": [
+    "Контекст и назначение сохранённых ролевых ходов. Текущие настройки и файлы проекта их не заменяют.",
+    "Context and assignment of saved role turns. Current project settings and files cannot replace them."
+  ],
+  "cc.autotestCenter.roleHistoryBody.savedProjectAttachments": [
+    "Сохранённые вложения проекта",
+    "Saved project attachments"
+  ],
+  "cc.autotestCenter.body.selectedTestRun": [
+    "Выбранный запуск автотестов",
+    "Selected test run"
+  ],
+  "cc.autotestCenter.body.savedState": [
+    "Сохранённое состояние",
+    "Saved state"
+  ],
+  "cc.autotestCenter.body.created": [
+    "Создан",
+    "Created"
+  ],
+  "cc.autotestCenter.body.started": [
+    "Начат",
+    "Started"
+  ],
+  "cc.autotestCenter.body.completed": [
+    "Завершён",
+    "Completed"
+  ],
+  "cc.autotestCenter.body.lastRecordedEvent": [
+    "Последний факт",
+    "Last recorded event"
+  ],
+  "cc.autotestCenter.body.currentFile": [
+    "Текущий файл",
+    "Current file"
+  ],
+  "cc.autotestCenter.body.fileSummary": [
+    "Файловая сводка",
+    "File summary"
+  ],
+  "cc.autotestCenter.body.exactSelectionSourceHashesAndAttemptConditions": [
+    "Точный выбор, исходные хеши и условия попытки",
+    "Exact selection, source hashes, and attempt conditions"
+  ],
+  "cc.autotestCenter.body.nativePausesStopAndLatestError": [
+    "Native-паузы, остановка и последняя ошибка",
+    "Native pauses, stop, and latest error"
+  ],
+  "cc.autotestCenter.body.resultsApplyToTheRecordedFileHashesThisViewHasNotRecheckedTheCurrentSourceFiles": [
+    "Результаты относятся к записанным хешам файлов. Текущие исходники этим просмотром не перепроверены.",
+    "Results apply to the recorded file hashes. This view has not rechecked the current source files."
+  ],
+  "cc.autotestCenter.body.currentPosition": [
+    "Текущее положение",
+    "Current position"
+  ],
+  "cc.autotestCenter.body.file": [
+    "Файл",
+    "File"
+  ],
+  "cc.autotestCenter.body.selectionIsNotCompleteYet": [
+    "Отбор ещё не закончен",
+    "Selection is not complete yet"
+  ],
+  "cc.autotestCenter.body.testResultsSummary": [
+    "Сводка результатов тестов",
+    "Test results summary"
+  ],
+  "cc.autotestCenter.body.testScopeAndSelectedFiles": [
+    "Предмет проверки и выбранные файлы",
+    "Test scope and selected files"
+  ],
+  "cc.autotestCenter.body.filesFromTheSavedSelectionCountARecordedPathDoesNotConfirmTheCurrentContents": [
+    "Файлы из сохранённого отбора · {count}. Запись пути не подтверждает нынешнее содержимое.",
+    "Files from the saved selection · {count}. A recorded path does not confirm the current contents."
+  ],
+  "cc.autotestCenter.body.recordedSourceHash": [
+    "Зафиксированный исходный хеш",
+    "Recorded source hash"
+  ],
+  "cc.autotestCenter.body.selectedFilesAreNotRecordedOnThisPage": [
+    "Отобранные файлы на этой странице не записаны.",
+    "Selected files are not recorded on this page."
+  ],
+  "cc.autotestCenter.body.selectionCriteriaAndBaseline": [
+    "Условия отбора и baseline",
+    "Selection criteria and baseline"
+  ],
+  "cc.autotestCenter.body.latestSavedError": [
+    "Последняя сохранённая ошибка",
+    "Latest saved error"
+  ],
+  "cc.autotestCenter.body.message": [
+    "Сообщение",
+    "Message"
+  ],
+  "cc.autotestCenter.body.code": [
+    "Код",
+    "Code"
+  ],
+  "cc.autotestCenter.body.noOverallRunErrorWasRecordedFileLevelErrorsAreShownBelow": [
+    "Общая ошибка запуска не записана. Файловые ошибки показаны ниже.",
+    "No overall run error was recorded. File-level errors are shown below."
+  ],
+  "cc.autotestCenter.body.savedRunResult": [
+    "Сохранённый итог запуска",
+    "Saved run result"
+  ],
+  "cc.autotestCenter.body.status": [
+    "Состояние",
+    "Status"
+  ],
+  "cc.autotestCenter.body.testResults": [
+    "Результаты тестов",
+    "Test results"
+  ],
+  "cc.autotestCenter.body.aCompletedRunAndFileLevelPassesDoNotReplaceCheckingTheCurrentSourceFilesOrIndependentAcceptance": [
+    "Завершение запуска и файловые pass не заменяют проверку текущих исходников и независимую приёмку.",
+    "A completed run and file-level passes do not replace checking the current source files or independent acceptance."
+  ],
+  "cc.autotestCenter.body.recordedSourcesAndError": [
+    "Зафиксированные исходники и ошибка",
+    "Recorded sources and error"
+  ],
+  "cc.autotestCenter.body.recordedExecution": [
+    "Зафиксированное выполнение",
+    "Recorded execution"
+  ],
+  "cc.autotestCenter.body.fileResults": [
+    "Файловых результатов",
+    "File results"
+  ],
+  "cc.autotestCenter.body.sumOfKnownFileDurationsMs": [
+    "Сумма известных длительностей файлов, мс",
+    "Sum of known file durations, ms"
+  ],
+  "cc.autotestCenter.body.modelUsageForThisRun": [
+    "Расход модели этого запуска",
+    "Model usage for this run"
+  ],
+  "cc.autotestCenter.body.thisSourceDoesNotLinkModelUsageToTheRun": [
+    "Не привязан к запуску этим источником",
+    "This source does not link model usage to the run"
+  ],
+  "cc.autotestCenter.body.theSumOfFileDurationsDiffersFromTheRunsElapsedTimeUnknownModelUsageIsNotCountedAsZero": [
+    "Сумма длительностей файлов не является календарной длительностью запуска. Неизвестный расход модели не считается нулевым.",
+    "The sum of file durations differs from the run’s elapsed time. Unknown model usage is not counted as zero."
+  ],
+  "cc.autotestCenter.body.theAutoTestsRunRecordDoesNotStoreACompleteFileChangeLogATestResultIsNotASourceDiff": [
+    "Полный журнал изменений файлов не сохраняется в записи запуска Автотестов. Результат теста не является diff исходников.",
+    "The AutoTests run record does not store a complete file-change log. A test result is not a source diff."
+  ],
+  "cc.autotestCenter.roleHistoryTitle": [
+    "Беседы ролей Автотестов",
+    "AutoTests role conversations"
+  ]
+}

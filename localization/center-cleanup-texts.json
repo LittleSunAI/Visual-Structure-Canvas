@@ -1,0 +1,1178 @@
+{
+  "cc.cleanup.roles.assistant": [
+    "Ассистент",
+    "Assistant"
+  ],
+  "cc.cleanup.roles.analyst": [
+    "Аналитик",
+    "Analyst"
+  ],
+  "cc.cleanup.roles.safetyCheck": [
+    "Проверка безопасности",
+    "Safety check"
+  ],
+  "cc.cleanup.roles.taskAuthor": [
+    "Автор задания",
+    "Task author"
+  ],
+  "cc.cleanup.roles.verificationPlanner": [
+    "Планировщик проверок",
+    "Verification planner"
+  ],
+  "cc.cleanup.roles.executor": [
+    "Исполнитель",
+    "Executor"
+  ],
+  "cc.cleanup.roles.batchCheck": [
+    "Проверка порции",
+    "Batch check"
+  ],
+  "cc.cleanup.roles.finalReviewer": [
+    "Итоговый проверяющий",
+    "Final reviewer"
+  ],
+  "cc.cleanup.roles.recoveryReconciliation": [
+    "Сверка восстановления",
+    "Recovery reconciliation"
+  ],
+  "cc.cleanup.names.analysis": [
+    "Анализ",
+    "Analysis"
+  ],
+  "cc.cleanup.names.awaitingDecision": [
+    "Ожидает решения",
+    "Awaiting decision"
+  ],
+  "cc.cleanup.names.planning": [
+    "Планирование",
+    "Planning"
+  ],
+  "cc.cleanup.names.preparingWorkingCopy": [
+    "Подготовка рабочей копии",
+    "Preparing working copy"
+  ],
+  "cc.cleanup.names.cleanup": [
+    "Очистка",
+    "Cleanup"
+  ],
+  "cc.cleanup.names.batchCheck": [
+    "Проверка порции",
+    "Batch check"
+  ],
+  "cc.cleanup.names.finalCheck": [
+    "Итоговая проверка",
+    "Final check"
+  ],
+  "cc.cleanup.names.pauseRequested": [
+    "Запрошена пауза",
+    "Pause requested"
+  ],
+  "cc.cleanup.names.paused": [
+    "На паузе",
+    "Paused"
+  ],
+  "cc.cleanup.names.stopping": [
+    "Останавливается…",
+    "Stopping…"
+  ],
+  "cc.cleanup.names.stopped": [
+    "Остановлена",
+    "Stopped"
+  ],
+  "cc.cleanup.names.restorationNeeded": [
+    "Нужно восстановление",
+    "Restoration needed"
+  ],
+  "cc.cleanup.names.completed": [
+    "Завершена",
+    "Completed"
+  ],
+  "cc.cleanup.names.error": [
+    "Ошибка",
+    "Error"
+  ],
+  "cc.cleanup.names.candidateReview": [
+    "Разбор кандидатов",
+    "Candidate review"
+  ],
+  "cc.cleanup.names.safeCleanup": [
+    "Безопасная очистка",
+    "Safe cleanup"
+  ],
+  "cc.cleanup.names.fullCleanup": [
+    "Полная очистка",
+    "Full cleanup"
+  ],
+  "cc.cleanup.names.customSet": [
+    "Свой набор",
+    "Custom set"
+  ],
+  "cc.cleanup.names.code": [
+    "Код",
+    "Code"
+  ],
+  "cc.cleanup.names.resourcesAndInterface": [
+    "Ресурсы и интерфейс",
+    "Resources and interface"
+  ],
+  "cc.cleanup.names.dependencies": [
+    "Зависимости",
+    "Dependencies"
+  ],
+  "cc.cleanup.names.fast": [
+    "Быстро",
+    "Fast"
+  ],
+  "cc.cleanup.names.normal": [
+    "Обычно",
+    "Normal"
+  ],
+  "cc.cleanup.names.detailed": [
+    "Подробно",
+    "Detailed"
+  ],
+  "cc.cleanup.names.evidenceBackedOnly": [
+    "Только доказанные",
+    "Evidence-backed only"
+  ],
+  "cc.cleanup.names.verified": [
+    "Проверенные",
+    "Verified"
+  ],
+  "cc.cleanup.names.extended": [
+    "Расширенная",
+    "Extended"
+  ],
+  "cc.cleanup.names.basic": [
+    "Базовое",
+    "Basic"
+  ],
+  "cc.cleanup.names.standard": [
+    "Стандартное",
+    "Standard"
+  ],
+  "cc.cleanup.names.automatically": [
+    "Автоматически",
+    "Automatically"
+  ],
+  "cc.cleanup.names.inBatches": [
+    "По порциям",
+    "In batches"
+  ],
+  "cc.cleanup.names.oneSafePass": [
+    "Один безопасный проход",
+    "One safe pass"
+  ],
+  "cc.cleanup.names.entireProject": [
+    "Весь проект",
+    "Entire project"
+  ],
+  "cc.cleanup.names.selectedPaths": [
+    "Выбранные пути",
+    "Selected paths"
+  ],
+  "cc.cleanup.names.deferred": [
+    "Отложен",
+    "Deferred"
+  ],
+  "cc.cleanup.names.approved": [
+    "Допущен",
+    "Approved"
+  ],
+  "cc.cleanup.names.deleted": [
+    "Удалён",
+    "Deleted"
+  ],
+  "cc.cleanup.names.restored": [
+    "Возвращён",
+    "Restored"
+  ],
+  "cc.cleanup.names.rejected": [
+    "Отклонён",
+    "Rejected"
+  ],
+  "cc.cleanup.names.savedPassed": [
+    "Сохранено: пройдено",
+    "Saved: passed"
+  ],
+  "cc.cleanup.names.restore": [
+    "Возврат",
+    "Restore"
+  ],
+  "cc.cleanup.names.accepted": [
+    "Принят",
+    "Accepted"
+  ],
+  "cc.cleanup.names.preparing": [
+    "Готовится",
+    "Preparing"
+  ],
+  "cc.cleanup.names.files": [
+    "Файлы",
+    "Files"
+  ],
+  "cc.cleanup.names.resources": [
+    "Ресурсы",
+    "Resources"
+  ],
+  "cc.cleanup.names.styles": [
+    "Стили",
+    "Styles"
+  ],
+  "cc.cleanup.names.localization": [
+    "Локализация",
+    "Localization"
+  ],
+  "cc.cleanup.names.configuration": [
+    "Конфигурация",
+    "Configuration"
+  ],
+  "cc.cleanup.names.artifacts": [
+    "Артефакты",
+    "Artifacts"
+  ],
+  "cc.cleanup.names.testTraces": [
+    "Следы тестов",
+    "Test traces"
+  ],
+  "cc.cleanup.names.adapters": [
+    "Адаптеры",
+    "Adapters"
+  ],
+  "cc.cleanup.names.featureFlags": [
+    "Флаги возможностей",
+    "Feature flags"
+  ],
+  "cc.cleanup.names.compatibility": [
+    "Совместимость",
+    "Compatibility"
+  ],
+  "cc.cleanup.names.publicContracts": [
+    "Публичные контракты",
+    "Public contracts"
+  ],
+  "cc.cleanup.names.migrations": [
+    "Миграции",
+    "Migrations"
+  ],
+  "cc.cleanup.text.no": [
+    "Нет",
+    "No"
+  ],
+  "cc.cleanup.counts.found": [
+    "Найдено",
+    "Found"
+  ],
+  "cc.cleanup.counts.approvedForExecution": [
+    "Допущено к выполнению",
+    "Approved for execution"
+  ],
+  "cc.cleanup.counts.deleted": [
+    "Удалено",
+    "Deleted"
+  ],
+  "cc.cleanup.counts.restored": [
+    "Возвращено",
+    "Restored"
+  ],
+  "cc.cleanup.counts.deferred": [
+    "Отложено",
+    "Deferred"
+  ],
+  "cc.cleanup.counts.errors": [
+    "Ошибок",
+    "Errors"
+  ],
+  "cc.cleanup.counts.summaryNotRecorded": [
+    "Сводка не записана",
+    "Summary not recorded"
+  ],
+  "cc.cleanup.conditions.searchPreset": [
+    "Набор поиска",
+    "Search preset"
+  ],
+  "cc.cleanup.conditions.categories": [
+    "Категории",
+    "Categories"
+  ],
+  "cc.cleanup.conditions.depth": [
+    "Глубина",
+    "Depth"
+  ],
+  "cc.cleanup.conditions.admissionPolicy": [
+    "Политика допуска",
+    "Admission policy"
+  ],
+  "cc.cleanup.conditions.confirmation": [
+    "Подтверждение",
+    "Confirmation"
+  ],
+  "cc.cleanup.conditions.basic": [
+    "Базовое",
+    "Basic"
+  ],
+  "cc.cleanup.conditions.standard": [
+    "Стандартное",
+    "Standard"
+  ],
+  "cc.cleanup.conditions.enhanced": [
+    "Усиленное",
+    "Enhanced"
+  ],
+  "cc.cleanup.conditions.execution": [
+    "Выполнение",
+    "Execution"
+  ],
+  "cc.cleanup.conditions.continueAutomatically": [
+    "Продолжать автоматически",
+    "Continue automatically"
+  ],
+  "cc.cleanup.conditions.scope": [
+    "Область",
+    "Scope"
+  ],
+  "cc.cleanup.conditions.pathsSelected": [
+    "Выбрано путей",
+    "Paths selected"
+  ],
+  "cc.cleanup.conditions.pathsProtected": [
+    "Защищено путей",
+    "Paths protected"
+  ],
+  "cc.cleanup.conditions.selectedPaths": [
+    "Выбранные пути",
+    "Selected paths"
+  ],
+  "cc.cleanup.conditions.excludedPaths": [
+    "Исключённые пути",
+    "Excluded paths"
+  ],
+  "cc.cleanup.conditions.protectedPaths": [
+    "Защищённые пути",
+    "Protected paths"
+  ],
+  "cc.cleanup.conditions.settingsNotRecorded": [
+    "Условия не сохранены.",
+    "Settings not recorded."
+  ],
+  "cc.cleanup.settings.conditions": [
+    "Условия",
+    "Conditions"
+  ],
+  "cc.cleanup.settings.cleanupSettings": [
+    "Условия очистки",
+    "Cleanup settings"
+  ],
+  "cc.cleanup.settings.session": [
+    "Сессия",
+    "Session"
+  ],
+  "cc.cleanup.settings.futureRuns": [
+    "Будущие запуски",
+    "Future runs"
+  ],
+  "cc.cleanup.settings.resourcesAndPauses": [
+    "Ресурсы и паузы",
+    "Resources and pauses"
+  ],
+  "cc.cleanup.settings.modelsAndInstructionsInCleanup": [
+    "Модели и инструкции в родной Очистке",
+    "Models and instructions in Cleanup"
+  ],
+  "cc.cleanup.settings.settingsForThisSourceAreUnavailableAnotherSnapshotDoesNotReplaceThem": [
+    "Настройки этого источника недоступны. Другой снимок их не заменяет.",
+    "Settings for this source are unavailable. Another snapshot does not replace them."
+  ],
+  "cc.cleanup.settings.theCurrentSavedVersionOfTheSessionSettingsThisDocumentDoesNotConfirmTheImmutableSettingsOfEachEarlierTurn": [
+    "Текущая сохранённая версия условий сессии. Неизменяемые условия каждого старого хода этим документом не подтверждены.",
+    "The current saved version of the session settings. This document does not confirm the immutable settings of each earlier turn."
+  ],
+  "cc.cleanup.settings.currentProjectSettingsForFutureRuns": [
+    "Текущие параметры проекта для следующих запусков.",
+    "Current project settings for future runs."
+  ],
+  "cc.cleanup.settings.currentBuiltInDefaultsTheUserSettingsFileHasNotBeenSaved": [
+    "Текущие родные значения по умолчанию; файл пользовательских настроек не сохранён.",
+    "Current built-in defaults; the user settings file has not been saved."
+  ],
+  "cc.cleanup.settings.searchAndImplementationSettings": [
+    "Условия поиска и внедрения",
+    "Search and implementation settings"
+  ],
+  "cc.cleanup.settings.conditionsVersion": [
+    "Версия условий",
+    "Conditions version"
+  ],
+  "cc.cleanup.settings.assignedRoles": [
+    "Назначенные роли",
+    "Assigned roles"
+  ],
+  "cc.cleanup.settings.noSeparateInstructionRecorded": [
+    "Отдельная инструкция не записана.",
+    "No separate instruction recorded."
+  ],
+  "cc.cleanup.settings.theAssignmentDoesNotConfirmWhichModelActuallyRanAGivenTurn": [
+    "Назначение не подтверждает фактическую модель конкретного хода.",
+    "The assignment does not confirm which model actually ran a given turn."
+  ],
+  "cc.cleanup.settings.completeSelectionAndProtectedScope": [
+    "Полный отбор и защищённая область",
+    "Complete selection and protected scope"
+  ],
+  "cc.cleanup.settings.selectedPaths": [
+    "Выбранные пути",
+    "Selected paths"
+  ],
+  "cc.cleanup.settings.protectedPaths": [
+    "Защищённые пути",
+    "Protected paths"
+  ],
+  "cc.cleanup.inputButton.materialsProvidedForThisTurn": [
+    "Выданные материалы этого хода",
+    "Materials provided for this turn"
+  ],
+  "cc.cleanup.records.commandCheck": [
+    "Проверка команды",
+    "Command check"
+  ],
+  "cc.cleanup.records.cleanupBatch": [
+    "Порция очистки",
+    "Cleanup batch"
+  ],
+  "cc.cleanup.records.savedRecord": [
+    "Сохранённая запись",
+    "Saved record"
+  ],
+  "cc.cleanup.records.titleVersionRevision": [
+    "{title} · версия {revision}",
+    "{title} · version {revision}"
+  ],
+  "cc.cleanup.records.commandError": [
+    "Ошибка команды",
+    "Command error"
+  ],
+  "cc.cleanup.records.timedOut": [
+    "Превышено время",
+    "Timed out"
+  ],
+  "cc.cleanup.records.interrupted": [
+    "Прервана",
+    "Interrupted"
+  ],
+  "cc.cleanup.records.outputTruncated": [
+    "Вывод сокращён",
+    "Output truncated"
+  ],
+  "cc.cleanup.records.needsReview": [
+    "Нужна проверка",
+    "Needs review"
+  ],
+  "cc.cleanup.records.reviewed": [
+    "Проверен",
+    "Reviewed"
+  ],
+  "cc.cleanup.records.allowed": [
+    "Допущен",
+    "Allowed"
+  ],
+  "cc.cleanup.records.protected": [
+    "Защищён",
+    "Protected"
+  ],
+  "cc.cleanup.records.deferred": [
+    "Отложен",
+    "Deferred"
+  ],
+  "cc.cleanup.records.category": [
+    "Категория",
+    "Category"
+  ],
+  "cc.cleanup.records.reason": [
+    "Основание",
+    "Reason"
+  ],
+  "cc.cleanup.records.cleanBuildRequired": [
+    "Нужна чистая сборка",
+    "Clean build required"
+  ],
+  "cc.cleanup.records.phase": [
+    "Фаза",
+    "Phase"
+  ],
+  "cc.cleanup.records.beforeCleanup": [
+    "До очистки",
+    "Before cleanup"
+  ],
+  "cc.cleanup.records.batchWorkingCopy": [
+    "Рабочая копия порции",
+    "Batch working copy"
+  ],
+  "cc.cleanup.records.finalWorkingCopy": [
+    "Итоговая рабочая копия",
+    "Final working copy"
+  ],
+  "cc.cleanup.records.afterApplication": [
+    "После применения",
+    "After application"
+  ],
+  "cc.cleanup.records.appliedAccordingToTheLog": [
+    "Применено по журналу",
+    "Applied according to the log"
+  ],
+  "cc.cleanup.records.expected": [
+    "Ожидается",
+    "Expected"
+  ],
+  "cc.cleanup.records.risk": [
+    "Риск",
+    "Risk"
+  ],
+  "cc.cleanup.records.operation": [
+    "Операция",
+    "Operation"
+  ],
+  "cc.cleanup.records.fileDeletion": [
+    "Удаление файла",
+    "File deletion"
+  ],
+  "cc.cleanup.records.fileAddition": [
+    "Добавление файла",
+    "File addition"
+  ],
+  "cc.cleanup.records.fileEdit": [
+    "Правка файла",
+    "File edit"
+  ],
+  "cc.cleanup.records.manifestChange": [
+    "Изменение манифеста",
+    "Manifest change"
+  ],
+  "cc.cleanup.records.separateApproval": [
+    "Отдельное согласование",
+    "Separate approval"
+  ],
+  "cc.cleanup.records.outcome": [
+    "Исход",
+    "Outcome"
+  ],
+  "cc.cleanup.records.commandCompletionError": [
+    "Ошибка завершения команды",
+    "Command completion error"
+  ],
+  "cc.cleanup.records.codeCode": [
+    "Код {code}",
+    "Code {code}"
+  ],
+  "cc.cleanup.records.yes": [
+    "Да",
+    "Yes"
+  ],
+  "cc.cleanup.records.outputCompleteness": [
+    "Полнота вывода",
+    "Output completeness"
+  ],
+  "cc.cleanup.records.truncatedCommandTextSaved": [
+    "Сохранён сокращённый текст команды",
+    "Truncated command text saved"
+  ],
+  "cc.cleanup.records.time": [
+    "Время",
+    "Time"
+  ],
+  "cc.cleanup.records.detectionBasis": [
+    "Основание обнаружения",
+    "Detection basis"
+  ],
+  "cc.cleanup.records.analystDecision": [
+    "Решение аналитика",
+    "Analyst decision"
+  ],
+  "cc.cleanup.records.securityReviewDecision": [
+    "Решение проверки безопасности",
+    "Security review decision"
+  ],
+  "cc.cleanup.records.savedRoleDecision": [
+    "Сохранённое решение роли",
+    "Saved role decision"
+  ],
+  "cc.cleanup.records.noReasonRecorded": [
+    "Причина не записана",
+    "No reason recorded"
+  ],
+  "cc.cleanup.records.thereAreStderrMessagesTheSavedTextIsAvailableInTheDetails": [
+    "Есть сообщения stderr; сохранённый текст доступен в подробностях.",
+    "There are stderr messages; the saved text is available in the details."
+  ],
+  "cc.cleanup.records.commandAndSavedOutput": [
+    "Команда и сохранённый вывод",
+    "Command and saved output"
+  ],
+  "cc.cleanup.records.settingsAndExactBinding": [
+    "Условия и точная привязка",
+    "Settings and exact binding"
+  ],
+  "cc.cleanup.records.candidate": [
+    "Кандидат",
+    "Candidate"
+  ],
+  "cc.cleanup.records.candidateVersions": [
+    "Версии кандидатов",
+    "Candidate versions"
+  ],
+  "cc.cleanup.records.pinnedChecks": [
+    "Закреплённые проверки",
+    "Pinned checks"
+  ],
+  "cc.cleanup.records.command": [
+    "Команда",
+    "Command"
+  ],
+  "cc.cleanup.records.commandWorkingDirectory": [
+    "Рабочий каталог команды",
+    "Command working directory"
+  ],
+  "cc.cleanup.records.exitCode": [
+    "Код завершения",
+    "Exit code"
+  ],
+  "cc.cleanup.records.notReceived": [
+    "Не получен",
+    "Not received"
+  ],
+  "cc.cleanup.records.outputTruncatedRecorded": [
+    "Вывод ограничен",
+    "Output truncated"
+  ],
+  "cc.cleanup.records.terminationSignal": [
+    "Сигнал завершения",
+    "Termination signal"
+  ],
+  "cc.cleanup.records.standardOutput": [
+    "Стандартный вывод",
+    "Standard output"
+  ],
+  "cc.cleanup.records.errorOutput": [
+    "Вывод ошибок",
+    "Error output"
+  ],
+  "cc.cleanup.records.exactSubjectConditionsAndSavedRecord": [
+    "Точный предмет, условия и сохранённая запись",
+    "Exact subject, conditions, and saved record"
+  ],
+  "cc.cleanup.records.thereAreNoRecordsInThisSectionTheAbsenceOfRecordsDoesNotConfirmASuccessfulCheck": [
+    "Записей в этой части нет. Отсутствие записей не подтверждает успешную проверку.",
+    "There are no records in this section. The absence of records does not confirm a successful check."
+  ],
+  "cc.cleanup.subject.confirmedForTheSavedSubject": [
+    "Подтверждена для сохранённого предмета",
+    "Confirmed for the recorded check target"
+  ],
+  "cc.cleanup.subject.subjectChanged": [
+    "Предмет изменился",
+    "Subject changed"
+  ],
+  "cc.cleanup.subject.notConfirmed": [
+    "Не подтверждена",
+    "Not confirmed"
+  ],
+  "cc.cleanup.subject.finalReviewerDecision": [
+    "Решение итогового проверяющего",
+    "Final reviewer decision"
+  ],
+  "cc.cleanup.subject.checkBinding": [
+    "Привязка проверки",
+    "Check binding"
+  ],
+  "cc.cleanup.subject.savedDecision": [
+    "Сохранённое решение",
+    "Saved decision"
+  ],
+  "cc.cleanup.subject.passed": [
+    "Пройдено",
+    "Passed"
+  ],
+  "cc.cleanup.subject.rollbackRequired": [
+    "Нужен возврат",
+    "Rollback required"
+  ],
+  "cc.cleanup.subject.notConfirmedRecorded": [
+    "Не подтверждено",
+    "Not confirmed"
+  ],
+  "cc.cleanup.subject.currentFiles": [
+    "Текущие файлы",
+    "Current files"
+  ],
+  "cc.cleanup.subject.notRecheckedInThisView": [
+    "Этим просмотром не перепроверены",
+    "Not rechecked in this view"
+  ],
+  "cc.cleanup.subject.independentAcceptance": [
+    "Независимая приёмка",
+    "Independent acceptance"
+  ],
+  "cc.cleanup.subject.reviewerExplanation": [
+    "Пояснение проверяющего",
+    "Reviewer explanation"
+  ],
+  "cc.cleanup.subject.exactSubjectAndTurnReceipt": [
+    "Точный предмет и квитанция хода",
+    "Exact subject and turn receipt"
+  ],
+  "cc.cleanup.selection.availableInProject": [
+    "Доступно в проекте:",
+    "Available in project:"
+  ],
+  "cc.cleanup.selection.assignedInPlan": [
+    "Назначено в плане:",
+    "Assigned in plan:"
+  ],
+  "cc.cleanup.selection.notRecorded": [
+    "Не записано",
+    "Not recorded"
+  ],
+  "cc.cleanup.selection.noCommandChecksWereAssignedRoleCompletionAndApplicationDoNotMeanThatABuildOrTestsWereRun": [
+    "Командные проверки не назначались. Завершение ролей и применение не означают выполнения сборки или тестов.",
+    "No command checks were assigned. Role completion and application do not mean that a build or tests were run."
+  ],
+  "cc.cleanup.body.savedCleanupSession": [
+    "Сохранённая сессия очистки",
+    "Saved cleanup session"
+  ],
+  "cc.cleanup.body.status": [
+    "Состояние",
+    "Status"
+  ],
+  "cc.cleanup.body.stage": [
+    "Этап",
+    "Stage"
+  ],
+  "cc.cleanup.body.created": [
+    "Создана",
+    "Created"
+  ],
+  "cc.cleanup.body.lastRecordedEvent": [
+    "Последний факт",
+    "Last recorded event"
+  ],
+  "cc.cleanup.body.pauseRequested": [
+    "Пауза запрошена",
+    "Pause requested"
+  ],
+  "cc.cleanup.body.stopRequested": [
+    "Остановка запрошена",
+    "Stop requested"
+  ],
+  "cc.cleanup.body.cleanupConditions": [
+    "Условия очистки",
+    "Cleanup conditions"
+  ],
+  "cc.cleanup.body.sourceScopeOperationAndWorkingCopyVersion": [
+    "Исходная область, операция и версия рабочей копии",
+    "Source scope, operation, and working copy version"
+  ],
+  "cc.cleanup.body.preparationAndExecution": [
+    "Подготовка и выполнение",
+    "Preparation and execution"
+  ],
+  "cc.cleanup.body.workingCopyGeneration": [
+    "Поколение рабочей копии",
+    "Working copy generation"
+  ],
+  "cc.cleanup.body.verificationPlan": [
+    "Программа проверок",
+    "Verification plan"
+  ],
+  "cc.cleanup.body.version": [
+    "Версия",
+    "Version"
+  ],
+  "cc.cleanup.body.batches": [
+    "Порций",
+    "Batches"
+  ],
+  "cc.cleanup.body.finalChecks": [
+    "Итоговых проверок",
+    "Final checks"
+  ],
+  "cc.cleanup.body.acceptedPlanAndSourceBasis": [
+    "Принятый план и исходное основание",
+    "Accepted plan and source basis"
+  ],
+  "cc.cleanup.body.noVerificationPlanWasSaved": [
+    "Программа проверок не сохранена.",
+    "No verification plan was saved."
+  ],
+  "cc.cleanup.body.buildCommandsAndSourceBindings": [
+    "Сборка, команды и привязка исходников",
+    "Build, commands, and source bindings"
+  ],
+  "cc.cleanup.body.savedTurnsForThisRoleAreUnavailableOnTheSelectedPageReadingDoesNotStartAModelRequest": [
+    "Сохранённые ходы этой роли недоступны на выбранной странице. Запрос модели чтением не запускается.",
+    "Saved turns for this role are unavailable on the selected page. Reading does not start a model request."
+  ],
+  "cc.cleanup.body.onlyTheSavedReceiptConfirmsTheFullIssuedRequestAndTheActualModelTheResponseDoesNotConstituteProjectAcceptance": [
+    "Полный выданный запрос и фактическая модель подтверждаются только сохранённой квитанцией. Ответ не является приёмкой проекта.",
+    "Only the saved receipt confirms the full issued request and the actual model. The response does not constitute project acceptance."
+  ],
+  "cc.cleanup.body.modelUnconfirmed": [
+    "Модель не подтверждена",
+    "Model unconfirmed"
+  ],
+  "cc.cleanup.body.profileSource": [
+    "Источник профиля",
+    "Profile source"
+  ],
+  "cc.cleanup.body.reportedByTheToolExecutor": [
+    "Получен native-исполнителем",
+    "Reported by the tool executor"
+  ],
+  "cc.cleanup.body.assignedConditions": [
+    "Назначенные условия",
+    "Assigned conditions"
+  ],
+  "cc.cleanup.body.unconfirmed": [
+    "Не подтверждён",
+    "Unconfirmed"
+  ],
+  "cc.cleanup.body.assignedToThisTurn": [
+    "Назначено на этот ход",
+    "Assigned to this turn"
+  ],
+  "cc.cleanup.body.completed": [
+    "Завершён",
+    "Completed"
+  ],
+  "cc.cleanup.body.time": [
+    "Время",
+    "Time"
+  ],
+  "cc.cleanup.body.issuedRoleInstruction": [
+    "Выданная инструкция роли",
+    "Issued role instruction"
+  ],
+  "cc.cleanup.body.savedRequest": [
+    "Сохранённый запрос",
+    "Saved request"
+  ],
+  "cc.cleanup.body.theToolInputAndIssuedInstructionsWereSavedAndCanBeOpenedWithTheTurnMaterials": [
+    "Native-вход и выданные инструкции сохранены; открыть можно вместе с материалами хода.",
+    "The tool input and issued instructions were saved and can be opened with the turn materials."
+  ],
+  "cc.cleanup.body.theFullRequestIsMissingFromTheRecord": [
+    "Полный запрос в записи отсутствует.",
+    "The full request is missing from the record."
+  ],
+  "cc.cleanup.body.savedResponse": [
+    "Сохранённый ответ",
+    "Saved response"
+  ],
+  "cc.cleanup.body.outputAssignmentAndExactTurnBinding": [
+    "Выход, назначение и точная привязка хода",
+    "Output, assignment and exact turn binding"
+  ],
+  "cc.cleanup.body.records": [
+    "Записи",
+    "Records"
+  ],
+  "cc.cleanup.body.cleanupMaterials": [
+    "Материалы очистки",
+    "Cleanup materials"
+  ],
+  "cc.cleanup.body.candidateVersions": [
+    "Версии кандидатов",
+    "Candidate versions"
+  ],
+  "cc.cleanup.body.impactMap": [
+    "Карта влияния",
+    "Impact map"
+  ],
+  "cc.cleanup.body.versionsOfNativeLogRecordsThisIsNotACompleteListOfCurrentFilesAndDoesNotAuthorizeDeletion": [
+    "Версии записей native-журнала; это не полный перечень нынешних файлов и не допуск на удаление.",
+    "Versions of native log records; this is not a complete list of current files and does not authorize deletion."
+  ],
+  "cc.cleanup.body.sourceBasisAndBuildConditions": [
+    "Исходное основание и условия сборки",
+    "Source basis and build conditions"
+  ],
+  "cc.cleanup.body.cleanupChecks": [
+    "Проверки очистки",
+    "Cleanup checks"
+  ],
+  "cc.cleanup.body.plannedBatches": [
+    "Порции плана",
+    "Planned batches"
+  ],
+  "cc.cleanup.body.assignedCommands": [
+    "Назначенные команды",
+    "Assigned commands"
+  ],
+  "cc.cleanup.body.availableProjectCommands": [
+    "Доступные команды проекта",
+    "Available project commands"
+  ],
+  "cc.cleanup.body.beforeCleanup": [
+    "До очистки",
+    "Before cleanup"
+  ],
+  "cc.cleanup.body.batchWorkingCopies": [
+    "Рабочие копии порций",
+    "Batch working copies"
+  ],
+  "cc.cleanup.body.finalWorkingCopy": [
+    "Итоговая рабочая копия",
+    "Final working copy"
+  ],
+  "cc.cleanup.body.afterApplication": [
+    "После применения",
+    "After application"
+  ],
+  "cc.cleanup.body.notRecorded": [
+    "не записано",
+    "not recorded"
+  ],
+  "cc.cleanup.body.theSelectedCheckListWasNotSavedTheNumberOfResultsIsUnknownThisDoesNotMeanThatZeroChecksWereRun": [
+    "Выбранный список проверок не сохранён. Число результатов неизвестно; это не ноль выполненных проверок.",
+    "The selected check list was not saved. The number of results is unknown; this does not mean that zero checks were run."
+  ],
+  "cc.cleanup.body.theSelectedSavedListIsEmptyThisIsNotARecordThatChecksPassed": [
+    "Выбранный сохранённый список пуст. Это не отметка о пройденных проверках.",
+    "The selected saved list is empty. This is not a record that checks passed."
+  ],
+  "cc.cleanup.body.receiptPlanVersionAndSourceBasis": [
+    "Квитанция, версия плана и исходное основание",
+    "Receipt, plan version, and source basis"
+  ],
+  "cc.cleanup.body.changesFromTheNativeReceiptSavedVersionsOpenSeparatelyCurrentSourcesWereNotRecheckedInThisView": [
+    "Изменения из native-квитанции. Сохранённые версии открываются отдельно; текущие исходники этим просмотром не перепроверены.",
+    "Changes from the native receipt. Saved versions open separately; current sources were not rechecked in this view."
+  ],
+  "cc.cleanup.body.deleted": [
+    "Удалён",
+    "Deleted"
+  ],
+  "cc.cleanup.body.added": [
+    "Добавлен",
+    "Added"
+  ],
+  "cc.cleanup.body.changed": [
+    "Изменён",
+    "Changed"
+  ],
+  "cc.cleanup.body.operationNotRecorded": [
+    "Операция не записана",
+    "Operation not recorded"
+  ],
+  "cc.cleanup.body.appliedAccordingToTheLog": [
+    "Применено по журналу",
+    "Applied according to the log"
+  ],
+  "cc.cleanup.body.openBefore": [
+    "Открыть до",
+    "Open before"
+  ],
+  "cc.cleanup.body.openAfter": [
+    "Открыть после",
+    "Open after"
+  ],
+  "cc.cleanup.body.afterFileDeleted": [
+    "После: файл удалён",
+    "After: file deleted"
+  ],
+  "cc.cleanup.body.beforeFileWasAbsent": [
+    "До: файла не было",
+    "Before: file was absent"
+  ],
+  "cc.cleanup.body.beforeVersionNotRecorded": [
+    "До: версия не записана",
+    "Before: version not recorded"
+  ],
+  "cc.cleanup.body.afterVersionNotRecorded": [
+    "После: версия не записана",
+    "After: version not recorded"
+  ],
+  "cc.cleanup.body.hashesAndExactChangeRecord": [
+    "Хеши и точная запись изменения",
+    "Hashes and exact change record"
+  ],
+  "cc.cleanup.body.noFileChangesInTheReceipt": [
+    "В квитанции файловых изменений нет.",
+    "No file changes in the receipt."
+  ],
+  "cc.cleanup.body.fileChangesNotRecorded": [
+    "Состав файловых изменений не записан.",
+    "File changes not recorded."
+  ],
+  "cc.cleanup.body.savedDecisionsOnCandidates": [
+    "Сохранённые решения по кандидатам",
+    "Saved decisions on candidates"
+  ],
+  "cc.cleanup.body.completeToolReceiptAndOriginalBasis": [
+    "Полная native-квитанция и исходное основание",
+    "Complete tool receipt and original basis"
+  ],
+  "cc.cleanup.body.lastSavedError": [
+    "Последняя сохранённая ошибка",
+    "Last saved error"
+  ],
+  "cc.cleanup.body.message": [
+    "Сообщение",
+    "Message"
+  ],
+  "cc.cleanup.body.code": [
+    "Код",
+    "Code"
+  ],
+  "cc.cleanup.body.theLastErrorWasNotRecordedThisDoesNotConfirmThatCleanupSucceeded": [
+    "Последняя ошибка не записана. Это не подтверждение успешной очистки.",
+    "The last error was not recorded. This does not confirm that cleanup succeeded."
+  ],
+  "cc.cleanup.body.savedCleanupResult": [
+    "Сохранённый итог очистки",
+    "Saved cleanup result"
+  ],
+  "cc.cleanup.body.completedRecorded": [
+    "Завершена",
+    "Completed"
+  ],
+  "cc.cleanup.body.applicationByTheTool": [
+    "Родное применение",
+    "Application by the tool"
+  ],
+  "cc.cleanup.body.transfer": [
+    "Перенос",
+    "Transfer"
+  ],
+  "cc.cleanup.body.recordedCompletionNotYetConfirmed": [
+    "Записан · завершение ещё не подтверждено",
+    "Recorded · completion not yet confirmed"
+  ],
+  "cc.cleanup.body.restored": [
+    "Возвращён",
+    "Restored"
+  ],
+  "cc.cleanup.body.prepared": [
+    "Подготовлен",
+    "Prepared"
+  ],
+  "cc.cleanup.body.notRecordedRecorded": [
+    "Не записан",
+    "Not recorded"
+  ],
+  "cc.cleanup.body.strategy": [
+    "Стратегия",
+    "Strategy"
+  ],
+  "cc.cleanup.body.requestedConfirmation": [
+    "Запрошенное подтверждение",
+    "Requested confirmation"
+  ],
+  "cc.cleanup.body.basic": [
+    "Базовое",
+    "Basic"
+  ],
+  "cc.cleanup.body.standard": [
+    "Стандартное",
+    "Standard"
+  ],
+  "cc.cleanup.body.enhanced": [
+    "Усиленное",
+    "Enhanced"
+  ],
+  "cc.cleanup.body.actualConfirmation": [
+    "Фактическое подтверждение",
+    "Actual confirmation"
+  ],
+  "cc.cleanup.body.levelRaised": [
+    "Уровень повышен",
+    "Level raised"
+  ],
+  "cc.cleanup.body.changesInReceipt": [
+    "Изменений в квитанции",
+    "Changes in receipt"
+  ],
+  "cc.cleanup.body.applicationReceiptNotSaved": [
+    "Квитанция применения не сохранена.",
+    "Application receipt not saved."
+  ],
+  "cc.cleanup.body.savedChanges": [
+    "Сохранённые изменения",
+    "Saved changes"
+  ],
+  "cc.cleanup.body.savedApplicationFactsDoNotConfirmTheCurrentStateOfAllSourceFilesOrIndependentAcceptance": [
+    "Сохранённые факты применения не подтверждают нынешнее состояние всех исходников и независимую приёмку.",
+    "Saved application facts do not confirm the current state of all source files or independent acceptance."
+  ],
+  "cc.cleanup.body.exactCompletionAndVerificationReceipt": [
+    "Точная квитанция завершения и проверки",
+    "Exact completion and verification receipt"
+  ],
+  "cc.cleanup.labelCount": [
+    "{label} · {count}",
+    "{label} · {count}"
+  ],
+  "cc.cleanup.join": [
+    "{values}",
+    "{values}"
+  ],
+  "cc.cleanup.error.longWorkingDirectory": [
+    "Windows не удалось открыть длинный рабочий путь для команды проверки.",
+    "Windows could not open the long working directory for the verification command."
+  ],
+  "cc.cleanup.finding.generated-or-temporary": [
+    "Путь или расширение похоже на воспроизводимый либо временный результат.",
+    "The path or extension suggests a reproducible or temporary output."
+  ],
+  "cc.cleanup.finding.empty-file": [
+    "Пустой файл может быть значимым маркером; перед удалением нужны проверка использования и подтверждение.",
+    "An empty file may be a meaningful marker; usage must be checked and confirmation obtained before deletion."
+  ],
+  "cc.cleanup.finding.unreferenced-resource": [
+    "Имя ресурса не найдено в текстовой части выбранной области.",
+    "The resource name was not found in the text content of the selected scope."
+  ],
+  "cc.cleanup.finding.empty-style": [
+    "Пустой файл стилей может использоваться как точка подключения; требуется проверка ссылок.",
+    "An empty stylesheet may serve as an inclusion point; references must be checked."
+  ],
+  "cc.cleanup.finding.empty-localization": [
+    "Пустой файл локализации может требоваться загрузчику; требуется проверка ссылок.",
+    "The loader may require an empty localization file; references must be checked."
+  ],
+  "cc.cleanup.finding.unreferenced-source-file": [
+    "Имя исходного модуля не найдено за пределами самого файла.",
+    "The source module name was not found outside the file itself."
+  ],
+  "cc.cleanup.finding.test-leftover": [
+    "Файл похож на устаревший тестовый остаток; требуется доказать, что он не входит в актуальный набор проверок.",
+    "The file appears to be an obsolete test remnant; evidence is needed that it is not part of the current test suite."
+  ],
+  "cc.cleanup.finding.legacy-adapter-file": [
+    "Путь похож на переходный или устаревший адаптер; требуется проверить все точки вызова.",
+    "The path suggests a transitional or obsolete adapter; all call sites must be checked."
+  ],
+  "cc.cleanup.finding.feature-flag-review": [
+    "В файле обнаружены признаки устаревших флагов. Нужна точечная правка, поэтому удаление всего файла запрещено.",
+    "Signs of obsolete flags were found in the file. A targeted edit is needed, so deleting the entire file is prohibited."
+  ],
+  "cc.cleanup.finding.compatibility-file": [
+    "Файл похож на слой совместимости; удалять можно только после проверки поддерживаемых версий.",
+    "The file appears to be a compatibility layer; it may be deleted only after supported versions have been checked."
+  ],
+  "cc.cleanup.finding.public-contract-review": [
+    "Публичный контракт найден и по умолчанию защищён от автоматического удаления.",
+    "A public contract was found and is protected from automatic deletion by default."
+  ],
+  "cc.cleanup.finding.migration-review": [
+    "Миграция найдена и по умолчанию защищена от автоматического удаления.",
+    "A migration was found and is protected from automatic deletion by default."
+  ],
+  "cc.cleanup.finding.configuration-review": [
+    "Конфигурационный файл требует смыслового разбора; удаление всего файла не допускается автоматически.",
+    "The configuration file needs semantic review; deleting the entire file is not automatically permitted."
+  ],
+  "cc.cleanup.finding.unused-dependencies": [
+    "В манифесте есть зависимости без текстовых ссылок. Нужна точечная правка манифеста и lock-файла, поэтому файл целиком не удаляется.",
+    "The manifest contains dependencies with no text references. The manifest and lock file need targeted edits, so the entire file is not deleted."
+  ]
+}

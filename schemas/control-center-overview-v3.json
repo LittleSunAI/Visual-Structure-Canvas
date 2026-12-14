@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Control Center Overview v3",
+  "type": "object",
+  "required": ["schemaVersion", "centerSessionId", "projectId", "epoch", "projectionRevision", "freshness", "tasks", "statistics"],
+  "properties": {
+    "schemaVersion": {"const": 3},
+    "centerSessionId": {"type": "string"},
+    "projectId": {"type": "string"},
+    "projectRoot": {"type": "string"},
+    "epoch": {"type": "integer", "minimum": 1},
+    "projectionRevision": {"type": ["integer", "string"]},
+    "generatedAt": {"type": "string", "format": "date-time"},
+    "freshness": {"enum": ["live", "stale", "degraded", "unavailable"]},
+    "warnings": {"type": "array", "items": {"type": "string"}},
+    "tasks": {"type": "array", "items": {"type": "object"}},
+    "statistics": {"type": "object"},
+    "projectionHealth": {"type": "object"}
+  },
+  "additionalProperties": true
+}

@@ -1,0 +1,909 @@
+{
+  "version": "canvas-assistant-contracts-25",
+  "status": "ordinary-codex-registered-partial-native-adapters-see-implementation-progress",
+  "schemaVocabulary": "type/properties/required/additionalProperties/enum/oneOf/items/minimum/minLength/maxLength/maxItems/uniqueItems; semantic guards are mandatory",
+  "namespace": "advisor",
+  "newTools": [
+    {
+      "name": "read_canvas_control",
+      "purpose": "Read existing Center or native launch descriptors without task creation; a large result is JSON text pages: reconstruct external nextCursor first, then use the parsed record nextCursor. Project coverage is summarized; coverageCursor reads full source diagnostics on demand.; sharedModelCapacity is application-wide model slots (including coordinator), NOT per-project work. Each project workload contains only its own native status/counts. For an error or NEEDS_ATTENTION, read section=errors on that exact targetRef and follow nextCursor before reporting the cause unknown; incident is a saved diagnostic pointer, not a physical stop receipt. Native role chats use view=section, section=chats and channel from the owner card (UI: advisor/analyst/layout/designer/reviewer); section=work reads saved job results. Do not search unrelated global chats or ask the user to copy an available native result. A native section data cursor is an opaque Canvas page address: follow it with view=page,cursor. Keep external text nextCursor separate; never construct native cursor JSON. Detail conditionalWaitSupport explicitly distinguishes a supported named native wait from ordinary controls; conditions=[] never promises an intermediate review. Inspect this before a user-requested boundary-limited resume. For native Idea materials, documentReferences are addresses only: read the exact reference with view=section, section=materials, reference from that list. The returned document contains the text and a materialRef for prepare_canvas_work.materialRefs; pass that materialRef when handing the idea to another tool. It is a readable snapshot, not ongoing synchronization. For saved tasks/documents across ALL registered projects (including closed), use view=overview,readScope=catalog,ownerType=<native owner>. Follow every continuation; listingExhausted and sourceHealthy are independent. Catalog addresses are read-only and cannot control/launch work. For ordinary authored ideas capsules/groups use view=canvas,space=ideas with the projectId and section=overview/capsules/groups/materials (capsuleId for materials). Read an issued document reference with that same projectId/capsuleId; never invent paths. The live overview remains the open-project execution view.",
+      "parameters": {
+        "oneOf": [
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "view": {
+                "type": "string",
+                "enum": [
+                  "overview"
+                ]
+              },
+              "projectIds": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 200
+                },
+                "maxItems": 100,
+                "uniqueItems": true
+              },
+              "readScope": {
+                "type": "string",
+                "enum": [
+                  "live",
+                  "catalog"
+                ]
+              },
+              "ownerType": {
+                "type": "string",
+                "enum": [
+                  "ui-design",
+                  "idea-architect",
+                  "smart-memory",
+                  "project-check",
+                  "project-autotests",
+                  "project-logging",
+                  "experimental-testing",
+                  "project-cleanup",
+                  "project-content",
+                  "ordinary-chat",
+                  "code-map",
+                  "implementation-map",
+                  "project-workflow"
+                ]
+              }
+            },
+            "required": [
+              "view"
+            ]
+          },
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "view": {
+                "type": "string",
+                "enum": [
+                  "detail"
+                ]
+              },
+              "targetRef": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 2000
+              }
+            },
+            "required": [
+              "view",
+              "targetRef"
+            ]
+          },
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "view": {
+                "type": "string",
+                "enum": [
+                  "section"
+                ]
+              },
+              "targetRef": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 2000
+              },
+              "section": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 80
+              },
+              "channel": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 80
+              },
+              "reference": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 1000
+              }
+            },
+            "required": [
+              "view",
+              "targetRef",
+              "section"
+            ]
+          },
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "view": {
+                "type": "string",
+                "enum": [
+                  "page"
+                ]
+              },
+              "cursor": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 2000
+              }
+            },
+            "required": [
+              "view",
+              "cursor"
+            ]
+          },
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "view": {
+                "type": "string",
+                "enum": [
+                  "launch-options"
+                ]
+              },
+              "toolId": {
+                "type": "string",
+                "enum": [
+                  "ui-design",
+                  "idea-architect",
+                  "smart-memory",
+                  "project-check",
+                  "project-autotests",
+                  "project-logging",
+                  "experimental-testing",
+                  "project-cleanup",
+                  "project-content",
+                  "ordinary-chat",
+                  "code-map",
+                  "implementation-map",
+                  "project-workflow"
+                ]
+              },
+              "projectId": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 200
+              }
+            },
+            "required": [
+              "view",
+              "toolId",
+              "projectId"
+            ]
+          },
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "view": {
+                "type": "string",
+                "enum": [
+                  "canvas"
+                ]
+              },
+              "projectId": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 200
+              },
+              "space": {
+                "type": "string",
+                "enum": [
+                  "ideas"
+                ]
+              },
+              "section": {
+                "type": "string",
+                "enum": [
+                  "overview",
+                  "capsules",
+                  "groups",
+                  "materials"
+                ]
+              },
+              "capsuleId": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 200
+              },
+              "reference": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 2000
+              }
+            },
+            "required": [
+              "view",
+              "projectId",
+              "space",
+              "section"
+            ]
+          }
+        ]
+      },
+      "capability": "captured-read"
+    },
+    {
+      "name": "control_canvas_execution",
+      "purpose": "A boundary-limited resume is NOT authorized until an exact native wait is installed: inspect detail conditionalWaitSupport and conditions, install set_assistant_request(waitForUser=true) and verify the receipt. If this requested review/result boundary has no supported wait, DO NOT resume; explain and ask for a different scope. Queue resume may finish a short tool before your next read. Resume, soft-pause or stop exact native execution/scope after fresh detail. A current human command or a still-valid scoped inTool=automatic policy is required. A task grant cannot control another owner or the project queue; project controls respect narrower restrictions. Native owners recheck authority at effect; accepted stop is not proof of stopped. Resume changes execution state; it does NOT amend an accepted goal/settings or deliver a new message to its worker. Use a supported owner update/message for later task changes; if unavailable, state that limitation rather than claim delivery.",
+      "parameters": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "targetRef": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 2000
+          },
+          "action": {
+            "type": "string",
+            "enum": [
+              "resume",
+              "pause",
+              "stop"
+            ]
+          }
+        },
+        "required": [
+          "targetRef",
+          "action"
+        ]
+      },
+      "capability": "native-control"
+    },
+    {
+      "name": "read_canvas_manual",
+      "purpose": "Read the allowlisted manual index when tool choice is unclear, or a card/section for an unfamiliar capability or parameter. Reuse known current information; no mandatory manual read before every turn. Follow continuation only for needed details. Use exact section headings from the card sections hint or section-error feedback; do not invent headings. Heading hints appear only on the first card page; needed text pages are followed through nextCursor.",
+      "parameters": {
+        "oneOf": [
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "view": {
+                "type": "string",
+                "enum": [
+                  "index"
+                ]
+              }
+            },
+            "required": [
+              "view"
+            ]
+          },
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "view": {
+                "type": "string",
+                "enum": [
+                  "card"
+                ]
+              },
+              "toolId": {
+                "type": "string",
+                "enum": [
+                  "common",
+                  "assistant",
+                  "voice",
+                  "time",
+                  "model-api",
+                  "native-api",
+                  "control-center",
+                  "ui-design",
+                  "idea-architect",
+                  "smart-memory",
+                  "project-check",
+                  "project-autotests",
+                  "project-logging",
+                  "experimental-testing",
+                  "project-cleanup",
+                  "project-content",
+                  "ordinary-chat",
+                  "code-map",
+                  "implementation-map",
+                  "project-workflow"
+                ]
+              },
+              "section": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 100
+              }
+            },
+            "required": [
+              "view",
+              "toolId"
+            ]
+          },
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "view": {
+                "type": "string",
+                "enum": [
+                  "page"
+                ]
+              },
+              "cursor": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 2000
+              }
+            },
+            "required": [
+              "view",
+              "cursor"
+            ]
+          }
+        ]
+      },
+      "capability": "static-manual-read"
+    },
+    {
+      "name": "prepare_canvas_work",
+      "purpose": "Prepare current human work OR another agreed tool after an accepted preparation. For a background event, continuationRef is EXACTLY the accepted preparation row.draftRef returned by read_advisor_context; do not request it from advance_canvas_work. Read the NEW tool launch-options for operationRef. Put all tool settings inside settingsOverride, then launch the NEW returned draftRef. Route permission and agreed task are required. A human preparation call must include operationRef, sourceInputRef and goal TOGETHER; put the requested tool choices in settingsOverride. The continuation variant uses continuationRef instead of sourceInputRef. Missing required fields are rejected; do not send a reference alone. goal is the substantive assignment for the RECIPIENT when admitted: preserve constraints such as no delegation/no changes, but do not copy coordinator-only queue/pause/start-timing or receipt-reporting instructions into its assignment. Handle execution timing with native controls. The recipient must answer the actual task, not merely confirm saved instructions. Preserve the meaning of content references: a request to follow a document requirement is not a request to copy the whole document. Read the relevant requirement or pass its exact reference and meaning to the recipient; clarify genuine ambiguity.",
+      "parameters": {
+        "oneOf": [
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "operationRef": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 2000
+              },
+              "goal": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 100000
+              },
+              "materialRefs": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 2000
+                },
+                "maxItems": 50,
+                "uniqueItems": true
+              },
+              "settingsOverride": {
+                "type": "object",
+                "additionalProperties": true
+              },
+              "sourceInputRef": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 2000
+              }
+            },
+            "required": [
+              "operationRef",
+              "sourceInputRef",
+              "goal"
+            ]
+          },
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "operationRef": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 2000
+              },
+              "goal": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 100000
+              },
+              "materialRefs": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 2000
+                },
+                "maxItems": 50,
+                "uniqueItems": true
+              },
+              "settingsOverride": {
+                "type": "object",
+                "additionalProperties": true
+              },
+              "continuationRef": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 2000
+              }
+            },
+            "required": [
+              "operationRef",
+              "continuationRef",
+              "goal"
+            ]
+          }
+        ]
+      },
+      "capability": "verified-native-prepare",
+      "secondStageValidation": "settingsOverride must match exact operation descriptor schema/allowlist; never raw spread"
+    },
+    {
+      "name": "launch_canvas_work",
+      "purpose": "Consume one prepared current draft through its native owner and queue If human permission requires stopping at a named review/result boundary, install and confirm its supported native wait first; otherwise explain the limitation and obtain a different scope before launch.",
+      "parameters": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "draftRef": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 2000
+          }
+        },
+        "required": [
+          "draftRef"
+        ]
+      },
+      "capability": "verified-native-launch"
+    },
+    {
+      "name": "set_assistant_policy",
+      "purpose": "Resolve the human scope before saving: with multiple projects and only \"do everything yourself today\", ask which projects/work and decisions are covered unless prior context clearly resolves them. Do not infer global authority from the application view. Save explicit independent permissions from the current human instruction; do not merely put them in notes. For THIS WORK only, first prepare it, then use THAT preparation.subjectRef (also on its preparations row in read_advisor_context). Never use the project/global subjectRef as a temporary substitute and leave a broader grant behind. A deadline error for the wrong scope requires correcting subjectRef, not inventing a project-wide expiry. For route=automatic, first read launch-options of each agreed next tool and pass its operationRef in approvedRouteRefs; empty routes are rejected before saving. Verify approvedRoutes in the reply. An event cannot grant or expand routes.",
+      "parameters": {
+        "oneOf": [
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "action": {
+                "type": "string",
+                "enum": [
+                  "set"
+                ]
+              },
+              "sourceInputRef": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 2000
+              },
+              "subjectRef": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 2000
+              },
+              "decisions": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                  "answerOwner": {
+                    "type": "string",
+                    "enum": [
+                      "user",
+                      "assistant"
+                    ]
+                  },
+                  "inTool": {
+                    "type": "string",
+                    "enum": [
+                      "ask",
+                      "automatic"
+                    ]
+                  },
+                  "route": {
+                    "type": "string",
+                    "enum": [
+                      "ask",
+                      "automatic"
+                    ]
+                  }
+                },
+                "required": []
+              },
+              "validUntil": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "approvedRouteRefs": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 2000
+                },
+                "maxItems": 20,
+                "uniqueItems": true
+              },
+              "replacePolicyRefs": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 2000
+                },
+                "maxItems": 20,
+                "uniqueItems": true
+              }
+            },
+            "required": [
+              "action",
+              "sourceInputRef",
+              "subjectRef",
+              "decisions"
+            ]
+          },
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "action": {
+                "type": "string",
+                "enum": [
+                  "revoke"
+                ]
+              },
+              "sourceInputRef": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 2000
+              },
+              "policyRefs": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 2000
+                },
+                "maxItems": 20,
+                "uniqueItems": true,
+                "minItems": 1
+              }
+            },
+            "required": [
+              "action",
+              "sourceInputRef",
+              "policyRefs"
+            ]
+          }
+        ]
+      },
+      "capability": "verified-human-policy",
+      "secondStageValidation": "set requires nonempty explicit decisions; valid time/scope; actual human provenance; replace/revoke only exact authorized current policy refs"
+    },
+    {
+      "name": "set_assistant_request",
+      "purpose": "Save a show/notify/wait/monitor/reminder request. To remove a native wait after human approval use action=release_wait with the current requestRef and sourceInputRef. action=cancel cancels notifications ONLY and NEVER releases the native wait. Read requests.allowedActions in read_advisor_context; do not claim a wait is removed without released=true.",
+      "parameters": {
+        "oneOf": [
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "action": {
+                "type": "string",
+                "enum": [
+                  "upsert"
+                ]
+              },
+              "sourceInputRef": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 2000
+              },
+              "subjectRef": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 2000
+              },
+              "requestRef": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 2000
+              },
+              "trigger": {
+                "oneOf": [
+                  {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "properties": {
+                      "kind": {
+                        "type": "string",
+                        "enum": [
+                          "owner"
+                        ]
+                      },
+                      "conditionRef": {
+                        "type": "string",
+                        "minLength": 1,
+                        "maxLength": 2000
+                      }
+                    },
+                    "required": [
+                      "kind",
+                      "conditionRef"
+                    ]
+                  },
+                  {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "properties": {
+                      "kind": {
+                        "type": "string",
+                        "enum": [
+                          "time"
+                        ]
+                      },
+                      "at": {
+                        "type": "string",
+                        "minLength": 1,
+                        "maxLength": 64
+                      },
+                      "timeZone": {
+                        "type": "string",
+                        "minLength": 1,
+                        "maxLength": 100
+                      }
+                    },
+                    "required": [
+                      "kind",
+                      "at",
+                      "timeZone"
+                    ]
+                  }
+                ]
+              },
+              "delivery": {
+                "type": "string",
+                "enum": [
+                  "show",
+                  "notify"
+                ]
+              },
+              "waitForUser": {
+                "type": "boolean"
+              },
+              "repeat": {
+                "type": "string",
+                "enum": [
+                  "once",
+                  "changes",
+                  "interval"
+                ]
+              },
+              "intervalSeconds": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "text": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 4000
+              }
+            },
+            "required": [
+              "action",
+              "sourceInputRef",
+              "subjectRef",
+              "trigger",
+              "delivery",
+              "waitForUser",
+              "repeat"
+            ]
+          },
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "action": {
+                "type": "string",
+                "enum": [
+                  "cancel"
+                ]
+              },
+              "requestRef": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 2000
+              },
+              "sourceInputRef": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 2000
+              }
+            },
+            "required": [
+              "action",
+              "requestRef",
+              "sourceInputRef"
+            ]
+          },
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "action": {
+                "type": "string",
+                "enum": [
+                  "release_wait"
+                ]
+              },
+              "requestRef": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 2000
+              },
+              "sourceInputRef": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 2000
+              }
+            },
+            "required": [
+              "action",
+              "requestRef",
+              "sourceInputRef"
+            ]
+          }
+        ]
+      },
+      "capability": "verified-native-condition",
+      "secondStageValidation": "time/date/timezone; repeat/interval consistency; verified human source and current request revision. conditionRef can address an existing agreed future step: persist pending-binding without a fabricated task or gate. Bind exact accepted owner receipt and install required hold before start/transition; unsupported wait binding blocks that launch. Explicit release before binding clears only waitForUser, preserving show; cancel invalidates late binding. Issued requestRef binds the observed revision; stale updates require fresh read. owner permits once/changes, time permits once/interval; only interval accepts intervalSeconds. Time cannot install wait. Release of a waiting continuing changes subscription returns active; cancelled remains cancelled when releasing its residual native hold."
+    },
+    {
+      "name": "ack_advisor_attention",
+      "purpose": "Explicitly acknowledge verified event handling BEFORE the final answer, using the attentionRef from canvas_attention or read_advisor_inbox. A final reminder/status text is not an ACK. Unknown effects require deferred. This is not human acceptance or notification proof. Set notifyUser=false for handled background processing when the same result was already reported and nothing new requires the user; this keeps this service turn out of the public chat without deleting any existing messages. Set true for a new result, reminder, question or problem. Omission preserves public delivery for compatibility; deferred cannot request false. notificationDelivered=false only means ACK does not confirm a separate notification/audio delivery; it is not a failure of the current chat answer. Do not tell the user delivery failed unless an actual delivery attempt is uncertain or failed.",
+      "parameters": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "attentionRef": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 2000
+          },
+          "outcome": {
+            "type": "string",
+            "enum": [
+              "handled",
+              "deferred"
+            ]
+          },
+          "notifyUser": {
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "attentionRef",
+          "outcome"
+        ]
+      },
+      "capability": "claimed-attention",
+      "secondStageValidation": "current processing claim and recorded effect/delivery receipts; unknown action cannot be marked handled"
+    },
+    {
+      "name": "advance_canvas_work",
+      "purpose": "Continue a supported stage INSIDE THE SAME native tool: read(draftRef), then continue(stepRef). NEVER returns continuationRef. available=false says nothing about OTHER tools. To switch tools use their launch-options → prepare_canvas_work(continuationRef=accepted preparation.draftRef) → launch_canvas_work. In-tool continuation needs inTool=automatic, independently of route/answerOwner. For Idea Architect, a committed FOUNDATION/WORK can advance to one readiness operation of the SAME stage/version; stageReceipt identifies that operation. Never use it as a technical/plan transition. For an accepted Workflow, read also exposes Resume of its exact paused task/run after native stop proof. Check this even when a generic Center card has no resume action. Never creates a new task, resumes another owner or accepts a human review.",
+      "parameters": {
+        "oneOf": [
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "action": {
+                "type": "string",
+                "enum": [
+                  "read"
+                ]
+              },
+              "draftRef": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 2000
+              }
+            },
+            "required": [
+              "action",
+              "draftRef"
+            ]
+          },
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "action": {
+                "type": "string",
+                "enum": [
+                  "continue"
+                ]
+              },
+              "stepRef": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 2000
+              }
+            },
+            "required": [
+              "action",
+              "stepRef"
+            ]
+          }
+        ]
+      },
+      "capability": "verified-native-stage"
+    },
+    {
+      "name": "set_assistant_voice_state",
+      "purpose": "Apply the current human request to put ONLY the assistant input to sleep or switch the assistant off. Does not pause/stop any project task. Sleep preserves accepted questions and current speech; off is explicit. Use sourceInputRef issued for the CURRENT human input; events/timers/old inputs are not authority.",
+      "parameters": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "state": {
+            "type": "string",
+            "enum": [
+              "sleep",
+              "off"
+            ]
+          },
+          "sourceInputRef": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 2000
+          }
+        },
+        "required": [
+          "state",
+          "sourceInputRef"
+        ]
+      }
+    }
+  ],
+  "existingToolExtensions": [
+    {
+      "name": "read_advisor_context",
+      "changes": "Read related ConditionalRequest summaries/refs in the already requested projectId/workItemId scope, including pending-binding and binding limitations. Same authoritative requests, bounded coverage/continuation; no duplicate memory or all-project prompt dump."
+    },
+    {
+      "name": "read_advisor_questions",
+      "changes": "Extend the existing view with verified native question adapters. Return exact questionKey/revision, current allowed answer modes and coverage; no copied authoritative question store. Only questions assigned to this responder."
+    },
+    {
+      "name": "answer_advisor_inbox_question",
+      "changes": "Route the existing questionKey/answer contract to the verified native owner. Backend rechecks current question, revision, human source or delegated policy and allowed responder. Keep legacy approved bool strict; true requires actual human provenance, false only a supported delegated answer. Preserve assistant authorship, native human acceptance and original command receipts; no new public answer tool."
+    },
+    {
+      "name": "read_advisor_inbox",
+      "changes": "opaque cursor, coverage and claimed attentionRef; old limit remains compatible"
+    }
+  ],
+  "backendOnlyFields": [
+    "filesystem roots",
+    "permission profile",
+    "account generation",
+    "native session id",
+    "native command id/fingerprint",
+    "approval provenance",
+    "leases",
+    "exact native owner binding"
+  ],
+  "invariants": [
+    "all outer objects closed",
+    "no approved bool in new authority-changing entry points",
+    "opaque ref is address not permission",
+    "missing verified capability rejects action",
+    "schemas do not prove semantic human intent"
+  ]
+}
