@@ -6,7 +6,7 @@
 
 **Визуальная мастерская для разработки программ вместе с Codex.** Соберите замысел на карте, превратите разговор в план и посмотрите, как устроена работающая программа.
 
-[**Скачать для Windows x64**](https://github.com/LittleSunAI/Visual-Structure-Canvas/releases/download/v0.5.0-preview.20261214/Visual-Structure-Canvas-0.5.0-20261214-Windows-x64.zip) · [Описание выпуска и SHA-256](https://github.com/LittleSunAI/Visual-Structure-Canvas/releases/tag/v0.5.0-preview.20261214) · [Запуск из исходников](#запуск-из-исходников)
+[**Скачать для Windows x64**](https://github.com/LittleSunAI/Visual-Structure-Canvas/releases/download/v0.5.0-preview.20261214.2/Visual-Structure-Canvas-0.5.0-20261214.2-Windows-x64.zip) · [Описание выпуска и SHA-256](https://github.com/LittleSunAI/Visual-Structure-Canvas/releases/tag/v0.5.0-preview.20261214.2) · [Запуск из исходников](#запуск-из-исходников)
 
 **Предварительная версия 0.5.0** · Windows x64 · Английский по умолчанию · Русский · Автор **LittleSunAI**
 
@@ -39,7 +39,7 @@
 
 ## Первый запуск
 
-1. Полностью распакуйте [архив для Windows](https://github.com/LittleSunAI/Visual-Structure-Canvas/releases/download/v0.5.0-preview.20261214/Visual-Structure-Canvas-0.5.0-20261214-Windows-x64.zip) в новую папку с правом записи. Оставьте вложенные папки рядом с программой.
+1. Полностью распакуйте [архив для Windows](https://github.com/LittleSunAI/Visual-Structure-Canvas/releases/download/v0.5.0-preview.20261214.2/Visual-Structure-Canvas-0.5.0-20261214.2-Windows-x64.zip) в новую папку с правом записи. Оставьте вложенные папки рядом с программой.
 2. Запустите **Visual Structure Canvas.exe**. Выберите папку проекта через **File**. Для знакомства подойдёт копия проекта или проект под управлением Git.
 3. Чтобы включить русский, откройте **⚙ Settings → Interface**, выберите **Русский** и нажмите **Save**. Выбор сохранится. Распознавание и озвучка настраиваются отдельно.
 4. Для работы с ИИ установите совместимый Codex CLI и войдите в аккаунт. Запросам к модели нужен интернет. Локальные карты можно изучать без подключения к ИИ.

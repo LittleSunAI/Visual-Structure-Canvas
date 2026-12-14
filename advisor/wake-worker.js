@@ -1,5 +1,12 @@
 "use strict";
 
+// Vosk appends its library directory after other toolchains on Windows.
+// Prefer its own matching DLLs inside this speech worker only.
+if(process.platform==='win32'){
+  const path=require('node:path');
+  const dlls=path.join(path.dirname(require.resolve('vosk')),'lib','win-x86_64');
+  process.env.Path=dlls+path.delimiter+(process.env.Path||'');
+}
 const vosk=require("vosk");
 const {normalizeVoicePhrase:normalize,supportedVoiceCommand,dictationWakePartial,dictationWakeResult,wakeGrammar}=require("./voice-commands");
 

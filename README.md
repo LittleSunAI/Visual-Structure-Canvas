@@ -6,7 +6,7 @@
 
 **A visual workspace for building software with Codex.** Put your ideas on a map, turn a conversation into a plan, and explore what the code actually does.
 
-[**Download for Windows x64**](https://github.com/LittleSunAI/Visual-Structure-Canvas/releases/download/v0.5.0-preview.20261214/Visual-Structure-Canvas-0.5.0-20261214-Windows-x64.zip) · [Release notes and SHA-256](https://github.com/LittleSunAI/Visual-Structure-Canvas/releases/tag/v0.5.0-preview.20261214) · [Run from source](#run-from-source)
+[**Download for Windows x64**](https://github.com/LittleSunAI/Visual-Structure-Canvas/releases/download/v0.5.0-preview.20261214.2/Visual-Structure-Canvas-0.5.0-20261214.2-Windows-x64.zip) · [Release notes and SHA-256](https://github.com/LittleSunAI/Visual-Structure-Canvas/releases/tag/v0.5.0-preview.20261214.2) · [Run from source](#run-from-source)
 
 **0.5.0 preview** · Windows x64 · English by default · Русский · By **LittleSunAI**
 
@@ -39,7 +39,7 @@ Both screenshots show the Windows app with a small example called *Moonlight*. T
 
 ## First launch
 
-1. Extract the entire [Windows ZIP](https://github.com/LittleSunAI/Visual-Structure-Canvas/releases/download/v0.5.0-preview.20261214/Visual-Structure-Canvas-0.5.0-20261214-Windows-x64.zip) into a new writable folder. Keep the folders next to the executable.
+1. Extract the entire [Windows ZIP](https://github.com/LittleSunAI/Visual-Structure-Canvas/releases/download/v0.5.0-preview.20261214.2/Visual-Structure-Canvas-0.5.0-20261214.2-Windows-x64.zip) into a new writable folder. Keep the folders next to the executable.
 2. Run **Visual Structure Canvas.exe**. Open a project folder using **File**. Start with a copy or a version-controlled project.
 3. To change languages, open **⚙ Settings → Interface**, choose English or Русский, and save. Canvas remembers your choice. Voice settings are separate.
 4. For AI features, install and sign in to a compatible Codex CLI. Canvas needs access to Codex and an internet connection for model requests. Local maps can be explored without an AI session.
